@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- عمومی -->
+    <string name="common_cancel">لغو</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_close">بستن</string>
+    <string name="common_search">جستجو</string>
+    <string name="common_yesterday">دیروز</string>
+    <string name="common_today">امروز</string>
+    <string name="common_no_messages">پیامی وجود ندارد</string>
+    <string name="common_ok">تأیید</string>
+    <string name="common_save">ذخیره</string>
+    <string name="common_error">خطا</string>
+    <string name="common_loading">در حال بارگذاری...</string>
+    <string name="common_back">بازگشت</string>
+
+    <!-- ورود و تلفن -->
+    <string name="auth_login_subtitle">ورود به حساب</string>
+    <string name="auth_register_subtitle">ایجاد حساب</string>
+    <string name="auth_forgot_subtitle">بازیابی رمز عبور</string>
+    <string name="auth_tab_phone">تلفن</string>
+    <string name="auth_tab_email">ایمیل</string>
+    <string name="auth_first_name">نام</string>
+    <string name="auth_last_name">نام خانوادگی</string>
+    <string name="auth_password">رمز عبور (حداقل %1$d کاراکتر)</string>
+    <string name="auth_new_password">رمز عبور جدید (حداقل %1$d کاراکتر)</string>
+    <string name="auth_phone_number">شماره تلفن</string>
+    <string name="auth_reset_phone">شماره برای بازیابی</string>
+    <string name="auth_login_btn">ورود</string>
+    <string name="auth_register_btn">ثبت‌نام</string>
+    <string name="auth_get_code_btn">دریافت کد</string>
+    <string name="auth_change_pass_btn">تغییر رمز عبور</string>
+    <string name="auth_or">یا</string>
+    <string name="auth_google_login">ورود با گوگل</string>
+    <string name="auth_google_register">ثبت‌نام با گوگل</string>
+    <string name="auth_forgot_pass">رمز عبور را فراموش کرده‌اید؟</string>
+    <string name="auth_no_account">حساب ندارید؟ ثبت‌نام</string>
+    <string name="auth_have_account">قبلاً حساب دارید؟ ورود</string>
+    <string name="auth_back_to_login">بازگشت به ورود</string>
+    <string name="auth_terms_text">من می‌پذیرم: </string>
+    <string name="auth_terms_link">شرایط استفاده</string>
+    <string name="auth_privacy_link">سیاست حفظ حریم خصوصی</string>
+    <string name="auth_and">و</string>
+    <string name="auth_pd_link">سیاست داده‌های شخصی</string>
+    <string name="auth_legal_info">اطلاعات حقوقی</string>
+    <string name="auth_terms_short">شرایط</string>
+    <string name="auth_pd_short">داده‌های شخصی</string>
+    <string name="auth_privacy_short">حریم خصوصی</string>
+    <string name="select_country">انتخاب کشور</string>
+    <string name="search">جستجو...</string>
+    <string name="close">بستن</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- تنظیمات -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_account">حساب</string>
+    <string name="settings_account_desc">اعلان‌های امنیتی، تغییر شماره</string>
+    <string name="settings_privacy">حریم خصوصی</string>
+    <string name="settings_privacy_desc">حساب‌های مسدودشده، پیام‌های ناپدیدشونده</string>
+    <string name="settings_lists">فهرست‌ها</string>
+    <string name="settings_lists_desc">مدیریت مخاطبان و گروه‌ها</string>
+    <string name="settings_appearance">ظاهر</string>
+    <string name="settings_appearance_desc">تم چت، آیکون برنامه</string>
+    <string name="settings_notifications">اعلان‌ها</string>
+    <string name="settings_notifications_desc">صداهای پیام‌ها، گروه‌ها و تماس‌ها</string>
+    <string name="settings_data">داده‌ها و حافظه</string>
+    <string name="settings_data_desc">مصرف شبکه، دانلود خودکار</string>
+    <string name="settings_help">راهنما و بازخورد</string>
+    <string name="settings_help_desc">مرکز راهنما، ارتباط با ما</string>
+    <string name="settings_version">نسخه %1$s</string>
+    <string name="settings_user_fallback">کاربر MESA</string>
+
+    <!-- جزئیات تنظیمات -->
+    <string name="acc_share">اشتراک‌گذاری حساب</string>
+    <string name="acc_email">ایمیل</string>
+    <string name="acc_name">نام و نام خانوادگی</string>
+    <string name="acc_phone">تغییر شماره تلفن</string>
+    <string name="acc_delete">حذف حساب</string>
+    <string name="acc_logout">خروج از حساب</string>
+    <string name="acc_logout_confirm">مطمئنید که می‌خواهید خارج شوید؟ برای ورود دوباره باید شماره تلفن و رمز عبور را وارد کنید.</string>
+    <string name="acc_logout_btn">خروج</string>
+    <string name="btn_save">ذخیره</string>
+    <string name="session_expired">جلسه منقضی شده است</string>
+    <string name="error_occurred">خطا</string>
+
+    <!-- صفحه اصلی -->
+    <string name="tab_chats">چت‌ها</string>
+    <string name="tab_updates">تازه‌ها</string>
+    <string name="tab_communities">انجمن‌ها</string>
+    <string name="tab_calls">تماس‌ها</string>
+    <string name="menu_new_group">گروه جدید</string>
+    <string name="menu_new_channel">کانال جدید</string>
+    <string name="menu_favorites">علاقه‌مندی‌ها</string>
+    <string name="menu_read_all">خواندن همه</string>
+    <string name="menu_settings">تنظیمات</string>
+
+    <!-- فهرست چت‌ها -->
+    <string name="chats_empty_title">هنوز چتی وجود ندارد</string>
+    <string name="chats_empty_subtitle">برای شروع «+» را بزنید</string>
+    <string name="chats_nothing_found">چیزی یافت نشد</string>
+    <string name="chat_mark_read">علامت‌گذاری به‌عنوان خوانده‌شده</string>
+    <string name="chat_delete">حذف چت</string>
+    <string name="chat_block">مسدود کردن</string>
+    <string name="chat_info">اطلاعات</string>
+    <string name="chat_delete_confirm">چت حذف شود؟</string>
+    <string name="chat_delete_desc">چت در این دستگاه و روی سرور حذف خواهد شد.</string>
+    <string name="chat_block_confirm">مسدود شود؟</string>
+    <string name="chat_block_desc">مخاطب نمی‌تواند به شما پیام دهد، تماس بگیرد و وضعیت «آنلاین» شما را ببیند.</string>
+    <string name="chat_media_voice">🎤 پیام صوتی</string>
+    <string name="chat_media_image">🖼 تصویر</string>
+    <string name="chat_media_video">🎥 ویدیو</string>
+    <string name="chat_media_doc">📎 سند</string>
+    <string name="chat_media_location">📍 موقعیت مکانی</string>
+
+    <!-- صفحه چت -->
+    <string name="chat_typing">در حال تایپ...</string>
+    <string name="chat_online">آنلاین</string>
+    <string name="chat_connecting">در حال اتصال...</string>
+    <string name="chat_profile">پروفایل</string>
+    <string name="chat_media_menu">رسانه</string>
+    <string name="chat_mute">بی‌صدا</string>
+    <string name="chat_unmute">روشن کردن صدا</string>
+    <string name="chat_more">بیشتر</string>
+    <string name="chat_export">خروجی گرفتن از چت</string>
+    <string name="chat_report">گزارش</string>
+    <string name="chat_block_btn">مسدود کردن</string>
+    <string name="chat_unblock_btn">رفع مسدودی</string>
+    <string name="chat_clear">پاک کردن چت</string>
+    <string name="chat_add_list">افزودن به فهرست</string>
+    <string name="chat_loading">در حال بارگذاری...</string>
+    <string name="chat_no_messages">پیامی وجود ندارد</string>
+    <string name="chat_cancel_recording">← لغو</string>
+    <string name="chat_sending">در حال ارسال...</string>
+    <string name="chat_message_hint">پیام...</string>
+    <string name="chat_uploading_files">در حال بارگذاری فایل‌ها...</string>
+    <string name="chat_blocked_msg">این مخاطب را مسدود کرده‌اید</string>
+    <string name="msg_deleted">پیام حذف شد</string>
+    <string name="msg_edited">ویرایش شد</string>
+    <string name="msg_forwarded">فورواردشده از %1$s</string>
+    <string name="msg_play">پخش</string>
+    <string name="msg_pause">توقف</string>
+    <string name="msg_file">فایل</string>
+    <string name="msg_location">موقعیت من</string>
+    <string name="msg_saved_to">ذخیره شد: Download/MESA/%1$s</string>
+    <string name="msg_save_error">ذخیره فایل ناموفق بود</string>
+    <string name="msg_forwarded_to">به %1$d چت فوروارد شد</string>
+    <string name="chat_select_all">انتخاب همه</string>
+    <string name="chat_edit_msg">ویرایش پیام</string>
+    <string name="chat_delete_msg">پیام‌ها حذف شوند؟</string>
+    <string name="chat_delete_msg_desc">تعداد حذف‌شده: %1$d. این عمل قابل بازگشت نیست.</string>
+    <string name="chat_forward">فوروارد</string>
+    <string name="chat_forward_to">فوروارد به... (%1$d)</string>
+    <string name="chat_forward_btn">فوروارد</string>
+    <string name="chat_export_title">خروجی گرفتن از چت</string>
+    <string name="chat_export_desc">%1$d پیام خروجی گرفته می‌شود.</string>
+    <string name="chat_export_path">فایل در Download/MESA/Exports/ ذخیره می‌شود</string>
+    <string name="chat_export_btn">خروجی گرفتن</string>
+    <string name="chat_export_success">خروجی گرفته شد: %1$s</string>
+    <string name="chat_export_error">خروجی گرفتن ناموفق بود</string>
+    <string name="chat_mute_title">خاموش کردن اعلان‌ها</string>
+    <string name="chat_mute_1h">۱ ساعت</string>
+    <string name="chat_mute_8h">۸ ساعت</string>
+    <string name="chat_mute_1d">۱ روز</string>
+    <string name="chat_mute_1w">۱ هفته</string>
+    <string name="chat_mute_1m">۱ ماه</string>
+    <string name="chat_mute_always">همیشه</string>
+    <string name="chat_clear_title">چت پاک شود؟</string>
+    <string name="chat_clear_desc">همه پیام‌ها به‌صورت محلی حذف می‌شوند.</string>
+    <string name="chat_clear_btn">پاک کردن</string>
+    <string name="chat_block_title">مسدود شود؟</string>
+    <string name="chat_block_title_unblock">رفع مسدودی شود؟</string>
+    <string name="chat_block_desc_short">دوباره می‌توانید پیام دریافت کنید.</string>
+    <string name="chat_block_desc_long">مخاطب نمی‌تواند به شما پیام دهد.</string>
+    <string name="chat_block_confirm_btn">مسدود کردن</string>
+    <string name="chat_unblock_confirm_btn">رفع مسدودی</string>
+    <string name="chat_report_title">گزارش</string>
+    <string name="chat_report_desc">گزارش به پشتیبانی MESA ارسال می‌شود. حساب بررسی خواهد شد.</string>
+    <string name="chat_report_reason_spam">هرزنامه</string>
+    <string name="chat_report_reason_abuse">توهین</string>
+    <string name="chat_report_reason_scam">کلاهبرداری</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">سایر</string>
+    <string name="chat_report_comment_hint">نظر (اختیاری)</string>
+    <string name="chat_report_send">ارسال</string>
+    <string name="chat_report_success">گزارش ارسال شد</string>
+    <string name="chat_report_error">ارسال گزارش ناموفق بود</string>
+    <string name="chat_search_hint">جستجو</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- صفحه تماس‌ها -->
+    <string name="calls_empty_title">هنوز تماسی وجود ندارد</string>
+    <string name="calls_nothing_found">چیزی یافت نشد</string>
+    <string name="call_video_prefix">ویدیو</string>
+    <string name="call_audio_prefix">صوتی</string>
+    <string name="call_missed">از دست رفته</string>
+    <string name="call_failed">ناموفق</string>
+    <string name="call_declined">رد شده</string>
+    <string name="call_answered">برقرار شده</string>
+    <string name="call_back">تماس</string>
+
+    <!-- صفحه تماس -->
+    <string name="call_status_calling">در حال تماس...</string>
+    <string name="call_status_incoming">تماس ورودی</string>
+    <string name="call_status_connecting">در حال اتصال...</string>
+    <string name="call_status_declined">رد شد</string>
+    <string name="call_status_canceled">لغو شد</string>
+    <string name="call_status_missed">از دست رفت</string>
+    <string name="call_status_ended">پایان یافت · %1$s</string>
+    <string name="call_decline_btn">رد کردن</string>
+    <string name="call_answer_btn">پاسخ</string>
+    <string name="call_cancel_btn">لغو</string>
+    <string name="call_end_btn">پایان</string>
+    <string name="call_unknown_user">کاربر</string>
+
+    <!-- پروفایل مخاطب -->
+    <string name="profile_title">پروفایل</string>
+    <string name="profile_more">بیشتر</string>
+    <string name="profile_online">آنلاین</string>
+    <string name="profile_last_seen_recently">اخیراً آنلاین بود</string>
+    <string name="profile_last_seen_just_now">همین حالا آنلاین بود</string>
+    <string name="profile_last_seen_mins">%1$d دقیقه پیش آنلاین بود</string>
+    <string name="profile_last_seen_at">در %1$s آنلاین بود</string>
+    <string name="profile_call">تماس</string>
+    <string name="profile_video">ویدیو</string>
+    <string name="profile_search">جستجو</string>
+    <string name="profile_media">رسانه، پیوندها و اسناد</string>
+    <string name="profile_notifications">اعلان‌ها</string>
+    <string name="profile_no_common_groups">گروه مشترکی وجود ندارد</string>
+    <string name="profile_create_group">ایجاد گروه با مخاطب</string>
+    <string name="profile_add_to_groups">افزودن به گروه‌ها</string>
+    <string name="profile_add_favorites">افزودن به علاقه‌مندی‌ها</string>
+    <string name="profile_add_list">افزودن به فهرست</string>
+    <string name="profile_clear_chat">پاک کردن چت</string>
+    <string name="profile_block_user">مسدود کردن: %1$s</string>
+    <string name="profile_unblock_user">رفع مسدودی: %1$s</string>
+    <string name="profile_report_user">گزارش %1$s</string>
+    <string name="profile_clear_chat_confirm">چت پاک شود؟</string>
+    <string name="profile_clear_chat_desc">همه پیام‌های این چت حذف می‌شوند.</string>
+    <string name="profile_clear_btn">پاک کردن</string>
+    <string name="profile_unblock_confirm">مخاطب از مسدودی خارج شود؟</string>
+    <string name="profile_block_confirm">مخاطب مسدود شود؟</string>
+    <string name="profile_unblock_desc">دوباره می‌توانید پیام دریافت کنید.</string>
+    <string name="profile_block_desc">مخاطب نمی‌تواند به شما پیام دهد و تماس بگیرد.</string>
+    <string name="profile_unblock_btn">رفع مسدودی</string>
+    <string name="profile_block_btn">مسدود کردن</string>
+    <string name="profile_report_title">گزارش</string>
+    <string name="profile_report_desc">گزارش به پشتیبانی MESA ارسال می‌شود. حساب از نظر نقض قوانین بررسی می‌شود.</string>
+    <string name="profile_report_send">ارسال</string>
+
+    <!-- صفحه پیوست‌ها -->
+    <string name="attach_gallery">گالری</string>
+    <string name="attach_camera">دوربین</string>
+    <string name="attach_video">ویدیو</string>
+    <string name="attach_file">فایل</string>
+    <string name="attach_location">موقعیت مکانی</string>
+    <string name="attach_contact">مخاطب</string>
+    <string name="attach_camera_toast">دوربین از طریق گالری در دسترس است</string>
+    <string name="attach_sheet_gallery">گالری</string>
+    <string name="attach_sheet_camera">دوربین</string>
+    <string name="attach_sheet_video">ویدیو</string>
+    <string name="attach_sheet_file">فایل</string>
+    <string name="attach_sheet_location">موقعیت مکانی</string>
+    <string name="attach_sheet_contact">مخاطب</string>
+
+    <!-- انجمن‌ها و چت جدید -->
+    <string name="comm_empty_title">هنوز انجمنی وجود ندارد</string>
+    <string name="comm_empty_subtitle">از منوی بالا گروه یا کانال بسازید</string>
+    <string name="comm_nothing_found">چیزی یافت نشد</string>
+    <string name="comm_members_count">%1$d عضو</string>
+    <string name="comm_subscribers_count">%1$d دنبال‌کننده</string>
+    <string name="comm_info">اطلاعات</string>
+    <string name="comm_admin_only">فقط مدیران می‌توانند منتشر کنند</string>
+    <string name="comm_selected_only">فقط انتخاب‌شده‌ها می‌توانند بنویسند</string>
+    <string name="newchat_title">انتخاب</string>
+    <string name="newchat_contacts_count">%1$d مخاطب</string>
+    <string name="newchat_new_contact">مخاطب جدید</string>
+    <string name="newchat_new_community">انجمن جدید</string>
+    <string name="newchat_invite">دعوت دوست</string>
+    <string name="newchat_mesa_contacts">مخاطبان در MESA</string>
+    <string name="newchat_no_mesa_contacts">هنوز مخاطب MESA وجود ندارد</string>
+    <string name="newchat_all_contacts">همه مخاطبان</string>
+    <string name="newchat_all_in_mesa">همه مخاطبان قبلاً در MESA هستند</string>
+    <string name="newchat_invite_btn">دعوت</string>
+    <string name="newchat_qr_invalid">این کد QR مربوط به MESA نیست</string>
+    <string name="newchat_qr_added">مخاطب اضافه شد</string>
+    <string name="newchat_qr_exists">مخاطب قبلاً وجود دارد</string>
+    <string name="newchat_share_error">اشتراک‌گذاری ناموفق بود</string>
+
+    <!-- صفحه ظاهر -->
+    <string name="appearance_title">ظاهر</string>
+    <string name="appearance_wallpaper">پس‌زمینه چت</string>
+    <string name="appearance_wallpaper_desc">پس‌زمینه در ناحیه پیام‌ها</string>
+    <string name="appearance_theme">تم برنامه</string>
+    <string name="appearance_selected_theme">تم انتخاب‌شده: %1$s</string>
+    <string name="appearance_preview">پیش‌نمایش</string>
+    <string name="appearance_settings">تنظیمات</string>
+    <string name="appearance_use_bg">استفاده از پس‌زمینه</string>
+    <string name="appearance_pick_gallery">انتخاب از گالری</string>
+    <string name="appearance_reset_bg">بازنشانی پس‌زمینه</string>
+    <string name="appearance_reset_bg_desc">بازگشت به رنگ تم</string>
+    <string name="appearance_use_bg_desc">نمایش در ناحیه پیام‌ها</string>
+    <string name="appearance_pick_first">ابتدا پس‌زمینه را انتخاب کنید</string>
+    <string name="appearance_custom_img">تصویر دلخواه</string>
+    <string name="appearance_wallpaper_set">پس‌زمینه تنظیم شد</string>
+    <string name="appearance_preview_msg">ظاهر چت</string>
+    <string name="appearance_sent_msg">عالی است!</string>
+
+    <!-- داده‌ها و حافظه -->
+    <string name="data_storage">حافظه</string>
+    <string name="data_mgmt">مدیریت حافظه</string>
+    <string name="data_clear_cache">پاک کردن حافظه پنهان</string>
+    <string name="data_app_settings">تنظیمات برنامه</string>
+    <string name="data_app_settings_desc">مجوزها، باتری، حافظه (منوی سیستم)</string>
+    <string name="data_auto_download">دانلود خودکار رسانه</string>
+    <string name="data_auto_desc">هر چه علامت خورده باشد به‌طور خودکار در حافظه پنهان برنامه دانلود می‌شود. پیام‌های صوتی همیشه دانلود می‌شوند.</string>
+    <string name="data_mobile">ترافیک موبایل</string>
+    <string name="data_wifi">وای‌فای</string>
+    <string name="data_roaming">در رومینگ</string>
+    <string name="data_none">هیچ‌کدام</string>
+    <string name="data_clear_cache_confirm">حافظه پنهان پاک شود؟</string>
+    <string name="data_clear_cache_desc">%1$s آزاد می‌شود. این کار پیام‌ها یا فایل‌های رسانه‌ای را حذف نمی‌کند.</string>
+    <string name="data_clear_btn">پاک کردن</string>
+    <string name="data_occupied">توسط برنامه اشغال شده</string>
+    <string name="data_by_category">بر اساس دسته‌بندی</string>
+    <string name="data_clear_all">پاک کردن حافظه پنهان و داده‌های موقت</string>
+    <string name="data_clear_category_confirm">پاک شود؟</string>
+    <string name="data_clear_category_desc">محتوای «%1$s» (%2$s) حذف می‌شود. این عمل قابل بازگشت نیست.</string>
+
+    <!-- صفحه راهنما -->
+    <string name="help_title">راهنما و بازخورد</string>
+    <string name="help_center">مرکز راهنما</string>
+    <string name="help_center_desc">راهنما، بازخورد، ارتباط با ما</string>
+    <string name="help_terms">شرایط و سیاست حفظ حریم خصوصی</string>
+    <string name="help_report">گزارش کانال‌ها</string>
+    <string name="help_about">درباره برنامه</string>
+    <string name="help_faq">سؤالات متداول</string>
+    <string name="help_feedback">ارسال بازخورد</string>
+    <string name="help_feedback_desc">بگویید چه چیزی را می‌پسندید یا چه چیزی را باید بهتر کنیم. ما هر پیامی را می‌خوانیم.</string>
+    <string name="help_contact_hint">راه تماس (ایمیل یا تلفن، اختیاری)</string>
+    <string name="help_message_hint">پیام</string>
+    <string name="help_message_placeholder">مشکل یا پیشنهاد را توضیح دهید...</string>
+    <string name="help_send_btn">ارسال</string>
+    <string name="help_thanks">✓ سپاسگزاریم! بازخورد شما ارسال شد.</string>
+    <string name="help_contact_direct">تماس مستقیم</string>
+    <string name="help_support_email">ایمیل پشتیبانی</string>
+    <string name="help_version">نسخه %1$s</string>
+    <string name="help_developed">توسعه‌یافته در SHENSEL STUDIO</string>
+    <string name="help_empty_msg">پیام را وارد کنید</string>
+    <string name="help_session_err">جلسه منقضی شده است. دوباره وارد شوید.</string>
+
+    <!-- اعلان‌ها -->
+    <string name="notif_title">اعلان‌ها</string>
+    <string name="notif_enable">اعلان‌ها</string>
+    <string name="notif_enable_desc">نمایش اعلان پیام‌های جدید</string>
+    <string name="notif_sound">صدا</string>
+    <string name="notif_sound_desc">پخش صدا هنگام پیام جدید</string>
+    <string name="notif_sound_pick">صدای اعلان</string>
+    <string name="notif_vibe">لرزش</string>
+    <string name="notif_vibe_desc">لرزش هنگام پیام جدید</string>
+    <string name="notif_preview">نمایش متن</string>
+    <string name="notif_preview_desc">نمایش متن پیام در اعلان</string>
+    <string name="notif_calls">تماس‌ها</string>
+    <string name="notif_ringtone">آهنگ زنگ</string>
+    <string name="notif_vibe_on">روشن</string>
+    <string name="notif_vibe_off">خاموش</string>
+
+    <!-- حریم خصوصی -->
+    <string name="privacy_title">حریم خصوصی</string>
+    <string name="privacy_who_sees">چه کسی اطلاعات شخصی من را می‌بیند</string>
+    <string name="privacy_last_seen">آخرین بازدید و وضعیت «آنلاین»</string>
+    <string name="privacy_profile_photo">عکس پروفایل</string>
+    <string name="privacy_info">اطلاعات</string>
+    <string name="privacy_links">پیوندها</string>
+    <string name="privacy_read_receipts">گزارش خواندن</string>
+    <string name="privacy_read_receipts_desc">اگر گزارش خواندن را خاموش کنید، نمی‌توانید این گزارش‌ها را بفرستید و دریافت کنید. این گزینه را نمی‌توان برای چت‌های گروهی خاموش کرد.</string>
+    <string name="privacy_calls">تماس‌ها</string>
+    <string name="privacy_calls_desc">خاموش کردن صدا برای شماره‌های ناشناس</string>
+    <string name="privacy_contacts">مخاطبان</string>
+    <string name="privacy_contacts_desc">حساب‌های مسدودشده، مخاطبان MESA</string>
+    <string name="privacy_everyone">همه</string>
+    <string name="privacy_my_contacts">مخاطبان من</string>
+    <string name="privacy_nobody">هیچ‌کس</string>
+    <string name="privacy_mute_unknown">خاموش کردن صدا برای شماره‌های ناشناس</string>
+    <string name="privacy_mute_unknown_desc">صدای تماس‌های شماره‌های ناشناس خاموش می‌شود. آن‌ها همچنان در زبانه تماس‌ها و اعلان‌ها نمایش داده می‌شوند.</string>
+    <string name="privacy_blocked_title">مخاطبان مسدودشده</string>
+    <string name="privacy_blocked_empty">در فهرست سیاه مخاطبی وجود ندارد</string>
+
+    <!-- تازه‌ها -->
+    <string name="updates_freq_contacts">مخاطبان پرتکرار</string>
+    <string name="updates_active_comms">انجمن‌های فعال</string>
+    <string name="updates_msg_count">%1$d پیام</string>
+    <string name="updates_empty">مخاطبان تازه اینجا ظاهر می‌شوند</string>
+    <string name="updates_no_found">چیزی یافت نشد</string>
+
+    <!-- فوروارد -->
+    <string name="forward_title">فوروارد به...</string>
+    <string name="forward_title_count">فوروارد به... (%1$d)</string>
+    <string name="forward_btn">فوروارد</string>
+    <string name="forward_not_found">چیزی یافت نشد</string>
+    <string name="forward_community">انجمن</string>
+
+    <!-- نمایش رسانه -->
+    <string name="media_title">رسانه</string>
+    <string name="media_image">تصویر</string>
+    <string name="media_video">ویدیو</string>
+    <string name="media_file">فایل</string>
+    <string name="media_error">بارگذاری فایل ناموفق بود</string>
+    <string name="media_retry">تلاش دوباره</string>
+    <string name="media_open">باز کردن</string>
+    <string name="media_open_error">باز کردن فایل ناموفق بود</string>
+    <string name="media_no_media">هنوز رسانه‌ای وجود ندارد</string>
+    <string name="media_no_media_desc">عکس‌ها، ویدیوها، پیوندها و اسناد اینجا ظاهر می‌شوند</string>
+
+    <!-- اشتراک‌گذاری -->
+    <string name="share_title">ارسال به MESA</string>
+    <string name="share_sent">ارسال شد</string>
+    <string name="share_error">خطا: %1$s</string>
+    <string name="share_no_chats">چتی برای ارسال وجود ندارد</string>
+
+    <!-- ایجاد انجمن -->
+    <string name="create_new_group">گروه جدید</string>
+    <string name="create_new_channel">کانال جدید</string>
+    <string name="create_type">نوع</string>
+    <string name="create_group">گروه</string>
+    <string name="create_channel">کانال</string>
+    <string name="create_title">نام *</string>
+    <string name="create_desc">توضیحات (اختیاری)</string>
+    <string name="create_visibility">قابلیت مشاهده اعضا</string>
+    <string name="create_visibility_list">فهرست اعضا</string>
+    <string name="create_open">باز</string>
+    <string name="create_closed">بسته</string>
+    <string name="create_write">چه کسی می‌تواند بنویسد</string>
+    <string name="create_write_perm">مجوز</string>
+    <string name="create_all">همه اعضا</string>
+    <string name="create_admins">فقط مدیران</string>
+    <string name="create_selected">اعضای انتخاب‌شده</string>
+    <string name="create_members">اعضا (%1$d)</string>
+    <string name="create_subscribers">دنبال‌کنندگان (%1$d)</string>
+    <string name="create_no_contacts">مخاطبی یافت نشد</string>
+    <string name="create_btn">ایجاد</string>
+    <string name="create_error">خطا در ایجاد</string>
+    <string name="create_choose_photo">انتخاب عکس</string>
+
+    <!-- جزئیات انجمن -->
+    <string name="comm_detail_channel">کانال</string>
+    <string name="comm_detail_group">گروه</string>
+    <string name="comm_detail_edit">ویرایش</string>
+    <string name="comm_detail_open_chat">باز کردن چت</string>
+    <string name="comm_detail_open_channel">باز کردن کانال</string>
+    <string name="comm_detail_can_write">شما می‌توانید بنویسید</string>
+    <string name="comm_detail_admins_only">فقط مدیران می‌توانند بنویسند</string>
+    <string name="comm_detail_write_perm">چه کسی می‌تواند بنویسد</string>
+    <string name="comm_detail_visibility">قابلیت مشاهده اعضا</string>
+    <string name="comm_detail_members">اعضا</string>
+    <string name="comm_detail_members_hidden">فهرست اعضا پنهان است</string>
+    <string name="comm_detail_add_members">افزودن اعضا</string>
+    <string name="comm_detail_add_subscribers">افزودن دنبال‌کنندگان</string>
+    <string name="comm_detail_remove">حذف</string>
+    <string name="comm_detail_delete">حذف انجمن</string>
+    <string name="comm_detail_leave">ترک انجمن</string>
+    <string name="comm_detail_delete_confirm">انجمن حذف شود؟</string>
+    <string name="comm_detail_delete_desc">همه پیام‌ها و اعضا حذف می‌شوند. این عمل قابل بازگشت نیست.</string>
+    <string name="comm_detail_leave_confirm">انجمن ترک شود؟</string>
+    <string name="comm_detail_leave_desc">دیگر پیام‌های این انجمن را نمی‌بینید.</string>
+    <string name="comm_detail_leave_btn">ترک</string>
+    <string name="comm_detail_role_owner">مالک</string>
+    <string name="comm_detail_role_admin">مدیر</string>
+    <string name="comm_detail_role_member">عضو</string>
+    <string name="comm_detail_role_subscriber">دنبال‌کننده</string>
+    <string name="comm_detail_verification">تأیید</string>
+    <string name="comm_detail_verified">کانال رسمی</string>
+    <string name="comm_detail_req_ver">درخواست وضعیت رسمی</string>
+    <string name="comm_detail_ver_pending">در حال بررسی</string>
+    <string name="comm_detail_ver_rejected">رد شد — برای ارسال دوباره بزنید</string>
+    <string name="comm_detail_ver_confirmed">تأیید شد</string>
+    <string name="comm_detail_edit_title">ویرایش</string>
+    <string name="comm_detail_edit_name">نام</string>
+    <string name="comm_detail_edit_desc_hint">توضیحات</string>
+
+    <!-- علاقه‌مندی‌ها -->
+    <string name="favorites_title">علاقه‌مندی‌ها</string>
+    <string name="favorites_empty">هنوز چیزی در علاقه‌مندی‌ها نیست</string>
+    <string name="favorites_person">مخاطب</string>
+
+    <!-- فهرست‌ها -->
+    <string name="lists_title">فهرست‌ها</string>
+    <string name="lists_empty">فهرست خالی است</string>
+    <string name="lists_empty_desc">چت‌ها و انجمن‌ها را به این فهرست اضافه کنید</string>
+    <string name="lists_items_count">%1$d مورد</string>
+    <string name="lists_add_to">افزودن به فهرست</string>
+    <string name="lists_no_custom">هنوز فهرست شخصی ندارید.\nدر تنظیمات ← فهرست‌ها یک فهرست بسازید.</string>
+    <string name="lists_select_lists">انتخاب فهرست‌ها</string>
+    <string name="lists_edit">ویرایش</string>
+    <string name="lists_list_filter_desc">هر فهرستی که بسازید به فیلتر در بالای زبانه «چت‌ها» تبدیل می‌شود.</string>
+    <string name="lists_create_custom">ساخت فهرست شخصی</string>
+    <string name="lists_your_lists">فهرست‌های شما</string>
+    <string name="lists_available_presets">پیش‌تنظیم‌های موجود</string>
+    <string name="lists_preset_desc">اگر یکی از فهرست‌های پیش‌تنظیم را حذف کنید، مثلاً «ناخوانده» یا «گروه‌ها»، اینجا در دسترس خواهد بود.</string>
+    <string name="lists_click_to_restore">برای بازگرداندن فهرست بزنید</string>
+    <string name="lists_new_list">فهرست جدید</string>
+    <string name="lists_enter_name_desc">نام فهرست را وارد کنید. مثلاً: «کار»، «خانواده»، «دوستان».</string>
+    <string name="lists_name">نام</string>
+    <string name="lists_too_short">نام خیلی کوتاه است</string>
+    <string name="lists_create_btn">ایجاد</string>
+    <string name="lists_preset">پیش‌تنظیم</string>
+    <string name="lists_empty_subtitle">فهرست خالی است</string>
+
+    <!-- QR و ورود -->
+    <string name="qr_my_code">کد QR من</string>
+    <string name="qr_show_to_add">این کد QR را نشان دهید تا شما را به MESA اضافه کنند</string>
+    <string name="qr_failed">ساخت QR ناموفق بود</string>
+    <string name="qr_name">نام</string>
+    <string name="qr_phone">تلفن</string>
+    <string name="qr_email">ایمیل</string>
+    <string name="qr_not_specified">نامشخص</string>
+    <string name="qr_code_desc">کد QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">آدرس سرور</string>
+    <string name="login_username">نام کاربری</string>
+    <string name="login_password">رمز عبور</string>
+    <string name="login_btn">ورود</string>
+
+    <!-- تأیید -->
+    <string name="verify_title">تأیید</string>
+    <string name="verify_req_title">درخواست تأیید</string>
+    <string name="verify_req_desc">فرم را پر کنید و اسنادی که حق وضعیت رسمی «%1$s» را تأیید می‌کنند پیوست کنید.</string>
+    <string name="verify_contact">راه تماس</string>
+    <string name="verify_contact_hint">تلفن یا ایمیل</string>
+    <string name="verify_reason">دلیل تأیید</string>
+    <string name="verify_reason_hint">توضیح دهید چرا کانال/انجمن شما باید تأیید شود</string>
+    <string name="verify_docs">اسناد (حداکثر %1$d، هر کدام حداکثر %2$s)</string>
+    <string name="verify_attach">پیوست سند</string>
+    <string name="verify_submit">ارسال درخواست</string>
+    <string name="verify_pending_title">درخواست در حال بررسی است</string>
+    <string name="verify_pending_desc">اسناد را بررسی می‌کنیم و به‌زودی پاسخ می‌دهیم.</string>
+    <string name="verify_docs_attached">اسناد پیوست‌شده: %1$d</string>
+    <string name="verify_approved_title">انجمن تأیید شد</string>
+    <string name="verify_approved_desc">تبریک! کانال/انجمن شما وضعیت رسمی گرفت.</string>
+    <string name="verify_rejected_title">درخواست رد شد</string>
+    <string name="verify_rejected_desc">درخواست رد شد. اسناد را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="verify_resubmit">ارسال دوباره</string>
+    <string name="verify_contact_err">راه تماس را مشخص کنید</string>
+    <string name="verify_reason_err">دلیل تأیید را توضیح دهید</string>
+    <string name="verify_submit_err">ارسال درخواست ناموفق بود</string>
+    <string name="verify_docs_err">درخواست ارسال شد، اما %1$d سند بارگذاری نشد</string>
+    <string name="verify_submit_ok">درخواست ارسال شد</string>
+    <string name="verify_file_too_large">%1$s: بزرگ‌تر از %2$s</string>
+
+    <string name="btn_cancel">لغو</string>
+    <string name="btn_ok">تأیید</string>
+    <string name="btn_delete">حذف</string>
+    <string name="qr_scan_title">اسکن کد QR</string>
+    <string name="qr_scan_hint">روی کد QR MESA نشانه بگیرید</string>
+    <string name="qr_scan_frame">کد QR را در کادر دوربین قرار دهید</string>
+    <string name="about_terms">شرایط استفاده</string>
+    <string name="about_pd">سیاست داده‌های شخصی</string>
+    <string name="about_privacy">سیاست حفظ حریم خصوصی</string>
+
+    <!-- به‌روزرسانی و خطاها -->
+    <string name="update_dialog_title">به‌روزرسانی در دسترس است</string>
+    <string name="update_dialog_message">نسخه جدید برنامه در دسترس است: %1$s\n\nبرای عملکرد پایدار به‌روزرسانی را توصیه می‌کنیم.</string>
+    <string name="update_dialog_downloading">بارگذاری: %1$d%%</string>
+    <string name="update_dialog_btn_update">دانلود و نصب</string>
+    <string name="update_dialog_btn_later">بعداً</string>
+    <string name="crash_dialog_title">خطای برنامه</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_desc">تغییر زبان برنامه</string>
+</resources>

@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_search">بحث</string>
+    <string name="common_yesterday">أمس</string>
+    <string name="common_today">اليوم</string>
+    <string name="common_no_messages">لا توجد رسائل</string>
+    <string name="common_ok">حسنًا</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_error">خطأ</string>
+    <string name="common_loading">جارٍ التحميل...</string>
+    <string name="common_back">رجوع</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">تسجيل الدخول إلى الحساب</string>
+    <string name="auth_register_subtitle">إنشاء حساب</string>
+    <string name="auth_forgot_subtitle">استعادة كلمة المرور</string>
+    <string name="auth_tab_phone">الهاتف</string>
+    <string name="auth_tab_email">البريد الإلكتروني</string>
+    <string name="auth_first_name">الاسم</string>
+    <string name="auth_last_name">اسم العائلة</string>
+    <string name="auth_password">كلمة المرور (على الأقل %1$d أحرف)</string>
+    <string name="auth_new_password">كلمة مرور جديدة (على الأقل %1$d أحرف)</string>
+    <string name="auth_phone_number">رقم الهاتف</string>
+    <string name="auth_reset_phone">رقم إعادة التعيين</string>
+    <string name="auth_login_btn">تسجيل الدخول</string>
+    <string name="auth_register_btn">إنشاء حساب</string>
+    <string name="auth_get_code_btn">الحصول على الرمز</string>
+    <string name="auth_change_pass_btn">تغيير كلمة المرور</string>
+    <string name="auth_or">أو</string>
+    <string name="auth_google_login">تسجيل الدخول عبر Google</string>
+    <string name="auth_google_register">إنشاء حساب عبر Google</string>
+    <string name="auth_forgot_pass">هل نسيت كلمة المرور؟</string>
+    <string name="auth_no_account">ليس لديك حساب؟ إنشاء حساب</string>
+    <string name="auth_have_account">لديك حساب بالفعل؟ تسجيل الدخول</string>
+    <string name="auth_back_to_login">العودة إلى تسجيل الدخول</string>
+    <string name="auth_terms_text">أوافق على </string>
+    <string name="auth_terms_link">شروط الاستخدام</string>
+    <string name="auth_privacy_link">سياسة الخصوصية</string>
+    <string name="auth_and">و</string>
+    <string name="auth_pd_link">سياسة البيانات الشخصية</string>
+    <string name="auth_legal_info">معلومات قانونية</string>
+    <string name="auth_terms_short">الشروط</string>
+    <string name="auth_pd_short">البيانات الشخصية</string>
+    <string name="auth_privacy_short">الخصوصية</string>
+    <string name="select_country">اختيار الدولة</string>
+    <string name="search">بحث...</string>
+    <string name="close">إغلاق</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_account">الحساب</string>
+    <string name="settings_account_desc">إشعارات الأمان، تغيير الرقم</string>
+    <string name="settings_privacy">الخصوصية</string>
+    <string name="settings_privacy_desc">الحسابات المحظورة، الرسائل المؤقتة</string>
+    <string name="settings_lists">القوائم</string>
+    <string name="settings_lists_desc">إدارة جهات الاتصال والمجموعات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_appearance_desc">سمة الدردشة، أيقونة التطبيق</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_notifications_desc">أصوات الرسائل والمجموعات والمكالمات</string>
+    <string name="settings_data">البيانات والتخزين</string>
+    <string name="settings_data_desc">استخدام الشبكة، التنزيل التلقائي</string>
+    <string name="settings_help">المساعدة والملاحظات</string>
+    <string name="settings_help_desc">مركز المساعدة، تواصل معنا</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="settings_user_fallback">مستخدم MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">مشاركة الحساب</string>
+    <string name="acc_email">البريد الإلكتروني</string>
+    <string name="acc_name">الاسم واسم العائلة</string>
+    <string name="acc_phone">تغيير رقم الهاتف</string>
+    <string name="acc_delete">حذف الحساب</string>
+    <string name="acc_logout">تسجيل الخروج</string>
+    <string name="acc_logout_confirm">هل أنت متأكد من تسجيل الخروج؟ ستكون بحاجة إلى إدخال رقم الهاتف وكلمة المرور مرة أخرى لتسجيل الدخول.</string>
+    <string name="acc_logout_btn">تسجيل الخروج</string>
+    <string name="btn_save">حفظ</string>
+    <string name="session_expired">انتهت الجلسة</string>
+    <string name="error_occurred">خطأ</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">الدردشات</string>
+    <string name="tab_updates">المستجدات</string>
+    <string name="tab_communities">المجتمعات</string>
+    <string name="tab_calls">المكالمات</string>
+    <string name="menu_new_group">مجموعة جديدة</string>
+    <string name="menu_new_channel">قناة جديدة</string>
+    <string name="menu_favorites">المفضلة</string>
+    <string name="menu_read_all">تعليم الكل كمقروء</string>
+    <string name="menu_settings">الإعدادات</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">لا توجد دردشات بعد</string>
+    <string name="chats_empty_subtitle">اضغط «+» للبدء</string>
+    <string name="chats_nothing_found">لم يتم العثور على شيء</string>
+    <string name="chat_mark_read">تعليم كمقروء</string>
+    <string name="chat_delete">حذف الدردشة</string>
+    <string name="chat_block">حظر</string>
+    <string name="chat_info">معلومات</string>
+    <string name="chat_delete_confirm">حذف الدردشة؟</string>
+    <string name="chat_delete_desc">سيتم حذف الدردشة على هذا الجهاز وعلى الخادم.</string>
+    <string name="chat_block_confirm">حظر؟</string>
+    <string name="chat_block_desc">لن يتمكن جهة الاتصال من مراسلتك أو الاتصال بك أو رؤية حالة «متصل» الخاصة بك.</string>
+    <string name="chat_media_voice">🎤 رسالة صوتية</string>
+    <string name="chat_media_image">🖼 صورة</string>
+    <string name="chat_media_video">🎥 فيديو</string>
+    <string name="chat_media_doc">📎 مستند</string>
+    <string name="chat_media_location">📍 الموقع</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">يكتب...</string>
+    <string name="chat_online">متصل</string>
+    <string name="chat_connecting">جارٍ الاتصال...</string>
+    <string name="chat_profile">الملف الشخصي</string>
+    <string name="chat_media_menu">الوسائط</string>
+    <string name="chat_mute">كتم</string>
+    <string name="chat_unmute">إلغاء الكتم</string>
+    <string name="chat_more">المزيد</string>
+    <string name="chat_export">تصدير الدردشة</string>
+    <string name="chat_report">إبلاغ</string>
+    <string name="chat_block_btn">حظر</string>
+    <string name="chat_unblock_btn">إلغاء الحظر</string>
+    <string name="chat_clear">مسح الدردشة</string>
+    <string name="chat_add_list">إضافة إلى قائمة</string>
+    <string name="chat_loading">جارٍ التحميل...</string>
+    <string name="chat_no_messages">لا توجد رسائل</string>
+    <string name="chat_cancel_recording">← إلغاء</string>
+    <string name="chat_sending">جارٍ الإرسال...</string>
+    <string name="chat_message_hint">رسالة...</string>
+    <string name="chat_uploading_files">جارٍ رفع الملفات...</string>
+    <string name="chat_blocked_msg">لقد قمت بحظر جهة الاتصال هذه</string>
+    <string name="msg_deleted">تم حذف الرسالة</string>
+    <string name="msg_edited">معدّلة</string>
+    <string name="msg_forwarded">تمت إعادة التوجيه من %1$s</string>
+    <string name="msg_play">تشغيل</string>
+    <string name="msg_pause">إيقاف مؤقت</string>
+    <string name="msg_file">ملف</string>
+    <string name="msg_location">موقعي</string>
+    <string name="msg_saved_to">تم الحفظ: Download/MESA/%1$s</string>
+    <string name="msg_save_error">تعذر حفظ الملف</string>
+    <string name="msg_forwarded_to">تمت إعادة التوجيه إلى %1$d دردشة</string>
+    <string name="chat_select_all">تحديد الكل</string>
+    <string name="chat_edit_msg">تعديل الرسالة</string>
+    <string name="chat_delete_msg">حذف الرسائل؟</string>
+    <string name="chat_delete_msg_desc">سيتم حذف: %1$d. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="chat_forward">إعادة توجيه</string>
+    <string name="chat_forward_to">إعادة التوجيه إلى... (%1$d)</string>
+    <string name="chat_forward_btn">إعادة توجيه</string>
+    <string name="chat_export_title">تصدير الدردشة</string>
+    <string name="chat_export_desc">سيتم تصدير %1$d رسالة.</string>
+    <string name="chat_export_path">سيتم حفظ الملف في Download/MESA/Exports/</string>
+    <string name="chat_export_btn">تصدير</string>
+    <string name="chat_export_success">تم التصدير: %1$s</string>
+    <string name="chat_export_error">تعذر التصدير</string>
+    <string name="chat_mute_title">إيقاف الإشعارات</string>
+    <string name="chat_mute_1h">ساعة واحدة</string>
+    <string name="chat_mute_8h">8 ساعات</string>
+    <string name="chat_mute_1d">يوم واحد</string>
+    <string name="chat_mute_1w">أسبوع واحد</string>
+    <string name="chat_mute_1m">شهر واحد</string>
+    <string name="chat_mute_always">دائمًا</string>
+    <string name="chat_clear_title">مسح الدردشة؟</string>
+    <string name="chat_clear_desc">سيتم حذف جميع الرسائل محليًا.</string>
+    <string name="chat_clear_btn">مسح</string>
+    <string name="chat_block_title">حظر؟</string>
+    <string name="chat_block_title_unblock">إلغاء الحظر؟</string>
+    <string name="chat_block_desc_short">ستتمكن من تلقي الرسائل مرة أخرى.</string>
+    <string name="chat_block_desc_long">لن تتمكن جهة الاتصال من مراسلتك.</string>
+    <string name="chat_block_confirm_btn">حظر</string>
+    <string name="chat_unblock_confirm_btn">إلغاء الحظر</string>
+    <string name="chat_report_title">إبلاغ</string>
+    <string name="chat_report_desc">سيتم إرسال البلاغ إلى دعم MESA. سنراجع الحساب.</string>
+    <string name="chat_report_reason_spam">بريد مزعج</string>
+    <string name="chat_report_reason_abuse">إساءة</string>
+    <string name="chat_report_reason_scam">احتيال</string>
+    <string name="chat_report_reason_18">+18</string>
+    <string name="chat_report_reason_other">أخرى</string>
+    <string name="chat_report_comment_hint">تعليق (اختياري)</string>
+    <string name="chat_report_send">إرسال</string>
+    <string name="chat_report_success">تم إرسال البلاغ</string>
+    <string name="chat_report_error">تعذر إرسال البلاغ</string>
+    <string name="chat_search_hint">بحث</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">لا توجد مكالمات بعد</string>
+    <string name="calls_nothing_found">لم يتم العثور على شيء</string>
+    <string name="call_video_prefix">فيديو</string>
+    <string name="call_audio_prefix">صوت</string>
+    <string name="call_missed">فائتة</string>
+    <string name="call_failed">فشلت</string>
+    <string name="call_declined">مرفوضة</string>
+    <string name="call_answered">تم الرد</string>
+    <string name="call_back">اتصال</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">جارٍ الاتصال...</string>
+    <string name="call_status_incoming">مكالمة واردة</string>
+    <string name="call_status_connecting">جارٍ الربط...</string>
+    <string name="call_status_declined">مرفوضة</string>
+    <string name="call_status_canceled">ملغاة</string>
+    <string name="call_status_missed">فائتة</string>
+    <string name="call_status_ended">انتهت · %1$s</string>
+    <string name="call_decline_btn">رفض</string>
+    <string name="call_answer_btn">رد</string>
+    <string name="call_cancel_btn">إلغاء</string>
+    <string name="call_end_btn">إنهاء</string>
+    <string name="call_unknown_user">مستخدم</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_more">المزيد</string>
+    <string name="profile_online">متصل</string>
+    <string name="profile_last_seen_recently">آخر ظهور مؤخرًا</string>
+    <string name="profile_last_seen_just_now">آخر ظهور الآن</string>
+    <string name="profile_last_seen_mins">آخر ظهور قبل %1$d دقيقة</string>
+    <string name="profile_last_seen_at">آخر ظهور في %1$s</string>
+    <string name="profile_call">مكالمة</string>
+    <string name="profile_video">فيديو</string>
+    <string name="profile_search">بحث</string>
+    <string name="profile_media">الوسائط والروابط والمستندات</string>
+    <string name="profile_notifications">الإشعارات</string>
+    <string name="profile_no_common_groups">لا توجد مجموعات مشتركة</string>
+    <string name="profile_create_group">إنشاء مجموعة مع جهة الاتصال</string>
+    <string name="profile_add_to_groups">إضافة إلى المجموعات</string>
+    <string name="profile_add_favorites">إضافة إلى المفضلة</string>
+    <string name="profile_add_list">إضافة إلى قائمة</string>
+    <string name="profile_clear_chat">مسح الدردشة</string>
+    <string name="profile_block_user">حظر: %1$s</string>
+    <string name="profile_unblock_user">إلغاء حظر: %1$s</string>
+    <string name="profile_report_user">الإبلاغ عن %1$s</string>
+    <string name="profile_clear_chat_confirm">مسح الدردشة؟</string>
+    <string name="profile_clear_chat_desc">سيتم حذف جميع الرسائل في هذه الدردشة.</string>
+    <string name="profile_clear_btn">مسح</string>
+    <string name="profile_unblock_confirm">إلغاء حظر جهة الاتصال؟</string>
+    <string name="profile_block_confirm">حظر جهة الاتصال؟</string>
+    <string name="profile_unblock_desc">ستتمكن من تلقي الرسائل مرة أخرى.</string>
+    <string name="profile_block_desc">لن تتمكن جهة الاتصال من إرسال رسائل إليك أو الاتصال بك.</string>
+    <string name="profile_unblock_btn">إلغاء الحظر</string>
+    <string name="profile_block_btn">حظر</string>
+    <string name="profile_report_title">إبلاغ</string>
+    <string name="profile_report_desc">سيتم إرسال البلاغ إلى دعم MESA. سنراجع الحساب للتأكد من عدم مخالفته للقواعد.</string>
+    <string name="profile_report_send">إرسال</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">المعرض</string>
+    <string name="attach_camera">الكاميرا</string>
+    <string name="attach_video">فيديو</string>
+    <string name="attach_file">ملف</string>
+    <string name="attach_location">الموقع</string>
+    <string name="attach_contact">جهة اتصال</string>
+    <string name="attach_camera_toast">الكاميرا متاحة عبر المعرض</string>
+    <string name="attach_sheet_gallery">المعرض</string>
+    <string name="attach_sheet_camera">الكاميرا</string>
+    <string name="attach_sheet_video">فيديو</string>
+    <string name="attach_sheet_file">ملف</string>
+    <string name="attach_sheet_location">الموقع</string>
+    <string name="attach_sheet_contact">جهة اتصال</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">لا توجد مجتمعات بعد</string>
+    <string name="comm_empty_subtitle">أنشئ مجموعة أو قناة من القائمة العلوية</string>
+    <string name="comm_nothing_found">لم يتم العثور على شيء</string>
+    <string name="comm_members_count">%1$d عضوًا</string>
+    <string name="comm_subscribers_count">%1$d مشتركًا</string>
+    <string name="comm_info">معلومات</string>
+    <string name="comm_admin_only">يمكن للمشرفين فقط النشر</string>
+    <string name="comm_selected_only">يمكن للمحددين فقط الكتابة</string>
+    <string name="newchat_title">اختيار</string>
+    <string name="newchat_contacts_count">%1$d جهة اتصال</string>
+    <string name="newchat_new_contact">جهة اتصال جديدة</string>
+    <string name="newchat_new_community">مجتمع جديد</string>
+    <string name="newchat_invite">دعوة صديق</string>
+    <string name="newchat_mesa_contacts">جهات الاتصال في MESA</string>
+    <string name="newchat_no_mesa_contacts">لا توجد جهات اتصال في MESA بعد</string>
+    <string name="newchat_all_contacts">جميع جهات الاتصال</string>
+    <string name="newchat_all_in_mesa">جميع جهات الاتصال موجودة بالفعل في MESA</string>
+    <string name="newchat_invite_btn">دعوة</string>
+    <string name="newchat_qr_invalid">هذا ليس رمز QR الخاص بـ MESA</string>
+    <string name="newchat_qr_added">تمت إضافة جهة الاتصال</string>
+    <string name="newchat_qr_exists">جهة الاتصال موجودة بالفعل</string>
+    <string name="newchat_share_error">تعذر المشاركة</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">المظهر</string>
+    <string name="appearance_wallpaper">خلفية الدردشة</string>
+    <string name="appearance_wallpaper_desc">خلفية منطقة الرسائل</string>
+    <string name="appearance_theme">سمة التطبيق</string>
+    <string name="appearance_selected_theme">السمة المحددة: %1$s</string>
+    <string name="appearance_preview">معاينة</string>
+    <string name="appearance_settings">الإعدادات</string>
+    <string name="appearance_use_bg">استخدام الخلفية</string>
+    <string name="appearance_pick_gallery">اختيار من المعرض</string>
+    <string name="appearance_reset_bg">إعادة تعيين الخلفية</string>
+    <string name="appearance_reset_bg_desc">العودة إلى لون السمة</string>
+    <string name="appearance_use_bg_desc">العرض في منطقة الرسائل</string>
+    <string name="appearance_pick_first">اختر الخلفية أولاً</string>
+    <string name="appearance_custom_img">صورة مخصصة</string>
+    <string name="appearance_wallpaper_set">تم تعيين الخلفية</string>
+    <string name="appearance_preview_msg">كيف ستبدو الدردشة</string>
+    <string name="appearance_sent_msg">رائع!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">التخزين</string>
+    <string name="data_mgmt">إدارة التخزين</string>
+    <string name="data_clear_cache">مسح ذاكرة التخزين المؤقت</string>
+    <string name="data_app_settings">إعدادات التطبيق</string>
+    <string name="data_app_settings_desc">الأذونات، البطارية، الذاكرة (قائمة النظام)</string>
+    <string name="data_auto_download">التنزيل التلقائي للوسائط</string>
+    <string name="data_auto_desc">سيتم تنزيل كل ما تم تحديده تلقائيًا إلى ذاكرة التخزين المؤقت للتطبيق. يتم دائمًا تنزيل الرسائل الصوتية.</string>
+    <string name="data_mobile">بيانات الجوال</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">التجوال</string>
+    <string name="data_none">لا شيء</string>
+    <string name="data_clear_cache_confirm">مسح ذاكرة التخزين المؤقت؟</string>
+    <string name="data_clear_cache_desc">سيتم تحرير %1$s. لن يؤدي هذا إلى حذف الرسائل أو ملفات الوسائط.</string>
+    <string name="data_clear_btn">مسح</string>
+    <string name="data_occupied">مستخدمة بواسطة التطبيق</string>
+    <string name="data_by_category">حسب الفئة</string>
+    <string name="data_clear_all">مسح ذاكرة التخزين المؤقت والبيانات المؤقتة</string>
+    <string name="data_clear_category_confirm">مسح؟</string>
+    <string name="data_clear_category_desc">سيتم حذف محتوى «%1$s» (%2$s). لا يمكن التراجع عن هذا الإجراء.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">المساعدة والملاحظات</string>
+    <string name="help_center">مركز المساعدة</string>
+    <string name="help_center_desc">المساعدة، الملاحظات، تواصل معنا</string>
+    <string name="help_terms">الشروط وسياسة الخصوصية</string>
+    <string name="help_report">الإبلاغ عن القنوات</string>
+    <string name="help_about">حول التطبيق</string>
+    <string name="help_faq">الأسئلة الشائعة</string>
+    <string name="help_feedback">إرسال ملاحظات</string>
+    <string name="help_feedback_desc">أخبرنا بما يعجبك أو ما يجب تحسينه. نقرأ كل رسالة.</string>
+    <string name="help_contact_hint">جهة الاتصال (بريد إلكتروني أو هاتف، اختياري)</string>
+    <string name="help_message_hint">الرسالة</string>
+    <string name="help_message_placeholder">صف المشكلة أو الاقتراح...</string>
+    <string name="help_send_btn">إرسال</string>
+    <string name="help_thanks">✓ شكرًا! تم إرسال ملاحظاتك.</string>
+    <string name="help_contact_direct">التواصل المباشر</string>
+    <string name="help_support_email">البريد الإلكتروني للدعم</string>
+    <string name="help_version">الإصدار %1$s</string>
+    <string name="help_developed">تم التطوير في SHENSEL STUDIO</string>
+    <string name="help_empty_msg">أدخل رسالة</string>
+    <string name="help_session_err">انتهت الجلسة. سجّل الدخول مرة أخرى.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">الإشعارات</string>
+    <string name="notif_enable">الإشعارات</string>
+    <string name="notif_enable_desc">إظهار إشعارات الرسائل الجديدة</string>
+    <string name="notif_sound">الصوت</string>
+    <string name="notif_sound_desc">تشغيل صوت عند وصول رسالة جديدة</string>
+    <string name="notif_sound_pick">صوت الإشعار</string>
+    <string name="notif_vibe">الاهتزاز</string>
+    <string name="notif_vibe_desc">اهتزاز عند وصول رسالة جديدة</string>
+    <string name="notif_preview">إظهار النص</string>
+    <string name="notif_preview_desc">إظهار نص الرسالة في الإشعار</string>
+    <string name="notif_calls">المكالمات</string>
+    <string name="notif_ringtone">نغمة الرنين</string>
+    <string name="notif_vibe_on">مفعّل</string>
+    <string name="notif_vibe_off">معطّل</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">الخصوصية</string>
+    <string name="privacy_who_sees">من يرى معلوماتي الشخصية</string>
+    <string name="privacy_last_seen">آخر ظهور وحالة الاتصال</string>
+    <string name="privacy_profile_photo">صورة الملف الشخصي</string>
+    <string name="privacy_info">المعلومات</string>
+    <string name="privacy_links">الروابط</string>
+    <string name="privacy_read_receipts">إشعارات القراءة</string>
+    <string name="privacy_read_receipts_desc">إذا قمت بتعطيل إشعارات القراءة، فلن تتمكن من إرسال هذه الإشعارات أو استلامها. لا يمكن تعطيل هذه الإشعارات في الدردشات الجماعية.</string>
+    <string name="privacy_calls">المكالمات</string>
+    <string name="privacy_calls_desc">كتم صوت الأرقام غير المعروفة</string>
+    <string name="privacy_contacts">جهات الاتصال</string>
+    <string name="privacy_contacts_desc">الحسابات المحظورة، جهات اتصال MESA</string>
+    <string name="privacy_everyone">الجميع</string>
+    <string name="privacy_my_contacts">جهات اتصالي</string>
+    <string name="privacy_nobody">لا أحد</string>
+    <string name="privacy_mute_unknown">كتم صوت الأرقام غير المعروفة</string>
+    <string name="privacy_mute_unknown_desc">سيتم كتم صوت المكالمات من الأرقام غير المعروفة. ستظل تظهر في علامة تبويب المكالمات وفي الإشعارات.</string>
+    <string name="privacy_blocked_title">جهات الاتصال المحظورة</string>
+    <string name="privacy_blocked_empty">لا توجد جهات اتصال في القائمة المحظورة</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">جهات الاتصال المتكررة</string>
+    <string name="updates_active_comms">المجتمعات النشطة</string>
+    <string name="updates_msg_count">%1$d رسالة</string>
+    <string name="updates_empty">ستظهر هنا جهات الاتصال الحديثة</string>
+    <string name="updates_no_found">لم يتم العثور على شيء</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">إعادة التوجيه إلى...</string>
+    <string name="forward_title_count">إعادة التوجيه إلى... (%1$d)</string>
+    <string name="forward_btn">إعادة توجيه</string>
+    <string name="forward_not_found">لم يتم العثور على شيء</string>
+    <string name="forward_community">مجتمع</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">الوسائط</string>
+    <string name="media_image">صورة</string>
+    <string name="media_video">فيديو</string>
+    <string name="media_file">ملف</string>
+    <string name="media_error">تعذر تحميل الملف</string>
+    <string name="media_retry">إعادة المحاولة</string>
+    <string name="media_open">فتح</string>
+    <string name="media_open_error">تعذر فتح الملف</string>
+    <string name="media_no_media">لا توجد وسائط بعد</string>
+    <string name="media_no_media_desc">ستظهر هنا الصور ومقاطع الفيديو والروابط والمستندات</string>
+
+    <!-- Share Target -->
+    <string name="share_title">إرسال إلى MESA</string>
+    <string name="share_sent">تم الإرسال</string>
+    <string name="share_error">خطأ: %1$s</string>
+    <string name="share_no_chats">لا توجد دردشات للإرسال</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">مجموعة جديدة</string>
+    <string name="create_new_channel">قناة جديدة</string>
+    <string name="create_type">النوع</string>
+    <string name="create_group">مجموعة</string>
+    <string name="create_channel">قناة</string>
+    <string name="create_title">الاسم *</string>
+    <string name="create_desc">الوصف (اختياري)</string>
+    <string name="create_visibility">ظهور الأعضاء</string>
+    <string name="create_visibility_list">قائمة الأعضاء</string>
+    <string name="create_open">مفتوح</string>
+    <string name="create_closed">مغلق</string>
+    <string name="create_write">من يمكنه الكتابة</string>
+    <string name="create_write_perm">الإذن</string>
+    <string name="create_all">جميع الأعضاء</string>
+    <string name="create_admins">المشرفون فقط</string>
+    <string name="create_selected">أعضاء محددون</string>
+    <string name="create_members">الأعضاء (%1$d)</string>
+    <string name="create_subscribers">المشتركون (%1$d)</string>
+    <string name="create_no_contacts">لم يتم العثور على جهات اتصال</string>
+    <string name="create_btn">إنشاء</string>
+    <string name="create_error">خطأ في الإنشاء</string>
+    <string name="create_choose_photo">اختيار صورة</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">قناة</string>
+    <string name="comm_detail_group">مجموعة</string>
+    <string name="comm_detail_edit">تعديل</string>
+    <string name="comm_detail_open_chat">فتح الدردشة</string>
+    <string name="comm_detail_open_channel">فتح القناة</string>
+    <string name="comm_detail_can_write">يمكنك الكتابة</string>
+    <string name="comm_detail_admins_only">يمكن للمشرفين فقط الكتابة</string>
+    <string name="comm_detail_write_perm">من يمكنه الكتابة</string>
+    <string name="comm_detail_visibility">ظهور الأعضاء</string>
+    <string name="comm_detail_members">الأعضاء</string>
+    <string name="comm_detail_members_hidden">قائمة الأعضاء مخفية</string>
+    <string name="comm_detail_add_members">إضافة أعضاء</string>
+    <string name="comm_detail_add_subscribers">إضافة مشتركين</string>
+    <string name="comm_detail_remove">إزالة</string>
+    <string name="comm_detail_delete">حذف المجتمع</string>
+    <string name="comm_detail_leave">مغادرة المجتمع</string>
+    <string name="comm_detail_delete_confirm">حذف المجتمع؟</string>
+    <string name="comm_detail_delete_desc">سيتم حذف جميع الرسائل والأعضاء. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="comm_detail_leave_confirm">مغادرة المجتمع؟</string>
+    <string name="comm_detail_leave_desc">لن تتمكن من رؤية رسائل هذا المجتمع بعد الآن.</string>
+    <string name="comm_detail_leave_btn">مغادرة</string>
+    <string name="comm_detail_role_owner">المالك</string>
+    <string name="comm_detail_role_admin">مشرف</string>
+    <string name="comm_detail_role_member">عضو</string>
+    <string name="comm_detail_role_subscriber">مشترك</string>
+    <string name="comm_detail_verification">التحقق</string>
+    <string name="comm_detail_verified">قناة رسمية</string>
+    <string name="comm_detail_req_ver">طلب الحالة الرسمية</string>
+    <string name="comm_detail_ver_pending">قيد المراجعة</string>
+    <string name="comm_detail_ver_rejected">مرفوض — اضغط لإعادة التقديم</string>
+    <string name="comm_detail_ver_confirmed">مؤكد</string>
+    <string name="comm_detail_edit_title">تعديل</string>
+    <string name="comm_detail_edit_name">الاسم</string>
+    <string name="comm_detail_edit_desc_hint">الوصف</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_empty">لا توجد عناصر مفضلة بعد</string>
+    <string name="favorites_person">جهة اتصال</string>
+
+    <!-- Lists -->
+    <string name="lists_title">القوائم</string>
+    <string name="lists_empty">القائمة فارغة</string>
+    <string name="lists_empty_desc">أضف دردشات ومجتمعات إلى هذه القائمة</string>
+    <string name="lists_items_count">%1$d عنصرًا</string>
+    <string name="lists_add_to">إضافة إلى قائمة</string>
+    <string name="lists_no_custom">ليس لديك قوائم مخصصة بعد.\nأنشئ قائمة في الإعدادات ← القوائم.</string>
+    <string name="lists_select_lists">اختيار القوائم</string>
+    <string name="lists_edit">تعديل</string>
+    <string name="lists_list_filter_desc">أي قائمة تنشئها تصبح مرشحًا في أعلى علامة تبويب «الدردشات».</string>
+    <string name="lists_create_custom">إنشاء قائمة مخصصة</string>
+    <string name="lists_your_lists">قوائمك</string>
+    <string name="lists_available_presets">الإعدادات المسبقة المتاحة</string>
+    <string name="lists_preset_desc">إذا حذفت إحدى القوائم المسبقة، مثل «غير المقروء» أو «المجموعات»، فستكون متاحة هنا.</string>
+    <string name="lists_click_to_restore">اضغط لاستعادة القائمة</string>
+    <string name="lists_new_list">قائمة جديدة</string>
+    <string name="lists_enter_name_desc">أدخل اسم القائمة. على سبيل المثال: «العمل»، «العائلة»، «الأصدقاء».</string>
+    <string name="lists_name">الاسم</string>
+    <string name="lists_too_short">الاسم قصير جدًا</string>
+    <string name="lists_create_btn">إنشاء</string>
+    <string name="lists_preset">إعداد مسبق</string>
+    <string name="lists_empty_subtitle">القائمة فارغة</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">رمز QR الخاص بي</string>
+    <string name="qr_show_to_add">اعرض رمز QR هذا ليتم إضافتك إلى MESA</string>
+    <string name="qr_failed">تعذر إنشاء رمز QR</string>
+    <string name="qr_name">الاسم</string>
+    <string name="qr_phone">الهاتف</string>
+    <string name="qr_email">البريد الإلكتروني</string>
+    <string name="qr_not_specified">غير محدد</string>
+    <string name="qr_code_desc">رمز QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">عنوان الخادم</string>
+    <string name="login_username">اسم المستخدم</string>
+    <string name="login_password">كلمة المرور</string>
+    <string name="login_btn">تسجيل الدخول</string>
+
+    <!-- Verification -->
+    <string name="verify_title">التحقق</string>
+    <string name="verify_req_title">طلب التحقق</string>
+    <string name="verify_req_desc">املأ النموذج وأرفق المستندات التي تؤكد حقك في الحالة الرسمية «%1$s».</string>
+    <string name="verify_contact">جهة الاتصال</string>
+    <string name="verify_contact_hint">هاتف أو بريد إلكتروني</string>
+    <string name="verify_reason">سبب التحقق</string>
+    <string name="verify_reason_hint">اشرح لماذا يجب التحقق من قناتك/مجتمعك</string>
+    <string name="verify_docs">المستندات (حتى %1$d، وحتى %2$s لكل منها)</string>
+    <string name="verify_attach">إرفاق مستند</string>
+    <string name="verify_submit">إرسال الطلب</string>
+    <string name="verify_pending_title">الطلب قيد المراجعة</string>
+    <string name="verify_pending_desc">سنراجع المستندات ونعود إليك في أقرب وقت ممكن.</string>
+    <string name="verify_docs_attached">المستندات المرفقة: %1$d</string>
+    <string name="verify_approved_title">تم التحقق من المجتمع</string>
+    <string name="verify_approved_desc">تهانينا! حصلت قناتك/مجتمعك على الحالة الرسمية.</string>
+    <string name="verify_rejected_title">تم رفض الطلب</string>
+    <string name="verify_rejected_desc">تم رفض الطلب. راجع المستندات وحاول مرة أخرى.</string>
+    <string name="verify_resubmit">إعادة التقديم</string>
+    <string name="verify_contact_err">أدخل جهة الاتصال</string>
+    <string name="verify_reason_err">اشرح سبب التحقق</string>
+    <string name="verify_submit_err">تعذر إرسال الطلب</string>
+    <string name="verify_docs_err">تم إرسال الطلب، لكن %1$d مستندًا لم يتم رفعه</string>
+    <string name="verify_submit_ok">تم إرسال الطلب</string>
+    <string name="verify_file_too_large">%1$s: أكبر من %2$s</string>
+
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_ok">حسنًا</string>
+    <string name="btn_delete">حذف</string>
+    <string name="qr_scan_title">مسح رمز QR</string>
+    <string name="qr_scan_hint">وجّه الكاميرا نحو رمز QR الخاص بـ MESA</string>
+    <string name="qr_scan_frame">ضع رمز QR داخل إطار الكاميرا</string>
+    <string name="about_terms">شروط الاستخدام</string>
+    <string name="about_pd">سياسة البيانات الشخصية</string>
+    <string name="about_privacy">سياسة الخصوصية</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">يتوفر تحديث</string>
+    <string name="update_dialog_message">يتوفر إصدار جديد من التطبيق: %1$s\n\nنوصي بالتحديث لضمان استقرار التطبيق.</string>
+    <string name="update_dialog_downloading">جارٍ التنزيل: %1$d%%</string>
+    <string name="update_dialog_btn_update">تنزيل وتثبيت</string>
+    <string name="update_dialog_btn_later">لاحقًا</string>
+    <string name="crash_dialog_title">خطأ في التطبيق</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_desc">تغيير لغة التطبيق</string>
+</resources>

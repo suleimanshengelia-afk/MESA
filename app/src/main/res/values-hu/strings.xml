@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Mégse</string>
+    <string name="common_delete">Törlés</string>
+    <string name="common_close">Bezárás</string>
+    <string name="common_search">Keresés</string>
+    <string name="common_yesterday">Tegnap</string>
+    <string name="common_today">Ma</string>
+    <string name="common_no_messages">Nincsenek üzenetek</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Mentés</string>
+    <string name="common_error">Hiba</string>
+    <string name="common_loading">Betöltés...</string>
+    <string name="common_back">Vissza</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Bejelentkezés fiókba</string>
+    <string name="auth_register_subtitle">Fiók létrehozása</string>
+    <string name="auth_forgot_subtitle">Jelszó visszaállítása</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">E-mail</string>
+    <string name="auth_first_name">Keresztnév</string>
+    <string name="auth_last_name">Vezetéknév</string>
+    <string name="auth_password">Jelszó (min. %1$d karakter)</string>
+    <string name="auth_new_password">Új jelszó (min. %1$d karakter)</string>
+    <string name="auth_phone_number">Telefonszám</string>
+    <string name="auth_reset_phone">Visszaállítási szám</string>
+    <string name="auth_login_btn">Bejelentkezés</string>
+    <string name="auth_register_btn">Regisztráció</string>
+    <string name="auth_get_code_btn">Kód kérése</string>
+    <string name="auth_change_pass_btn">Jelszó módosítása</string>
+    <string name="auth_or">vagy</string>
+    <string name="auth_google_login">Bejelentkezés Google-lel</string>
+    <string name="auth_google_register">Regisztráció Google-lel</string>
+    <string name="auth_forgot_pass">Elfelejtett jelszó?</string>
+    <string name="auth_no_account">Nincs fiókja? Regisztráljon</string>
+    <string name="auth_have_account">Már van fiókja? Jelentkezzen be</string>
+    <string name="auth_back_to_login">Vissza a bejelentkezéshez</string>
+    <string name="auth_terms_text">Elfogadom a </string>
+    <string name="auth_terms_link">felhasználási feltételeket</string>
+    <string name="auth_privacy_link">adatvédelmi irányelveket</string>
+    <string name="auth_and">és a </string>
+    <string name="auth_pd_link">személyes adatokra vonatkozó irányelveket</string>
+    <string name="auth_legal_info">Jogi információ</string>
+    <string name="auth_terms_short">Feltételek</string>
+    <string name="auth_pd_short">Szem. adatok</string>
+    <string name="auth_privacy_short">Adatvédelem</string>
+    <string name="select_country">Válasszon országot</string>
+    <string name="search">Keresés...</string>
+    <string name="close">Bezárás</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_account">Fiók</string>
+    <string name="settings_account_desc">Biztonság, szám módosítása</string>
+    <string name="settings_privacy">Adatvédelem</string>
+    <string name="settings_privacy_desc">Letiltott fiókok, eltűnő üzenetek</string>
+    <string name="settings_lists">Listák</string>
+    <string name="settings_lists_desc">Névjegyek és csoportok kezelése</string>
+    <string name="settings_appearance">Megjelenés</string>
+    <string name="settings_appearance_desc">Csevegés témája, alkalmazás ikon</string>
+    <string name="settings_notifications">Értesítések</string>
+    <string name="settings_notifications_desc">Üzenetek, csoportok és hívások hangjai</string>
+    <string name="settings_data">Adatok és tárhely</string>
+    <string name="settings_data_desc">Hálózathasználat, automatikus letöltés</string>
+    <string name="settings_help">Súgó és visszajelzés</string>
+    <string name="settings_help_desc">Súgóközpont, lépjen kapcsolatba velünk</string>
+    <string name="settings_version">Verzió %1$s</string>
+    <string name="settings_user_fallback">MESA felhasználó</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Fiók megosztása</string>
+    <string name="acc_email">E-mail</string>
+    <string name="acc_name">Kereszt- és vezetéknév</string>
+    <string name="acc_phone">Telefonszám módosítása</string>
+    <string name="acc_delete">Fiók törlése</string>
+    <string name="acc_logout">Kijelentkezés</string>
+    <string name="acc_logout_confirm">Biztosan ki szeretne jelentkezni? A bejelentkezéshez újra meg kell adnia a telefonszámát és a jelszavát.</string>
+    <string name="acc_logout_btn">Kijelentkezés</string>
+    <string name="btn_save">Mentés</string>
+    <string name="session_expired">A munkamenet lejárt</string>
+    <string name="error_occurred">Hiba</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Csevegések</string>
+    <string name="tab_updates">Frissítések</string>
+    <string name="tab_communities">Közösségek</string>
+    <string name="tab_calls">Hívások</string>
+    <string name="menu_new_group">Új csoport</string>
+    <string name="menu_new_channel">Új csatorna</string>
+    <string name="menu_favorites">Kedvencek</string>
+    <string name="menu_read_all">Összes megjelölése olvasottként</string>
+    <string name="menu_settings">Beállítások</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Még nincsenek csevegések</string>
+    <string name="chats_empty_subtitle">Kezdéshez koppintson a \"+\" gombra</string>
+    <string name="chats_nothing_found">Nincs találat</string>
+    <string name="chat_mark_read">Megjelölés olvasottként</string>
+    <string name="chat_delete">Csevegés törlése</string>
+    <string name="chat_block">Letiltás</string>
+    <string name="chat_info">Információk</string>
+    <string name="chat_delete_confirm">Törli a csevegést?</string>
+    <string name="chat_delete_desc">A csevegés törlődik erről az eszközről és a szerverről.</string>
+    <string name="chat_block_confirm">Letiltja?</string>
+    <string name="chat_block_desc">A kapcsolat nem tud üzenetet küldeni, hívni vagy látni az online állapotát.</string>
+    <string name="chat_media_voice">🎤 Hangüzenet</string>
+    <string name="chat_media_image">🖼 Kép</string>
+    <string name="chat_media_video">🎥 Videó</string>
+    <string name="chat_media_doc">📎 Dokumentum</string>
+    <string name="chat_media_location">📍 Helyzet</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">éppen ír...</string>
+    <string name="chat_online">elérhető</string>
+    <string name="chat_connecting">csatlakozás...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Média</string>
+    <string name="chat_mute">Némítás</string>
+    <string name="chat_unmute">Némítás feloldása</string>
+    <string name="chat_more">Továbbiak</string>
+    <string name="chat_export">Csevegés exportálása</string>
+    <string name="chat_report">Jelentés</string>
+    <string name="chat_block_btn">Letiltás</string>
+    <string name="chat_unblock_btn">Letiltás feloldása</string>
+    <string name="chat_clear">Csevegés törlése</string>
+    <string name="chat_add_list">Hozzáadás listához</string>
+    <string name="chat_loading">Betöltés...</string>
+    <string name="chat_no_messages">Nincsenek üzenetek</string>
+    <string name="chat_cancel_recording">← Mégse</string>
+    <string name="chat_sending">Küldés...</string>
+    <string name="chat_message_hint">Üzenet...</string>
+    <string name="chat_uploading_files">Fájlok feltöltése...</string>
+    <string name="chat_blocked_msg">Letiltotta ezt a kapcsolatot</string>
+    <string name="msg_deleted">Üzenet törölve</string>
+    <string name="msg_edited">szerkesztve</string>
+    <string name="msg_forwarded">Továbbítva tőle: %1$s</string>
+    <string name="msg_play">Lejátszás</string>
+    <string name="msg_pause">Szünet</string>
+    <string name="msg_file">Fájl</string>
+    <string name="msg_location">Saját helyzetem</string>
+    <string name="msg_saved_to">Mentve: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Nem sikerült menteni a fájlt</string>
+    <string name="msg_forwarded_to">Továbbítva ide: %1$d csevegés</string>
+    <string name="chat_select_all">Összes kijelölése</string>
+    <string name="chat_edit_msg">Üzenet szerkesztése</string>
+    <string name="chat_delete_msg">Törli az üzeneteket?</string>
+    <string name="chat_delete_msg_desc">Törlésre kerül: %1$d. A művelet nem vonható vissza.</string>
+    <string name="chat_forward">Továbbítás</string>
+    <string name="chat_forward_to">Továbbítás ide... (%1$d)</string>
+    <string name="chat_forward_btn">Továbbítás</string>
+    <string name="chat_export_title">Csevegés exportálása</string>
+    <string name="chat_export_desc">%1$d üzenet exportálásra kerül.</string>
+    <string name="chat_export_path">A fájl a Download/MESA/Exports/ mappába kerül</string>
+    <string name="chat_export_btn">Exportálás</string>
+    <string name="chat_export_success">Exportálva: %1$s</string>
+    <string name="chat_export_error">Az exportálás sikertelen</string>
+    <string name="chat_mute_title">Értesítések némítása</string>
+    <string name="chat_mute_1h">1 óra</string>
+    <string name="chat_mute_8h">8 óra</string>
+    <string name="chat_mute_1d">1 nap</string>
+    <string name="chat_mute_1w">1 hét</string>
+    <string name="chat_mute_1m">1 hónap</string>
+    <string name="chat_mute_always">Mindig</string>
+    <string name="chat_clear_title">Törli a csevegést?</string>
+    <string name="chat_clear_desc">Minden üzenet helyileg törlődik.</string>
+    <string name="chat_clear_btn">Törlés</string>
+    <string name="chat_block_title">Letiltja?</string>
+    <string name="chat_block_title_unblock">Feloldja a letiltást?</string>
+    <string name="chat_block_desc_short">Újra fogadhat üzeneteket.</string>
+    <string name="chat_block_desc_long">A kapcsolat nem tud üzenetet küldeni Önnek.</string>
+    <string name="chat_block_confirm_btn">Letiltás</string>
+    <string name="chat_unblock_confirm_btn">Feloldás</string>
+    <string name="chat_report_title">Jelentés</string>
+    <string name="chat_report_desc">A jelentés elküldésre kerül a MESA támogatásának.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Visszaélés</string>
+    <string name="chat_report_reason_scam">Csalás</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Egyéb</string>
+    <string name="chat_report_comment_hint">Megjegyzés (opcionális)</string>
+    <string name="chat_report_send">Küldés</string>
+    <string name="chat_report_success">Jelentés elküldve</string>
+    <string name="chat_report_error">Nem sikerült elküldeni a jelentést</string>
+    <string name="chat_search_hint">Keresés</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Még nincsenek hívások</string>
+    <string name="calls_nothing_found">Nincs találat</string>
+    <string name="call_video_prefix">Videó</string>
+    <string name="call_audio_prefix">Hang</string>
+    <string name="call_missed">Nem fogadott</string>
+    <string name="call_failed">Sikertelen</string>
+    <string name="call_declined">Elutasítva</string>
+    <string name="call_answered">Fogadva</string>
+    <string name="call_back">Hívás</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Hívás...</string>
+    <string name="call_status_incoming">Bejövő hívás</string>
+    <string name="call_status_connecting">Csatlakozás...</string>
+    <string name="call_status_declined">Elutasítva</string>
+    <string name="call_status_canceled">Megszakítva</string>
+    <string name="call_status_missed">Nem fogadott</string>
+    <string name="call_status_ended">Befejezve · %1$s</string>
+    <string name="call_decline_btn">Elutasítás</string>
+    <string name="call_answer_btn">Fogadás</string>
+    <string name="call_cancel_btn">Mégse</string>
+    <string name="call_end_btn">Befejezés</string>
+    <string name="call_unknown_user">Felhasználó</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Továbbiak</string>
+    <string name="profile_online">elérhető</string>
+    <string name="profile_last_seen_recently">nemrég látható volt</string>
+    <string name="profile_last_seen_just_now">most látható volt</string>
+    <string name="profile_last_seen_mins">%1$d perccel ezelőtt látható volt</string>
+    <string name="profile_last_seen_at">%1$s időpontban volt látható</string>
+    <string name="profile_call">Hívás</string>
+    <string name="profile_video">Videó</string>
+    <string name="profile_search">Keresés</string>
+    <string name="profile_media">Média, linkek és dok.</string>
+    <string name="profile_notifications">Értesítések</string>
+    <string name="profile_no_common_groups">Nincsenek közös csoportok</string>
+    <string name="profile_create_group">Csoport létrehozása a kapcsolattal</string>
+    <string name="profile_add_to_groups">Hozzáadás csoportokhoz</string>
+    <string name="profile_add_favorites">Hozzáadás a Kedvencekhez</string>
+    <string name="profile_add_list">Hozzáadás listához</string>
+    <string name="profile_clear_chat">Csevegés törlése</string>
+    <string name="profile_block_user">Letiltás: %1$s</string>
+    <string name="profile_unblock_user">Letiltás feloldása: %1$s</string>
+    <string name="profile_report_user">%1$s jelentése</string>
+    <string name="profile_clear_chat_confirm">Törli a csevegést?</string>
+    <string name="profile_clear_chat_desc">A csevegés minden üzenete törlődik.</string>
+    <string name="profile_clear_btn">Törlés</string>
+    <string name="profile_unblock_confirm">Feloldja a kapcsolat letiltását?</string>
+    <string name="profile_block_confirm">Letiltja a kapcsolatot?</string>
+    <string name="profile_unblock_desc">Újra fogadhat üzeneteket.</string>
+    <string name="profile_block_desc">A kapcsolat nem tud üzenetet küldeni vagy hívni.</string>
+    <string name="profile_unblock_btn">Feloldás</string>
+    <string name="profile_block_btn">Letiltás</string>
+    <string name="profile_report_title">Jelentés</string>
+    <string name="profile_report_desc">A jelentés elküldésre kerül a MESA támogatásának.</string>
+    <string name="profile_report_send">Küldés</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galéria</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Videó</string>
+    <string name="attach_file">Fájl</string>
+    <string name="attach_location">Helyzet</string>
+    <string name="attach_contact">Névjegy</string>
+    <string name="attach_camera_toast">A kamera a galérián keresztül érhető el</string>
+    <string name="attach_sheet_gallery">Galéria</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Videó</string>
+    <string name="attach_sheet_file">Fájl</string>
+    <string name="attach_sheet_location">Helyzet</string>
+    <string name="attach_sheet_contact">Névjegy</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Még nincsenek közösségek</string>
+    <string name="comm_empty_subtitle">Hozzon létre csoportot vagy csatornát a menüből</string>
+    <string name="comm_nothing_found">Nincs találat</string>
+    <string name="comm_members_count">%1$d tag</string>
+    <string name="comm_subscribers_count">%1$d feliratkozó</string>
+    <string name="comm_info">Infó</string>
+    <string name="comm_admin_only">Csak az adminok tehetnek közzé</string>
+    <string name="comm_selected_only">Csak a kiválasztott tagok írhatnak</string>
+    <string name="newchat_title">Kiválasztás</string>
+    <string name="newchat_contacts_count">%1$d kapcsolat</string>
+    <string name="newchat_new_contact">Új kapcsolat</string>
+    <string name="newchat_new_community">Új közösség</string>
+    <string name="newchat_invite">Barát meghívása</string>
+    <string name="newchat_mesa_contacts">Kapcsolatok a MESA-n</string>
+    <string name="newchat_no_mesa_contacts">Még nincsenek MESA kapcsolatok</string>
+    <string name="newchat_all_contacts">Minden kapcsolat</string>
+    <string name="newchat_all_in_mesa">Minden kapcsolat már a MESA-n van</string>
+    <string name="newchat_invite_btn">Meghívás</string>
+    <string name="newchat_qr_invalid">Ez nem egy MESA QR-kód</string>
+    <string name="newchat_qr_added">Kapcsolat hozzáadva</string>
+    <string name="newchat_qr_exists">A kapcsolat már létezik</string>
+    <string name="newchat_share_error">Nem sikerült megosztani</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Megjelenés</string>
+    <string name="appearance_wallpaper">Csevegés háttere</string>
+    <string name="appearance_wallpaper_desc">Háttér az üzenetek területén</string>
+    <string name="appearance_theme">Alkalmazás témája</string>
+    <string name="appearance_selected_theme">Kiválasztott téma: %1$s</string>
+    <string name="appearance_preview">Előnézet</string>
+    <string name="appearance_settings">Beállítások</string>
+    <string name="appearance_use_bg">Háttér használata</string>
+    <string name="appearance_pick_gallery">Kiválasztás galériából</string>
+    <string name="appearance_reset_bg">Háttér visszaállítása</string>
+    <string name="appearance_reset_bg_desc">Vissza a téma színéhez</string>
+    <string name="appearance_use_bg_desc">Megjelenítés az üzenetek területén</string>
+    <string name="appearance_pick_first">Először válasszon hátteret</string>
+    <string name="appearance_custom_img">Egyéni kép</string>
+    <string name="appearance_wallpaper_set">Háttér beállítva</string>
+    <string name="appearance_preview_msg">Így fog kinézni a csevegés</string>
+    <string name="appearance_sent_msg">Nagyszerű!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Tárhely</string>
+    <string name="data_mgmt">Tárhely kezelése</string>
+    <string name="data_clear_cache">Gyorsítótár törlése</string>
+    <string name="data_app_settings">Alkalmazás beállításai</string>
+    <string name="data_app_settings_desc">Engedélyek, akkumulátor, memória</string>
+    <string name="data_auto_download">Automatikus letöltés</string>
+    <string name="data_auto_desc">Minden bejelölt elem automatikusan letöltődik. A hangüzenetek mindig letöltődnek.</string>
+    <string name="data_mobile">Mobil adat</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Barangolás</string>
+    <string name="data_none">Nincs</string>
+    <string name="data_clear_cache_confirm">Törli a gyorsítótárat?</string>
+    <string name="data_clear_cache_desc">Felszabadít: %1$s. Az üzenetek vagy médiafájlok nem törlődnek.</string>
+    <string name="data_clear_btn">Törlés</string>
+    <string name="data_occupied">az alkalmazás által használt</string>
+    <string name="data_by_category">Kategória szerint</string>
+    <string name="data_clear_all">Gyorsítótár és ideiglenes adatok törlése</string>
+    <string name="data_clear_category_confirm">Törli?</string>
+    <string name="data_clear_category_desc">A(z) \"%1$s\" (%2$s) tartalma törlődik.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Súgó és visszajelzés</string>
+    <string name="help_center">Súgóközpont</string>
+    <string name="help_center_desc">Súgó, visszajelzés, kapcsolat</string>
+    <string name="help_terms">Feltételek és Adatvédelem</string>
+    <string name="help_report">Csatornák jelentése</string>
+    <string name="help_about">Az alkalmazásról</string>
+    <string name="help_faq">Gyakran ismételt kérdések</string>
+    <string name="help_feedback">Visszajelzés küldése</string>
+    <string name="help_feedback_desc">Mondja el, mi tetszik, vagy min kellene javítani.</string>
+    <string name="help_contact_hint">Kapcsolat (e-mail vagy telefon)</string>
+    <string name="help_message_hint">Üzenet</string>
+    <string name="help_message_placeholder">Írja le a problémát...</string>
+    <string name="help_send_btn">Küldés</string>
+    <string name="help_thanks">✓ Köszönjük! Visszajelzését elküldtük.</string>
+    <string name="help_contact_direct">Közvetlen kapcsolat</string>
+    <string name="help_support_email">Támogatási e-mail</string>
+    <string name="help_version">Verzió %1$s</string>
+    <string name="help_developed">Fejlesztette: SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Adjon meg egy üzenetet</string>
+    <string name="help_session_err">A munkamenet lejárt. Jelentkezzen be újra.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Értesítések</string>
+    <string name="notif_enable">Értesítések</string>
+    <string name="notif_enable_desc">Értesítések megjelenítése új üzenetekről</string>
+    <string name="notif_sound">Hang</string>
+    <string name="notif_sound_desc">Hang lejátszása új üzenetnél</string>
+    <string name="notif_sound_pick">Értesítési hang</string>
+    <string name="notif_vibe">Rezgés</string>
+    <string name="notif_vibe_desc">Rezgés új üzenetnél</string>
+    <string name="notif_preview">Szöveg megjelenítése</string>
+    <string name="notif_preview_desc">Üzenet szövegének megjelenítése az értesítésben</string>
+    <string name="notif_calls">Hívások</string>
+    <string name="notif_ringtone">Csengőhang</string>
+    <string name="notif_vibe_on">Be</string>
+    <string name="notif_vibe_off">Ki</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Adatvédelem</string>
+    <string name="privacy_who_sees">Ki láthatja a személyes adataimat</string>
+    <string name="privacy_last_seen">Utoljára látva &amp; online</string>
+    <string name="privacy_profile_photo">Profilkép</string>
+    <string name="privacy_info">Infó</string>
+    <string name="privacy_links">Linkek</string>
+    <string name="privacy_read_receipts">Olvasási visszaigazolások</string>
+    <string name="privacy_read_receipts_desc">Ha kikapcsolja, nem tudja küldeni vagy fogadni őket.</string>
+    <string name="privacy_calls">Hívások</string>
+    <string name="privacy_calls_desc">Ismeretlen számok némítása</string>
+    <string name="privacy_contacts">Kapcsolatok</string>
+    <string name="privacy_contacts_desc">Letiltott fiókok</string>
+    <string name="privacy_everyone">Mindenki</string>
+    <string name="privacy_my_contacts">Kapcsolataim</string>
+    <string name="privacy_nobody">Senki</string>
+    <string name="privacy_mute_unknown">Ismeretlen számok némítása</string>
+    <string name="privacy_mute_unknown_desc">Az ismeretlen számokról érkező hívások hangja némítva lesz.</string>
+    <string name="privacy_blocked_title">Letiltott kapcsolatok</string>
+    <string name="privacy_blocked_empty">Nincsenek letiltott kapcsolatok</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Gyakori kapcsolatok</string>
+    <string name="updates_active_comms">Aktív közösségek</string>
+    <string name="updates_msg_count">%1$d üzenet</string>
+    <string name="updates_empty">A jelenlegi kapcsolatok itt jelennek meg</string>
+    <string name="updates_no_found">Nincs találat</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Továbbítás...</string>
+    <string name="forward_title_count">Továbbítás... (%1$d)</string>
+    <string name="forward_btn">Továbbítás</string>
+    <string name="forward_not_found">Nincs találat</string>
+    <string name="forward_community">Közösség</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Média</string>
+    <string name="media_image">Kép</string>
+    <string name="media_video">Videó</string>
+    <string name="media_file">Fájl</string>
+    <string name="media_error">Nem sikerült betölteni a fájlt</string>
+    <string name="media_retry">Újrapróbálkozás</string>
+    <string name="media_open">Megnyitás</string>
+    <string name="media_open_error">Nem sikerült megnyitni a fájlt</string>
+    <string name="media_no_media">Még nincs média</string>
+    <string name="media_no_media_desc">Fotók, videók és dokumentumok itt jelennek meg</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Küldés a MESA-ra</string>
+    <string name="share_sent">Elküldve</string>
+    <string name="share_error">Hiba: %1$s</string>
+    <string name="share_no_chats">Nincs csevegés a küldéshez</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Új csoport</string>
+    <string name="create_new_channel">Új csatorna</string>
+    <string name="create_type">Típus</string>
+    <string name="create_group">Csoport</string>
+    <string name="create_channel">Csatorna</string>
+    <string name="create_title">Cím *</string>
+    <string name="create_desc">Leírás (opcionális)</string>
+    <string name="create_visibility">Tagok láthatósága</string>
+    <string name="create_visibility_list">Taglista</string>
+    <string name="create_open">Nyilvános</string>
+    <string name="create_closed">Zárt</string>
+    <string name="create_write">Ki írhat</string>
+    <string name="create_write_perm">Engedély</string>
+    <string name="create_all">Minden tag</string>
+    <string name="create_admins">Csak adminok</string>
+    <string name="create_selected">Kiválasztott tagok</string>
+    <string name="create_members">Tagok (%1$d)</string>
+    <string name="create_subscribers">Feliratkozók (%1$d)</string>
+    <string name="create_no_contacts">Nem találhatók kapcsolatok</string>
+    <string name="create_btn">Létrehozás</string>
+    <string name="create_error">Hiba a létrehozáskor</string>
+    <string name="create_choose_photo">Fotó kiválasztása</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Csatorna</string>
+    <string name="comm_detail_group">Csoport</string>
+    <string name="comm_detail_edit">Szerkesztés</string>
+    <string name="comm_detail_open_chat">Csevegés megnyitása</string>
+    <string name="comm_detail_open_channel">Csatorna megnyitása</string>
+    <string name="comm_detail_can_write">Ön írhat</string>
+    <string name="comm_detail_admins_only">Csak adminok írhatnak</string>
+    <string name="comm_detail_write_perm">Ki írhat</string>
+    <string name="comm_detail_visibility">Láthatóság</string>
+    <string name="comm_detail_members">Tagok</string>
+    <string name="comm_detail_members_hidden">A taglista rejtett</string>
+    <string name="comm_detail_add_members">Tagok hozzáadása</string>
+    <string name="comm_detail_add_subscribers">Feliratkozók hozzáadása</string>
+    <string name="comm_detail_remove">Eltávolítás</string>
+    <string name="comm_detail_delete">Közösség törlése</string>
+    <string name="comm_detail_leave">Kilépés a közösségből</string>
+    <string name="comm_detail_delete_confirm">Törli a közösséget?</string>
+    <string name="comm_detail_delete_desc">Minden üzenet és tag törlődik.</string>
+    <string name="comm_detail_leave_confirm">Kilép a közösségből?</string>
+    <string name="comm_detail_leave_desc">Többé nem láthatja a közösség üzeneteit.</string>
+    <string name="comm_detail_leave_btn">Kilépés</string>
+    <string name="comm_detail_role_owner">Tulajdonos</string>
+    <string name="comm_detail_role_admin">Adminisztrátor</string>
+    <string name="comm_detail_role_member">Tag</string>
+    <string name="comm_detail_role_subscriber">Feliratkozó</string>
+    <string name="comm_detail_verification">Hitelesítés</string>
+    <string name="comm_detail_verified">Hivatalos csatorna</string>
+    <string name="comm_detail_req_ver">Hivatalos státusz kérése</string>
+    <string name="comm_detail_ver_pending">Ellenőrzés alatt</string>
+    <string name="comm_detail_ver_rejected">Elutasítva — koppintson az újraküldéshez</string>
+    <string name="comm_detail_ver_confirmed">Megerősítve</string>
+    <string name="comm_detail_edit_title">Szerkesztés</string>
+    <string name="comm_detail_edit_name">Név</string>
+    <string name="comm_detail_edit_desc_hint">Leírás</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Kedvencek</string>
+    <string name="favorites_empty">Még nincsenek kedvencek</string>
+    <string name="favorites_person">Személy</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Listák</string>
+    <string name="lists_empty">A lista üres</string>
+    <string name="lists_empty_desc">Adjon hozzá csevegéseket ehhez a listához</string>
+    <string name="lists_items_count">%1$d elem</string>
+    <string name="lists_add_to">Hozzáadás listához</string>
+    <string name="lists_no_custom">Még nincsenek egyéni listái. Hozzon létre egyet itt: Beállítások → Listák.</string>
+    <string name="lists_select_lists">Listák kiválasztása</string>
+    <string name="lists_edit">Szerkesztés</string>
+    <string name="lists_list_filter_desc">Minden létrehozott lista szűrővé válik a \"Csevegések\" lap tetején.</string>
+    <string name="lists_create_custom">Egyéni lista létrehozása</string>
+    <string name="lists_your_lists">Saját listái</string>
+    <string name="lists_available_presets">Elérhető előbeállítások</string>
+    <string name="lists_preset_desc">Ha töröl egy előbeállítást, az itt lesz elérhető.</string>
+    <string name="lists_click_to_restore">Koppintson a visszaállításhoz</string>
+    <string name="lists_new_list">Új lista</string>
+    <string name="lists_enter_name_desc">Adja meg a nevet. Pl.: \"Munka\", \"Család\".</string>
+    <string name="lists_name">Név</string>
+    <string name="lists_too_short">A név túl rövid</string>
+    <string name="lists_create_btn">Létrehozás</string>
+    <string name="lists_preset">Előbeállítás</string>
+    <string name="lists_empty_subtitle">A lista üres</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Saját QR-kódom</string>
+    <string name="qr_show_to_add">Mutasd meg ezt a QR-kódot, hogy hozzáadjam a MESA-hoz</string>
+    <string name="qr_failed">Nem sikerült létrehozni a QR-kódot</string>
+    <string name="qr_name">Név</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">E-mail</string>
+    <string name="qr_not_specified">Nincs megadva</string>
+    <string name="qr_code_desc">QR-kód</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Szerver címe</string>
+    <string name="login_username">Felhasználónév</string>
+    <string name="login_password">Jelszó</string>
+    <string name="login_btn">Bejelentkezés</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Hitelesítés</string>
+    <string name="verify_req_title">Hitelesítési kérelem</string>
+    <string name="verify_req_desc">Töltse ki az űrlapot ehhez: \"%1$s\".</string>
+    <string name="verify_contact">Kapcsolat</string>
+    <string name="verify_contact_hint">Telefon vagy e-mail</string>
+    <string name="verify_reason">Ok</string>
+    <string name="verify_reason_hint">Miért kellene hitelesíteni?</string>
+    <string name="verify_docs">Dokumentumok (max. %1$d, max. %2$s)</string>
+    <string name="verify_attach">Dokumentum csatolása</string>
+    <string name="verify_submit">Kérelem küldése</string>
+    <string name="verify_pending_title">Ellenőrzés alatt</string>
+    <string name="verify_pending_desc">Hamarosan felvesszük Önnel a kapcsolatot.</string>
+    <string name="verify_docs_attached">Csatolt dokumentumok: %1$d</string>
+    <string name="verify_approved_title">Közösség hitelesítve</string>
+    <string name="verify_approved_desc">Gratulálunk!</string>
+    <string name="verify_rejected_title">Kérelem elutasítva</string>
+    <string name="verify_rejected_desc">Ellenőrizze a dokumentumokat, és próbálja újra.</string>
+    <string name="verify_resubmit">Újraküldés</string>
+    <string name="verify_contact_err">Adja meg a kapcsolatot</string>
+    <string name="verify_reason_err">Írja le az okot</string>
+    <string name="verify_submit_err">Nem sikerült elküldeni</string>
+    <string name="verify_docs_err">Elküldve, %1$d dokumentum sikertelen</string>
+    <string name="verify_submit_ok">Kérelem elküldve</string>
+    <string name="verify_file_too_large">%1$s: nagyobb, mint %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Mégse</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Törlés</string>
+    <string name="qr_scan_title">QR-kód beolvasása</string>
+    <string name="qr_scan_hint">Irányítsa a MESA QR-kódjára</string>
+    <string name="qr_scan_frame">Helyezze a QR-kódot a kamerakeretbe</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Felhasználási feltételek</string>
+    <string name="about_pd">Személyes adatokra vonatkozó irányelvek</string>
+    <string name="about_privacy">Adatvédelmi irányelvek</string>
+    
+    <string name="update_dialog_title">Elérhető egy frissítés</string>
+<string name="update_dialog_message">Az alkalmazás új verziója elérhető: %1$s\n\nJavasoljuk a frissítést a stabil működés érdekében.</string>
+<string name="update_dialog_downloading">Betöltés: %1$d%%</string>
+<string name="update_dialog_btn_update">Letöltés és telepítés</string>
+<string name="update_dialog_btn_later">Később</string>
+<string name="crash_dialog_title">Alkalmazás hiba</string>
+<string name="settings_language">Nyelv</string>
+<string name="settings_language_desc">Az alkalmazás nyelvének módosítása</string>
+</resources>

@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Avbryt</string>
+    <string name="common_delete">Slett</string>
+    <string name="common_close">Lukk</string>
+    <string name="common_search">Søk</string>
+    <string name="common_yesterday">I går</string>
+    <string name="common_today">I dag</string>
+    <string name="common_no_messages">Ingen meldinger</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Lagre</string>
+    <string name="common_error">Feil</string>
+    <string name="common_loading">Laster...</string>
+    <string name="common_back">Tilbake</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Logg inn på kontoen</string>
+    <string name="auth_register_subtitle">Opprett konto</string>
+    <string name="auth_forgot_subtitle">Gjenopprett passord</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">E-post</string>
+    <string name="auth_first_name">Fornavn</string>
+    <string name="auth_last_name">Etternavn</string>
+    <string name="auth_password">Passord (min. %1$d tegn)</string>
+    <string name="auth_new_password">Nytt passord (min. %1$d tegn)</string>
+    <string name="auth_phone_number">Telefonnummer</string>
+    <string name="auth_reset_phone">Nummer for tilbakestilling</string>
+    <string name="auth_login_btn">Logg inn</string>
+    <string name="auth_register_btn">Registrer deg</string>
+    <string name="auth_get_code_btn">Få kode</string>
+    <string name="auth_change_pass_btn">Endre passord</string>
+    <string name="auth_or">eller</string>
+    <string name="auth_google_login">Logg inn med Google</string>
+    <string name="auth_google_register">Registrer deg med Google</string>
+    <string name="auth_forgot_pass">Glemt passordet?</string>
+    <string name="auth_no_account">Ingen konto? Registrer deg</string>
+    <string name="auth_have_account">Har du allerede en konto? Logg inn</string>
+    <string name="auth_back_to_login">Tilbake til innlogging</string>
+    <string name="auth_terms_text">Jeg godtar </string>
+    <string name="auth_terms_link">bruksvilkårene</string>
+    <string name="auth_privacy_link">personvernerklæringen</string>
+    <string name="auth_and">og </string>
+    <string name="auth_pd_link">retningslinjene for personopplysninger</string>
+    <string name="auth_legal_info">Juridisk informasjon</string>
+    <string name="auth_terms_short">Vilkår</string>
+    <string name="auth_pd_short">Personopplysninger</string>
+    <string name="auth_privacy_short">Personvern</string>
+    <string name="select_country">Velg land</string>
+    <string name="search">Søk...</string>
+    <string name="close">Lukk</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Innstillinger</string>
+    <string name="settings_account">Konto</string>
+    <string name="settings_account_desc">Sikkerhet, endre nummer</string>
+    <string name="settings_privacy">Personvern</string>
+    <string name="settings_privacy_desc">Blokkerte kontoer, forsvinnende meldinger</string>
+    <string name="settings_lists">Lister</string>
+    <string name="settings_lists_desc">Administrer kontakter og grupper</string>
+    <string name="settings_appearance">Utseende</string>
+    <string name="settings_appearance_desc">Chat-tema, app-ikon</string>
+    <string name="settings_notifications">Varsler</string>
+    <string name="settings_notifications_desc">Lyder for meldinger, grupper og anrop</string>
+    <string name="settings_data">Data og lagring</string>
+    <string name="settings_data_desc">Nettverksbruk, automatisk nedlasting</string>
+    <string name="settings_help">Hjelp og tilbakemelding</string>
+    <string name="settings_help_desc">Hjelpesenter, kontakt oss</string>
+    <string name="settings_version">Versjon %1$s</string>
+    <string name="settings_user_fallback">MESA-bruker</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Del konto</string>
+    <string name="acc_email">E-post</string>
+    <string name="acc_name">Navn og etternavn</string>
+    <string name="acc_phone">Endre telefonnummer</string>
+    <string name="acc_delete">Slett konto</string>
+    <string name="acc_logout">Logg ut</string>
+    <string name="acc_logout_confirm">Er du sikker på at du vil logge ut? Du må skrive inn telefonnummeret og passordet ditt på nytt for å logge inn.</string>
+    <string name="acc_logout_btn">Logg ut</string>
+    <string name="btn_save">Lagre</string>
+    <string name="session_expired">Økten er utløpt</string>
+    <string name="error_occurred">Feil</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Chatter</string>
+    <string name="tab_updates">Oppdateringer</string>
+    <string name="tab_communities">Fellesskap</string>
+    <string name="tab_calls">Anrop</string>
+    <string name="menu_new_group">Ny gruppe</string>
+    <string name="menu_new_channel">Ny kanal</string>
+    <string name="menu_favorites">Favoritter</string>
+    <string name="menu_read_all">Merk alle som lest</string>
+    <string name="menu_settings">Innstillinger</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Ingen chatter ennå</string>
+    <string name="chats_empty_subtitle">Trykk på \"+\" for å begynne</string>
+    <string name="chats_nothing_found">Ingenting funnet</string>
+    <string name="chat_mark_read">Merk som lest</string>
+    <string name="chat_delete">Slett chat</string>
+    <string name="chat_block">Blokker</string>
+    <string name="chat_info">Informasjon</string>
+    <string name="chat_delete_confirm">Slette chatten?</string>
+    <string name="chat_delete_desc">Chatten vil bli slettet fra denne enheten og fra serveren.</string>
+    <string name="chat_block_confirm">Blokkere?</string>
+    <string name="chat_block_desc">Kontakten vil ikke kunne skrive til deg, ringe deg eller se onlinestatusen din.</string>
+    <string name="chat_media_voice">🎤 Talemelding</string>
+    <string name="chat_media_image">🖼 Bilde</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Plassering</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">skriver...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">kobler til...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Demp</string>
+    <string name="chat_unmute">Slå på lyden</string>
+    <string name="chat_more">Mer</string>
+    <string name="chat_export">Eksporter chat</string>
+    <string name="chat_report">Rapporter</string>
+    <string name="chat_block_btn">Blokker</string>
+    <string name="chat_unblock_btn">Avblokker</string>
+    <string name="chat_clear">Tøm chat</string>
+    <string name="chat_add_list">Legg til i listen</string>
+    <string name="chat_loading">Laster...</string>
+    <string name="chat_no_messages">Ingen meldinger</string>
+    <string name="chat_cancel_recording">← Avbryt</string>
+    <string name="chat_sending">Sender...</string>
+    <string name="chat_message_hint">Melding...</string>
+    <string name="chat_uploading_files">Laster opp filer...</string>
+    <string name="chat_blocked_msg">Du har blokkert denne kontakten</string>
+    <string name="msg_deleted">Melding slettet</string>
+    <string name="msg_edited">redigert</string>
+    <string name="msg_forwarded">Videresendt fra %1$s</string>
+    <string name="msg_play">Spill av</string>
+    <string name="msg_pause">Pause</string>
+    <string name="msg_file">Fil</string>
+    <string name="msg_location">Min posisjon</string>
+    <string name="msg_saved_to">Lagret: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Kunne ikke lagre filen</string>
+    <string name="msg_forwarded_to">Videresendt til %1$d chatter</string>
+    <string name="chat_select_all">Velg alle</string>
+    <string name="chat_edit_msg">Rediger melding</string>
+    <string name="chat_delete_msg">Slette meldinger?</string>
+    <string name="chat_delete_msg_desc">Vil bli slettet: %1$d. Denne handlingen kan ikke angres.</string>
+    <string name="chat_forward">Videresend</string>
+    <string name="chat_forward_to">Videresend til... (%1$d)</string>
+    <string name="chat_forward_btn">Videresend</string>
+    <string name="chat_export_title">Eksporter chat</string>
+    <string name="chat_export_desc">%1$d meldinger vil bli eksportert.</string>
+    <string name="chat_export_path">Filen vil bli lagret i Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Eksporter</string>
+    <string name="chat_export_success">Eksportert: %1$s</string>
+    <string name="chat_export_error">Eksporten mislyktes</string>
+    <string name="chat_mute_title">Demp varsler</string>
+    <string name="chat_mute_1h">1 time</string>
+    <string name="chat_mute_8h">8 timer</string>
+    <string name="chat_mute_1d">1 dag</string>
+    <string name="chat_mute_1w">1 uke</string>
+    <string name="chat_mute_1m">1 måned</string>
+    <string name="chat_mute_always">Alltid</string>
+    <string name="chat_clear_title">Tømme chatten?</string>
+    <string name="chat_clear_desc">Alle meldinger vil bli slettet lokalt.</string>
+    <string name="chat_clear_btn">Tøm</string>
+    <string name="chat_block_title">Blokkere?</string>
+    <string name="chat_block_title_unblock">Avblokkere?</string>
+    <string name="chat_block_desc_short">Du vil kunne motta meldinger igjen.</string>
+    <string name="chat_block_desc_long">Kontakten vil ikke kunne skrive til deg.</string>
+    <string name="chat_block_confirm_btn">Blokker</string>
+    <string name="chat_unblock_confirm_btn">Avblokker</string>
+    <string name="chat_report_title">Rapporter</string>
+    <string name="chat_report_desc">Rapporten vil bli sendt til MESA-støtte.</string>
+    <string name="chat_report_reason_spam">Søppelpost</string>
+    <string name="chat_report_reason_abuse">Misbruk</string>
+    <string name="chat_report_reason_scam">Svindel</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Annet</string>
+    <string name="chat_report_comment_hint">Kommentar (valgfritt)</string>
+    <string name="chat_report_send">Send</string>
+    <string name="chat_report_success">Rapport sendt</string>
+    <string name="chat_report_error">Kunne ikke sende rapport</string>
+    <string name="chat_search_hint">Søk</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Ingen anrop ennå</string>
+    <string name="calls_nothing_found">Ingenting funnet</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Lyd</string>
+    <string name="call_missed">Tapt</string>
+    <string name="call_failed">Mislyktes</string>
+    <string name="call_declined">Avslått</string>
+    <string name="call_answered">Besvart</string>
+    <string name="call_back">Ring</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Ringer...</string>
+    <string name="call_status_incoming">Innkommende anrop</string>
+    <string name="call_status_connecting">Kobler til...</string>
+    <string name="call_status_declined">Avslått</string>
+    <string name="call_status_canceled">Avbrutt</string>
+    <string name="call_status_missed">Tapt</string>
+    <string name="call_status_ended">Avsluttet · %1$s</string>
+    <string name="call_decline_btn">Avslå</string>
+    <string name="call_answer_btn">Svar</string>
+    <string name="call_cancel_btn">Avbryt</string>
+    <string name="call_end_btn">Avslutt</string>
+    <string name="call_unknown_user">Bruker</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Mer</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">sist sett nylig</string>
+    <string name="profile_last_seen_just_now">sist sett akkurat nå</string>
+    <string name="profile_last_seen_mins">sist sett for %1$d min siden</string>
+    <string name="profile_last_seen_at">sist sett kl. %1$s</string>
+    <string name="profile_call">Ring</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Søk</string>
+    <string name="profile_media">Media, lenker og dokumenter</string>
+    <string name="profile_notifications">Varsler</string>
+    <string name="profile_no_common_groups">Ingen felles grupper</string>
+    <string name="profile_create_group">Opprett gruppe med kontakt</string>
+    <string name="profile_add_to_groups">Legg til i grupper</string>
+    <string name="profile_add_favorites">Legg til i Favoritter</string>
+    <string name="profile_add_list">Legg til i listen</string>
+    <string name="profile_clear_chat">Tøm chat</string>
+    <string name="profile_block_user">Blokker: %1$s</string>
+    <string name="profile_unblock_user">Avblokker: %1$s</string>
+    <string name="profile_report_user">Rapporter %1$s</string>
+    <string name="profile_clear_chat_confirm">Tømme chatten?</string>
+    <string name="profile_clear_chat_desc">Alle meldinger i denne chatten vil bli slettet.</string>
+    <string name="profile_clear_btn">Tøm</string>
+    <string name="profile_unblock_confirm">Avblokkere kontakt?</string>
+    <string name="profile_block_confirm">Blokkere kontakt?</string>
+    <string name="profile_unblock_desc">Du vil kunne motta meldinger igjen.</string>
+    <string name="profile_block_desc">Kontakten vil ikke kunne sende deg meldinger eller ringe.</string>
+    <string name="profile_unblock_btn">Avblokker</string>
+    <string name="profile_block_btn">Blokker</string>
+    <string name="profile_report_title">Rapporter</string>
+    <string name="profile_report_desc">Rapporten vil bli sendt til MESA-støtte.</string>
+    <string name="profile_report_send">Send</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galleri</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fil</string>
+    <string name="attach_location">Plassering</string>
+    <string name="attach_contact">Kontakt</string>
+    <string name="attach_camera_toast">Kameraet er tilgjengelig via galleriet</string>
+    <string name="attach_sheet_gallery">Galleri</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fil</string>
+    <string name="attach_sheet_location">Plassering</string>
+    <string name="attach_sheet_contact">Kontakt</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Ingen fellesskap ennå</string>
+    <string name="comm_empty_subtitle">Opprett en gruppe eller kanal fra menyen</string>
+    <string name="comm_nothing_found">Ingenting funnet</string>
+    <string name="comm_members_count">%1$d medlemmer</string>
+    <string name="comm_subscribers_count">%1$d abonnenter</string>
+    <string name="comm_info">Info</string>
+    <string name="comm_admin_only">Bare administratorer kan publisere</string>
+    <string name="comm_selected_only">Bare valgte medlemmer kan skrive</string>
+    <string name="newchat_title">Velg</string>
+    <string name="newchat_contacts_count">%1$d kontakter</string>
+    <string name="newchat_new_contact">Ny kontakt</string>
+    <string name="newchat_new_community">Nytt fellesskap</string>
+    <string name="newchat_invite">Inviter en venn</string>
+    <string name="newchat_mesa_contacts">Kontakter på MESA</string>
+    <string name="newchat_no_mesa_contacts">Ingen MESA-kontakter ennå</string>
+    <string name="newchat_all_contacts">Alle kontakter</string>
+    <string name="newchat_all_in_mesa">Alle kontakter er allerede på MESA</string>
+    <string name="newchat_invite_btn">Inviter</string>
+    <string name="newchat_qr_invalid">Dette er ikke en MESA QR-kode</string>
+    <string name="newchat_qr_added">Kontakt lagt til</string>
+    <string name="newchat_qr_exists">Kontakten eksisterer allerede</string>
+    <string name="newchat_share_error">Deling mislyktes</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Utseende</string>
+    <string name="appearance_wallpaper">Chat-bakgrunn</string>
+    <string name="appearance_wallpaper_desc">Bakgrunn i meldingsområdet</string>
+    <string name="appearance_theme">App-tema</string>
+    <string name="appearance_selected_theme">Valgt tema: %1$s</string>
+    <string name="appearance_preview">Forhåndsvisning</string>
+    <string name="appearance_settings">Innstillinger</string>
+    <string name="appearance_use_bg">Bruk bakgrunn</string>
+    <string name="appearance_pick_gallery">Velg fra galleriet</string>
+    <string name="appearance_reset_bg">Tilbakestill bakgrunn</string>
+    <string name="appearance_reset_bg_desc">Tilbake til temafarge</string>
+    <string name="appearance_use_bg_desc">Vis i meldingsområdet</string>
+    <string name="appearance_pick_first">Velg en bakgrunn først</string>
+    <string name="appearance_custom_img">Egendefinert bilde</string>
+    <string name="appearance_wallpaper_set">Bakgrunn angitt</string>
+    <string name="appearance_preview_msg">Slik vil chatten se ut</string>
+    <string name="appearance_sent_msg">Flott!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Lagring</string>
+    <string name="data_mgmt">Administrer lagring</string>
+    <string name="data_clear_cache">Tøm buffer</string>
+    <string name="data_app_settings">Appinnstillinger</string>
+    <string name="data_app_settings_desc">Tillatelser, batteri, minne</string>
+    <string name="data_auto_download">Automatisk nedlasting</string>
+    <string name="data_auto_desc">Alt som er merket vil bli lastet ned automatisk. Talemeldinger lastes alltid ned.</string>
+    <string name="data_mobile">Mobildata</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Ingen</string>
+    <string name="data_clear_cache_confirm">Tømme bufferen?</string>
+    <string name="data_clear_cache_desc">Frigjør %1$s. Meldinger eller mediefiler vil ikke bli slettet.</string>
+    <string name="data_clear_btn">Tøm</string>
+    <string name="data_occupied">brukt av appen</string>
+    <string name="data_by_category">Etter kategori</string>
+    <string name="data_clear_all">Tøm buffer og midlertidige data</string>
+    <string name="data_clear_category_confirm">Tømme?</string>
+    <string name="data_clear_category_desc">Innholdet i \"%1$s\" (%2$s) vil bli slettet.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Hjelp og tilbakemelding</string>
+    <string name="help_center">Hjelpesenter</string>
+    <string name="help_center_desc">Hjelp, tilbakemelding, kontakt oss</string>
+    <string name="help_terms">Vilkår og Personvern</string>
+    <string name="help_report">Rapporter kanaler</string>
+    <string name="help_about">Om appen</string>
+    <string name="help_faq">Ofte stilte spørsmål</string>
+    <string name="help_feedback">Send tilbakemelding</string>
+    <string name="help_feedback_desc">Fortell oss hva du liker eller hva som kan forbedres.</string>
+    <string name="help_contact_hint">Kontakt (e-post eller telefon)</string>
+    <string name="help_message_hint">Melding</string>
+    <string name="help_message_placeholder">Beskriv problemet...</string>
+    <string name="help_send_btn">Send</string>
+    <string name="help_thanks">✓ Takk! Din tilbakemelding er sendt.</string>
+    <string name="help_contact_direct">Direkte kontakt</string>
+    <string name="help_support_email">Støtte-e-post</string>
+    <string name="help_version">Versjon %1$s</string>
+    <string name="help_developed">Utviklet av SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Skriv inn en melding</string>
+    <string name="help_session_err">Økten er utløpt. Logg inn på nytt.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Varsler</string>
+    <string name="notif_enable">Varsler</string>
+    <string name="notif_enable_desc">Vis varsler for nye meldinger</string>
+    <string name="notif_sound">Lyd</string>
+    <string name="notif_sound_desc">Spill av lyd for nye meldinger</string>
+    <string name="notif_sound_pick">Varsellyd</string>
+    <string name="notif_vibe">Vibrasjon</string>
+    <string name="notif_vibe_desc">Vibrer for nye meldinger</string>
+    <string name="notif_preview">Vis tekst</string>
+    <string name="notif_preview_desc">Vis meldingstekst i varselet</string>
+    <string name="notif_calls">Anrop</string>
+    <string name="notif_ringtone">Ringetone</string>
+    <string name="notif_vibe_on">På</string>
+    <string name="notif_vibe_off">Av</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Personvern</string>
+    <string name="privacy_who_sees">Hvem kan se min informasjon</string>
+    <string name="privacy_last_seen">Sist sett &amp; online</string>
+    <string name="privacy_profile_photo">Profilbilde</string>
+    <string name="privacy_info">Info</string>
+    <string name="privacy_links">Lenker</string>
+    <string name="privacy_read_receipts">Lesebekreftelser</string>
+    <string name="privacy_read_receipts_desc">Hvis du slår av, kan du ikke sende eller motta dem.</string>
+    <string name="privacy_calls">Anrop</string>
+    <string name="privacy_calls_desc">Demp ukjente numre</string>
+    <string name="privacy_contacts">Kontakter</string>
+    <string name="privacy_contacts_desc">Blokkerte kontoer</string>
+    <string name="privacy_everyone">Alle</string>
+    <string name="privacy_my_contacts">Mine kontakter</string>
+    <string name="privacy_nobody">Ingen</string>
+    <string name="privacy_mute_unknown">Demp ukjente numre</string>
+    <string name="privacy_mute_unknown_desc">Lyden for anrop fra ukjente numre vil bli dempet.</string>
+    <string name="privacy_blocked_title">Blokkerte kontakter</string>
+    <string name="privacy_blocked_empty">Ingen blokkerte kontakter</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Hyppige kontakter</string>
+    <string name="updates_active_comms">Aktive fellesskap</string>
+    <string name="updates_msg_count">%1$d meldinger</string>
+    <string name="updates_empty">Gjeldende kontakter vil vises her</string>
+    <string name="updates_no_found">Ingenting funnet</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Videresend til...</string>
+    <string name="forward_title_count">Videresend til... (%1$d)</string>
+    <string name="forward_btn">Videresend</string>
+    <string name="forward_not_found">Ingenting funnet</string>
+    <string name="forward_community">Fellesskap</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Bilde</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fil</string>
+    <string name="media_error">Kunne ikke laste filen</string>
+    <string name="media_retry">Prøv igjen</string>
+    <string name="media_open">Åpne</string>
+    <string name="media_open_error">Kunne ikke åpne filen</string>
+    <string name="media_no_media">Ingen media ennå</string>
+    <string name="media_no_media_desc">Bilder, videoer og dokumenter vil vises her</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Send til MESA</string>
+    <string name="share_sent">Sendt</string>
+    <string name="share_error">Feil: %1$s</string>
+    <string name="share_no_chats">Ingen chatter å sende til</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Ny gruppe</string>
+    <string name="create_new_channel">Ny kanal</string>
+    <string name="create_type">Type</string>
+    <string name="create_group">Gruppe</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Tittel *</string>
+    <string name="create_desc">Beskrivelse (valgfritt)</string>
+    <string name="create_visibility">Medlemssynlighet</string>
+    <string name="create_visibility_list">Medlemsliste</string>
+    <string name="create_open">Åpen</string>
+    <string name="create_closed">Lukket</string>
+    <string name="create_write">Hvem kan skrive</string>
+    <string name="create_write_perm">Tillatelse</string>
+    <string name="create_all">Alle medlemmer</string>
+    <string name="create_admins">Bare administratorer</string>
+    <string name="create_selected">Valgte medlemmer</string>
+    <string name="create_members">Medlemmer (%1$d)</string>
+    <string name="create_subscribers">Abonnenter (%1$d)</string>
+    <string name="create_no_contacts">Ingen kontakter funnet</string>
+    <string name="create_btn">Opprett</string>
+    <string name="create_error">Opprettelsesfeil</string>
+    <string name="create_choose_photo">Velg bilde</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Gruppe</string>
+    <string name="comm_detail_edit">Rediger</string>
+    <string name="comm_detail_open_chat">Åpne chat</string>
+    <string name="comm_detail_open_channel">Åpne kanal</string>
+    <string name="comm_detail_can_write">Du kan skrive</string>
+    <string name="comm_detail_admins_only">Bare administratorer kan skrive</string>
+    <string name="comm_detail_write_perm">Hvem kan skrive</string>
+    <string name="comm_detail_visibility">Synlighet</string>
+    <string name="comm_detail_members">Medlemmer</string>
+    <string name="comm_detail_members_hidden">Medlemslisten er skjult</string>
+    <string name="comm_detail_add_members">Legg til medlemmer</string>
+    <string name="comm_detail_add_subscribers">Legg til abonnenter</string>
+    <string name="comm_detail_remove">Fjern</string>
+    <string name="comm_detail_delete">Slett fellesskap</string>
+    <string name="comm_detail_leave">Forlat fellesskapet</string>
+    <string name="comm_detail_delete_confirm">Slette fellesskapet?</string>
+    <string name="comm_detail_delete_desc">Alle meldinger og medlemmer vil bli slettet.</string>
+    <string name="comm_detail_leave_confirm">Forlate fellesskapet?</string>
+    <string name="comm_detail_leave_desc">Du vil ikke lenger kunne se meldinger fra dette fellesskapet.</string>
+    <string name="comm_detail_leave_btn">Forlat</string>
+    <string name="comm_detail_role_owner">Eier</string>
+    <string name="comm_detail_role_admin">Administrator</string>
+    <string name="comm_detail_role_member">Medlem</string>
+    <string name="comm_detail_role_subscriber">Abonnent</string>
+    <string name="comm_detail_verification">Verifisering</string>
+    <string name="comm_detail_verified">Offisiell kanal</string>
+    <string name="comm_detail_req_ver">Be om offisiell status</string>
+    <string name="comm_detail_ver_pending">Under vurdering</string>
+    <string name="comm_detail_ver_rejected">Avvist — klikk for å sende inn på nytt</string>
+    <string name="comm_detail_ver_confirmed">Bekreftet</string>
+    <string name="comm_detail_edit_title">Rediger</string>
+    <string name="comm_detail_edit_name">Navn</string>
+    <string name="comm_detail_edit_desc_hint">Beskrivelse</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favoritter</string>
+    <string name="favorites_empty">Ingenting i favoritter ennå</string>
+    <string name="favorites_person">Person</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Lister</string>
+    <string name="lists_empty">Listen er tom</string>
+    <string name="lists_empty_desc">Legg til chatter i denne listen</string>
+    <string name="lists_items_count">%1$d elementer</string>
+    <string name="lists_add_to">Legg til i listen</string>
+    <string name="lists_no_custom">Du har ingen egendefinerte lister ennå. Opprett en i Innstillinger → Lister.</string>
+    <string name="lists_select_lists">Velg lister</string>
+    <string name="lists_edit">Rediger</string>
+    <string name="lists_list_filter_desc">Enhver liste du oppretter blir et filter øverst i \"Chatter\"-fanen.</string>
+    <string name="lists_create_custom">Opprett egendefinert liste</string>
+    <string name="lists_your_lists">Dine lister</string>
+    <string name="lists_available_presets">Tilgjengelige forhåndsinnstillinger</string>
+    <string name="lists_preset_desc">Hvis du sletter en forhåndsinnstilling, vil den være tilgjengelig her.</string>
+    <string name="lists_click_to_restore">Trykk for å gjenopprette</string>
+    <string name="lists_new_list">Ny liste</string>
+    <string name="lists_enter_name_desc">Skriv inn et navn. F.eks.: \"Jobb\", \"Familie\".</string>
+    <string name="lists_name">Navn</string>
+    <string name="lists_too_short">Navnet er for kort</string>
+    <string name="lists_create_btn">Opprett</string>
+    <string name="lists_preset">Forhåndsinnstilling</string>
+    <string name="lists_empty_subtitle">Listen er tom</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Min QR-kode</string>
+    <string name="qr_show_to_add">Vis denne QR-koden for å bli lagt til på MESA</string>
+    <string name="qr_failed">Kunne ikke opprette QR-kode</string>
+    <string name="qr_name">Navn</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">E-post</string>
+    <string name="qr_not_specified">Ikke spesifisert</string>
+    <string name="qr_code_desc">QR-kode</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Serveradresse</string>
+    <string name="login_username">Brukernavn</string>
+    <string name="login_password">Passord</string>
+    <string name="login_btn">Logg inn</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifisering</string>
+    <string name="verify_req_title">Verifiseringsforespørsel</string>
+    <string name="verify_req_desc">Fyll ut skjemaet for \"%1$s\".</string>
+    <string name="verify_contact">Kontakt</string>
+    <string name="verify_contact_hint">Telefon eller e-post</string>
+    <string name="verify_reason">Årsak</string>
+    <string name="verify_reason_hint">Hvorfor bør kanalen verifiseres?</string>
+    <string name="verify_docs">Dokumenter (maks %1$d, maks %2$s)</string>
+    <string name="verify_attach">Legg ved dokument</string>
+    <string name="verify_submit">Send forespørsel</string>
+    <string name="verify_pending_title">Under vurdering</string>
+    <string name="verify_pending_desc">Vi vil kontakte deg snart.</string>
+    <string name="verify_docs_attached">Vedlagte dokumenter: %1$d</string>
+    <string name="verify_approved_title">Fellesskapet er verifisert</string>
+    <string name="verify_approved_desc">Gratulerer!</string>
+    <string name="verify_rejected_title">Forespørselen ble avvist</string>
+    <string name="verify_rejected_desc">Sjekk dokumentene og prøv igjen.</string>
+    <string name="verify_resubmit">Send på nytt</string>
+    <string name="verify_contact_err">Spesifiser kontakt</string>
+    <string name="verify_reason_err">Beskriv årsaken</string>
+    <string name="verify_submit_err">Kunne ikke sende forespørselen</string>
+    <string name="verify_docs_err">Sendt, %1$d dokument(er) mislyktes</string>
+    <string name="verify_submit_ok">Forespørsel sendt</string>
+    <string name="verify_file_too_large">%1$s: større enn %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Avbryt</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Slett</string>
+    <string name="qr_scan_title">Skann QR-kode</string>
+    <string name="qr_scan_hint">Pek på MESA QR-kode</string>
+    <string name="qr_scan_frame">Plasser QR-koden i kameravinduet</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Bruksvilkår</string>
+    <string name="about_pd">Retningslinjer for personopplysninger</string>
+    <string name="about_privacy">Personvernerklæring</string>
+    
+    <string name="update_dialog_title">En oppdatering er tilgjengelig</string>
+<string name="update_dialog_message">En ny versjon av appen er tilgjengelig: %1$s\n\nVi anbefaler oppdatering for stabil drift.</string>
+<string name="update_dialog_downloading">Lasting: %1$d%%</string>
+<string name="update_dialog_btn_update">Last ned og installer</string>
+<string name="update_dialog_btn_later">Senere</string>
+<string name="crash_dialog_title">Programfeil</string>
+<string name="settings_language">Språk</string>
+<string name="settings_language_desc">Endre applikasjonsspråket</string>
+</resources>

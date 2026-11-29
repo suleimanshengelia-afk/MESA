@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Anulare</string>
+    <string name="common_delete">Ștergere</string>
+    <string name="common_close">Închidere</string>
+    <string name="common_search">Căutare</string>
+    <string name="common_yesterday">Ieri</string>
+    <string name="common_today">Astăzi</string>
+    <string name="common_no_messages">Nu există mesaje</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Salvare</string>
+    <string name="common_error">Eroare</string>
+    <string name="common_loading">Se încarcă...</string>
+    <string name="common_back">Înapoi</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Autentificare în cont</string>
+    <string name="auth_register_subtitle">Creare cont</string>
+    <string name="auth_forgot_subtitle">Recuperarea parolei</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Prenume</string>
+    <string name="auth_last_name">Nume</string>
+    <string name="auth_password">Parolă (min. %1$d caractere)</string>
+    <string name="auth_new_password">Parolă nouă (min. %1$d caractere)</string>
+    <string name="auth_phone_number">Număr de telefon</string>
+    <string name="auth_reset_phone">Număr pentru resetare</string>
+    <string name="auth_login_btn">Autentificare</string>
+    <string name="auth_register_btn">Înregistrare</string>
+    <string name="auth_get_code_btn">Obține cod</string>
+    <string name="auth_change_pass_btn">Schimbă parola</string>
+    <string name="auth_or">sau</string>
+    <string name="auth_google_login">Autentificare cu Google</string>
+    <string name="auth_google_register">Înregistrare cu Google</string>
+    <string name="auth_forgot_pass">Ați uitat parola?</string>
+    <string name="auth_no_account">Nu aveți cont? Înregistrați-vă</string>
+    <string name="auth_have_account">Deja aveți cont? Autentificați-vă</string>
+    <string name="auth_back_to_login">Înapoi la autentificare</string>
+    <string name="auth_terms_text">Sunt de acord cu </string>
+    <string name="auth_terms_link">termenii de utilizare</string>
+    <string name="auth_privacy_link">politica de confidențialitate</string>
+    <string name="auth_and">și</string>
+    <string name="auth_pd_link">politica privind datele personale</string>
+    <string name="auth_legal_info">Informații juridice</string>
+    <string name="auth_terms_short">Termeni</string>
+    <string name="auth_pd_short">Date personale</string>
+    <string name="auth_privacy_short">Confidențialitate</string>
+    <string name="select_country">Selectarea țării</string>
+    <string name="search">Căutare...</string>
+    <string name="close">Închidere</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Setări</string>
+    <string name="settings_account">Cont</string>
+    <string name="settings_account_desc">Notificări de securitate, schimbarea numărului</string>
+    <string name="settings_privacy">Confidențialitate</string>
+    <string name="settings_privacy_desc">Conturi blocate, mesaje dispărute</string>
+    <string name="settings_lists">Liste</string>
+    <string name="settings_lists_desc">Gestionarea contactelor și grupurilor</string>
+    <string name="settings_appearance">Aspect</string>
+    <string name="settings_appearance_desc">Tema chatului, pictograma aplicației</string>
+    <string name="settings_notifications">Notificări</string>
+    <string name="settings_notifications_desc">Sunete pentru mesaje, grupuri și apeluri</string>
+    <string name="settings_data">Date și stocare</string>
+    <string name="settings_data_desc">Utilizarea rețelei, descărcare automată</string>
+    <string name="settings_help">Ajutor și feedback</string>
+    <string name="settings_help_desc">Centru de ajutor, contactați-ne</string>
+    <string name="settings_version">Versiunea %1$s</string>
+    <string name="settings_user_fallback">Utilizator MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Partajează contul</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Prenume și nume</string>
+    <string name="acc_phone">Schimbă numărul de telefon</string>
+    <string name="acc_delete">Șterge contul</string>
+    <string name="acc_logout">Ieși din cont</string>
+    <string name="acc_logout_confirm">Sigur doriți să ieșiți? Pentru autentificare va trebui să introduceți din nou numărul de telefon și parola.</string>
+    <string name="acc_logout_btn">Ieșire</string>
+    <string name="btn_save">Salvare</string>
+    <string name="session_expired">Sesiunea a expirat</string>
+    <string name="error_occurred">Eroare</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Chaturi</string>
+    <string name="tab_updates">Actualizări</string>
+    <string name="tab_communities">Comunități</string>
+    <string name="tab_calls">Apeluri</string>
+    <string name="menu_new_group">Grup nou</string>
+    <string name="menu_new_channel">Canal nou</string>
+    <string name="menu_favorites">Favorite</string>
+    <string name="menu_read_all">Marchează tot ca citit</string>
+    <string name="menu_settings">Setări</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Încă nu există chat</string>
+    <string name="chats_empty_subtitle">Apăsați „+” pentru a începe</string>
+    <string name="chats_nothing_found">Nimic găsit</string>
+    <string name="chat_mark_read">Marchează ca citit</string>
+    <string name="chat_delete">Șterge chatul</string>
+    <string name="chat_block">Blochează</string>
+    <string name="chat_info">Informații</string>
+    <string name="chat_delete_confirm">Ștergeți chatul?</string>
+    <string name="chat_delete_desc">Chatul va fi șters pe acest dispozitiv și pe server.</string>
+    <string name="chat_block_confirm">Blocați?</string>
+    <string name="chat_block_desc">Contactul nu vă va putea scrie, suna sau vedea statusul „online”.</string>
+    <string name="chat_media_voice">🎤 Mesaj vocal</string>
+    <string name="chat_media_image">🖼 Imagine</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Document</string>
+    <string name="chat_media_location">📍 Locație</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">scrie...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">se conectează...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Fără sunet</string>
+    <string name="chat_unmute">Activează sunetul</string>
+    <string name="chat_more">Mai mult</string>
+    <string name="chat_export">Exportă chatul</string>
+    <string name="chat_report">Raportează</string>
+    <string name="chat_block_btn">Blochează</string>
+    <string name="chat_unblock_btn">Deblochează</string>
+    <string name="chat_clear">Golește chatul</string>
+    <string name="chat_add_list">Adaugă în listă</string>
+    <string name="chat_loading">Se încarcă...</string>
+    <string name="chat_no_messages">Nu există mesaje</string>
+    <string name="chat_cancel_recording">← Anulare</string>
+    <string name="chat_sending">Se trimite...</string>
+    <string name="chat_message_hint">Mesaj...</string>
+    <string name="chat_uploading_files">Se încarcă fișiere...</string>
+    <string name="chat_blocked_msg">Ați blocat acest contact</string>
+    <string name="msg_deleted">Mesaj șters</string>
+    <string name="msg_edited">editat</string>
+    <string name="msg_forwarded">Redirecționat de la %1$s</string>
+    <string name="msg_play">Redare</string>
+    <string name="msg_pause">Pauză</string>
+    <string name="msg_file">Fișier</string>
+    <string name="msg_location">Locația mea</string>
+    <string name="msg_saved_to">Salvat: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Fișierul nu a putut fi salvat</string>
+    <string name="msg_forwarded_to">Redirecționat către %1$d chat(uri)</string>
+    <string name="chat_select_all">Selectează tot</string>
+    <string name="chat_edit_msg">Editează mesajul</string>
+    <string name="chat_delete_msg">Ștergeți mesajele?</string>
+    <string name="chat_delete_msg_desc">Se vor șterge: %1$d. Această acțiune nu poate fi anulată.</string>
+    <string name="chat_forward">Redirecționează</string>
+    <string name="chat_forward_to">Redirecționează către... (%1$d)</string>
+    <string name="chat_forward_btn">Redirecționează</string>
+    <string name="chat_export_title">Export chat</string>
+    <string name="chat_export_desc">Se vor exporta %1$d mesaje.</string>
+    <string name="chat_export_path">Fișierul va fi salvat în Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Exportă</string>
+    <string name="chat_export_success">Exportat: %1$s</string>
+    <string name="chat_export_error">Exportul nu a reușit</string>
+    <string name="chat_mute_title">Dezactivează notificările</string>
+    <string name="chat_mute_1h">1 oră</string>
+    <string name="chat_mute_8h">8 ore</string>
+    <string name="chat_mute_1d">1 zi</string>
+    <string name="chat_mute_1w">1 săptămână</string>
+    <string name="chat_mute_1m">1 lună</string>
+    <string name="chat_mute_always">Mereu</string>
+    <string name="chat_clear_title">Goliți chatul?</string>
+    <string name="chat_clear_desc">Toate mesajele vor fi șterse local.</string>
+    <string name="chat_clear_btn">Golește</string>
+    <string name="chat_block_title">Blocați?</string>
+    <string name="chat_block_title_unblock">Deblocați?</string>
+    <string name="chat_block_desc_short">Veți putea primi din nou mesaje.</string>
+    <string name="chat_block_desc_long">Contactul nu vă va putea scrie.</string>
+    <string name="chat_block_confirm_btn">Blochează</string>
+    <string name="chat_unblock_confirm_btn">Deblochează</string>
+    <string name="chat_report_title">Raportare</string>
+    <string name="chat_report_desc">Raportul va fi trimis la suportul MESA. Vom verifica contul.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Insulte</string>
+    <string name="chat_report_reason_scam">Escrocherie</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Altele</string>
+    <string name="chat_report_comment_hint">Comentariu (opțional)</string>
+    <string name="chat_report_send">Trimite</string>
+    <string name="chat_report_success">Raport trimis</string>
+    <string name="chat_report_error">Raportul nu a putut fi trimis</string>
+    <string name="chat_search_hint">Căutare</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Încă nu au fost apeluri</string>
+    <string name="calls_nothing_found">Nimic găsit</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Ratat</string>
+    <string name="call_failed">Eșuat</string>
+    <string name="call_declined">Refuzat</string>
+    <string name="call_answered">Efectuat</string>
+    <string name="call_back">Sună</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Se apelează...</string>
+    <string name="call_status_incoming">Apel primit</string>
+    <string name="call_status_connecting">Se conectează...</string>
+    <string name="call_status_declined">Refuzat</string>
+    <string name="call_status_canceled">Anulat</string>
+    <string name="call_status_missed">Ratat</string>
+    <string name="call_status_ended">Încheiat · %1$s</string>
+    <string name="call_decline_btn">Refuză</string>
+    <string name="call_answer_btn">Răspunde</string>
+    <string name="call_cancel_btn">Anulează</string>
+    <string name="call_end_btn">Încheie</string>
+    <string name="call_unknown_user">Utilizator</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Mai mult</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">a fost văzut(ă) recent</string>
+    <string name="profile_last_seen_just_now">a fost văzut(ă) chiar acum</string>
+    <string name="profile_last_seen_mins">a fost văzut(ă) acum %1$d min</string>
+    <string name="profile_last_seen_at">a fost văzut(ă) la %1$s</string>
+    <string name="profile_call">Apel</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Căutare</string>
+    <string name="profile_media">Media, linkuri și documente</string>
+    <string name="profile_notifications">Notificări</string>
+    <string name="profile_no_common_groups">Nu există grupuri comune</string>
+    <string name="profile_create_group">Creează un grup cu contactul</string>
+    <string name="profile_add_to_groups">Adăugare în grupuri</string>
+    <string name="profile_add_favorites">Adaugă la Favorite</string>
+    <string name="profile_add_list">Adaugă în listă</string>
+    <string name="profile_clear_chat">Golește chatul</string>
+    <string name="profile_block_user">Blochează: %1$s</string>
+    <string name="profile_unblock_user">Deblochează: %1$s</string>
+    <string name="profile_report_user">Raportează %1$s</string>
+    <string name="profile_clear_chat_confirm">Goliți chatul?</string>
+    <string name="profile_clear_chat_desc">Toate mesajele din acest chat vor fi șterse.</string>
+    <string name="profile_clear_btn">Golește</string>
+    <string name="profile_unblock_confirm">Deblocați contactul?</string>
+    <string name="profile_block_confirm">Blocați contactul?</string>
+    <string name="profile_unblock_desc">Veți putea primi din nou mesaje.</string>
+    <string name="profile_block_desc">Contactul nu vă va putea trimite mesaje și nu vă va putea suna.</string>
+    <string name="profile_unblock_btn">Deblochează</string>
+    <string name="profile_block_btn">Blochează</string>
+    <string name="profile_report_title">Raportare</string>
+    <string name="profile_report_desc">Raportul va fi trimis la suportul MESA. Vom verifica contul pentru încălcarea regulilor.</string>
+    <string name="profile_report_send">Trimite</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galerie</string>
+    <string name="attach_camera">Cameră</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fișier</string>
+    <string name="attach_location">Locație</string>
+    <string name="attach_contact">Contact</string>
+    <string name="attach_camera_toast">Camera este disponibilă prin galerie</string>
+    <string name="attach_sheet_gallery">Galerie</string>
+    <string name="attach_sheet_camera">Cameră</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fișier</string>
+    <string name="attach_sheet_location">Locație</string>
+    <string name="attach_sheet_contact">Contact</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Încă nu există comunități</string>
+    <string name="comm_empty_subtitle">Creați un grup sau canal din meniul de sus</string>
+    <string name="comm_nothing_found">Nimic găsit</string>
+    <string name="comm_members_count">%1$d membri</string>
+    <string name="comm_subscribers_count">%1$d abonați</string>
+    <string name="comm_info">Informații</string>
+    <string name="comm_admin_only">Doar administratorii pot publica</string>
+    <string name="comm_selected_only">Doar cei selectați pot scrie</string>
+    <string name="newchat_title">Selectare</string>
+    <string name="newchat_contacts_count">%1$d contacte</string>
+    <string name="newchat_new_contact">Contact nou</string>
+    <string name="newchat_new_community">Comunitate nouă</string>
+    <string name="newchat_invite">Invită un prieten</string>
+    <string name="newchat_mesa_contacts">Contacte în MESA</string>
+    <string name="newchat_no_mesa_contacts">Încă nu există contacte MESA</string>
+    <string name="newchat_all_contacts">Toate contactele</string>
+    <string name="newchat_all_in_mesa">Toate contactele sunt deja în MESA</string>
+    <string name="newchat_invite_btn">Invită</string>
+    <string name="newchat_qr_invalid">Acesta nu este un cod QR MESA</string>
+    <string name="newchat_qr_added">Contact adăugat</string>
+    <string name="newchat_qr_exists">Contactul există deja</string>
+    <string name="newchat_share_error">Partajarea nu a reușit</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Aspect</string>
+    <string name="appearance_wallpaper">Fundalul chatului</string>
+    <string name="appearance_wallpaper_desc">Fundal în zona mesajelor</string>
+    <string name="appearance_theme">Tema aplicației</string>
+    <string name="appearance_selected_theme">Tema selectată: %1$s</string>
+    <string name="appearance_preview">Previzualizare</string>
+    <string name="appearance_settings">Setări</string>
+    <string name="appearance_use_bg">Folosește fundalul</string>
+    <string name="appearance_pick_gallery">Selectează din galerie</string>
+    <string name="appearance_reset_bg">Resetează fundalul</string>
+    <string name="appearance_reset_bg_desc">Revino la culoarea temei</string>
+    <string name="appearance_use_bg_desc">Afișează în zona mesajelor</string>
+    <string name="appearance_pick_first">Selectați mai întâi fundalul</string>
+    <string name="appearance_custom_img">Imagine personalizată</string>
+    <string name="appearance_wallpaper_set">Fundal setat</string>
+    <string name="appearance_preview_msg">Cum va arăta chatul</string>
+    <string name="appearance_sent_msg">Excelent!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Stocare</string>
+    <string name="data_mgmt">Gestionarea stocării</string>
+    <string name="data_clear_cache">Golește cache-ul</string>
+    <string name="data_app_settings">Setările aplicației</string>
+    <string name="data_app_settings_desc">Permisiuni, baterie, memorie (meniu de sistem)</string>
+    <string name="data_auto_download">Descărcare automată media</string>
+    <string name="data_auto_desc">Tot ce este bifat va fi descărcat automat în cache-ul aplicației. Mesajele vocale sunt întotdeauna descărcate.</string>
+    <string name="data_mobile">Date mobile</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Niciunul</string>
+    <string name="data_clear_cache_confirm">Goliți cache-ul?</string>
+    <string name="data_clear_cache_desc">Se vor elibera %1$s. Acest lucru nu va șterge mesajele sau fișierele media.</string>
+    <string name="data_clear_btn">Golește</string>
+    <string name="data_occupied">ocupat de aplicație</string>
+    <string name="data_by_category">Pe categorii</string>
+    <string name="data_clear_all">Golește cache-ul și datele temporare</string>
+    <string name="data_clear_category_confirm">Goliți?</string>
+    <string name="data_clear_category_desc">Conținutul „%1$s” (%2$s) va fi șters. Această acțiune nu poate fi anulată.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Ajutor și feedback</string>
+    <string name="help_center">Centru de ajutor</string>
+    <string name="help_center_desc">Ajutor, feedback, contactați-ne</string>
+    <string name="help_terms">Termeni și Politica de confidențialitate</string>
+    <string name="help_report">Raportări privind canalele</string>
+    <string name="help_about">Despre aplicație</string>
+    <string name="help_faq">Întrebări frecvente</string>
+    <string name="help_feedback">Trimite feedback</string>
+    <string name="help_feedback_desc">Spuneți-ne ce vă place sau ce ar trebui îmbunătățit. Citim fiecare mesaj.</string>
+    <string name="help_contact_hint">Contact (email sau telefon, opțional)</string>
+    <string name="help_message_hint">Mesaj</string>
+    <string name="help_message_placeholder">Descrieți problema sau dorința...</string>
+    <string name="help_send_btn">Trimite</string>
+    <string name="help_thanks">✓ Mulțumim! Feedback-ul dvs. a fost trimis.</string>
+    <string name="help_contact_direct">Contact direct</string>
+    <string name="help_support_email">Email de suport</string>
+    <string name="help_version">Versiunea %1$s</string>
+    <string name="help_developed">Dezvoltat de SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Introduceți mesajul</string>
+    <string name="help_session_err">Sesiunea a expirat. Autentificați-vă din nou.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Notificări</string>
+    <string name="notif_enable">Notificări</string>
+    <string name="notif_enable_desc">Afișează notificări pentru mesaje noi</string>
+    <string name="notif_sound">Sunet</string>
+    <string name="notif_sound_desc">Redă sunet la mesaj nou</string>
+    <string name="notif_sound_pick">Sunet de notificare</string>
+    <string name="notif_vibe">Vibrație</string>
+    <string name="notif_vibe_desc">Vibrație la mesaj nou</string>
+    <string name="notif_preview">Afișează textul</string>
+    <string name="notif_preview_desc">Afișează textul mesajului în notificare</string>
+    <string name="notif_calls">Apeluri</string>
+    <string name="notif_ringtone">Sonerie</string>
+    <string name="notif_vibe_on">Activat</string>
+    <string name="notif_vibe_off">Dezactivat</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Confidențialitate</string>
+    <string name="privacy_who_sees">Cine vede informațiile mele personale</string>
+    <string name="privacy_last_seen">Ultima vizualizare și statusul „online”</string>
+    <string name="privacy_profile_photo">Fotografia de profil</string>
+    <string name="privacy_info">Informații</string>
+    <string name="privacy_links">Linkuri</string>
+    <string name="privacy_read_receipts">Rapoarte de citire</string>
+    <string name="privacy_read_receipts_desc">Dacă dezactivați rapoartele de citire, nu veți putea trimite și primi aceste rapoarte. Aceste notificări nu pot fi dezactivate pentru chat-urile de grup.</string>
+    <string name="privacy_calls">Apeluri</string>
+    <string name="privacy_calls_desc">Dezactivează sunetul pentru numere necunoscute</string>
+    <string name="privacy_contacts">Contacte</string>
+    <string name="privacy_contacts_desc">Conturi blocate, contacte MESA</string>
+    <string name="privacy_everyone">Toți</string>
+    <string name="privacy_my_contacts">Contactele mele</string>
+    <string name="privacy_nobody">Nimeni</string>
+    <string name="privacy_mute_unknown">Dezactivează sunetul pentru numere necunoscute</string>
+    <string name="privacy_mute_unknown_desc">Sunetul apelurilor de la numere necunoscute va fi dezactivat. Acestea vor continua să apară în fila Apeluri și în notificări.</string>
+    <string name="privacy_blocked_title">Contacte blocate</string>
+    <string name="privacy_blocked_empty">Nu există contacte în lista neagră</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Contacte frecvente</string>
+    <string name="updates_active_comms">Comunități active</string>
+    <string name="updates_msg_count">%1$d mesaje</string>
+    <string name="updates_empty">Aici vor apărea contactele actuale</string>
+    <string name="updates_no_found">Nimic găsit</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Redirecționează către...</string>
+    <string name="forward_title_count">Redirecționează către... (%1$d)</string>
+    <string name="forward_btn">Redirecționează</string>
+    <string name="forward_not_found">Nimic găsit</string>
+    <string name="forward_community">Comunitate</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Imagine</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fișier</string>
+    <string name="media_error">Fișierul nu a putut fi încărcat</string>
+    <string name="media_retry">Reîncearcă</string>
+    <string name="media_open">Deschide</string>
+    <string name="media_open_error">Fișierul nu a putut fi deschis</string>
+    <string name="media_no_media">Încă nu există media</string>
+    <string name="media_no_media_desc">Aici vor apărea fotografii, videoclipuri, linkuri și documente</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Trimite în MESA</string>
+    <string name="share_sent">Trimis</string>
+    <string name="share_error">Eroare: %1$s</string>
+    <string name="share_no_chats">Nu există chat-uri pentru trimitere</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Grup nou</string>
+    <string name="create_new_channel">Canal nou</string>
+    <string name="create_type">Tip</string>
+    <string name="create_group">Grup</string>
+    <string name="create_channel">Canal</string>
+    <string name="create_title">Nume *</string>
+    <string name="create_desc">Descriere (opțional)</string>
+    <string name="create_visibility">Vizibilitatea membrilor</string>
+    <string name="create_visibility_list">Lista membrilor</string>
+    <string name="create_open">Deschis</string>
+    <string name="create_closed">Închis</string>
+    <string name="create_write">Cine poate scrie</string>
+    <string name="create_write_perm">Permisiune</string>
+    <string name="create_all">Toți membrii</string>
+    <string name="create_admins">Doar administratorii</string>
+    <string name="create_selected">Membri selectați</string>
+    <string name="create_members">Membri (%1$d)</string>
+    <string name="create_subscribers">Abonați (%1$d)</string>
+    <string name="create_no_contacts">Contacte negăsite</string>
+    <string name="create_btn">Creează</string>
+    <string name="create_error">Eroare la creare</string>
+    <string name="create_choose_photo">Selectează fotografie</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Canal</string>
+    <string name="comm_detail_group">Grup</string>
+    <string name="comm_detail_edit">Editează</string>
+    <string name="comm_detail_open_chat">Deschide chatul</string>
+    <string name="comm_detail_open_channel">Deschide canalul</string>
+    <string name="comm_detail_can_write">Puteți scrie</string>
+    <string name="comm_detail_admins_only">Doar administratorii pot scrie</string>
+    <string name="comm_detail_write_perm">Cine poate scrie</string>
+    <string name="comm_detail_visibility">Vizibilitatea membrilor</string>
+    <string name="comm_detail_members">Membri</string>
+    <string name="comm_detail_members_hidden">Lista membrilor este ascunsă</string>
+    <string name="comm_detail_add_members">Adaugă membri</string>
+    <string name="comm_detail_add_subscribers">Adaugă abonați</string>
+    <string name="comm_detail_remove">Elimină</string>
+    <string name="comm_detail_delete">Șterge comunitatea</string>
+    <string name="comm_detail_leave">Părăsește comunitatea</string>
+    <string name="comm_detail_delete_confirm">Ștergeți comunitatea?</string>
+    <string name="comm_detail_delete_desc">Toate mesajele și membrii vor fi șterși. Această acțiune nu poate fi anulată.</string>
+    <string name="comm_detail_leave_confirm">Părăsiți comunitatea?</string>
+    <string name="comm_detail_leave_desc">Nu veți mai putea vedea mesajele acestei comunități.</string>
+    <string name="comm_detail_leave_btn">Părăsește</string>
+    <string name="comm_detail_role_owner">Proprietar</string>
+    <string name="comm_detail_role_admin">Administrator</string>
+    <string name="comm_detail_role_member">Membru</string>
+    <string name="comm_detail_role_subscriber">Abonat</string>
+    <string name="comm_detail_verification">Verificare</string>
+    <string name="comm_detail_verified">Canal oficial</string>
+    <string name="comm_detail_req_ver">Solicită statut oficial</string>
+    <string name="comm_detail_ver_pending">În examinare</string>
+    <string name="comm_detail_ver_rejected">Respins — apăsați pentru a retrimite</string>
+    <string name="comm_detail_ver_confirmed">Confirmat</string>
+    <string name="comm_detail_edit_title">Editează</string>
+    <string name="comm_detail_edit_name">Nume</string>
+    <string name="comm_detail_edit_desc_hint">Descriere</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorite</string>
+    <string name="favorites_empty">Încă nu există favorite</string>
+    <string name="favorites_person">Contact</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Liste</string>
+    <string name="lists_empty">Lista este goală</string>
+    <string name="lists_empty_desc">Adăugați chat-uri și comunități în această listă</string>
+    <string name="lists_items_count">%1$d elemente</string>
+    <string name="lists_add_to">Adaugă în listă</string>
+    <string name="lists_no_custom">Încă nu aveți liste personalizate.\nCreați o listă în Setări → Liste.</string>
+    <string name="lists_select_lists">Selectați liste</string>
+    <string name="lists_edit">Editează</string>
+    <string name="lists_list_filter_desc">Orice listă creată de dvs. devine un filtru în partea de sus a filei „Chaturi”.</string>
+    <string name="lists_create_custom">Crearea unei liste personalizate</string>
+    <string name="lists_your_lists">Listele dvs.</string>
+    <string name="lists_available_presets">Presetări disponibile</string>
+    <string name="lists_preset_desc">Dacă ștergeți una dintre listele presetate, de exemplu „Necitite” sau „Grupuri”, aceasta va fi disponibilă aici.</string>
+    <string name="lists_click_to_restore">Apăsați pentru a restaura lista</string>
+    <string name="lists_new_list">Listă nouă</string>
+    <string name="lists_enter_name_desc">Introduceți numele listei. De exemplu: „Muncă”, „Familie”, „Prieteni”.</string>
+    <string name="lists_name">Nume</string>
+    <string name="lists_too_short">Nume prea scurt</string>
+    <string name="lists_create_btn">Creează</string>
+    <string name="lists_preset">Presetare</string>
+    <string name="lists_empty_subtitle">Lista este goală</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Codul meu QR</string>
+    <string name="qr_show_to_add">Arătați acest cod QR pentru a fi adăugat în MESA</string>
+    <string name="qr_failed">Codul QR nu a putut fi creat</string>
+    <string name="qr_name">Nume</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Nespecificat</string>
+    <string name="qr_code_desc">Cod QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Adresa serverului</string>
+    <string name="login_username">Nume de utilizator</string>
+    <string name="login_password">Parolă</string>
+    <string name="login_btn">Autentificare</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verificare</string>
+    <string name="verify_req_title">Cerere de verificare</string>
+    <string name="verify_req_desc">Completați formularul și atașați documente care confirmă dreptul la statutul oficial „%1$s”.</string>
+    <string name="verify_contact">Contact pentru legătură</string>
+    <string name="verify_contact_hint">Telefon sau email</string>
+    <string name="verify_reason">Motivul verificării</string>
+    <string name="verify_reason_hint">Descrieți de ce canalul/comunitatea dvs. trebuie verificat(ă)</string>
+    <string name="verify_docs">Documente (până la %1$d, până la %2$s fiecare)</string>
+    <string name="verify_attach">Atașează document</string>
+    <string name="verify_submit">Trimite cererea</string>
+    <string name="verify_pending_title">Cererea este în examinare</string>
+    <string name="verify_pending_desc">Vom verifica documentele și vom reveni cu un răspuns în cel mai scurt timp.</string>
+    <string name="verify_docs_attached">Documente atașate: %1$d</string>
+    <string name="verify_approved_title">Comunitatea este verificată</string>
+    <string name="verify_approved_desc">Felicitări! Canalul/comunitatea dvs. a primit statut oficial.</string>
+    <string name="verify_rejected_title">Cererea a fost respinsă</string>
+    <string name="verify_rejected_desc">Cererea a fost respinsă. Verificați documentele și încercați din nou.</string>
+    <string name="verify_resubmit">Retrimite</string>
+    <string name="verify_contact_err">Indicați un contact</string>
+    <string name="verify_reason_err">Descrieți motivul verificării</string>
+    <string name="verify_submit_err">Cererea nu a putut fi trimisă</string>
+    <string name="verify_docs_err">Cererea a fost trimisă, dar %1$d document(e) nu au fost încărcate</string>
+    <string name="verify_submit_ok">Cererea a fost trimisă</string>
+    <string name="verify_file_too_large">%1$s: mai mare de %2$s</string>
+
+    <string name="btn_cancel">Anulare</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Ștergere</string>
+    <string name="qr_scan_title">Scanează codul QR</string>
+    <string name="qr_scan_hint">Îndreptați spre codul QR MESA</string>
+    <string name="qr_scan_frame">Plasați codul QR în cadrul camerei</string>
+    <string name="about_terms">Termeni de utilizare</string>
+    <string name="about_pd">Politica privind datele personale</string>
+    <string name="about_privacy">Politica de confidențialitate</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">Actualizare disponibilă</string>
+    <string name="update_dialog_message">Este disponibilă o versiune nouă a aplicației: %1$s\n\nVă recomandăm să actualizați pentru o funcționare stabilă.</string>
+    <string name="update_dialog_downloading">Descărcare: %1$d%%</string>
+    <string name="update_dialog_btn_update">Descarcă și instalează</string>
+    <string name="update_dialog_btn_later">Mai târziu</string>
+    <string name="crash_dialog_title">Eroare a aplicației</string>
+    <string name="settings_language">Limbă</string>
+    <string name="settings_language_desc">Schimbați limba aplicației</string>
+</resources>

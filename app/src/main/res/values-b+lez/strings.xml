@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Къакъадарун</string>
+    <string name="common_delete">Алудун</string>
+    <string name="common_close">КъапӀикьун</string>
+    <string name="common_search">Жугъурун</string>
+    <string name="common_yesterday">Нина</string>
+    <string name="common_today">Къе</string>
+    <string name="common_no_messages">Чардар авач</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">КуьтӀуьн</string>
+    <string name="common_error">ГъалатӀ</string>
+    <string name="common_loading">Гьазур жезва...</string>
+    <string name="common_back">ЭкъечӀун</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Аккаунтдиз гьахьун</string>
+    <string name="auth_register_subtitle">Аккаунт туькӀуьрун</string>
+    <string name="auth_forgot_subtitle">Пароль эцигун</string>
+    <string name="auth_tab_phone">Телефон</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">ТӀвар</string>
+    <string name="auth_last_name">Хзанар</string>
+    <string name="auth_password">Пароль (минимум %1$d гьарф)</string>
+    <string name="auth_new_password">ЦӀийи пароль (минимум %1$d гьарф)</string>
+    <string name="auth_phone_number">Телефондин номер</string>
+    <string name="auth_reset_phone">Эцигунин номер</string>
+    <string name="auth_login_btn">Гьахьун</string>
+    <string name="auth_register_btn">КӀелхьара авун</string>
+    <string name="auth_get_code_btn">Код къачун</string>
+    <string name="auth_change_pass_btn">Пароль дегишрун</string>
+    <string name="auth_or">я</string>
+    <string name="auth_google_login">Google-дай гьахьун</string>
+    <string name="auth_google_register">Google-дай кӀелхьара авун</string>
+    <string name="auth_forgot_pass">Пароль рикӀел хьанач?</string>
+    <string name="auth_no_account">Аккаунт авач? КӀелхьара авун</string>
+    <string name="auth_have_account">Аккаунт ава? Гьахьун</string>
+    <string name="auth_back_to_login">Гьахьуниз элкъвена</string>
+    <string name="auth_terms_text">Зун рази я </string>
+    <string name="auth_terms_link">ишлемишин шартӀарихъ</string>
+    <string name="auth_privacy_link">чирвилин политикадихъ</string>
+    <string name="auth_and">ва </string>
+    <string name="auth_pd_link">ПД политикадихъ</string>
+    <string name="auth_legal_info">Къанундин малумат</string>
+    <string name="auth_terms_short">ШартӀар</string>
+    <string name="auth_pd_short">Шикилвилин малуматар</string>
+    <string name="auth_privacy_short">Чирвилин</string>
+    <string name="select_country">Уьлкве хкягъун</string>
+    <string name="search">Жугъурун...</string>
+    <string name="close">КъапӀикьун</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Куьруьн</string>
+    <string name="settings_account">Аккаунт</string>
+    <string name="settings_account_desc">Хиверин малуматар, номер дегишрун</string>
+    <string name="settings_privacy">Чирвилин</string>
+    <string name="settings_privacy_desc">Блок авунвай аккаунтар, кьурана чарар</string>
+    <string name="settings_lists">Сиягьар</string>
+    <string name="settings_lists_desc">Контактдин ва кӀеретдин кьилел алай кӀвалахар</string>
+    <string name="settings_appearance">Къаш</string>
+    <string name="settings_appearance_desc">Чатдин фон, ишлемишдай лишан</string>
+    <string name="settings_notifications">Хиверин малуматар</string>
+    <string name="settings_notifications_desc">Чардин ванер, кӀеретдин ва звандин</string>
+    <string name="settings_data">Малуматар ва кӀвалахдин чка</string>
+    <string name="settings_data_desc">КӀвалахдин ишлемишун, автодакъудун</string>
+    <string name="settings_help">Куьмек ва фикир</string>
+    <string name="settings_help_desc">Куьмекдин юкъ, чун галаз алакъа</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_user_fallback">MESA ишлемишдайди</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Аккаунт пайлахун</string>
+    <string name="acc_email">Электрондин почта</string>
+    <string name="acc_name">ТӀвар ва хзанар</string>
+    <string name="acc_phone">Телефондин номер дегишрун</string>
+    <string name="acc_delete">Аккаунт алудун</string>
+    <string name="acc_logout">Аккаунтдай экъечӀун</string>
+    <string name="acc_logout_confirm">ЭкъечӀун кӀанзавани? Гьахьун патал телефондин номер ва пароль мад гьазур ийиз кӀанзава.</string>
+    <string name="acc_logout_btn">ЭкъечӀун</string>
+    <string name="btn_save">КуьтӀуьн</string>
+    <string name="session_expired">Сессия куьтягь хьана</string>
+    <string name="error_occurred">ГъалатӀ</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Чатар</string>
+    <string name="tab_updates">Актуалвилин</string>
+    <string name="tab_communities">Жемият</string>
+    <string name="tab_calls">Званар</string>
+    <string name="menu_new_group">ЦӀийи кӀерет</string>
+    <string name="menu_new_channel">ЦӀийи канал</string>
+    <string name="menu_favorites">Хкянайбур</string>
+    <string name="menu_read_all">Вири кӀелун</string>
+    <string name="menu_settings">Куьруьн</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Гьиниз чатар авач</string>
+    <string name="chats_empty_subtitle">«+» кӀанда авуна эгечӀун</string>
+    <string name="chats_nothing_found">ЗатӀни жагъанач</string>
+    <string name="chat_mark_read">КӀелна хьиз къейд авун</string>
+    <string name="chat_delete">Чат алудун</string>
+    <string name="chat_block">Блок авун</string>
+    <string name="chat_info">Малумат</string>
+    <string name="chat_delete_confirm">Чат алудун?</string>
+    <string name="chat_delete_desc">Чат и кӀвалахдай алатда ва серверда алудна кӀанзава.</string>
+    <string name="chat_block_confirm">Блок авун?</string>
+    <string name="chat_block_desc">Контактдиз вун кхьиз, званиз ва «сетда ава» статус акваз хьанач.</string>
+    <string name="chat_media_voice">🎤 Вандин чар</string>
+    <string name="chat_media_image">🖼 Шикил</string>
+    <string name="chat_media_video">🎥 Видео</string>
+    <string name="chat_media_doc">📎 Документ</string>
+    <string name="chat_media_location">📍 Геолокация</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">кхьизва...</string>
+    <string name="chat_online">сетда ава</string>
+    <string name="chat_connecting">алакъа къачузва...</string>
+    <string name="chat_profile">Профиль</string>
+    <string name="chat_media_menu">Медиа</string>
+    <string name="chat_mute">Ван акъудун</string>
+    <string name="chat_unmute">Ван эцигун</string>
+    <string name="chat_more">Мад</string>
+    <string name="chat_export">Чат экспорт авун</string>
+    <string name="chat_report">Шикаят авун</string>
+    <string name="chat_block_btn">Блок авун</string>
+    <string name="chat_unblock_btn">Блок алудун</string>
+    <string name="chat_clear">Чат михьун</string>
+    <string name="chat_add_list">Сиягьдиз эхкӀун</string>
+    <string name="chat_loading">Гьазур жезва...</string>
+    <string name="chat_no_messages">Чардар авач</string>
+    <string name="chat_cancel_recording">← Къакъадарун</string>
+    <string name="chat_sending">Ракъурзава...</string>
+    <string name="chat_message_hint">Чар...</string>
+    <string name="chat_uploading_files">Файлар ракъурзава...</string>
+    <string name="chat_blocked_msg">Куь и контакт блок авунва</string>
+    <string name="msg_deleted">Чар алуд хьана</string>
+    <string name="msg_edited">дегиш хьана</string>
+    <string name="msg_forwarded">Ракъурна: %1$s</string>
+    <string name="msg_play">КӀелин</string>
+    <string name="msg_pause">Пауза</string>
+    <string name="msg_file">Файл</string>
+    <string name="msg_location">Зи чка</string>
+    <string name="msg_saved_to">КуьтӀуьн хьана: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Файл куьтӀуьз хьанач</string>
+    <string name="msg_forwarded_to">%1$d чатдиз ракъурна</string>
+    <string name="chat_select_all">Вири хкягъун</string>
+    <string name="chat_edit_msg">Чар дегишрун</string>
+    <string name="chat_delete_msg">Чардар алудун?</string>
+    <string name="chat_delete_msg_desc">Алудна кӀанзава: %1$d. И кӀвалах кьулухъди ийз жедач.</string>
+    <string name="chat_forward">Ракъурун</string>
+    <string name="chat_forward_to">Ракъурун... (%1$d)</string>
+    <string name="chat_forward_btn">Ракъурун</string>
+    <string name="chat_export_title">Чат экспорт</string>
+    <string name="chat_export_desc">%1$d чар экспорт хьана кӀанзава.</string>
+    <string name="chat_export_path">Файл Download/MESA/Exports/ чкада куьтӀуьн хьана кӀанзава.</string>
+    <string name="chat_export_btn">Экспорт авун</string>
+    <string name="chat_export_success">Экспорт хьана: %1$s</string>
+    <string name="chat_export_error">Экспорт хьанач</string>
+    <string name="chat_mute_title">Хиверин малуматар акъудун</string>
+    <string name="chat_mute_1h">1 сят</string>
+    <string name="chat_mute_8h">8 сят</string>
+    <string name="chat_mute_1d">1 югъ</string>
+    <string name="chat_mute_1w">1 гьефте</string>
+    <string name="chat_mute_1m">1 варз</string>
+    <string name="chat_mute_always">Гила-гила</string>
+    <string name="chat_clear_title">Чат михьун?</string>
+    <string name="chat_clear_desc">Вири чардар чкадин алудна кӀанзава.</string>
+    <string name="chat_clear_btn">Михьун</string>
+    <string name="chat_block_title">Блок авун?</string>
+    <string name="chat_block_title_unblock">Блок алудун?</string>
+    <string name="chat_block_desc_short">Куь мад чардар къачур жеда.</string>
+    <string name="chat_block_desc_long">Контактдиз вун кхьиз жедач.</string>
+    <string name="chat_block_confirm_btn">Блок авун</string>
+    <string name="chat_unblock_confirm_btn">Блок алудун</string>
+    <string name="chat_report_title">Шикаят</string>
+    <string name="chat_report_desc">Шикаят MESA куьмекдин юкъдиз ракъурна кӀанзава. Чун аккаунт тексшерда.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">КичӀивал</string>
+    <string name="chat_report_reason_scam">Фикьир къачун</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Муькуь</string>
+    <string name="chat_report_comment_hint">Комментарий (обязательный туш)</string>
+    <string name="chat_report_send">Ракъурун</string>
+    <string name="chat_report_success">Шикаят ракъурна</string>
+    <string name="chat_report_error">Шикаят ракъуриз хьанач</string>
+    <string name="chat_search_hint">Жугъурун</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Гьиниз званар авач</string>
+    <string name="calls_nothing_found">ЗатӀни жагъанач</string>
+    <string name="call_video_prefix">Видео</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Квадарнавай</string>
+    <string name="call_failed">Хьанач</string>
+    <string name="call_declined">Къакъадарна</string>
+    <string name="call_answered">Хьана</string>
+    <string name="call_back">Зван авун</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Зван...</string>
+    <string name="call_status_incoming">Акъудай зван</string>
+    <string name="call_status_connecting">Алакъа къачузва...</string>
+    <string name="call_status_declined">Къакъадарна</string>
+    <string name="call_status_canceled">Къакъадарна</string>
+    <string name="call_status_missed">Квадарнавай</string>
+    <string name="call_status_ended">Куьтягь хьана · %1$s</string>
+    <string name="call_decline_btn">Къакъадарун</string>
+    <string name="call_answer_btn">Жаваб гун</string>
+    <string name="call_cancel_btn">Къакъадарун</string>
+    <string name="call_end_btn">Куьтягьрун</string>
+    <string name="call_unknown_user">Ишлемишдайди</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_more">Мад</string>
+    <string name="profile_online">сетда ава</string>
+    <string name="profile_last_seen_recently">чӀехи тушиз акуна</string>
+    <string name="profile_last_seen_just_now">гила акуна</string>
+    <string name="profile_last_seen_mins">%1$d декьикьалай вилик акуна</string>
+    <string name="profile_last_seen_at">%1$s акуна</string>
+    <string name="profile_call">Зван</string>
+    <string name="profile_video">Видео</string>
+    <string name="profile_search">Жугъурун</string>
+    <string name="profile_media">Медиа, линкар, документ.</string>
+    <string name="profile_notifications">Хиверин малуматар</string>
+    <string name="profile_no_common_groups">ОртакӀ кӀеретар авач</string>
+    <string name="profile_create_group">Контактдихъ галаз кӀерет туькӀуьрун</string>
+    <string name="profile_add_to_groups">КӀеретриз эхкӀун</string>
+    <string name="profile_add_favorites">Хкянайбуруз эхкӀун</string>
+    <string name="profile_add_list">Сиягьдиз эхкӀун</string>
+    <string name="profile_clear_chat">Чат михьун</string>
+    <string name="profile_block_user">Блок авун: %1$s</string>
+    <string name="profile_unblock_user">Блок алудун: %1$s</string>
+    <string name="profile_report_user">Шикаят авун: %1$s</string>
+    <string name="profile_clear_chat_confirm">Чат михьун?</string>
+    <string name="profile_clear_chat_desc">И чатда авай вири чардар алудна кӀанзава.</string>
+    <string name="profile_clear_btn">Михьун</string>
+    <string name="profile_unblock_confirm">Контакт блок алудун?</string>
+    <string name="profile_block_confirm">Контакт блок авун?</string>
+    <string name="profile_unblock_desc">Куь мад чардар къачур жеда.</string>
+    <string name="profile_block_desc">Контактдиз вун чардар ракъуриз ва званиз жедач.</string>
+    <string name="profile_unblock_btn">Блок алудун</string>
+    <string name="profile_block_btn">Блок авун</string>
+    <string name="profile_report_title">Шикаят</string>
+    <string name="profile_report_desc">Шикаят MESA куьмекдин юкъдиз ракъурна кӀанзава. Чун аккаунт къанундин шартӀар тамамариз тексшерда.</string>
+    <string name="profile_report_send">Ракъурун</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Галерея</string>
+    <string name="attach_camera">Камера</string>
+    <string name="attach_video">Видео</string>
+    <string name="attach_file">Файл</string>
+    <string name="attach_location">Чка</string>
+    <string name="attach_contact">Контакт</string>
+    <string name="attach_camera_toast">Камера галереядай къачуз жеда</string>
+    <string name="attach_sheet_gallery">Галерея</string>
+    <string name="attach_sheet_camera">Камера</string>
+    <string name="attach_sheet_video">Видео</string>
+    <string name="attach_sheet_file">Файл</string>
+    <string name="attach_sheet_location">Чка</string>
+    <string name="attach_sheet_contact">Контакт</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Гьиниз жемият авач</string>
+    <string name="comm_empty_subtitle">Виниз авай менюдай кӀерет я канал туькӀуьрун</string>
+    <string name="comm_nothing_found">ЗатӀни жагъанач</string>
+    <string name="comm_members_count">%1$d иштиракчи</string>
+    <string name="comm_subscribers_count">%1$d абонент</string>
+    <string name="comm_info">Малумат</string>
+    <string name="comm_admin_only">Анжах администраторри кхьиз жеда</string>
+    <string name="comm_selected_only">Анжах хкянайбуру кхьиз жеда</string>
+    <string name="newchat_title">Хкягъун</string>
+    <string name="newchat_contacts_count">%1$d контакт</string>
+    <string name="newchat_new_contact">ЦӀийи контакт</string>
+    <string name="newchat_new_community">ЦӀийи жемият</string>
+    <string name="newchat_invite">Дуст эверун</string>
+    <string name="newchat_mesa_contacts">MESAда авай контактар</string>
+    <string name="newchat_no_mesa_contacts">MESA контактар гьиниз авач</string>
+    <string name="newchat_all_contacts">Вири контактар</string>
+    <string name="newchat_all_in_mesa">Вири контактар MESAда ава</string>
+    <string name="newchat_invite_btn">Эверун</string>
+    <string name="newchat_qr_invalid">И MESAдин QR-код туш</string>
+    <string name="newchat_qr_added">Контакт эхкӀана</string>
+    <string name="newchat_qr_exists">Контакт виликди ава</string>
+    <string name="newchat_share_error">Пайлахун хьанач</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Къаш</string>
+    <string name="appearance_wallpaper">Чатдин фон</string>
+    <string name="appearance_wallpaper_desc">Чаррин чкада фон</string>
+    <string name="appearance_theme">Ишлемишдай тема</string>
+    <string name="appearance_selected_theme">Хкянай тема: %1$s</string>
+    <string name="appearance_preview">Вилед</string>
+    <string name="appearance_settings">Куьруьн</string>
+    <string name="appearance_use_bg">Фон ишлемишун</string>
+    <string name="appearance_pick_gallery">Галереядай хкягъун</string>
+    <string name="appearance_reset_bg">Фон эцигун</string>
+    <string name="appearance_reset_bg_desc">Темадин ранг элкъвена</string>
+    <string name="appearance_use_bg_desc">Чаррин чкада къалурун</string>
+    <string name="appearance_pick_first">Сифте фон хкягъун</string>
+    <string name="appearance_custom_img">Куь шикил</string>
+    <string name="appearance_wallpaper_set">Фон эцигна</string>
+    <string name="appearance_preview_msg">Чат гьикӀ акуна кӀанзава</string>
+    <string name="appearance_sent_msg">Хъсан я!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">КӀвалахдин чка</string>
+    <string name="data_mgmt">КӀвалахдин чкадин кьилел алай кӀвалахар</string>
+    <string name="data_clear_cache">Кэш михьун</string>
+    <string name="data_app_settings">Ишлемишдай кӀвалахдин куьруьн</string>
+    <string name="data_app_settings_desc">Икъеран, батареядин, хатарин (системадин меню)</string>
+    <string name="data_auto_download">Медиа автодакъудун</string>
+    <string name="data_auto_desc">Къейд авунвай вири ишлемишдай кэшдиз автодакъуда. Вандин чардар гила-гила дахьида.</string>
+    <string name="data_mobile">Мобилдин трафик</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Роумингда</string>
+    <string name="data_none">Авач</string>
+    <string name="data_clear_cache_confirm">Кэш михьун?</string>
+    <string name="data_clear_cache_desc">%1$s азад хьана кӀанзава. Чардар ва медиафайлар алудна кӀанзавач.</string>
+    <string name="data_clear_btn">Михьун</string>
+    <string name="data_occupied">ишлемишдай кӀвалахди кьунва</string>
+    <string name="data_by_category">Категориярдал</string>
+    <string name="data_clear_all">Кэш ва вахтикай малуматар михьун</string>
+    <string name="data_clear_category_confirm">Михьун?</string>
+    <string name="data_clear_category_desc">«%1$s» (%2$s) кӀвалахдин чка алудна кӀанзава. И кӀвалах кьулухъди ийз жедач.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Куьмек ва фикир</string>
+    <string name="help_center">Куьмекдин юкъ</string>
+    <string name="help_center_desc">Куьмек, фикир, чун галаз алакъа</string>
+    <string name="help_terms">ШартӀар ва Чирвилин политика</string>
+    <string name="help_report">Каналриз шикаят</string>
+    <string name="help_about">Ишлемишдай кӀвалахдикай</string>
+    <string name="help_faq">Гзафни-гзаф гьалтзавай суалар</string>
+    <string name="help_feedback">Фикир ракъурун</string>
+    <string name="help_feedback_desc">Куьз ван хьайи ва хъсанрун кӀанзавай затӀар лугьу. Чун вири чардар кӀелзава.</string>
+    <string name="help_contact_hint">Контакт (email я телефон, обязательный туш)</string>
+    <string name="help_message_hint">Чар</string>
+    <string name="help_message_placeholder">Месела я тирвал мад къалурун...</string>
+    <string name="help_send_btn">Ракъурун</string>
+    <string name="help_thanks">✓ Сагърай! Куь фикир ракъурна.</string>
+    <string name="help_contact_direct">Дуьз алакъа</string>
+    <string name="help_support_email">Куьмекдин почта</string>
+    <string name="help_version">Версия %1$s</string>
+    <string name="help_developed">SHENSEL STUDIOди туькӀуьрна</string>
+    <string name="help_empty_msg">Чар кхьен</string>
+    <string name="help_session_err">Сессия куьтягь хьана. Мад гьахьун.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Хиверин малуматар</string>
+    <string name="notif_enable">Хиверин малуматар</string>
+    <string name="notif_enable_desc">ЦӀийи чаррикай хиверин малуматар къалурун</string>
+    <string name="notif_sound">Ван</string>
+    <string name="notif_sound_desc">ЦӀийи чардиз ван акъудун</string>
+    <string name="notif_sound_pick">Хиверин малуматдин ван</string>
+    <string name="notif_vibe">Зирзир</string>
+    <string name="notif_vibe_desc">ЦӀийи чардиз зирзир</string>
+    <string name="notif_preview">Текст къалурун</string>
+    <string name="notif_preview_desc">Хиверин малуматрин чардин текст къалурун</string>
+    <string name="notif_calls">Званар</string>
+    <string name="notif_ringtone">Рингтон</string>
+    <string name="notif_vibe_on">Эцигна</string>
+    <string name="notif_vibe_off">Акъудна</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Чирвилин</string>
+    <string name="privacy_who_sees">Зи малуматар квез акуна кӀанзава</string>
+    <string name="privacy_last_seen">Эхиримжи акун ва «сетда ава» статус</string>
+    <string name="privacy_profile_photo">Профилдин шикил</string>
+    <string name="privacy_info">Малумат</string>
+    <string name="privacy_links">Линкар</string>
+    <string name="privacy_read_receipts">КӀелунин рапорт</string>
+    <string name="privacy_read_receipts_desc">Куь кӀелунин рапорт акъуднайтӀа, куь и рапорт ракъуриз ва къачуз жедач. И хиверин малуматар кӀеретдин чатра акъудиз жедач.</string>
+    <string name="privacy_calls">Званар</string>
+    <string name="privacy_calls_desc">Чидай номериз ван акъудун</string>
+    <string name="privacy_contacts">Контактар</string>
+    <string name="privacy_contacts_desc">Блок авунвай аккаунтар, MESA контактар</string>
+    <string name="privacy_everyone">Вири</string>
+    <string name="privacy_my_contacts">Зи контактар</string>
+    <string name="privacy_nobody">Садни</string>
+    <string name="privacy_mute_unknown">Чидай номериз ван акъудун</string>
+    <string name="privacy_mute_unknown_desc">Чидай номерайрин званрин ван акъудна кӀанзава. Абур «Званар» вкладкада ва хиверин малуматра къалурна кӀанзава.</string>
+    <string name="privacy_blocked_title">Блок авунвай контактар</string>
+    <string name="privacy_blocked_empty">Къара сиягьда контактар авач</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Гзаф гьалтзавай контактар</string>
+    <string name="updates_active_comms">Актив жемиятар</string>
+    <string name="updates_msg_count">%1$d чар</string>
+    <string name="updates_empty">Ина актуал контактар акъатда</string>
+    <string name="updates_no_found">ЗатӀни жагъанач</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Ракъурун...</string>
+    <string name="forward_title_count">Ракъурун... (%1$d)</string>
+    <string name="forward_btn">Ракъурун</string>
+    <string name="forward_not_found">ЗатӀни жагъанач</string>
+    <string name="forward_community">Жемият</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Медиа</string>
+    <string name="media_image">Шикил</string>
+    <string name="media_video">Видео</string>
+    <string name="media_file">Файл</string>
+    <string name="media_error">Файл гьазуриз хьанач</string>
+    <string name="media_retry">Мад эхтилатун</string>
+    <string name="media_open">Ахъаюн</string>
+    <string name="media_open_error">Файл ахъаюн хьанач</string>
+    <string name="media_no_media">Гьиниз медиа авач</string>
+    <string name="media_no_media_desc">Ина шикилар, видеояр, линкар ва документар акъатда</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESAдиз ракъурун</string>
+    <string name="share_sent">Ракъурна</string>
+    <string name="share_error">ГъалатӀ: %1$s</string>
+    <string name="share_no_chats">Ракъурун патал чатар авач</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">ЦӀийи кӀерет</string>
+    <string name="create_new_channel">ЦӀийи канал</string>
+    <string name="create_type">Тип</string>
+    <string name="create_group">КӀерет</string>
+    <string name="create_channel">Канал</string>
+    <string name="create_title">ТӀвар *</string>
+    <string name="create_desc">ТӀвар (обязательный туш)</string>
+    <string name="create_visibility">Иштиракчийрин акун</string>
+    <string name="create_visibility_list">Иштиракчийрин сиягь</string>
+    <string name="create_open">Ахъа</string>
+    <string name="create_closed">Къапаз</string>
+    <string name="create_write">Квез кхьиз жеда</string>
+    <string name="create_write_perm">Икъе</string>
+    <string name="create_all">Вири иштиракчияр</string>
+    <string name="create_admins">Анжах администраторри</string>
+    <string name="create_selected">Хкянай иштиракчияр</string>
+    <string name="create_members">Иштиракчияр (%1$d)</string>
+    <string name="create_subscribers">Абонентар (%1$d)</string>
+    <string name="create_no_contacts">Контактар жагъанач</string>
+    <string name="create_btn">ТуькӀуьрун</string>
+    <string name="create_error">ТуькӀуьрунин гъалатӀ</string>
+    <string name="create_choose_photo">Шикил хкягъун</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Канал</string>
+    <string name="comm_detail_group">КӀерет</string>
+    <string name="comm_detail_edit">Дегишрун</string>
+    <string name="comm_detail_open_chat">Чат ахъаюн</string>
+    <string name="comm_detail_open_channel">Канал ахъаюн</string>
+    <string name="comm_detail_can_write">Куь кхьиз жеда</string>
+    <string name="comm_detail_admins_only">Анжах администраторри кхьиз жеда</string>
+    <string name="comm_detail_write_perm">Квез кхьиз жеда</string>
+    <string name="comm_detail_visibility">Иштиракчийрин акун</string>
+    <string name="comm_detail_members">Иштиракчияр</string>
+    <string name="comm_detail_members_hidden">Иштиракчийрин сиягь къапаз хьана</string>
+    <string name="comm_detail_add_members">Иштиракчияр эхкӀун</string>
+    <string name="comm_detail_add_subscribers">Абонентар эхкӀун</string>
+    <string name="comm_detail_remove">Алудун</string>
+    <string name="comm_detail_delete">Жемият алудун</string>
+    <string name="comm_detail_leave">Жемиятдай экъечӀун</string>
+    <string name="comm_detail_delete_confirm">Жемият алудун?</string>
+    <string name="comm_detail_delete_desc">Вири чардар ва иштиракчияр алудна кӀанзава. И кӀвалах кьулухъди ийз жедач.</string>
+    <string name="comm_detail_leave_confirm">Жемиятдай экъечӀун?</string>
+    <string name="comm_detail_leave_desc">Куь и жемиятдин чардар мад акваз жедач.</string>
+    <string name="comm_detail_leave_btn">ЭкъечӀун</string>
+    <string name="comm_detail_role_owner">Иеси</string>
+    <string name="comm_detail_role_admin">Администратор</string>
+    <string name="comm_detail_role_member">Иштиракчи</string>
+    <string name="comm_detail_role_subscriber">Абонент</string>
+    <string name="comm_detail_verification">Верификация</string>
+    <string name="comm_detail_verified">Официал канал</string>
+    <string name="comm_detail_req_ver">Официал статус тӀалабун</string>
+    <string name="comm_detail_ver_pending">Текшерзава</string>
+    <string name="comm_detail_ver_rejected">Къакъадарна — мад тӀалабун патал кӀанда авуна</string>
+    <string name="comm_detail_ver_confirmed">Тасдикъна</string>
+    <string name="comm_detail_edit_title">Дегишрун</string>
+    <string name="comm_detail_edit_name">ТӀвар</string>
+    <string name="comm_detail_edit_desc_hint">ТӀвар</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Хкянайбур</string>
+    <string name="favorites_empty">Хкянайбуруз гьиниз затӀни авач</string>
+    <string name="favorites_person">Контакт</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Сиягьар</string>
+    <string name="lists_empty">Сиягь пуш</string>
+    <string name="lists_empty_desc">И сиягьдиз чатар ва жемиятар эхкӀун</string>
+    <string name="lists_items_count">%1$d элемент</string>
+    <string name="lists_add_to">Сиягьдиз эхкӀун</string>
+    <string name="lists_no_custom">Куьз гьиниз хуьруьн сиягьар авач.\nКуьруьн → Сиягьарда сиягь туькӀуьрун.</string>
+    <string name="lists_select_lists">Сиягьар хкягъун</string>
+    <string name="lists_edit">Редакция авун</string>
+    <string name="lists_list_filter_desc">Куь туькӀуьрнай сад лагьай сиягь «Чатар» вкладкадин виниз фильтр жеда.</string>
+    <string name="lists_create_custom">Хуьруьн сиягь туькӀуьрун</string>
+    <string name="lists_your_lists">Куь сиягьар</string>
+    <string name="lists_available_presets">Къачур жедай пресетар</string>
+    <string name="lists_preset_desc">Куь пресетрин сиягьар, месела «КӀелначир» я «КӀеретар», алуднайтӀа, абур ина къачур жеда.</string>
+    <string name="lists_click_to_restore">Сиягь элкъуьр патал кӀанда авуна</string>
+    <string name="lists_new_list">ЦӀийи сиягь</string>
+    <string name="lists_enter_name_desc">Сиягьдин тӀвар кхьен. Месела: «КӀвалах», «Хзанар», «Дустар».</string>
+    <string name="lists_name">ТӀвар</string>
+    <string name="lists_too_short">ТӀвар гьевеш туш</string>
+    <string name="lists_create_btn">ТуькӀуьрун</string>
+    <string name="lists_preset">Пресет</string>
+    <string name="lists_empty_subtitle">Сиягь пуш</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Зи QR-код</string>
+    <string name="qr_show_to_add">И QR-код къалура, MESAдиз куь эхкӀу патал</string>
+    <string name="qr_failed">QR туькӀуьриз хьанач</string>
+    <string name="qr_name">ТӀвар</string>
+    <string name="qr_phone">Телефон</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Къейд авунвач</string>
+    <string name="qr_code_desc">QR-код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Сервердин адрес</string>
+    <string name="login_username">Ишлемишдайдан тӀвар</string>
+    <string name="login_password">Пароль</string>
+    <string name="login_btn">Гьахьун</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Верификация</string>
+    <string name="verify_req_title">Верификация тӀалабун</string>
+    <string name="verify_req_desc">Форма куьтягь а, «%1$s» официал статусдин ихтияр тасдикъзавай документар эхкӀ а.</string>
+    <string name="verify_contact">Алакъадин контакт</string>
+    <string name="verify_contact_hint">Телефон я email</string>
+    <string name="verify_reason">Верификациядин себеб</string>
+    <string name="verify_reason_hint">Куь канал/жемият верификация жезвай себеб кхьен</string>
+    <string name="verify_docs">Документар (%1$d кьван, %2$s кьван садакай)</string>
+    <string name="verify_attach">Документ эхкӀун</string>
+    <string name="verify_submit">ТӀалабун ракъурун</string>
+    <string name="verify_pending_title">ТӀалабун текшерзава</string>
+    <string name="verify_pending_desc">Чун документар текшерда ва жуваз жедай къене жаваб гуда.</string>
+    <string name="verify_docs_attached">ЭхкӀнай документар: %1$d</string>
+    <string name="verify_approved_title">Жемият верификация хьана</string>
+    <string name="verify_approved_desc">Мубаркьуьдай! Куь канал/жемиятдиз официал статус къачуна.</string>
+    <string name="verify_rejected_title">ТӀалабун къакъадарна</string>
+    <string name="verify_rejected_desc">ТӀалабун къакъадарна. Документар текшер а, мад эхтилат а.</string>
+    <string name="verify_resubmit">Мад ракъурун</string>
+    <string name="verify_contact_err">Контакт къейд авун</string>
+    <string name="verify_reason_err">Верификациядин себеб кхьен</string>
+    <string name="verify_submit_err">ТӀалабун ракъуриз хьанач</string>
+    <string name="verify_docs_err">ТӀалабун ракъурна, амма %1$d документ(ар) гьазур хьанач</string>
+    <string name="verify_submit_ok">ТӀалабун ракъурна</string>
+    <string name="verify_file_too_large">%1$s: %2$s-лай чӀехи</string>
+    
+    <string name="btn_cancel">Къакъадарун</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Алудун</string>
+    <string name="qr_scan_title">QR-код сканер авун</string>
+    <string name="qr_scan_hint">MESA QR-коддиз килиг</string>
+    <string name="qr_scan_frame">QR-код камерадин окошкода эциг</string>
+    <string name="about_terms">Ишлемишин шартӀар</string>
+    <string name="about_pd">ПД политика</string>
+    <string name="about_privacy">Чирвилин политика</string>
+    
+    <string name="update_dialog_title">ЦӀийи хъувун ава</string>
+<string name="update_dialog_message">Приложениедин цӀийи версия ава: %1$s\n\nКӀвалах мягькем хьун патал цӀийи хъувун меслят къалурзава.</string>
+<string name="update_dialog_downloading">ЧӀугун: %1$d%%</string>
+<string name="update_dialog_btn_update">ЧӀугуна эцигун</string>
+<string name="update_dialog_btn_later">Геже</string>
+<string name="crash_dialog_title">Приложениедин гъалатӀ</string>
+<string name="settings_language">ЧӀал</string>
+<string name="settings_language_desc">Приложениедин чӀал дегишарун</string>
+</resources>

@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.shenselstudio.mesa"
+    android:versionCode="100009"
+    android:versionName="1.2.5"
+    tools:replace="android:versionCode,android:versionName">
+    
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true">
+    </supports-screens>
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_CONDITIONS" />
+    <uses-permission android:name="android.permission.ACCESS_WIMAX_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CONTROL_VPN" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS" />
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.ACCESS_BLUETOOTH_SHARE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+  <!--  <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE" />
+    <uses-permission android:name="android.permission.ACCESS_ALL_DOWNLOADS" /> -->
+ <!--   <uses-permission android:name="android.permission.ACCESS_DOWNLOAD_MANAGER" />
+    <uses-permission android:name="android.permission.ACCESS_DOWNLOAD_MANAGER_ADVANCED" /> -->
+    <uses-permission android:name="android.permission.ALLOW_ANY_CODEC_FOR_PLAYBACK" />
+  <!--  <uses-permission android:name="android.permission.MANAGE_FINGERPRINT" />
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE" /> -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+ 
+    
+    
+    
+  <!--  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" /> -->
+    
+    
+    
+    <queries>
+        <package android:name="com.android.vending" />              <!-- Google Play -->
+        <package android:name="com.nashstore" />                    <!-- NashStore -->
+        <package android:name="ru.vk.store" />                      <!-- RuStore -->
+        <package android:name="market.ruplay.store" />              <!-- RuPlay -->
+        <package android:name="com.huawei.appmarket" />             <!-- AppGallery -->
+        <package android:name="com.sec.android.app.samsungapps" />  <!-- Galaxy Store -->
+        <package android:name="com.xiaomi.mipicks" />               <!-- GetApps (Xiaomi) -->
+        <package android:name="com.bbk.appstore" />                 <!-- vivo Store -->
+        <package android:name="com.oppo.market" />                  <!-- OPPO Store -->
+        <package android:name="com.heytap.market" />                <!-- OStore (OnePlus/realme) -->
+        <package android:name="com.amazon.venezia" />               <!-- Amazon Appstore -->
+        <package android:name="com.anyapp.zee.store" />             <!-- ZEE Store -->
+        <package android:name="anyapp.rox.store" />                 <!-- ROX Store -->
+        <package android:name="anyapp.lotus.store" />               <!-- Lotus Store -->
+        <package android:name="ru.bis.kamazstore" />                <!-- КАМАЗ Store -->
+        <package android:name="com.lxiang.chat.store" />   
+        <package android:name="com.miui.securitycenter" />          <!-- Xiaomi MIUI -->
+        <package android:name="com.huawei.systemmanager" />         <!-- Huawei EMUI -->
+        <package android:name="com.coloros.safecenter" />           <!-- OPPO ColorOS -->
+        <package android:name="com.oppo.safe" />                    <!-- OPPO (старые ColorOS) -->
+        <package android:name="com.letv.android.letvsafe" />        <!-- LeEco -->
+        <package android:name="com.samsung.android.lool" />         <!-- Samsung Device Care -->
+        <package android:name="com.shenselstudio.mesa.vendortag.googleplay" />
+        <package android:name="com.shenselstudio.mesa.vendortag.nashstore" />
+        <package android:name="com.shenselstudio.mesa.vendortag.rustore" />
+        <package android:name="com.shenselstudio.mesa.vendortag.appgallery" />
+        <package android:name="com.shenselstudio.mesa.vendortag.samsung" />
+        <package android:name="com.shenselstudio.mesa.vendortag.xiaomi" />
+        <package android:name="com.shenselstudio.mesa.vendortag.huawei" />
+        <package android:name="com.shenselstudio.mesa.vendortag.oppo" />
+        <package android:name="com.shenselstudio.mesa.vendortag.vivo" />
+    </queries>
+
+    
+     <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <!-- Обязательный Wi-Fi -->
+    <uses-feature android:name="android.hardware.wifi" android:required="true" />
+
+    <!-- Желательная мобильная связь (сотовый модуль) -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <!-- Желательный GPS -->
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+
+    <!-- Обязательный микрофон -->
+    <uses-feature android:name="android.hardware.microphone" android:required="true" />
+
+    <!-- Обязательный вывод звука (динамик) -->
+    <uses-feature android:name="android.hardware.audio.output" android:required="true" />
+    
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+
+    
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.App"
+        android:localeConfig="@xml/locales_config"
+        android:hardwareAccelerated="true">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        
+        <receiver
+        android:name=".BootReceiver"
+        android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.BOOT_COMPLETED" />
+            <category android:name="android.intent.category.DEFAULT" />
+        </intent-filter>
+    </receiver>
+
+        <meta-data
+            android:name="android.provider.CONTACTS_STRUCTURE"
+            android:resource="@xml/contacts" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize|uiMode|density|fontScale"
+            android:windowSoftInputMode="adjustResize"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:excludeFromRecents="false"
+            android:supportsPictureInPicture="true"
+            android:resizeableActivity="true"
+            android:launchMode="singleTask">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="video/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="video/*" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="vnd.android.cursor.item/vnd.com.shenselstudio.mesa.profile" />
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+                </intent-filter>
+        </activity>
+
+        <service
+            android:name=".utils.PlaybackService"
+            android:foregroundServiceType="mediaPlayback"
+            android:exported="false" />
+
+        <service
+            android:name=".utils.CallForegroundService"
+            android:foregroundServiceType="phoneCall|microphone|camera"
+            android:exported="false" />
+
+        <service
+            android:name=".utils.MesaSyncService"
+            android:exported="true"
+            android:process=":sync">
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter" />
+            </intent-filter>
+            <meta-data
+                android:name="android.content.SyncAdapter"
+                android:resource="@xml/syncadapter" />
+            <meta-data
+                android:name="android.provider.CONTACTS_STRUCTURE"
+                android:resource="@xml/contacts" />
+        </service>
+
+        <service
+            android:name=".utils.MesaAuthenticatorService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accounts.AccountAuthenticator"
+                android:resource="@xml/authenticator" />
+        </service>
+
+        <!-- Оригинальный сервис Firebase (без AppMetrica) -->
+        <service
+            android:name=".utils.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        
+        <service
+        android:name=".ScreenCaptureService"
+        android:foregroundServiceType="mediaProjection"
+        android:exported="false" />
+
+    </application>
+</manifest>

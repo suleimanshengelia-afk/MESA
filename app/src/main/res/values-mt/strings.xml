@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Komuni -->
+    <string name="common_cancel">Kanċella</string>
+    <string name="common_delete">Ħassar</string>
+    <string name="common_close">Agħlaq</string>
+    <string name="common_search">Fittex</string>
+    <string name="common_yesterday">Ilbieraħ</string>
+    <string name="common_today">Illum</string>
+    <string name="common_no_messages">M\'hemmx messaġġi</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Issejvja</string>
+    <string name="common_error">Żball</string>
+    <string name="common_loading">Tagħbija...</string>
+    <string name="common_back">Lura</string>
+
+    <!-- Awtentikazzjoni u Telefon -->
+    <string name="auth_login_subtitle">Idħol fil-kont</string>
+    <string name="auth_register_subtitle">Oħloq kont</string>
+    <string name="auth_forgot_subtitle">Irkupru tal-password</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Isem</string>
+    <string name="auth_last_name">Kunjom</string>
+    <string name="auth_password">Password (min. %1$d karattri)</string>
+    <string name="auth_new_password">Password ġdida (min. %1$d karattri)</string>
+    <string name="auth_phone_number">Numru tat-telefon</string>
+    <string name="auth_reset_phone">Numru biex tirrisettja</string>
+    <string name="auth_login_btn">Idħol</string>
+    <string name="auth_register_btn">Irreġistra</string>
+    <string name="auth_get_code_btn">Ikseb il-kodiċi</string>
+    <string name="auth_change_pass_btn">Biddel il-password</string>
+    <string name="auth_or">jew</string>
+    <string name="auth_google_login">Idħol permezz ta\' Google</string>
+    <string name="auth_google_register">Irreġistra permezz ta\' Google</string>
+    <string name="auth_forgot_pass">Insejt il-password?</string>
+    <string name="auth_no_account">M\'għandekx kont? Irreġistra</string>
+    <string name="auth_have_account">Diġà għandek kont? Idħol</string>
+    <string name="auth_back_to_login">Irritorna għal-login</string>
+    <string name="auth_terms_text">Naqbel ma\' </string>
+    <string name="auth_terms_link">it-termini ta\' użu</string>
+    <string name="auth_privacy_link">il-politika tal-privatezza</string>
+    <string name="auth_and">u</string>
+    <string name="auth_pd_link">il-politika tad-dejta personali</string>
+    <string name="auth_legal_info">Informazzjoni legali</string>
+    <string name="auth_terms_short">Termini</string>
+    <string name="auth_pd_short">Dejta personali</string>
+    <string name="auth_privacy_short">Privatezza</string>
+    <string name="select_country">Agħżel il-pajjiż</string>
+    <string name="search">Fittex...</string>
+    <string name="close">Agħlaq</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Issettjarjiet -->
+    <string name="settings_title">Issettjarjiet</string>
+    <string name="settings_account">Kont</string>
+    <string name="settings_account_desc">Notifikazzjonijiet tas-sigurtà, bidla fin-numru</string>
+    <string name="settings_privacy">Privatezza</string>
+    <string name="settings_privacy_desc">Kontijiet imblokkati, messaġġi li jgħibu</string>
+    <string name="settings_lists">Listi</string>
+    <string name="settings_lists_desc">Maniġjar tal-kuntatti u gruppi</string>
+    <string name="settings_appearance">Dehra</string>
+    <string name="settings_appearance_desc">Tema taċ-chat, ikona tal-app</string>
+    <string name="settings_notifications">Notifikazzjonijiet</string>
+    <string name="settings_notifications_desc">Ħsejjes tal-messaġġi, gruppi u sejħiet</string>
+    <string name="settings_data">Dejta u ħażna</string>
+    <string name="settings_data_desc">Użu tan-network, download awtomatiku</string>
+    <string name="settings_help">Għajnuna u feedback</string>
+    <string name="settings_help_desc">Ċentru ta\' għajnuna, ikkuntattjana</string>
+    <string name="settings_version">Verżjoni %1$s</string>
+    <string name="settings_user_fallback">Utent MESA</string>
+
+    <!-- Dettalji tas-Settjarjiet -->
+    <string name="acc_share">Aqsem il-kont</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Isem u kunjom</string>
+    <string name="acc_phone">Biddel in-numru tat-telefon</string>
+    <string name="acc_delete">Ħassar il-kont</string>
+    <string name="acc_logout">Oħroġ mill-kont</string>
+    <string name="acc_logout_confirm">Int ċert li tixtieq toħroġ? Biex tidħol mill-ġdid se jkollok tieħu mill-ġdid in-numru tat-telefon u l-password.</string>
+    <string name="acc_logout_btn">Oħroġ</string>
+    <string name="btn_save">Issejvja</string>
+    <string name="session_expired">Is-sessjoni skadiet</string>
+    <string name="error_occurred">Żball</string>
+
+    <!-- Skrin prinċipali -->
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Aġġornamenti</string>
+    <string name="tab_communities">Komunitajiet</string>
+    <string name="tab_calls">Sejħiet</string>
+    <string name="menu_new_group">Grupp ġdid</string>
+    <string name="menu_new_channel">Kanal ġdid</string>
+    <string name="menu_favorites">Il-Favoriti</string>
+    <string name="menu_read_all">Aqra kollox</string>
+    <string name="menu_settings">Issettjarjiet</string>
+
+    <!-- Lista ta\' Chats -->
+    <string name="chats_empty_title">Għad m\'hemmx chats</string>
+    <string name="chats_empty_subtitle">Agħfas «+» biex tibda</string>
+    <string name="chats_nothing_found">Ma nstab xejn</string>
+    <string name="chat_mark_read">Immarka bħala maqra</string>
+    <string name="chat_delete">Ħassar iċ-chat</string>
+    <string name="chat_block">Imblokka</string>
+    <string name="chat_info">Informazzjoni</string>
+    <string name="chat_delete_confirm">Tħassar iċ-chat?</string>
+    <string name="chat_delete_desc">Iċ-chat se jitneħħa fuq dan l-apparat u fis-server.</string>
+    <string name="chat_block_confirm">Tibblokka?</string>
+    <string name="chat_block_desc">Il-kuntatt ma jkollux jista\' jikteblek, jissejjaħlek u jara l-istatus tiegħek «online».</string>
+    <string name="chat_media_voice">🎤 Messaġġ bil-vot</string>
+    <string name="chat_media_image">🖼 Immagina</string>
+    <string name="chat_media_video">🎥 Vidjo</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Lokazzjoni</string>
+
+    <!-- Skrin taċ-Chat -->
+    <string name="chat_typing">jikteb...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">qed jikkonnettja...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Midja</string>
+    <string name="chat_mute">Bla ħoss</string>
+    <string name="chat_unmute">Attiva l-ħoss</string>
+    <string name="chat_more">Iktar</string>
+    <string name="chat_export">Esportazzjoni taċ-chat</string>
+    <string name="chat_report">Irrepporta</string>
+    <string name="chat_block_btn">Imblokka</string>
+    <string name="chat_unblock_btn">Sblokka</string>
+    <string name="chat_clear">Naddaf iċ-chat</string>
+    <string name="chat_add_list">Żid mal-lista</string>
+    <string name="chat_loading">Tagħbija...</string>
+    <string name="chat_no_messages">M\'hemmx messaġġi</string>
+    <string name="chat_cancel_recording">← Kanċella</string>
+    <string name="chat_sending">Qed tinbagħat...</string>
+    <string name="chat_message_hint">Messaġġ...</string>
+    <string name="chat_uploading_files">Tagħbija tal-fajls...</string>
+    <string name="chat_blocked_msg">Imblokkajt dan il-kuntatt</string>
+    <string name="msg_deleted">Il-messaġġ tneħħa</string>
+    <string name="msg_edited">editjat</string>
+    <string name="msg_forwarded">Ifforwardjat minn %1$s</string>
+    <string name="msg_play">Doqq</string>
+    <string name="msg_pause">Pawsa</string>
+    <string name="msg_file">Fajl</string>
+    <string name="msg_location">Il-lokazzjoni tiegħi</string>
+    <string name="msg_saved_to">Issejvjat: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Ma ġiex possibbli tissejvja l-fajl</string>
+    <string name="msg_forwarded_to">Ifforwardjat f\'%1$d chats</string>
+    <string name="chat_select_all">Agħżel kollox</string>
+    <string name="chat_edit_msg">Editja l-messaġġ</string>
+    <string name="chat_delete_msg">Tħassar il-messaġġi?</string>
+    <string name="chat_delete_msg_desc">Se jitħassru: %1$d. Dan l-azzjoni ma tistax tirreverti.</string>
+    <string name="chat_forward">Ifforwardja</string>
+    <string name="chat_forward_to">Ifforwardja f... (%1$d)</string>
+    <string name="chat_forward_btn">Ifforwardja</string>
+    <string name="chat_export_title">Esportazzjoni taċ-chat</string>
+    <string name="chat_export_desc">Se jiġu esportati %1$d messaġġi.</string>
+    <string name="chat_export_path">Il-fajl se jissejvja f\'Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Esporta</string>
+    <string name="chat_export_success">Esportat: %1$s</string>
+    <string name="chat_export_error">Ma ġiex possibbli tesporta</string>
+    <string name="chat_mute_title">Itfi n-notifikazzjonijiet</string>
+    <string name="chat_mute_1h">1 siegħa</string>
+    <string name="chat_mute_8h">8 siegħat</string>
+    <string name="chat_mute_1d">1 jum</string>
+    <string name="chat_mute_1w">1 ġimgħa</string>
+    <string name="chat_mute_1m">1 xahar</string>
+    <string name="chat_mute_always">Dejjem</string>
+    <string name="chat_clear_title">Tnaddaf iċ-chat?</string>
+    <string name="chat_clear_desc">Il-messaġġi kollha se jitneħħew lokali.</string>
+    <string name="chat_clear_btn">Naddaf</string>
+    <string name="chat_block_title">Tibblokka?</string>
+    <string name="chat_block_title_unblock">Tslokka?</string>
+    <string name="chat_block_desc_short">Se tkun tista\' tirċivi messaġġi mill-ġdid.</string>
+    <string name="chat_block_desc_long">Il-kuntatt ma jistax jikteblek.</string>
+    <string name="chat_block_confirm_btn">Imblokka</string>
+    <string name="chat_unblock_confirm_btn">Sblokka</string>
+    <string name="chat_report_title">Irrepporta</string>
+    <string name="chat_report_desc">Ir-rapport se jiġi mibgħut lis-sopport ta\' MESA. Se nivverifyjaw il-kont.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Insulti</string>
+    <string name="chat_report_reason_scam">Frodi</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Oħra</string>
+    <string name="chat_report_comment_hint">Kumment (mhux obbligatorju)</string>
+    <string name="chat_report_send">Ibgħat</string>
+    <string name="chat_report_success">Ir-rapport intbagħat</string>
+    <string name="chat_report_error">Ma ġiex possibbli tibgħat ir-rapport</string>
+    <string name="chat_search_hint">Fittex</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Skrin tas-Sejħiet -->
+    <string name="calls_empty_title">Għad m\'hemmx sejħiet</string>
+    <string name="calls_nothing_found">Ma nstab xejn</string>
+    <string name="call_video_prefix">Vidjo</string>
+    <string name="call_audio_prefix">Awdio</string>
+    <string name="call_missed">Mitluf</string>
+    <string name="call_failed">Falliet</string>
+    <string name="call_declined">Miċħud</string>
+    <string name="call_answered">Sar</string>
+    <string name="call_back">Sejjaħ</string>
+
+    <!-- Skrin tas-Sejħa -->
+    <string name="call_status_calling">Qed issejjaħ...</string>
+    <string name="call_status_incoming">Sejħa ġejja</string>
+    <string name="call_status_connecting">Qed jikkonnettja...</string>
+    <string name="call_status_declined">Miċħud</string>
+    <string name="call_status_canceled">Kanċellat</string>
+    <string name="call_status_missed">Mitluf</string>
+    <string name="call_status_ended">Spiċċat · %1$s</string>
+    <string name="call_decline_btn">Iċħad</string>
+    <string name="call_answer_btn">Wieġeb</string>
+    <string name="call_cancel_btn">Kanċella</string>
+    <string name="call_end_btn">Temm</string>
+    <string name="call_unknown_user">Utent</string>
+
+    <!-- Profil tal-Kuntatt -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Iktar</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">online reċentement</string>
+    <string name="profile_last_seen_just_now">issa</string>
+    <string name="profile_last_seen_mins">%1$d minutu ilu</string>
+    <string name="profile_last_seen_at">f\'%1$s</string>
+    <string name="profile_call">Sejħa</string>
+    <string name="profile_video">Vidjo</string>
+    <string name="profile_search">Fittex</string>
+    <string name="profile_media">Midja, links u dokumenti</string>
+    <string name="profile_notifications">Notifikazzjonijiet</string>
+    <string name="profile_no_common_groups">M\'hemmx gruppi komuni</string>
+    <string name="profile_create_group">Oħloq grupp mal-kuntatt</string>
+    <string name="profile_add_to_groups">Żieda fi gruppi</string>
+    <string name="profile_add_favorites">Żid mal-Favoriti</string>
+    <string name="profile_add_list">Żid mal-lista</string>
+    <string name="profile_clear_chat">Naddaf iċ-chat</string>
+    <string name="profile_block_user">Imblokka: %1$s</string>
+    <string name="profile_unblock_user">Sblokka: %1$s</string>
+    <string name="profile_report_user">Irrepporta lil %1$s</string>
+    <string name="profile_clear_chat_confirm">Tnaddaf iċ-chat?</string>
+    <string name="profile_clear_chat_desc">Il-messaġġi kollha f\'dan iċ-chat se jitneħħew.</string>
+    <string name="profile_clear_btn">Naddaf</string>
+    <string name="profile_unblock_confirm">Tslokka l-kuntatt?</string>
+    <string name="profile_block_confirm">Tibblokka l-kuntatt?</string>
+    <string name="profile_unblock_desc">Se tkun tista\' tirċivi messaġġi mill-ġdid.</string>
+    <string name="profile_block_desc">Il-kuntatt ma jistax jibgħatlek messaġġi u jissejjaħlek.</string>
+    <string name="profile_unblock_btn">Sblokka</string>
+    <string name="profile_block_btn">Imblokka</string>
+    <string name="profile_report_title">Irrepporta</string>
+    <string name="profile_report_desc">Ir-rapport se jiġi mibgħut lis-sopport ta\' MESA. Se nivverifyjaw il-kont għal ksur tar-regoli.</string>
+    <string name="profile_report_send">Ibgħat</string>
+
+    <!-- Folda tal-Allegati -->
+    <string name="attach_gallery">Gallerija</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Vidjo</string>
+    <string name="attach_file">Fajl</string>
+    <string name="attach_location">Lokazzjoni</string>
+    <string name="attach_contact">Kuntatt</string>
+    <string name="attach_camera_toast">Il-kamera tista\' tintuża mill-gallerija</string>
+    <string name="attach_sheet_gallery">Gallerija</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Vidjo</string>
+    <string name="attach_sheet_file">Fajl</string>
+    <string name="attach_sheet_location">Lokazzjoni</string>
+    <string name="attach_sheet_contact">Kuntatt</string>
+
+    <!-- Komunitajiet u Chat Ġdid -->
+    <string name="comm_empty_title">Għad m\'hemmx komunitajiet</string>
+    <string name="comm_empty_subtitle">Oħloq grupp jew kanal mill-menu ta\' fuq</string>
+    <string name="comm_nothing_found">Ma nstab xejn</string>
+    <string name="comm_members_count">%1$d membri</string>
+    <string name="comm_subscribers_count">%1$d abbonati</string>
+    <string name="comm_info">Informazzjoni</string>
+    <string name="comm_admin_only">Biss l-amministraturi jistgħu jippubblikaw</string>
+    <string name="comm_selected_only">Biss dawk magħżula jistgħu jiktbu</string>
+    <string name="newchat_title">Agħżel</string>
+    <string name="newchat_contacts_count">%1$d kuntatti</string>
+    <string name="newchat_new_contact">Kuntatt ġdid</string>
+    <string name="newchat_new_community">Komunità ġdida</string>
+    <string name="newchat_invite">Stieden lil ħabib</string>
+    <string name="newchat_mesa_contacts">Kuntatti f\'MESA</string>
+    <string name="newchat_no_mesa_contacts">Għad m\'hemmx kuntatti MESA</string>
+    <string name="newchat_all_contacts">Kuntatti kollha</string>
+    <string name="newchat_all_in_mesa">Il-kuntatti kollha diġà f\'MESA</string>
+    <string name="newchat_invite_btn">Stieden</string>
+    <string name="newchat_qr_invalid">Dan m\'huwiex QR-code ta\' MESA</string>
+    <string name="newchat_qr_added">Kuntatt miżjud</string>
+    <string name="newchat_qr_exists">Il-kuntatt diġà jeżisti</string>
+    <string name="newchat_share_error">Ma ġiex possibbli taqsam</string>
+
+    <!-- Skrin tad-Dehra -->
+    <string name="appearance_title">Dehra</string>
+    <string name="appearance_wallpaper">Sfond taċ-chat</string>
+    <string name="appearance_wallpaper_desc">Sfond fl-erja tal-messaġġi</string>
+    <string name="appearance_theme">Tema tal-app</string>
+    <string name="appearance_selected_theme">It-tema magħżula: %1$s</string>
+    <string name="appearance_preview">Previżjoni</string>
+    <string name="appearance_settings">Issettjarjiet</string>
+    <string name="appearance_use_bg">Uża s-sfond</string>
+    <string name="appearance_pick_gallery">Agħżel mill-gallerija</string>
+    <string name="appearance_reset_bg">Neħħi s-sfond</string>
+    <string name="appearance_reset_bg_desc">Irritorna lill-kulur tat-tema</string>
+    <string name="appearance_use_bg_desc">Uri fl-erja tal-messaġġi</string>
+    <string name="appearance_pick_first">L-ewwel agħżel is-sfond</string>
+    <string name="appearance_custom_img">Immagina personali</string>
+    <string name="appearance_wallpaper_set">Is-sfond tqiegħed</string>
+    <string name="appearance_preview_msg">Kif se jidher iċ-chat</string>
+    <string name="appearance_sent_msg">Sabiħ!</string>
+
+    <!-- Dejta u Ħażna -->
+    <string name="data_storage">Ħażna</string>
+    <string name="data_mgmt">Maniġjar taċ-ħażna</string>
+    <string name="data_clear_cache">Naddaf il-cache</string>
+    <string name="data_app_settings">Issettjarjiet tal-app</string>
+    <string name="data_app_settings_desc">Permessi, batterija, memorja (menu tas-sistema)</string>
+    <string name="data_auto_download">Download awtomatiku tal-midja</string>
+    <string name="data_auto_desc">Kull ma hu mmarkat se jiġi skarikat awtomatikament fil-cache tal-app. Il-messaġġi bil-vot jiġu skarikati dejjem.</string>
+    <string name="data_mobile">Traffiċ tal-mobile</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Fir-roaming</string>
+    <string name="data_none">Xejn</string>
+    <string name="data_clear_cache_confirm">Tnaddaf il-cache?</string>
+    <string name="data_clear_cache_desc">Se jinħeles %1$s. Dan ma jitħassrux messaġġi jew midja.</string>
+    <string name="data_clear_btn">Naddaf</string>
+    <string name="data_occupied">użat mill-app</string>
+    <string name="data_by_category">Skond il-kategoriji</string>
+    <string name="data_clear_all">Naddaf il-cache u d-dejta temporanja</string>
+    <string name="data_clear_category_confirm">Tnaddaf?</string>
+    <string name="data_clear_category_desc">Se jitneħħa l-kontenut ta\' «%1$s» (%2$s). Dan l-azzjoni ma tistax tirreverti.</string>
+
+    <!-- Skrin tal-Għajnuna -->
+    <string name="help_title">Għajnuna u feedback</string>
+    <string name="help_center">Ċentru ta\' Għajnuna</string>
+    <string name="help_center_desc">Għajnuna, feedback, ikkuntattjana</string>
+    <string name="help_terms">Termini u Politika tal-Privatezza</string>
+    <string name="help_report">Rapporti fuq il-kanali</string>
+    <string name="help_about">Dwar l-app</string>
+    <string name="help_faq">Mistoqsijiet frekwenti</string>
+    <string name="help_feedback">Ibgħat feedback</string>
+    <string name="help_feedback_desc">Għidilna x\'tgħoġbok jew xi ħaġa li tista\' tittejjeb. Aħna naqraw kull messaġġ.</string>
+    <string name="help_contact_hint">Kuntatt (email jew telefon, mhux obbligatorju)</string>
+    <string name="help_message_hint">Messaġġ</string>
+    <string name="help_message_placeholder">Iddeskrivi l-problema jew ix-xewqa...</string>
+    <string name="help_send_btn">Ibgħat</string>
+    <string name="help_thanks">✓ Grazzi! Il-feedback tiegħek intbagħat.</string>
+    <string name="help_contact_direct">Ikkuntattja direttament</string>
+    <string name="help_support_email">Email tas-sopport</string>
+    <string name="help_version">Verżjoni %1$s</string>
+    <string name="help_developed">Sviluppat f\'SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Daħħal messaġġ</string>
+    <string name="help_session_err">Is-sessjoni skadiet. Idħol mill-ġdid.</string>
+
+    <!-- Notifikazzjonijiet -->
+    <string name="notif_title">Notifikazzjonijiet</string>
+    <string name="notif_enable">Notifikazzjonijiet</string>
+    <string name="notif_enable_desc">Uri n-notifikazzjonijiet tal-messaġġi ġodda</string>
+    <string name="notif_sound">Ħoss</string>
+    <string name="notif_sound_desc">Doqq ħoss meta jkun hemm messaġġ ġdid</string>
+    <string name="notif_sound_pick">Ħoss tan-notifikazzjoni</string>
+    <string name="notif_vibe">Vibrazzjoni</string>
+    <string name="notif_vibe_desc">Vibrazzjoni meta jkun hemm messaġġ ġdid</string>
+    <string name="notif_preview">Uri t-test</string>
+    <string name="notif_preview_desc">Uri t-test tal-messaġġ fin-notifikazzjoni</string>
+    <string name="notif_calls">Sejħiet</string>
+    <string name="notif_ringtone">Ringtone</string>
+    <string name="notif_vibe_on">Mixgħul</string>
+    <string name="notif_vibe_off">Mitfi</string>
+
+    <!-- Privatezza -->
+    <string name="privacy_title">Privatezza</string>
+    <string name="privacy_who_sees">Min jara l-informazzjoni personali tiegħi</string>
+    <string name="privacy_last_seen">L-aħħar viżita u l-istatus «online»</string>
+    <string name="privacy_profile_photo">Foto tal-profil</string>
+    <string name="privacy_info">Informazzjoni</string>
+    <string name="privacy_links">Links</string>
+    <string name="privacy_read_receipts">Rapporti ta\' qari</string>
+    <string name="privacy_read_receipts_desc">Jekk titfi r-rapporti ta\' qari, ma tkunx tista\' tibgħat u tirċivi dawk ir-rapporti. Din l-għażla ma tistax titfi għall-chats tal-gruppi.</string>
+    <string name="privacy_calls">Sejħiet</string>
+    <string name="privacy_calls_desc">Itfi l-ħoss għan-numri mhux magħrufa</string>
+    <string name="privacy_contacts">Kuntatti</string>
+    <string name="privacy_contacts_desc">Kontijiet imblokkati, kuntatti MESA</string>
+    <string name="privacy_everyone">Kollha</string>
+    <string name="privacy_my_contacts">Kuntatti tiegħi</string>
+    <string name="privacy_nobody">Ħadd</string>
+    <string name="privacy_mute_unknown">Itfi l-ħoss għan-numri mhux magħrufa</string>
+    <string name="privacy_mute_unknown_desc">Il-ħoss tas-sejħiet minn numri mhux magħrufa se jkun mitfi. Dawn jibqgħu jidhru fit-tab tal-Sejħiet u fin-notifikazzjonijiet.</string>
+    <string name="privacy_blocked_title">Kuntatti imblokkati</string>
+    <string name="privacy_blocked_empty">M\'hemmx kuntatti fil-lista s-sewda</string>
+
+    <!-- Aġġornamenti -->
+    <string name="updates_freq_contacts">Kuntatti frekwenti</string>
+    <string name="updates_active_comms">Komunitajiet attivi</string>
+    <string name="updates_msg_count">%1$d messaġġi</string>
+    <string name="updates_empty">Hawn se jidhru l-kuntatti aġġornati</string>
+    <string name="updates_no_found">Ma nstab xejn</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Ifforwardja f...</string>
+    <string name="forward_title_count">Ifforwardja f... (%1$d)</string>
+    <string name="forward_btn">Ifforwardja</string>
+    <string name="forward_not_found">Ma nstab xejn</string>
+    <string name="forward_community">Komunità</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Midja</string>
+    <string name="media_image">Immagina</string>
+    <string name="media_video">Vidjo</string>
+    <string name="media_file">Fajl</string>
+    <string name="media_error">Ma ġiex possibbli tagħbi l-fajl</string>
+    <string name="media_retry">Erġa\' pprova</string>
+    <string name="media_open">Iftaħ</string>
+    <string name="media_open_error">Ma ġiex possibbli tiftaħ il-fajl</string>
+    <string name="media_no_media">Għad m\'hemmx midja</string>
+    <string name="media_no_media_desc">Hawn se jidhru foto, vidjos, links u dokumenti</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Ibgħat f\'MESA</string>
+    <string name="share_sent">Intbagħat</string>
+    <string name="share_error">Żball: %1$s</string>
+    <string name="share_no_chats">M\'hemmx chats biex tibgħat</string>
+
+    <!-- Ħolqien ta\' Komunità -->
+    <string name="create_new_group">Grupp ġdid</string>
+    <string name="create_new_channel">Kanal ġdid</string>
+    <string name="create_type">Tip</string>
+    <string name="create_group">Grupp</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Isem *</string>
+    <string name="create_desc">Deskrizzjoni (mhux obbligatorja)</string>
+    <string name="create_visibility">Viżibbiltà tal-membri</string>
+    <string name="create_visibility_list">Lista tal-membri</string>
+    <string name="create_open">Miftuħ</string>
+    <string name="create_closed">Magħluq</string>
+    <string name="create_write">Min jista\' jikteb</string>
+    <string name="create_write_perm">Permess</string>
+    <string name="create_all">Il-membri kollha</string>
+    <string name="create_admins">Biss l-amministraturi</string>
+    <string name="create_selected">Membri magħżula</string>
+    <string name="create_members">Membri (%1$d)</string>
+    <string name="create_subscribers">Abbonati (%1$d)</string>
+    <string name="create_no_contacts">Ma nstabux kuntatti</string>
+    <string name="create_btn">Oħloq</string>
+    <string name="create_error">Żball fil-ħolqien</string>
+    <string name="create_choose_photo">Agħżel foto</string>
+
+    <!-- Dettalji tal-Komunità -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Grupp</string>
+    <string name="comm_detail_edit">Editja</string>
+    <string name="comm_detail_open_chat">Iftaħ iċ-chat</string>
+    <string name="comm_detail_open_channel">Iftaħ il-kanal</string>
+    <string name="comm_detail_can_write">Tista\' tikteb</string>
+    <string name="comm_detail_admins_only">Biss l-amministraturi jistgħu jiktbu</string>
+    <string name="comm_detail_write_perm">Min jista\' jikteb</string>
+    <string name="comm_detail_visibility">Viżibbiltà tal-membri</string>
+    <string name="comm_detail_members">Membri</string>
+    <string name="comm_detail_members_hidden">Il-lista tal-membri moħbija</string>
+    <string name="comm_detail_add_members">Żid membri</string>
+    <string name="comm_detail_add_subscribers">Żid abbonati</string>
+    <string name="comm_detail_remove">Neħħi</string>
+    <string name="comm_detail_delete">Ħassar il-komunità</string>
+    <string name="comm_detail_leave">Ħalli l-komunità</string>
+    <string name="comm_detail_delete_confirm">Tħassar il-komunità?</string>
+    <string name="comm_detail_delete_desc">Il-messaġġi u l-membri kollha se jitneħħew. Dan l-azzjoni ma tistax tirreverti.</string>
+    <string name="comm_detail_leave_confirm">Tħalli l-komunità?</string>
+    <string name="comm_detail_leave_desc">Ma tkunx tista\' tkompli tara l-messaġġi ta\' din il-komunità.</string>
+    <string name="comm_detail_leave_btn">Ħalli</string>
+    <string name="comm_detail_role_owner">Sid</string>
+    <string name="comm_detail_role_admin">Amministratur</string>
+    <string name="comm_detail_role_member">Membru</string>
+    <string name="comm_detail_role_subscriber">Abbonat</string>
+    <string name="comm_detail_verification">Verifika</string>
+    <string name="comm_detail_verified">Kanal uffiċjali</string>
+    <string name="comm_detail_req_ver">Itlob l-istatus uffiċjali</string>
+    <string name="comm_detail_ver_pending">Taħt reviżjoni</string>
+    <string name="comm_detail_ver_rejected">Miċħuda — agħfas biex tibgħat mill-ġdid</string>
+    <string name="comm_detail_ver_confirmed">Konfermat</string>
+    <string name="comm_detail_edit_title">Editja</string>
+    <string name="comm_detail_edit_name">Isem</string>
+    <string name="comm_detail_edit_desc_hint">Deskrizzjoni</string>
+
+    <!-- Favoriti -->
+    <string name="favorites_title">Il-Favoriti</string>
+    <string name="favorites_empty">Għad m\'hemm xejn fil-favoriti</string>
+    <string name="favorites_person">Kuntatt</string>
+
+    <!-- Listi -->
+    <string name="lists_title">Listi</string>
+    <string name="lists_empty">Lista vojta</string>
+    <string name="lists_empty_desc">Żid chats u komunitajiet ma\' din il-lista</string>
+    <string name="lists_items_count">%1$d oġġetti</string>
+    <string name="lists_add_to">Żid mal-lista</string>
+    <string name="lists_no_custom">Għadek m\'għandekx listi tiegħek.\nOħloq lista fl-Issettjarjiet → Listi.</string>
+    <string name="lists_select_lists">Agħżel listi</string>
+    <string name="lists_edit">Editja</string>
+    <string name="lists_list_filter_desc">Kull lista li toħloq issir filtru fil-parti ta\' fuq tat-tab «Chats».</string>
+    <string name="lists_create_custom">Ħolqien ta\' lista personali</string>
+    <string name="lists_your_lists">Listi tiegħek</string>
+    <string name="lists_available_presets">Predefiniti disponibbli</string>
+    <string name="lists_preset_desc">Jekk titħassar waħda mil-listi predefiniti, pereżempju «Mhux Maqra» jew «Gruppi», se tkun disponibbli hawn.</string>
+    <string name="lists_click_to_restore">Agħfas biex tirritorna l-lista</string>
+    <string name="lists_new_list">Lista ġdida</string>
+    <string name="lists_enter_name_desc">Daħħal l-isem tal-lista. Pereżempju: «Xogħol», «Familja», «Ħbieb».</string>
+    <string name="lists_name">Isem</string>
+    <string name="lists_too_short">Isem qosira wisq</string>
+    <string name="lists_create_btn">Oħloq</string>
+    <string name="lists_preset">Predefinit</string>
+    <string name="lists_empty_subtitle">Lista vojta</string>
+
+    <!-- QR u Login -->
+    <string name="qr_my_code">Il-QR-code tiegħi</string>
+    <string name="qr_show_to_add">Uri dan il-QR-code biex jżiduk f\'MESA</string>
+    <string name="qr_failed">Ma ġiex possibbli toħloq QR</string>
+    <string name="qr_name">Isem</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Mhux speċifikat</string>
+    <string name="qr_code_desc">QR-code</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Indirizz tas-server</string>
+    <string name="login_username">Isem tal-utent</string>
+    <string name="login_password">Password</string>
+    <string name="login_btn">Idħol</string>
+
+    <!-- Verifika -->
+    <string name="verify_title">Verifika</string>
+    <string name="verify_req_title">Talba ta\' verifika</string>
+    <string name="verify_req_desc">Imla l-formola u poġġi d-dokumenti li jikkonfermaw id-dritt għall-istatus uffiċjali «%1$s».</string>
+    <string name="verify_contact">Kuntatt biex tikkuntattjana</string>
+    <string name="verify_contact_hint">Telefon jew email</string>
+    <string name="verify_reason">Raġuni tal-verifika</string>
+    <string name="verify_reason_hint">Iddeskrivi għaliex il-kanal/komunità tiegħek għandu jkun verifikat</string>
+    <string name="verify_docs">Dokumenti (sa %1$d, sa %2$s kull wieħed)</string>
+    <string name="verify_attach">Poġġi dokument</string>
+    <string name="verify_submit">Ibgħat it-talba</string>
+    <string name="verify_pending_title">Talba taħt reviżjoni</string>
+    <string name="verify_pending_desc">Se nivverifyjaw id-dokumenti u nerġgħu nirrispondu f\'inqas ħin possibbli.</string>
+    <string name="verify_docs_attached">Dokumenti miżjuda: %1$d</string>
+    <string name="verify_approved_title">Il-komunità verifikata</string>
+    <string name="verify_approved_desc">Prosit! Il-kanal/komunità tiegħek ingħata l-istatus uffiċjali.</string>
+    <string name="verify_rejected_title">It-talba miċħuda</string>
+    <string name="verify_rejected_desc">It-talba ġiet miċħuda. Iċċekkja d-dokumenti u erġa\' pprova.</string>
+    <string name="verify_resubmit">Ibgħat mill-ġdid</string>
+    <string name="verify_contact_err">Speċifika l-kuntatt</string>
+    <string name="verify_reason_err">Iddeskrivi r-raġuni tal-verifika</string>
+    <string name="verify_submit_err">Ma ġiex possibbli tibgħat it-talba</string>
+    <string name="verify_docs_err">It-talba intbagħtet, iżda %1$d dokument(i) ma ġiex skarikat</string>
+    <string name="verify_submit_ok">It-talba intbagħtet</string>
+    <string name="verify_file_too_large">%1$s: ikbar minn %2$s</string>
+
+    <string name="btn_cancel">Kanċella</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Ħassar</string>
+    <string name="qr_scan_title">Iskenja l-QR-code</string>
+    <string name="qr_scan_hint">Irrittà għal QR-code ta\' MESA</string>
+    <string name="qr_scan_frame">Poġġi l-QR-code fi ħdan il-kamera</string>
+    <string name="about_terms">Termini ta\' Użu</string>
+    <string name="about_pd">Politika tad-Dejta Personali</string>
+    <string name="about_privacy">Politika tal-Privatezza</string>
+
+    <!-- Aġġornamenti u żbalji -->
+    <string name="update_dialog_title">Aġġornament disponibbli</string>
+    <string name="update_dialog_message">Verżjoni ġdida tal-app disponibbli: %1$s\n\nNirrakkomandaw li taġġorna biex l-app taħdem b\'mod stabbli.</string>
+    <string name="update_dialog_downloading">Tagħbija: %1$d%%</string>
+    <string name="update_dialog_btn_update">Niżżel u installa</string>
+    <string name="update_dialog_btn_later">Iktar tard</string>
+    <string name="crash_dialog_title">Żball fl-app</string>
+    <string name="settings_language">Lingwa</string>
+    <string name="settings_language_desc">Biddel il-lingwa tal-app</string>
+</resources>

@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">キャンセル</string>
+    <string name="common_delete">削除</string>
+    <string name="common_close">閉じる</string>
+    <string name="common_search">検索</string>
+    <string name="common_yesterday">昨日</string>
+    <string name="common_today">今日</string>
+    <string name="common_no_messages">メッセージはありません</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">保存</string>
+    <string name="common_error">エラー</string>
+    <string name="common_loading">読み込み中...</string>
+    <string name="common_back">戻る</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">アカウントにログイン</string>
+    <string name="auth_register_subtitle">アカウントを作成</string>
+    <string name="auth_forgot_subtitle">パスワードの復元</string>
+    <string name="auth_tab_phone">電話番号</string>
+    <string name="auth_tab_email">メール</string>
+    <string name="auth_first_name">名</string>
+    <string name="auth_last_name">姓</string>
+    <string name="auth_password">パスワード（%1$d文字以上）</string>
+    <string name="auth_new_password">新しいパスワード（%1$d文字以上）</string>
+    <string name="auth_phone_number">電話番号</string>
+    <string name="auth_reset_phone">リセット用の電話番号</string>
+    <string name="auth_login_btn">ログイン</string>
+    <string name="auth_register_btn">登録</string>
+    <string name="auth_get_code_btn">コードを取得</string>
+    <string name="auth_change_pass_btn">パスワードを変更</string>
+    <string name="auth_or">または</string>
+    <string name="auth_google_login">Googleでログイン</string>
+    <string name="auth_google_register">Googleで登録</string>
+    <string name="auth_forgot_pass">パスワードをお忘れですか？</string>
+    <string name="auth_no_account">アカウントをお持ちでない方は新規登録</string>
+    <string name="auth_have_account">すでにアカウントをお持ちの方はログイン</string>
+    <string name="auth_back_to_login">ログインに戻る</string>
+    <string name="auth_terms_text">以下に同意します: </string>
+    <string name="auth_terms_link">利用規約</string>
+    <string name="auth_privacy_link">プライバシーポリシー</string>
+    <string name="auth_and">および</string>
+    <string name="auth_pd_link">個人データポリシー</string>
+    <string name="auth_legal_info">法的情報</string>
+    <string name="auth_terms_short">規約</string>
+    <string name="auth_pd_short">個人データ</string>
+    <string name="auth_privacy_short">プライバシー</string>
+    <string name="select_country">国を選択</string>
+    <string name="search">検索...</string>
+    <string name="close">閉じる</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_account">アカウント</string>
+    <string name="settings_account_desc">セキュリティ通知、電話番号の変更</string>
+    <string name="settings_privacy">プライバシー</string>
+    <string name="settings_privacy_desc">ブロックしたアカウント、消えるメッセージ</string>
+    <string name="settings_lists">リスト</string>
+    <string name="settings_lists_desc">連絡先とグループの管理</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_appearance_desc">チャットのテーマ、アプリアイコン</string>
+    <string name="settings_notifications">通知</string>
+    <string name="settings_notifications_desc">メッセージ、グループ、着信音</string>
+    <string name="settings_data">データとストレージ</string>
+    <string name="settings_data_desc">ネットワーク使用量、自動ダウンロード</string>
+    <string name="settings_help">ヘルプとフィードバック</string>
+    <string name="settings_help_desc">ヘルプセンター、お問い合わせ</string>
+    <string name="settings_version">バージョン %1$s</string>
+    <string name="settings_user_fallback">MESAユーザー</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">アカウントを共有</string>
+    <string name="acc_email">メールアドレス</string>
+    <string name="acc_name">姓名</string>
+    <string name="acc_phone">電話番号を変更</string>
+    <string name="acc_delete">アカウントを削除</string>
+    <string name="acc_logout">ログアウト</string>
+    <string name="acc_logout_confirm">ログアウトしてもよろしいですか？再度ログインするには電話番号とパスワードの入力が必要です。</string>
+    <string name="acc_logout_btn">ログアウト</string>
+    <string name="btn_save">保存</string>
+    <string name="session_expired">セッションの有効期限が切れました</string>
+    <string name="error_occurred">エラー</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">チャット</string>
+    <string name="tab_updates">最新</string>
+    <string name="tab_communities">コミュニティ</string>
+    <string name="tab_calls">通話</string>
+    <string name="menu_new_group">新しいグループ</string>
+    <string name="menu_new_channel">新しいチャンネル</string>
+    <string name="menu_favorites">お気に入り</string>
+    <string name="menu_read_all">すべて既読にする</string>
+    <string name="menu_settings">設定</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">チャットはまだありません</string>
+    <string name="chats_empty_subtitle">「+」をタップして開始</string>
+    <string name="chats_nothing_found">見つかりません</string>
+    <string name="chat_mark_read">既読にする</string>
+    <string name="chat_delete">チャットを削除</string>
+    <string name="chat_block">ブロック</string>
+    <string name="chat_info">情報</string>
+    <string name="chat_delete_confirm">チャットを削除しますか？</string>
+    <string name="chat_delete_desc">このデバイスとサーバー上でチャットが削除されます。</string>
+    <string name="chat_block_confirm">ブロックしますか？</string>
+    <string name="chat_block_desc">相手はあなたにメッセージの送信、通話、オンライン状態の表示ができなくなります。</string>
+    <string name="chat_media_voice">🎤 ボイスメッセージ</string>
+    <string name="chat_media_image">🖼 画像</string>
+    <string name="chat_media_video">🎥 動画</string>
+    <string name="chat_media_doc">📎 ドキュメント</string>
+    <string name="chat_media_location">📍 位置情報</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">入力中...</string>
+    <string name="chat_online">オンライン</string>
+    <string name="chat_connecting">接続中...</string>
+    <string name="chat_profile">プロフィール</string>
+    <string name="chat_media_menu">メディア</string>
+    <string name="chat_mute">通知オフ</string>
+    <string name="chat_unmute">通知オン</string>
+    <string name="chat_more">その他</string>
+    <string name="chat_export">チャットをエクスポート</string>
+    <string name="chat_report">通報</string>
+    <string name="chat_block_btn">ブロック</string>
+    <string name="chat_unblock_btn">ブロック解除</string>
+    <string name="chat_clear">チャットを消去</string>
+    <string name="chat_add_list">リストに追加</string>
+    <string name="chat_loading">読み込み中...</string>
+    <string name="chat_no_messages">メッセージはありません</string>
+    <string name="chat_cancel_recording">← キャンセル</string>
+    <string name="chat_sending">送信中...</string>
+    <string name="chat_message_hint">メッセージ...</string>
+    <string name="chat_uploading_files">ファイルをアップロード中...</string>
+    <string name="chat_blocked_msg">この連絡先をブロックしています</string>
+    <string name="msg_deleted">メッセージは削除されました</string>
+    <string name="msg_edited">編集済み</string>
+    <string name="msg_forwarded">%1$s から転送</string>
+    <string name="msg_play">再生</string>
+    <string name="msg_pause">一時停止</string>
+    <string name="msg_file">ファイル</string>
+    <string name="msg_location">現在地</string>
+    <string name="msg_saved_to">保存先: Download/MESA/%1$s</string>
+    <string name="msg_save_error">ファイルを保存できませんでした</string>
+    <string name="msg_forwarded_to">%1$d 件のチャットに転送しました</string>
+    <string name="chat_select_all">すべて選択</string>
+    <string name="chat_edit_msg">メッセージを編集</string>
+    <string name="chat_delete_msg">メッセージを削除しますか？</string>
+    <string name="chat_delete_msg_desc">%1$d 件が削除されます。この操作は元に戻せません。</string>
+    <string name="chat_forward">転送</string>
+    <string name="chat_forward_to">転送先... (%1$d)</string>
+    <string name="chat_forward_btn">転送</string>
+    <string name="chat_export_title">チャットをエクスポート</string>
+    <string name="chat_export_desc">%1$d 件のメッセージをエクスポートします。</string>
+    <string name="chat_export_path">ファイルは Download/MESA/Exports/ に保存されます</string>
+    <string name="chat_export_btn">エクスポート</string>
+    <string name="chat_export_success">エクスポートしました: %1$s</string>
+    <string name="chat_export_error">エクスポートできませんでした</string>
+    <string name="chat_mute_title">通知をオフにする</string>
+    <string name="chat_mute_1h">1時間</string>
+    <string name="chat_mute_8h">8時間</string>
+    <string name="chat_mute_1d">1日</string>
+    <string name="chat_mute_1w">1週間</string>
+    <string name="chat_mute_1m">1か月</string>
+    <string name="chat_mute_always">常に</string>
+    <string name="chat_clear_title">チャットを消去しますか？</string>
+    <string name="chat_clear_desc">すべてのメッセージがローカルで削除されます。</string>
+    <string name="chat_clear_btn">消去</string>
+    <string name="chat_block_title">ブロックしますか？</string>
+    <string name="chat_block_title_unblock">ブロックを解除しますか？</string>
+    <string name="chat_block_desc_short">再びメッセージを受信できるようになります。</string>
+    <string name="chat_block_desc_long">相手はあなたにメッセージを送信できなくなります。</string>
+    <string name="chat_block_confirm_btn">ブロック</string>
+    <string name="chat_unblock_confirm_btn">ブロック解除</string>
+    <string name="chat_report_title">通報</string>
+    <string name="chat_report_desc">通報はMESAサポートに送信されます。アカウントを確認します。</string>
+    <string name="chat_report_reason_spam">スパム</string>
+    <string name="chat_report_reason_abuse">侮辱</string>
+    <string name="chat_report_reason_scam">詐欺</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">その他</string>
+    <string name="chat_report_comment_hint">コメント（任意）</string>
+    <string name="chat_report_send">送信</string>
+    <string name="chat_report_success">通報を送信しました</string>
+    <string name="chat_report_error">通報を送信できませんでした</string>
+    <string name="chat_search_hint">検索</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">通話履歴はまだありません</string>
+    <string name="calls_nothing_found">見つかりません</string>
+    <string name="call_video_prefix">ビデオ</string>
+    <string name="call_audio_prefix">音声</string>
+    <string name="call_missed">不在着信</string>
+    <string name="call_failed">失敗</string>
+    <string name="call_declined">拒否</string>
+    <string name="call_answered">通話済み</string>
+    <string name="call_back">発信</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">発信中...</string>
+    <string name="call_status_incoming">着信</string>
+    <string name="call_status_connecting">接続中...</string>
+    <string name="call_status_declined">拒否</string>
+    <string name="call_status_canceled">キャンセル</string>
+    <string name="call_status_missed">不在</string>
+    <string name="call_status_ended">終了 · %1$s</string>
+    <string name="call_decline_btn">拒否</string>
+    <string name="call_answer_btn">応答</string>
+    <string name="call_cancel_btn">キャンセル</string>
+    <string name="call_end_btn">終了</string>
+    <string name="call_unknown_user">ユーザー</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">プロフィール</string>
+    <string name="profile_more">その他</string>
+    <string name="profile_online">オンライン</string>
+    <string name="profile_last_seen_recently">最近オンライン</string>
+    <string name="profile_last_seen_just_now">たった今オンライン</string>
+    <string name="profile_last_seen_mins">%1$d分前にオンライン</string>
+    <string name="profile_last_seen_at">%1$s にオンライン</string>
+    <string name="profile_call">通話</string>
+    <string name="profile_video">ビデオ</string>
+    <string name="profile_search">検索</string>
+    <string name="profile_media">メディア、リンク、ドキュメント</string>
+    <string name="profile_notifications">通知</string>
+    <string name="profile_no_common_groups">共通のグループはありません</string>
+    <string name="profile_create_group">連絡先とのグループを作成</string>
+    <string name="profile_add_to_groups">グループに追加</string>
+    <string name="profile_add_favorites">お気に入りに追加</string>
+    <string name="profile_add_list">リストに追加</string>
+    <string name="profile_clear_chat">チャットを消去</string>
+    <string name="profile_block_user">ブロック: %1$s</string>
+    <string name="profile_unblock_user">ブロック解除: %1$s</string>
+    <string name="profile_report_user">%1$s を通報</string>
+    <string name="profile_clear_chat_confirm">チャットを消去しますか？</string>
+    <string name="profile_clear_chat_desc">このチャットのすべてのメッセージが削除されます。</string>
+    <string name="profile_clear_btn">消去</string>
+    <string name="profile_unblock_confirm">連絡先のブロックを解除しますか？</string>
+    <string name="profile_block_confirm">連絡先をブロックしますか？</string>
+    <string name="profile_unblock_desc">再びメッセージを受信できるようになります。</string>
+    <string name="profile_block_desc">相手はあなたにメッセージを送信したり通話したりできなくなります。</string>
+    <string name="profile_unblock_btn">ブロック解除</string>
+    <string name="profile_block_btn">ブロック</string>
+    <string name="profile_report_title">通報</string>
+    <string name="profile_report_desc">通報はMESAサポートに送信されます。ルール違反がないかアカウントを確認します。</string>
+    <string name="profile_report_send">送信</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">ギャラリー</string>
+    <string name="attach_camera">カメラ</string>
+    <string name="attach_video">ビデオ</string>
+    <string name="attach_file">ファイル</string>
+    <string name="attach_location">位置情報</string>
+    <string name="attach_contact">連絡先</string>
+    <string name="attach_camera_toast">カメラはギャラリーから利用できます</string>
+    <string name="attach_sheet_gallery">ギャラリー</string>
+    <string name="attach_sheet_camera">カメラ</string>
+    <string name="attach_sheet_video">ビデオ</string>
+    <string name="attach_sheet_file">ファイル</string>
+    <string name="attach_sheet_location">位置情報</string>
+    <string name="attach_sheet_contact">連絡先</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">コミュニティはまだありません</string>
+    <string name="comm_empty_subtitle">上部のメニューからグループまたはチャンネルを作成してください</string>
+    <string name="comm_nothing_found">見つかりません</string>
+    <string name="comm_members_count">参加者 %1$d人</string>
+    <string name="comm_subscribers_count">登録者 %1$d人</string>
+    <string name="comm_info">情報</string>
+    <string name="comm_admin_only">管理者のみ投稿できます</string>
+    <string name="comm_selected_only">選択されたユーザーのみ書き込めます</string>
+    <string name="newchat_title">選択</string>
+    <string name="newchat_contacts_count">連絡先 %1$d件</string>
+    <string name="newchat_new_contact">新しい連絡先</string>
+    <string name="newchat_new_community">新しいコミュニティ</string>
+    <string name="newchat_invite">友達を招待</string>
+    <string name="newchat_mesa_contacts">MESAの連絡先</string>
+    <string name="newchat_no_mesa_contacts">MESAの連絡先はまだありません</string>
+    <string name="newchat_all_contacts">すべての連絡先</string>
+    <string name="newchat_all_in_mesa">すべての連絡先がすでにMESAにいます</string>
+    <string name="newchat_invite_btn">招待</string>
+    <string name="newchat_qr_invalid">MESAのQRコードではありません</string>
+    <string name="newchat_qr_added">連絡先を追加しました</string>
+    <string name="newchat_qr_exists">連絡先はすでに存在します</string>
+    <string name="newchat_share_error">共有できませんでした</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">外観</string>
+    <string name="appearance_wallpaper">チャットの背景</string>
+    <string name="appearance_wallpaper_desc">メッセージ領域の背景</string>
+    <string name="appearance_theme">アプリのテーマ</string>
+    <string name="appearance_selected_theme">選択中のテーマ: %1$s</string>
+    <string name="appearance_preview">プレビュー</string>
+    <string name="appearance_settings">設定</string>
+    <string name="appearance_use_bg">背景を使用</string>
+    <string name="appearance_pick_gallery">ギャラリーから選択</string>
+    <string name="appearance_reset_bg">背景をリセット</string>
+    <string name="appearance_reset_bg_desc">テーマの色に戻す</string>
+    <string name="appearance_use_bg_desc">メッセージ領域に表示</string>
+    <string name="appearance_pick_first">先に背景を選択してください</string>
+    <string name="appearance_custom_img">カスタム画像</string>
+    <string name="appearance_wallpaper_set">背景を設定しました</string>
+    <string name="appearance_preview_msg">チャットの表示例</string>
+    <string name="appearance_sent_msg">いいですね！</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">ストレージ</string>
+    <string name="data_mgmt">ストレージ管理</string>
+    <string name="data_clear_cache">キャッシュを消去</string>
+    <string name="data_app_settings">アプリ設定</string>
+    <string name="data_app_settings_desc">権限、バッテリー、メモリ（システムメニュー）</string>
+    <string name="data_auto_download">メディアの自動ダウンロード</string>
+    <string name="data_auto_desc">チェックした項目はアプリのキャッシュに自動ダウンロードされます。ボイスメッセージは常にダウンロードされます。</string>
+    <string name="data_mobile">モバイルデータ</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">ローミング</string>
+    <string name="data_none">なし</string>
+    <string name="data_clear_cache_confirm">キャッシュを消去しますか？</string>
+    <string name="data_clear_cache_desc">%1$s が解放されます。メッセージやメディアファイルは削除されません。</string>
+    <string name="data_clear_btn">消去</string>
+    <string name="data_occupied">アプリが使用中</string>
+    <string name="data_by_category">カテゴリ別</string>
+    <string name="data_clear_all">キャッシュと一時データを消去</string>
+    <string name="data_clear_category_confirm">消去しますか？</string>
+    <string name="data_clear_category_desc">「%1$s」(%2$s) の内容が削除されます。この操作は元に戻せません。</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">ヘルプとフィードバック</string>
+    <string name="help_center">ヘルプセンター</string>
+    <string name="help_center_desc">ヘルプ、フィードバック、お問い合わせ</string>
+    <string name="help_terms">利用規約とプライバシーポリシー</string>
+    <string name="help_report">チャンネルの通報</string>
+    <string name="help_about">アプリについて</string>
+    <string name="help_faq">よくある質問</string>
+    <string name="help_feedback">フィードバックを送信</string>
+    <string name="help_feedback_desc">気に入っている点や改善点をお知らせください。すべてのメッセージを確認します。</string>
+    <string name="help_contact_hint">連絡先（メールまたは電話、任意）</string>
+    <string name="help_message_hint">メッセージ</string>
+    <string name="help_message_placeholder">問題や要望を入力してください...</string>
+    <string name="help_send_btn">送信</string>
+    <string name="help_thanks">✓ ありがとうございます！フィードバックを送信しました。</string>
+    <string name="help_contact_direct">直接問い合わせる</string>
+    <string name="help_support_email">サポートメール</string>
+    <string name="help_version">バージョン %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO によって開発</string>
+    <string name="help_empty_msg">メッセージを入力してください</string>
+    <string name="help_session_err">セッションの有効期限が切れました。再度ログインしてください。</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">通知</string>
+    <string name="notif_enable">通知</string>
+    <string name="notif_enable_desc">新しいメッセージの通知を表示</string>
+    <string name="notif_sound">サウンド</string>
+    <string name="notif_sound_desc">新しいメッセージで音を再生</string>
+    <string name="notif_sound_pick">通知音</string>
+    <string name="notif_vibe">バイブレーション</string>
+    <string name="notif_vibe_desc">新しいメッセージで振動</string>
+    <string name="notif_preview">テキストを表示</string>
+    <string name="notif_preview_desc">通知にメッセージ本文を表示</string>
+    <string name="notif_calls">通話</string>
+    <string name="notif_ringtone">着信音</string>
+    <string name="notif_vibe_on">オン</string>
+    <string name="notif_vibe_off">オフ</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">プライバシー</string>
+    <string name="privacy_who_sees">個人情報を閲覧できるユーザー</string>
+    <string name="privacy_last_seen">最終接続とオンライン状態</string>
+    <string name="privacy_profile_photo">プロフィール写真</string>
+    <string name="privacy_info">情報</string>
+    <string name="privacy_links">リンク</string>
+    <string name="privacy_read_receipts">既読確認</string>
+    <string name="privacy_read_receipts_desc">既読確認をオフにすると、既読確認の送受信ができなくなります。グループチャットではこの通知をオフにできません。</string>
+    <string name="privacy_calls">通話</string>
+    <string name="privacy_calls_desc">不明な番号の着信音をオフにする</string>
+    <string name="privacy_contacts">連絡先</string>
+    <string name="privacy_contacts_desc">ブロックしたアカウント、MESAの連絡先</string>
+    <string name="privacy_everyone">全員</string>
+    <string name="privacy_my_contacts">自分の連絡先</string>
+    <string name="privacy_nobody">誰もいない</string>
+    <string name="privacy_mute_unknown">不明な番号の着信音をオフにする</string>
+    <string name="privacy_mute_unknown_desc">不明な番号からの着信音がオフになります。通話タブと通知には引き続き表示されます。</string>
+    <string name="privacy_blocked_title">ブロックした連絡先</string>
+    <string name="privacy_blocked_empty">ブロックリストに連絡先はありません</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">よく連絡する相手</string>
+    <string name="updates_active_comms">アクティブなコミュニティ</string>
+    <string name="updates_msg_count">%1$d 件のメッセージ</string>
+    <string name="updates_empty">ここに最新の連絡先が表示されます</string>
+    <string name="updates_no_found">見つかりません</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">転送先...</string>
+    <string name="forward_title_count">転送先... (%1$d)</string>
+    <string name="forward_btn">転送</string>
+    <string name="forward_not_found">見つかりません</string>
+    <string name="forward_community">コミュニティ</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">メディア</string>
+    <string name="media_image">画像</string>
+    <string name="media_video">ビデオ</string>
+    <string name="media_file">ファイル</string>
+    <string name="media_error">ファイルを読み込めませんでした</string>
+    <string name="media_retry">再試行</string>
+    <string name="media_open">開く</string>
+    <string name="media_open_error">ファイルを開けませんでした</string>
+    <string name="media_no_media">メディアはまだありません</string>
+    <string name="media_no_media_desc">ここに写真、動画、リンク、ドキュメントが表示されます</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESAに送信</string>
+    <string name="share_sent">送信しました</string>
+    <string name="share_error">エラー: %1$s</string>
+    <string name="share_no_chats">送信先のチャットがありません</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">新しいグループ</string>
+    <string name="create_new_channel">新しいチャンネル</string>
+    <string name="create_type">種類</string>
+    <string name="create_group">グループ</string>
+    <string name="create_channel">チャンネル</string>
+    <string name="create_title">名前 *</string>
+    <string name="create_desc">説明（任意）</string>
+    <string name="create_visibility">参加者の表示</string>
+    <string name="create_visibility_list">参加者リスト</string>
+    <string name="create_open">公開</string>
+    <string name="create_closed">非公開</string>
+    <string name="create_write">書き込み可能なユーザー</string>
+    <string name="create_write_perm">権限</string>
+    <string name="create_all">すべての参加者</string>
+    <string name="create_admins">管理者のみ</string>
+    <string name="create_selected">選択した参加者</string>
+    <string name="create_members">参加者（%1$d）</string>
+    <string name="create_subscribers">登録者（%1$d）</string>
+    <string name="create_no_contacts">連絡先が見つかりません</string>
+    <string name="create_btn">作成</string>
+    <string name="create_error">作成エラー</string>
+    <string name="create_choose_photo">写真を選択</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">チャンネル</string>
+    <string name="comm_detail_group">グループ</string>
+    <string name="comm_detail_edit">編集</string>
+    <string name="comm_detail_open_chat">チャットを開く</string>
+    <string name="comm_detail_open_channel">チャンネルを開く</string>
+    <string name="comm_detail_can_write">書き込みできます</string>
+    <string name="comm_detail_admins_only">管理者のみ書き込みできます</string>
+    <string name="comm_detail_write_perm">書き込み可能なユーザー</string>
+    <string name="comm_detail_visibility">参加者の表示</string>
+    <string name="comm_detail_members">参加者</string>
+    <string name="comm_detail_members_hidden">参加者リストは非表示です</string>
+    <string name="comm_detail_add_members">参加者を追加</string>
+    <string name="comm_detail_add_subscribers">登録者を追加</string>
+    <string name="comm_detail_remove">削除</string>
+    <string name="comm_detail_delete">コミュニティを削除</string>
+    <string name="comm_detail_leave">コミュニティを退出</string>
+    <string name="comm_detail_delete_confirm">コミュニティを削除しますか？</string>
+    <string name="comm_detail_delete_desc">すべてのメッセージと参加者が削除されます。この操作は元に戻せません。</string>
+    <string name="comm_detail_leave_confirm">コミュニティを退出しますか？</string>
+    <string name="comm_detail_leave_desc">このコミュニティのメッセージを閲覧できなくなります。</string>
+    <string name="comm_detail_leave_btn">退出</string>
+    <string name="comm_detail_role_owner">オーナー</string>
+    <string name="comm_detail_role_admin">管理者</string>
+    <string name="comm_detail_role_member">参加者</string>
+    <string name="comm_detail_role_subscriber">登録者</string>
+    <string name="comm_detail_verification">認証</string>
+    <string name="comm_detail_verified">公式チャンネル</string>
+    <string name="comm_detail_req_ver">公式ステータスを申請</string>
+    <string name="comm_detail_ver_pending">審査中</string>
+    <string name="comm_detail_ver_rejected">却下されました — タップして再申請</string>
+    <string name="comm_detail_ver_confirmed">確認済み</string>
+    <string name="comm_detail_edit_title">編集</string>
+    <string name="comm_detail_edit_name">名前</string>
+    <string name="comm_detail_edit_desc_hint">説明</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">お気に入り</string>
+    <string name="favorites_empty">お気に入りはまだありません</string>
+    <string name="favorites_person">連絡先</string>
+
+    <!-- Lists -->
+    <string name="lists_title">リスト</string>
+    <string name="lists_empty">リストは空です</string>
+    <string name="lists_empty_desc">このリストにチャットとコミュニティを追加してください</string>
+    <string name="lists_items_count">%1$d 件</string>
+    <string name="lists_add_to">リストに追加</string>
+    <string name="lists_no_custom">カスタムリストはまだありません。\n設定 → リストでリストを作成してください。</string>
+    <string name="lists_select_lists">リストを選択</string>
+    <string name="lists_edit">編集</string>
+    <string name="lists_list_filter_desc">作成したリストは「チャット」タブ上部のフィルターになります。</string>
+    <string name="lists_create_custom">カスタムリストを作成</string>
+    <string name="lists_your_lists">自分のリスト</string>
+    <string name="lists_available_presets">利用可能なプリセット</string>
+    <string name="lists_preset_desc">「未読」や「グループ」などのプリセットリストを削除すると、ここで利用できます。</string>
+    <string name="lists_click_to_restore">タップしてリストを復元</string>
+    <string name="lists_new_list">新しいリスト</string>
+    <string name="lists_enter_name_desc">リスト名を入力してください。例:「仕事」「家族」「友達」。</string>
+    <string name="lists_name">名前</string>
+    <string name="lists_too_short">名前が短すぎます</string>
+    <string name="lists_create_btn">作成</string>
+    <string name="lists_preset">プリセット</string>
+    <string name="lists_empty_subtitle">リストは空です</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">マイQRコード</string>
+    <string name="qr_show_to_add">このQRコードを表示してMESAに追加してもらいましょう</string>
+    <string name="qr_failed">QRを作成できませんでした</string>
+    <string name="qr_name">名前</string>
+    <string name="qr_phone">電話番号</string>
+    <string name="qr_email">メール</string>
+    <string name="qr_not_specified">未指定</string>
+    <string name="qr_code_desc">QRコード</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">サーバーアドレス</string>
+    <string name="login_username">ユーザー名</string>
+    <string name="login_password">パスワード</string>
+    <string name="login_btn">ログイン</string>
+
+    <!-- Verification -->
+    <string name="verify_title">認証</string>
+    <string name="verify_req_title">認証リクエスト</string>
+    <string name="verify_req_desc">フォームに入力し、公式ステータス「%1$s」の権利を証明する書類を添付してください。</string>
+    <string name="verify_contact">連絡先</string>
+    <string name="verify_contact_hint">電話番号またはメール</string>
+    <string name="verify_reason">認証理由</string>
+    <string name="verify_reason_hint">チャンネル/コミュニティを認証すべき理由を説明してください</string>
+    <string name="verify_docs">書類（最大 %1$d 件、各 %2$s まで）</string>
+    <string name="verify_attach">書類を添付</string>
+    <string name="verify_submit">リクエストを送信</string>
+    <string name="verify_pending_title">リクエストは審査中です</string>
+    <string name="verify_pending_desc">書類を確認し、できるだけ早く回答します。</string>
+    <string name="verify_docs_attached">添付書類: %1$d 件</string>
+    <string name="verify_approved_title">コミュニティは認証されました</string>
+    <string name="verify_approved_desc">おめでとうございます！チャンネル/コミュニティが公式ステータスを取得しました。</string>
+    <string name="verify_rejected_title">リクエストは却下されました</string>
+    <string name="verify_rejected_desc">リクエストは却下されました。書類を確認して再試行してください。</string>
+    <string name="verify_resubmit">再申請</string>
+    <string name="verify_contact_err">連絡先を入力してください</string>
+    <string name="verify_reason_err">認証理由を入力してください</string>
+    <string name="verify_submit_err">リクエストを送信できませんでした</string>
+    <string name="verify_docs_err">リクエストは送信されましたが、%1$d 件の書類がアップロードされませんでした</string>
+    <string name="verify_submit_ok">リクエストを送信しました</string>
+    <string name="verify_file_too_large">%1$s: %2$s を超えています</string>
+
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">削除</string>
+    <string name="qr_scan_title">QRコードをスキャン</string>
+    <string name="qr_scan_hint">MESAのQRコードをかざしてください</string>
+    <string name="qr_scan_frame">QRコードをカメラの枠内に合わせてください</string>
+    <string name="about_terms">利用規約</string>
+    <string name="about_pd">個人データポリシー</string>
+    <string name="about_privacy">プライバシーポリシー</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">アップデートがあります</string>
+    <string name="update_dialog_message">新しいバージョンが利用可能です: %1$s\n\n安定した動作のためアップデートをおすすめします。</string>
+    <string name="update_dialog_downloading">ダウンロード中: %1$d%%</string>
+    <string name="update_dialog_btn_update">ダウンロードしてインストール</string>
+    <string name="update_dialog_btn_later">後で</string>
+    <string name="crash_dialog_title">アプリエラー</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_desc">アプリの言語を変更</string>
+</resources>

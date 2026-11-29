@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Atšaukti</string>
+    <string name="common_delete">Ištrinti</string>
+    <string name="common_close">Uždaryti</string>
+    <string name="common_search">Ieškoti</string>
+    <string name="common_yesterday">Vakar</string>
+    <string name="common_today">Šiandien</string>
+    <string name="common_no_messages">Nėra pranešimų</string>
+    <string name="common_ok">Gerai</string>
+    <string name="common_save">Išsaugoti</string>
+    <string name="common_error">Klaida</string>
+    <string name="common_loading">Įkeliama...</string>
+    <string name="common_back">Atgal</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Prisijungti prie paskyros</string>
+    <string name="auth_register_subtitle">Sukurti paskyrą</string>
+    <string name="auth_forgot_subtitle">Slaptažodžio atkūrimas</string>
+    <string name="auth_tab_phone">Telefonas</string>
+    <string name="auth_tab_email">El. paštas</string>
+    <string name="auth_first_name">Vardas</string>
+    <string name="auth_last_name">Pavardė</string>
+    <string name="auth_password">Slaptažodis (min. %1$d simbolių)</string>
+    <string name="auth_new_password">Naujas slaptažodis (min. %1$d simbolių)</string>
+    <string name="auth_phone_number">Telefono numeris</string>
+    <string name="auth_reset_phone">Numeris atkūrimui</string>
+    <string name="auth_login_btn">Prisijungti</string>
+    <string name="auth_register_btn">Registruotis</string>
+    <string name="auth_get_code_btn">Gauti kodą</string>
+    <string name="auth_change_pass_btn">Keisti slaptažodį</string>
+    <string name="auth_or">arba</string>
+    <string name="auth_google_login">Prisijungti su Google</string>
+    <string name="auth_google_register">Registruotis su Google</string>
+    <string name="auth_forgot_pass">Pamiršote slaptažodį?</string>
+    <string name="auth_no_account">Neturite paskyros? Registruokitės</string>
+    <string name="auth_have_account">Jau turite paskyrą? Prisijunkite</string>
+    <string name="auth_back_to_login">Grįžti į prisijungimą</string>
+    <string name="auth_terms_text">Sutinku su </string>
+    <string name="auth_terms_link">naudojimo sąlygomis</string>
+    <string name="auth_privacy_link">privatumo politika</string>
+    <string name="auth_and">ir </string>
+    <string name="auth_pd_link">asmens duomenų politika</string>
+    <string name="auth_legal_info">Teisinė informacija</string>
+    <string name="auth_terms_short">Sąlygos</string>
+    <string name="auth_pd_short">Asmens duomenys</string>
+    <string name="auth_privacy_short">Privatumas</string>
+    <string name="select_country">Pasirinkite šalį</string>
+    <string name="search">Ieškoti...</string>
+    <string name="close">Uždaryti</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Nustatymai</string>
+    <string name="settings_account">Paskyra</string>
+    <string name="settings_account_desc">Saugumas, numerio keitimas</string>
+    <string name="settings_privacy">Privatumas</string>
+    <string name="settings_privacy_desc">Užblokuotos paskyros, išnykstantys pranešimai</string>
+    <string name="settings_lists">Sąrašai</string>
+    <string name="settings_lists_desc">Tvarkyti kontaktus ir grupes</string>
+    <string name="settings_appearance">Išvaizda</string>
+    <string name="settings_appearance_desc">Pokalbių tema, programėlės piktograma</string>
+    <string name="settings_notifications">Pranešimai</string>
+    <string name="settings_notifications_desc">Žinučių, grupių ir skambučių garsai</string>
+    <string name="settings_data">Duomenys ir saugykla</string>
+    <string name="settings_data_desc">Tinklo naudojimas, automatinis atsisiuntimas</string>
+    <string name="settings_help">Pagalba ir atsiliepimai</string>
+    <string name="settings_help_desc">Pagalbos centras, susisiekite su mumis</string>
+    <string name="settings_version">Versija %1$s</string>
+    <string name="settings_user_fallback">MESA naudotojas</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Bendrinti paskyrą</string>
+    <string name="acc_email">El. paštas</string>
+    <string name="acc_name">Vardas ir pavardė</string>
+    <string name="acc_phone">Keisti telefono numerį</string>
+    <string name="acc_delete">Ištrinti paskyrą</string>
+    <string name="acc_logout">Atsijungti nuo paskyros</string>
+    <string name="acc_logout_confirm">Ar tikrai norite atsijungti? Norėdami prisijungti, turėsite iš naujo įvesti telefono numerį ir slaptažodį.</string>
+    <string name="acc_logout_btn">Atsijungti</string>
+    <string name="btn_save">Išsaugoti</string>
+    <string name="session_expired">Sesija baigėsi</string>
+    <string name="error_occurred">Klaida</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Pokalbiai</string>
+    <string name="tab_updates">Naujienos</string>
+    <string name="tab_communities">Bendruomenės</string>
+    <string name="tab_calls">Skambučiai</string>
+    <string name="menu_new_group">Nauja grupė</string>
+    <string name="menu_new_channel">Naujas kanalas</string>
+    <string name="menu_favorites">Parankiniai</string>
+    <string name="menu_read_all">Pažymėti viską kaip skaitytą</string>
+    <string name="menu_settings">Nustatymai</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Pokalbių kol kas nėra</string>
+    <string name="chats_empty_subtitle">Norėdami pradėti, bakstelėkite „+“</string>
+    <string name="chats_nothing_found">Nieko nerasta</string>
+    <string name="chat_mark_read">Pažymėti kaip skaitytą</string>
+    <string name="chat_delete">Ištrinti pokalbį</string>
+    <string name="chat_block">Blokuoti</string>
+    <string name="chat_info">Informacija</string>
+    <string name="chat_delete_confirm">Ištrinti pokalbį?</string>
+    <string name="chat_delete_desc">Pokalbis bus ištrintas iš šio įrenginio ir serverio.</string>
+    <string name="chat_block_confirm">Blokuoti?</string>
+    <string name="chat_block_desc">Kontaktas negalės jums rašyti, skambinti ar matyti jūsų būsenos.</string>
+    <string name="chat_media_voice">🎤 Balso žinutė</string>
+    <string name="chat_media_image">🖼 Vaizdas</string>
+    <string name="chat_media_video">🎥 Vaizdo įrašas</string>
+    <string name="chat_media_doc">📎 Dokumentas</string>
+    <string name="chat_media_location">📍 Vieta</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">rašo...</string>
+    <string name="chat_online">prisijungęs</string>
+    <string name="chat_connecting">jungiamasi...</string>
+    <string name="chat_profile">Profilis</string>
+    <string name="chat_media_menu">Medija</string>
+    <string name="chat_mute">Nutildyti</string>
+    <string name="chat_unmute">Įjungti garsą</string>
+    <string name="chat_more">Daugiau</string>
+    <string name="chat_export">Eksportuoti pokalbį</string>
+    <string name="chat_report">Pranešti</string>
+    <string name="chat_block_btn">Blokuoti</string>
+    <string name="chat_unblock_btn">Atblokuoti</string>
+    <string name="chat_clear">Išvalyti pokalbį</string>
+    <string name="chat_add_list">Pridėti į sąrašą</string>
+    <string name="chat_loading">Įkeliama...</string>
+    <string name="chat_no_messages">Nėra žinučių</string>
+    <string name="chat_cancel_recording">← Atšaukti</string>
+    <string name="chat_sending">Siunčiama...</string>
+    <string name="chat_message_hint">Žinutė...</string>
+    <string name="chat_uploading_files">Failų įkėlimas...</string>
+    <string name="chat_blocked_msg">Užblokavote šį kontaktą</string>
+    <string name="msg_deleted">Žinutė ištrinta</string>
+    <string name="msg_edited">redaguota</string>
+    <string name="msg_forwarded">Persiųsta nuo %1$s</string>
+    <string name="msg_play">Leisti</string>
+    <string name="msg_pause">Pristabdyti</string>
+    <string name="msg_file">Failas</string>
+    <string name="msg_location">Mano vieta</string>
+    <string name="msg_saved_to">Išsaugota: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Nepavyko išsaugoti failo</string>
+    <string name="msg_forwarded_to">Persiųsta į %1$d pokalbių</string>
+    <string name="chat_select_all">Pasirinkti viską</string>
+    <string name="chat_edit_msg">Redaguoti žinutę</string>
+    <string name="chat_delete_msg">Ištrinti žinutes?</string>
+    <string name="chat_delete_msg_desc">Bus ištrinta: %1$d. Šio veiksmo atšaukti negalima.</string>
+    <string name="chat_forward">Persiųsti</string>
+    <string name="chat_forward_to">Persiųsti į... (%1$d)</string>
+    <string name="chat_forward_btn">Persiųsti</string>
+    <string name="chat_export_title">Eksportuoti pokalbį</string>
+    <string name="chat_export_desc">Bus eksportuota %1$d žinučių.</string>
+    <string name="chat_export_path">Failas bus išsaugotas Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Eksportuoti</string>
+    <string name="chat_export_success">Eksportuota: %1$s</string>
+    <string name="chat_export_error">Nepavyko eksportuoti</string>
+    <string name="chat_mute_title">Nutildyti pranešimus</string>
+    <string name="chat_mute_1h">1 valandai</string>
+    <string name="chat_mute_8h">8 valandoms</string>
+    <string name="chat_mute_1d">1 dienai</string>
+    <string name="chat_mute_1w">1 savaitei</string>
+    <string name="chat_mute_1m">1 mėnesiui</string>
+    <string name="chat_mute_always">Visada</string>
+    <string name="chat_clear_title">Išvalyti pokalbį?</string>
+    <string name="chat_clear_desc">Visos žinutės bus ištrintos vietiniame įrenginyje.</string>
+    <string name="chat_clear_btn">Išvalyti</string>
+    <string name="chat_block_title">Blokuoti?</string>
+    <string name="chat_block_title_unblock">Atblokuoti?</string>
+    <string name="chat_block_desc_short">Vėl galėsite gauti pranešimus.</string>
+    <string name="chat_block_desc_long">Kontaktas negalės jums rašyti.</string>
+    <string name="chat_block_confirm_btn">Blokuoti</string>
+    <string name="chat_unblock_confirm_btn">Atblokuoti</string>
+    <string name="chat_report_title">Pranešti</string>
+    <string name="chat_report_desc">Pranešimas bus išsiųstas MESA pagalbos tarnybai.</string>
+    <string name="chat_report_reason_spam">Šlamštas</string>
+    <string name="chat_report_reason_abuse">Įžeidimai</string>
+    <string name="chat_report_reason_scam">Sukčiavimas</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Kita</string>
+    <string name="chat_report_comment_hint">Komentaras (neprivaloma)</string>
+    <string name="chat_report_send">Siųsti</string>
+    <string name="chat_report_success">Pranešimas išsiųstas</string>
+    <string name="chat_report_error">Nepavyko išsiųsti pranešimo</string>
+    <string name="chat_search_hint">Ieškoti</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Skambučių kol kas nėra</string>
+    <string name="calls_nothing_found">Nieko nerasta</string>
+    <string name="call_video_prefix">Vaizdo</string>
+    <string name="call_audio_prefix">Garso</string>
+    <string name="call_missed">Praleistas</string>
+    <string name="call_failed">Nepavyko</string>
+    <string name="call_declined">Atmestas</string>
+    <string name="call_answered">Atsiliepta</string>
+    <string name="call_back">Skambinti</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Skambinama...</string>
+    <string name="call_status_incoming">Įeinantis skambutis</string>
+    <string name="call_status_connecting">Jungiamasi...</string>
+    <string name="call_status_declined">Atmestas</string>
+    <string name="call_status_canceled">Atšauktas</string>
+    <string name="call_status_missed">Praleistas</string>
+    <string name="call_status_ended">Baigtas · %1$s</string>
+    <string name="call_decline_btn">Atmesti</string>
+    <string name="call_answer_btn">Atsiliepti</string>
+    <string name="call_cancel_btn">Atšaukti</string>
+    <string name="call_end_btn">Baigti</string>
+    <string name="call_unknown_user">Naudotojas</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profilis</string>
+    <string name="profile_more">Daugiau</string>
+    <string name="profile_online">prisijungęs</string>
+    <string name="profile_last_seen_recently">paskutinį kartą matytas neseniai</string>
+    <string name="profile_last_seen_just_now">paskutinį kartą matytas ką tik</string>
+    <string name="profile_last_seen_mins">paskutinį kartą matytas prieš %1$d min.</string>
+    <string name="profile_last_seen_at">paskutinį kartą matytas %1$s</string>
+    <string name="profile_call">Skambutis</string>
+    <string name="profile_video">Vaizdo</string>
+    <string name="profile_search">Ieškoti</string>
+    <string name="profile_media">Medija, nuorodos ir dok.</string>
+    <string name="profile_notifications">Pranešimai</string>
+    <string name="profile_no_common_groups">Bendrų grupių nėra</string>
+    <string name="profile_create_group">Sukurti grupę su kontaktu</string>
+    <string name="profile_add_to_groups">Pridėti į grupes</string>
+    <string name="profile_add_favorites">Pridėti į parankinius</string>
+    <string name="profile_add_list">Pridėti į sąrašą</string>
+    <string name="profile_clear_chat">Išvalyti pokalbį</string>
+    <string name="profile_block_user">Blokuoti: %1$s</string>
+    <string name="profile_unblock_user">Atblokuoti: %1$s</string>
+    <string name="profile_report_user">Pranešti apie %1$s</string>
+    <string name="profile_clear_chat_confirm">Išvalyti pokalbį?</string>
+    <string name="profile_clear_chat_desc">Visos žinutės šiame pokalbyje bus ištrintos.</string>
+    <string name="profile_clear_btn">Išvalyti</string>
+    <string name="profile_unblock_confirm">Atblokuoti kontaktą?</string>
+    <string name="profile_block_confirm">Blokuoti kontaktą?</string>
+    <string name="profile_unblock_desc">Vėl galėsite gauti pranešimus.</string>
+    <string name="profile_block_desc">Kontaktas negalės jums siųsti žinučių ar skambinti.</string>
+    <string name="profile_unblock_btn">Atblokuoti</string>
+    <string name="profile_block_btn">Blokuoti</string>
+    <string name="profile_report_title">Pranešti</string>
+    <string name="profile_report_desc">Pranešimas bus išsiųstas MESA pagalbos tarnybai.</string>
+    <string name="profile_report_send">Siųsti</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galerija</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Vaizdo įrašas</string>
+    <string name="attach_file">Failas</string>
+    <string name="attach_location">Vieta</string>
+    <string name="attach_contact">Kontaktas</string>
+    <string name="attach_camera_toast">Kamera pasiekiama per galeriją</string>
+    <string name="attach_sheet_gallery">Galerija</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Vaizdo įrašas</string>
+    <string name="attach_sheet_file">Failas</string>
+    <string name="attach_sheet_location">Vieta</string>
+    <string name="attach_sheet_contact">Kontaktas</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Bendruomenių kol kas nėra</string>
+    <string name="comm_empty_subtitle">Sukurkite grupę ar kanalą viršutiniame meniu</string>
+    <string name="comm_nothing_found">Nieko nerasta</string>
+    <string name="comm_members_count">%1$d narių</string>
+    <string name="comm_subscribers_count">%1$d prenumeratorių</string>
+    <string name="comm_info">Informacija</string>
+    <string name="comm_admin_only">Tik administratoriai gali skelbti</string>
+    <string name="comm_selected_only">Tik pasirinkti nariai gali rašyti</string>
+    <string name="newchat_title">Pasirinkti</string>
+    <string name="newchat_contacts_count">%1$d kontaktų</string>
+    <string name="newchat_new_contact">Naujas kontaktas</string>
+    <string name="newchat_new_community">Nauja bendruomenė</string>
+    <string name="newchat_invite">Pakviesti draugą</string>
+    <string name="newchat_mesa_contacts">Kontaktai MESA</string>
+    <string name="newchat_no_mesa_contacts">MESA kontaktų kol kas nėra</string>
+    <string name="newchat_all_contacts">Visi kontaktai</string>
+    <string name="newchat_all_in_mesa">Visi kontaktai jau yra MESA</string>
+    <string name="newchat_invite_btn">Pakviesti</string>
+    <string name="newchat_qr_invalid">Tai ne MESA QR kodas</string>
+    <string name="newchat_qr_added">Kontaktas pridėtas</string>
+    <string name="newchat_qr_exists">Kontaktas jau egzistuoja</string>
+    <string name="newchat_share_error">Nepavyko bendrinti</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Išvaizda</string>
+    <string name="appearance_wallpaper">Pokalbio fonas</string>
+    <string name="appearance_wallpaper_desc">Fonas žinučių srityje</string>
+    <string name="appearance_theme">Programėlės tema</string>
+    <string name="appearance_selected_theme">Pasirinkta tema: %1$s</string>
+    <string name="appearance_preview">Peržiūra</string>
+    <string name="appearance_settings">Nustatymai</string>
+    <string name="appearance_use_bg">Naudoti foną</string>
+    <string name="appearance_pick_gallery">Pasirinkti iš galerijos</string>
+    <string name="appearance_reset_bg">Atkurti foną</string>
+    <string name="appearance_reset_bg_desc">Grįžti prie temos spalvos</string>
+    <string name="appearance_use_bg_desc">Rodyti žinučių srityje</string>
+    <string name="appearance_pick_first">Pirmiausia pasirinkite foną</string>
+    <string name="appearance_custom_img">Pasirinktinis vaizdas</string>
+    <string name="appearance_wallpaper_set">Fonas nustatytas</string>
+    <string name="appearance_preview_msg">Kaip atrodys pokalbis</string>
+    <string name="appearance_sent_msg">Puiku!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Saugykla</string>
+    <string name="data_mgmt">Tvarkyti saugyklą</string>
+    <string name="data_clear_cache">Išvalyti podėlį</string>
+    <string name="data_app_settings">Programėlės nustatymai</string>
+    <string name="data_app_settings_desc">Leidimai, baterija, atmintis</string>
+    <string name="data_auto_download">Automatinis medijos atsisiuntimas</string>
+    <string name="data_auto_desc">Viskas, kas pažymėta, bus automatiškai atsisiunčiama. Balso žinutės atsisiunčiamos visada.</string>
+    <string name="data_mobile">Mobilieji duomenys</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Tarptinklinis ryšys</string>
+    <string name="data_none">Nėra</string>
+    <string name="data_clear_cache_confirm">Išvalyti podėlį?</string>
+    <string name="data_clear_cache_desc">Bus atlaisvinta %1$s. Žinutės ar medijos failai nebus ištrinti.</string>
+    <string name="data_clear_btn">Išvalyti</string>
+    <string name="data_occupied">užimta programėlės</string>
+    <string name="data_by_category">Pagal kategorijas</string>
+    <string name="data_clear_all">Išvalyti podėlį ir laikinus duomenis</string>
+    <string name="data_clear_category_confirm">Išvalyti?</string>
+    <string name="data_clear_category_desc">Bus ištrintas „%1$s“ (%2$s) turinys.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Pagalba ir atsiliepimai</string>
+    <string name="help_center">Pagalbos centras</string>
+    <string name="help_center_desc">Pagalba, atsiliepimai, susisiekite su mumis</string>
+    <string name="help_terms">Sąlygos ir privatumo politika</string>
+    <string name="help_report">Pranešti apie kanalus</string>
+    <string name="help_about">Apie programėlę</string>
+    <string name="help_faq">Dažnai užduodami klausimai</string>
+    <string name="help_feedback">Siųsti atsiliepimą</string>
+    <string name="help_feedback_desc">Pasakykite, kas jums patinka ar ką reikėtų patobulinti.</string>
+    <string name="help_contact_hint">Kontaktas (el. paštas ar telefonas)</string>
+    <string name="help_message_hint">Žinutė</string>
+    <string name="help_message_placeholder">Aprašykite problemą...</string>
+    <string name="help_send_btn">Siųsti</string>
+    <string name="help_thanks">✓ Ačiū! Jūsų atsiliepimas išsiųstas.</string>
+    <string name="help_contact_direct">Susisiekti tiesiogiai</string>
+    <string name="help_support_email">Pagalbos el. paštas</string>
+    <string name="help_version">Versija %1$s</string>
+    <string name="help_developed">Sukurta SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Įveskite žinutę</string>
+    <string name="help_session_err">Sesija baigėsi. Prisijunkite iš naujo.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Pranešimai</string>
+    <string name="notif_enable">Pranešimai</string>
+    <string name="notif_enable_desc">Rodyti pranešimus apie naujas žinutes</string>
+    <string name="notif_sound">Garsas</string>
+    <string name="notif_sound_desc">Leisti garsą gavus naują žinutę</string>
+    <string name="notif_sound_pick">Pranešimo garsas</string>
+    <string name="notif_vibe">Vibracija</string>
+    <string name="notif_vibe_desc">Vibruoti gavus naują žinutę</string>
+    <string name="notif_preview">Rodyti tekstą</string>
+    <string name="notif_preview_desc">Rodyti žinutės tekstą pranešime</string>
+    <string name="notif_calls">Skambučiai</string>
+    <string name="notif_ringtone">Skambėjimo tonas</string>
+    <string name="notif_vibe_on">Įjungta</string>
+    <string name="notif_vibe_off">Išjungta</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privatumas</string>
+    <string name="privacy_who_sees">Kas mato mano asmeninę informaciją</string>
+    <string name="privacy_last_seen">Paskutinis matymas &amp; prisijungimas</string>
+    <string name="privacy_profile_photo">Profilio nuotrauka</string>
+    <string name="privacy_info">Informacija</string>
+    <string name="privacy_links">Nuorodos</string>
+    <string name="privacy_read_receipts">Perskaitymo patvirtinimai</string>
+    <string name="privacy_read_receipts_desc">Jei išjungsite perskaitymo patvirtinimus, negalėsite jų siųsti ir gauti.</string>
+    <string name="privacy_calls">Skambučiai</string>
+    <string name="privacy_calls_desc">Nutildyti nežinomus numerius</string>
+    <string name="privacy_contacts">Kontaktai</string>
+    <string name="privacy_contacts_desc">Užblokuotos paskyros</string>
+    <string name="privacy_everyone">Visi</string>
+    <string name="privacy_my_contacts">Mano kontaktai</string>
+    <string name="privacy_nobody">Niekas</string>
+    <string name="privacy_mute_unknown">Nutildyti nežinomus numerius</string>
+    <string name="privacy_mute_unknown_desc">Skambučių iš nežinomų numerių garsas bus nutildytas.</string>
+    <string name="privacy_blocked_title">Užblokuoti kontaktai</string>
+    <string name="privacy_blocked_empty">Užblokuotų kontaktų nėra</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Dažni kontaktai</string>
+    <string name="updates_active_comms">Aktyvios bendruomenės</string>
+    <string name="updates_msg_count">%1$d žinučių</string>
+    <string name="updates_empty">Dabartiniai kontaktai bus rodomi čia</string>
+    <string name="updates_no_found">Nieko nerasta</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Persiųsti į...</string>
+    <string name="forward_title_count">Persiųsti į... (%1$d)</string>
+    <string name="forward_btn">Persiųsti</string>
+    <string name="forward_not_found">Nieko nerasta</string>
+    <string name="forward_community">Bendruomenė</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Medija</string>
+    <string name="media_image">Vaizdas</string>
+    <string name="media_video">Vaizdo įrašas</string>
+    <string name="media_file">Failas</string>
+    <string name="media_error">Nepavyko įkelti failo</string>
+    <string name="media_retry">Bandyti dar kartą</string>
+    <string name="media_open">Atidaryti</string>
+    <string name="media_open_error">Nepavyko atidaryti failo</string>
+    <string name="media_no_media">Medijos kol kas nėra</string>
+    <string name="media_no_media_desc">Nuotraukos, vaizdo įrašai ir dokumentai bus rodomi čia</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Siųsti į MESA</string>
+    <string name="share_sent">Išsiųsta</string>
+    <string name="share_error">Klaida: %1$s</string>
+    <string name="share_no_chats">Nėra pokalbių, į kuriuos siųsti</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Nauja grupė</string>
+    <string name="create_new_channel">Naujas kanalas</string>
+    <string name="create_type">Tipas</string>
+    <string name="create_group">Grupė</string>
+    <string name="create_channel">Kanalas</string>
+    <string name="create_title">Pavadinimas *</string>
+    <string name="create_desc">Aprašymas (neprivaloma)</string>
+    <string name="create_visibility">Narių matomumas</string>
+    <string name="create_visibility_list">Narių sąrašas</string>
+    <string name="create_open">Atviras</string>
+    <string name="create_closed">Uždaras</string>
+    <string name="create_write">Kas gali rašyti</string>
+    <string name="create_write_perm">Leidimas</string>
+    <string name="create_all">Visi nariai</string>
+    <string name="create_admins">Tik administratoriai</string>
+    <string name="create_selected">Pasirinkti nariai</string>
+    <string name="create_members">Nariai (%1$d)</string>
+    <string name="create_subscribers">Prenumeratoriai (%1$d)</string>
+    <string name="create_no_contacts">Kontaktų nerasta</string>
+    <string name="create_btn">Sukurti</string>
+    <string name="create_error">Kūrimo klaida</string>
+    <string name="create_choose_photo">Pasirinkti nuotrauką</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanalas</string>
+    <string name="comm_detail_group">Grupė</string>
+    <string name="comm_detail_edit">Redaguoti</string>
+    <string name="comm_detail_open_chat">Atidaryti pokalbį</string>
+    <string name="comm_detail_open_channel">Atidaryti kanalą</string>
+    <string name="comm_detail_can_write">Galite rašyti</string>
+    <string name="comm_detail_admins_only">Tik administratoriai gali rašyti</string>
+    <string name="comm_detail_write_perm">Kas gali rašyti</string>
+    <string name="comm_detail_visibility">Narių matomumas</string>
+    <string name="comm_detail_members">Nariai</string>
+    <string name="comm_detail_members_hidden">Narių sąrašas paslėptas</string>
+    <string name="comm_detail_add_members">Pridėti narius</string>
+    <string name="comm_detail_add_subscribers">Pridėti prenumeratorių</string>
+    <string name="comm_detail_remove">Pašalinti</string>
+    <string name="comm_detail_delete">Ištrinti bendruomenę</string>
+    <string name="comm_detail_leave">Palikti bendruomenę</string>
+    <string name="comm_detail_delete_confirm">Ištrinti bendruomenę?</string>
+    <string name="comm_detail_delete_desc">Visos žinutės ir nariai bus ištrinti.</string>
+    <string name="comm_detail_leave_confirm">Palikti bendruomenę?</string>
+    <string name="comm_detail_leave_desc">Daugiau negalėsite matyti šios bendruomenės žinučių.</string>
+    <string name="comm_detail_leave_btn">Palikti</string>
+    <string name="comm_detail_role_owner">Savininkas</string>
+    <string name="comm_detail_role_admin">Administratorius</string>
+    <string name="comm_detail_role_member">Narys</string>
+    <string name="comm_detail_role_subscriber">Prenumeratorius</string>
+    <string name="comm_detail_verification">Patvirtinimas</string>
+    <string name="comm_detail_verified">Oficialus kanalas</string>
+    <string name="comm_detail_req_ver">Prašyti oficialaus statuso</string>
+    <string name="comm_detail_ver_pending">Svarstoma</string>
+    <string name="comm_detail_ver_rejected">Atmesta — spustelėkite, kad pateiktumėte dar kartą</string>
+    <string name="comm_detail_ver_confirmed">Patvirtinta</string>
+    <string name="comm_detail_edit_title">Redaguoti</string>
+    <string name="comm_detail_edit_name">Pavadinimas</string>
+    <string name="comm_detail_edit_desc_hint">Aprašymas</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Parankiniai</string>
+    <string name="favorites_empty">Parankiniuose kol kas nieko nėra</string>
+    <string name="favorites_person">Asmuo</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Sąrašai</string>
+    <string name="lists_empty">Sąrašas tuščias</string>
+    <string name="lists_empty_desc">Pridėkite pokalbių į šį sąrašą</string>
+    <string name="lists_items_count">%1$d elementų</string>
+    <string name="lists_add_to">Pridėti į sąrašą</string>
+    <string name="lists_no_custom">Dar neturite pasirinktinių sąrašų. Sukurkite sąrašą skiltyje Nustatymai → Sąrašai.</string>
+    <string name="lists_select_lists">Pasirinkti sąrašus</string>
+    <string name="lists_edit">Redaguoti</string>
+    <string name="lists_list_filter_desc">Bet kuris jūsų sukurtas sąrašas tampa filtru viršutinėje skirtuko „Pokalbiai“ dalyje.</string>
+    <string name="lists_create_custom">Sukurti pasirinktinį sąrašą</string>
+    <string name="lists_your_lists">Jūsų sąrašai</string>
+    <string name="lists_available_presets">Galimi išankstiniai nustatymai</string>
+    <string name="lists_preset_desc">Jei ištrinsite vieną iš iš anksto nustatytų sąrašų, jis bus pasiekiamas čia.</string>
+    <string name="lists_click_to_restore">Palieskite, kad atkurtumėte sąrašą</string>
+    <string name="lists_new_list">Naujas sąrašas</string>
+    <string name="lists_enter_name_desc">Įveskite sąrašo pavadinimą. Pvz.: „Darbas“, „Šeima“.</string>
+    <string name="lists_name">Pavadinimas</string>
+    <string name="lists_too_short">Pavadinimas per trumpas</string>
+    <string name="lists_create_btn">Sukurti</string>
+    <string name="lists_preset">Išankstinis nustatymas</string>
+    <string name="lists_empty_subtitle">Sąrašas tuščias</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Mano QR kodas</string>
+    <string name="qr_show_to_add">Parodykite šį QR kodą, kad jus pridėtų prie MESA</string>
+    <string name="qr_failed">Nepavyko sukurti QR kodo</string>
+    <string name="qr_name">Vardas</string>
+    <string name="qr_phone">Telefonas</string>
+    <string name="qr_email">El. paštas</string>
+    <string name="qr_not_specified">Nenurodyta</string>
+    <string name="qr_code_desc">QR kodas</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Serverio adresas</string>
+    <string name="login_username">Naudotojo vardas</string>
+    <string name="login_password">Slaptažodis</string>
+    <string name="login_btn">Prisijungti</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Patvirtinimas</string>
+    <string name="verify_req_title">Patvirtinimo užklausa</string>
+    <string name="verify_req_desc">Užpildykite formą ir pridėkite dokumentus, patvirtinančius „%1$s“ oficialų statusą.</string>
+    <string name="verify_contact">Kontaktinis asmuo</string>
+    <string name="verify_contact_hint">Telefonas arba el. paštas</string>
+    <string name="verify_reason">Patvirtinimo priežastis</string>
+    <string name="verify_reason_hint">Aprašykite, kodėl jūsų kanalas / bendruomenė turėtų būti patvirtinti</string>
+    <string name="verify_docs">Dokumentai (iki %1$d, iki %2$s kiekvienas)</string>
+    <string name="verify_attach">Pridėti dokumentą</string>
+    <string name="verify_submit">Pateikti užklausą</string>
+    <string name="verify_pending_title">Užklausa svarstoma</string>
+    <string name="verify_pending_desc">Peržiūrėsime dokumentus ir netrukus susisieksime.</string>
+    <string name="verify_docs_attached">Pridėta dokumentų: %1$d</string>
+    <string name="verify_approved_title">Bendruomenė patvirtinta</string>
+    <string name="verify_approved_desc">Sveikiname! Jūsų kanalas / bendruomenė gavo oficialų statusą.</string>
+    <string name="verify_rejected_title">Užklausa atmesta</string>
+    <string name="verify_rejected_desc">Užklausa buvo atmesta. Patikrinkite dokumentus ir bandykite dar kartą.</string>
+    <string name="verify_resubmit">Pateikti iš naujo</string>
+    <string name="verify_contact_err">Nurodykite kontaktą</string>
+    <string name="verify_reason_err">Aprašykite priežastį</string>
+    <string name="verify_submit_err">Nepavyko pateikti užklausos</string>
+    <string name="verify_docs_err">Užklausa išsiųsta, bet %1$d dokumentų(-ai) neįkelti</string>
+    <string name="verify_submit_ok">Užklausa išsiųsta</string>
+    <string name="verify_file_too_large">%1$s: didesnis nei %2$s</string>
+    <string name="btn_cancel">Atšaukti</string>
+<string name="btn_ok">Gerai</string>
+<string name="btn_delete">Ištrinti</string>
+<string name="qr_scan_title">Nuskaityti QR kodą</string>
+<string name="qr_scan_hint">Nukreipkite į MESA QR kodą</string>
+<string name="qr_scan_frame">Įdėkite QR kodą į kameros langą</string>
+    <string name="about_terms">Naudojimo sąlygos</string>
+<string name="about_pd">Asmens duomenų politika</string>
+<string name="about_privacy">Privatumo politika</string>
+    
+    <string name="update_dialog_title">Pieejams atjauninājums</string>
+<string name="update_dialog_message">Ir pieejama jauna lietotnes versija: %1$s\n\nMēs iesakām atjaunināt stabilu darbību.</string>
+<string name="update_dialog_downloading">Lejupielāde: %1$d%%</string>
+<string name="update_dialog_btn_update">Lejupielādēt un instalēt</string>
+<string name="update_dialog_btn_later">Vēlāk</string>
+<string name="crash_dialog_title">Lietojumprogrammas kļūda</string>
+<string name="settings_language">Valoda</string>
+<string name="settings_language_desc">Mainīt lietotnes valodu</string>
+</resources>

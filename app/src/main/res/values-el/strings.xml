@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Ακύρωση</string>
+    <string name="common_delete">Διαγραφή</string>
+    <string name="common_close">Κλείσιμο</string>
+    <string name="common_search">Αναζήτηση</string>
+    <string name="common_yesterday">Χθες</string>
+    <string name="common_today">Σήμερα</string>
+    <string name="common_no_messages">Κανένα μήνυμα</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Αποθήκευση</string>
+    <string name="common_error">Σφάλμα</string>
+    <string name="common_loading">Φόρτωση...</string>
+    <string name="common_back">Πίσω</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Σύνδεση στον λογαριασμό</string>
+    <string name="auth_register_subtitle">Δημιουργία λογαριασμού</string>
+    <string name="auth_forgot_subtitle">Ανάκτηση κωδικού πρόσβασης</string>
+    <string name="auth_tab_phone">Τηλέφωνο</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Όνομα</string>
+    <string name="auth_last_name">Επώνυμο</string>
+    <string name="auth_password">Κωδικός πρόσβασης (ελάχ. %1$d χαρακτήρες)</string>
+    <string name="auth_new_password">Νέος κωδικός πρόσβασης (ελάχ. %1$d χαρακτήρες)</string>
+    <string name="auth_phone_number">Αριθμός τηλεφώνου</string>
+    <string name="auth_reset_phone">Αριθμός για επαναφορά</string>
+    <string name="auth_login_btn">Σύνδεση</string>
+    <string name="auth_register_btn">Εγγραφή</string>
+    <string name="auth_get_code_btn">Λήψη κωδικού</string>
+    <string name="auth_change_pass_btn">Αλλαγή κωδικού</string>
+    <string name="auth_or">ή</string>
+    <string name="auth_google_login">Σύνδεση με Google</string>
+    <string name="auth_google_register">Εγγραφή με Google</string>
+    <string name="auth_forgot_pass">Ξεχάσατε τον κωδικό;</string>
+    <string name="auth_no_account">Δεν έχετε λογαριασμό; Εγγραφείτε</string>
+    <string name="auth_have_account">Έχετε ήδη λογαριασμό; Συνδεθείτε</string>
+    <string name="auth_back_to_login">Επιστροφή στη σύνδεση</string>
+    <string name="auth_terms_text">Συμφωνώ με τους </string>
+    <string name="auth_terms_link">όρους χρήσης</string>
+    <string name="auth_privacy_link">πολιτική απορρήτου</string>
+    <string name="auth_and">και την </string>
+    <string name="auth_pd_link">πολιτική προσωπικών δεδομένων</string>
+    <string name="auth_legal_info">Νομικές πληροφορίες</string>
+    <string name="auth_terms_short">Όροι</string>
+    <string name="auth_pd_short">Προσ. δεδομένα</string>
+    <string name="auth_privacy_short">Απόρρητο</string>
+    <string name="select_country">Επιλέξτε χώρα</string>
+    <string name="search">Αναζήτηση...</string>
+    <string name="close">Κλείσιμο</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_account">Λογαριασμός</string>
+    <string name="settings_account_desc">Ασφάλεια, αλλαγή αριθμού</string>
+    <string name="settings_privacy">Απόρρητο</string>
+    <string name="settings_privacy_desc">Αποκλεισμένοι λογαριασμοί, εξαφανιζόμενα μηνύματα</string>
+    <string name="settings_lists">Λίστες</string>
+    <string name="settings_lists_desc">Διαχείριση επαφών και ομάδων</string>
+    <string name="settings_appearance">Εμφάνιση</string>
+    <string name="settings_appearance_desc">Θέμα συνομιλίας, εικονίδιο εφαρμογής</string>
+    <string name="settings_notifications">Ειδοποιήσεις</string>
+    <string name="settings_notifications_desc">Ήχοι μηνυμάτων, ομάδων και κλήσεων</string>
+    <string name="settings_data">Δεδομένα και αποθήκευση</string>
+    <string name="settings_data_desc">Χρήση δικτύου, αυτόματη λήψη</string>
+    <string name="settings_help">Βοήθεια και σχόλια</string>
+    <string name="settings_help_desc">Κέντρο βοήθειας, επικοινωνήστε μαζί μας</string>
+    <string name="settings_version">Έκδοση %1$s</string>
+    <string name="settings_user_fallback">Χρήστης MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Κοινή χρήση λογαριασμού</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Όνομα και επώνυμο</string>
+    <string name="acc_phone">Αλλαγή αριθμού τηλεφώνου</string>
+    <string name="acc_delete">Διαγραφή λογαριασμού</string>
+    <string name="acc_logout">Αποσύνδεση</string>
+    <string name="acc_logout_confirm">Είστε σίγουροι ότι θέλετε να αποσυνδεθείτε; Θα πρέπει να εισαγάγετε ξανά τον αριθμό τηλεφώνου και τον κωδικό πρόσβασής σας.</string>
+    <string name="acc_logout_btn">Αποσύνδεση</string>
+    <string name="btn_save">Αποθήκευση</string>
+    <string name="session_expired">Η συνεδρία έληξε</string>
+    <string name="error_occurred">Σφάλμα</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Συνομιλίες</string>
+    <string name="tab_updates">Ενημερώσεις</string>
+    <string name="tab_communities">Κοινότητες</string>
+    <string name="tab_calls">Κλήσεις</string>
+    <string name="menu_new_group">Νέα ομάδα</string>
+    <string name="menu_new_channel">Νέο κανάλι</string>
+    <string name="menu_favorites">Αγαπημένα</string>
+    <string name="menu_read_all">Σήμανση όλων ως αναγνωσμένων</string>
+    <string name="menu_settings">Ρυθμίσεις</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Δεν υπάρχουν συνομιλίες ακόμα</string>
+    <string name="chats_empty_subtitle">Πατήστε \"+\" για να ξεκινήσετε</string>
+    <string name="chats_nothing_found">Δεν βρέθηκε τίποτα</string>
+    <string name="chat_mark_read">Σήμανση ως αναγνωσμένο</string>
+    <string name="chat_delete">Διαγραφή συνομιλίας</string>
+    <string name="chat_block">Αποκλεισμός</string>
+    <string name="chat_info">Πληροφορίες</string>
+    <string name="chat_delete_confirm">Διαγραφή συνομιλίας;</string>
+    <string name="chat_delete_desc">Η συνομιλία θα διαγραφεί από αυτήν τη συσκευή και από τον διακομιστή.</string>
+    <string name="chat_block_confirm">Αποκλεισμός;</string>
+    <string name="chat_block_desc">Η επαφή δεν θα μπορεί να σας γράψει, να σας καλέσει ή να δει την κατάστασή σας.</string>
+    <string name="chat_media_voice">🎤 Φωνητικό μήνυμα</string>
+    <string name="chat_media_image">🖼 Εικόνα</string>
+    <string name="chat_media_video">🎥 Βίντεο</string>
+    <string name="chat_media_doc">📎 Έγγραφο</string>
+    <string name="chat_media_location">📍 Τοποθεσία</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">πληκτρολογεί...</string>
+    <string name="chat_online">σε σύνδεση</string>
+    <string name="chat_connecting">σύνδεση...</string>
+    <string name="chat_profile">Προφίλ</string>
+    <string name="chat_media_menu">Πολυμέσα</string>
+    <string name="chat_mute">Σίγαση</string>
+    <string name="chat_unmute">Ενεργοποίηση ήχου</string>
+    <string name="chat_more">Περισσότερα</string>
+    <string name="chat_export">Εξαγωγή συνομιλίας</string>
+    <string name="chat_report">Αναφορά</string>
+    <string name="chat_block_btn">Αποκλεισμός</string>
+    <string name="chat_unblock_btn">Άρση αποκλεισμού</string>
+    <string name="chat_clear">Εκκαθάριση συνομιλίας</string>
+    <string name="chat_add_list">Προσθήκη στη λίστα</string>
+    <string name="chat_loading">Φόρτωση...</string>
+    <string name="chat_no_messages">Κανένα μήνυμα</string>
+    <string name="chat_cancel_recording">← Ακύρωση</string>
+    <string name="chat_sending">Αποστολή...</string>
+    <string name="chat_message_hint">Μήνυμα...</string>
+    <string name="chat_uploading_files">Μεταφόρτωση αρχείων...</string>
+    <string name="chat_blocked_msg">Έχετε αποκλείσει αυτήν την επαφή</string>
+    <string name="msg_deleted">Το μήνυμα διαγράφηκε</string>
+    <string name="msg_edited">επεξεργασμένο</string>
+    <string name="msg_forwarded">Προωθήθηκε από %1$s</string>
+    <string name="msg_play">Αναπαραγωγή</string>
+    <string name="msg_pause">Παύση</string>
+    <string name="msg_file">Αρχείο</string>
+    <string name="msg_location">Η τοποθεσία μου</string>
+    <string name="msg_saved_to">Αποθηκεύτηκε: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Αποτυχία αποθήκευσης αρχείου</string>
+    <string name="msg_forwarded_to">Προωθήθηκε σε %1$d συνομιλίες</string>
+    <string name="chat_select_all">Επιλογή όλων</string>
+    <string name="chat_edit_msg">Επεξεργασία μηνύματος</string>
+    <string name="chat_delete_msg">Διαγραφή μηνυμάτων;</string>
+    <string name="chat_delete_msg_desc">Θα διαγραφούν: %1$d. Η ενέργεια δεν αναιρείται.</string>
+    <string name="chat_forward">Προώθηση</string>
+    <string name="chat_forward_to">Προώθηση σε... (%1$d)</string>
+    <string name="chat_forward_btn">Προώθηση</string>
+    <string name="chat_export_title">Εξαγωγή συνομιλίας</string>
+    <string name="chat_export_desc">Θα εξαχθούν %1$d μηνύματα.</string>
+    <string name="chat_export_path">Το αρχείο θα αποθηκευτεί στο Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Εξαγωγή</string>
+    <string name="chat_export_success">Εξήχθη: %1$s</string>
+    <string name="chat_export_error">Η εξαγωγή απέτυχε</string>
+    <string name="chat_mute_title">Σίγαση ειδοποιήσεων</string>
+    <string name="chat_mute_1h">1 ώρα</string>
+    <string name="chat_mute_8h">8 ώρες</string>
+    <string name="chat_mute_1d">1 ημέρα</string>
+    <string name="chat_mute_1w">1 εβδομάδα</string>
+    <string name="chat_mute_1m">1 μήνας</string>
+    <string name="chat_mute_always">Πάντα</string>
+    <string name="chat_clear_title">Εκκαθάριση συνομιλίας;</string>
+    <string name="chat_clear_desc">Όλα τα μηνύματα θα διαγραφούν τοπικά.</string>
+    <string name="chat_clear_btn">Εκκαθάριση</string>
+    <string name="chat_block_title">Αποκλεισμός;</string>
+    <string name="chat_block_title_unblock">Άρση αποκλεισμού;</string>
+    <string name="chat_block_desc_short">Θα μπορείτε να λαμβάνετε ξανά μηνύματα.</string>
+    <string name="chat_block_desc_long">Η επαφή δεν θα μπορεί να σας γράψει.</string>
+    <string name="chat_block_confirm_btn">Αποκλεισμός</string>
+    <string name="chat_unblock_confirm_btn">Άρση αποκλεισμού</string>
+    <string name="chat_report_title">Αναφορά</string>
+    <string name="chat_report_desc">Η αναφορά θα σταλεί στην υποστήριξη MESA.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Κατάχρηση</string>
+    <string name="chat_report_reason_scam">Απάτη</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Άλλο</string>
+    <string name="chat_report_comment_hint">Σχόλιο (προαιρετικό)</string>
+    <string name="chat_report_send">Αποστολή</string>
+    <string name="chat_report_success">Η αναφορά στάλθηκε</string>
+    <string name="chat_report_error">Αποτυχία αποστολής αναφοράς</string>
+    <string name="chat_search_hint">Αναζήτηση</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Δεν υπάρχουν κλήσεις ακόμα</string>
+    <string name="calls_nothing_found">Δεν βρέθηκε τίποτα</string>
+    <string name="call_video_prefix">Βίντεο</string>
+    <string name="call_audio_prefix">Ήχος</string>
+    <string name="call_missed">Αναπάντητη</string>
+    <string name="call_failed">Αποτυχημένη</string>
+    <string name="call_declined">Απορρίφθηκε</string>
+    <string name="call_answered">Απαντήθηκε</string>
+    <string name="call_back">Κλήση</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Κλήση...</string>
+    <string name="call_status_incoming">Εισερχόμενη κλήση</string>
+    <string name="call_status_connecting">Σύνδεση...</string>
+    <string name="call_status_declined">Απορρίφθηκε</string>
+    <string name="call_status_canceled">Ακυρώθηκε</string>
+    <string name="call_status_missed">Αναπάντητη</string>
+    <string name="call_status_ended">Τερματίστηκε · %1$s</string>
+    <string name="call_decline_btn">Απόρριψη</string>
+    <string name="call_answer_btn">Απάντηση</string>
+    <string name="call_cancel_btn">Ακύρωση</string>
+    <string name="call_end_btn">Τερματισμός</string>
+    <string name="call_unknown_user">Χρήστης</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Προφίλ</string>
+    <string name="profile_more">Περισσότερα</string>
+    <string name="profile_online">σε σύνδεση</string>
+    <string name="profile_last_seen_recently">προβολή πρόσφατα</string>
+    <string name="profile_last_seen_just_now">προβολή μόλις τώρα</string>
+    <string name="profile_last_seen_mins">προβολή πριν από %1$d λεπτά</string>
+    <string name="profile_last_seen_at">προβολή στις %1$s</string>
+    <string name="profile_call">Κλήση</string>
+    <string name="profile_video">Βίντεο</string>
+    <string name="profile_search">Αναζήτηση</string>
+    <string name="profile_media">Πολυμέσα, σύνδεσμοι και έγγραφα</string>
+    <string name="profile_notifications">Ειδοποιήσεις</string>
+    <string name="profile_no_common_groups">Δεν υπάρχουν κοινές ομάδες</string>
+    <string name="profile_create_group">Δημιουργία ομάδας με επαφή</string>
+    <string name="profile_add_to_groups">Προσθήκη σε ομάδες</string>
+    <string name="profile_add_favorites">Προσθήκη στα Αγαπημένα</string>
+    <string name="profile_add_list">Προσθήκη στη λίστα</string>
+    <string name="profile_clear_chat">Εκκαθάριση συνομιλίας</string>
+    <string name="profile_block_user">Αποκλεισμός: %1$s</string>
+    <string name="profile_unblock_user">Άρση αποκλεισμού: %1$s</string>
+    <string name="profile_report_user">Αναφορά %1$s</string>
+    <string name="profile_clear_chat_confirm">Εκκαθάριση συνομιλίας;</string>
+    <string name="profile_clear_chat_desc">Όλα τα μηνύματα σε αυτήν τη συνομιλία θα διαγραφούν.</string>
+    <string name="profile_clear_btn">Εκκαθάριση</string>
+    <string name="profile_unblock_confirm">Άρση αποκλεισμού επαφής;</string>
+    <string name="profile_block_confirm">Αποκλεισμός επαφής;</string>
+    <string name="profile_unblock_desc">Θα μπορείτε να λαμβάνετε μηνύματα ξανά.</string>
+    <string name="profile_block_desc">Η επαφή δεν θα μπορεί να σας στέλνει μηνύματα ή να σας καλεί.</string>
+    <string name="profile_unblock_btn">Άρση αποκλεισμού</string>
+    <string name="profile_block_btn">Αποκλεισμός</string>
+    <string name="profile_report_title">Αναφορά</string>
+    <string name="profile_report_desc">Η αναφορά θα σταλεί στην υποστήριξη MESA.</string>
+    <string name="profile_report_send">Αποστολή</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Συλλογή</string>
+    <string name="attach_camera">Κάμερα</string>
+    <string name="attach_video">Βίντεο</string>
+    <string name="attach_file">Αρχείο</string>
+    <string name="attach_location">Τοποθεσία</string>
+    <string name="attach_contact">Επαφή</string>
+    <string name="attach_camera_toast">Η κάμερα είναι διαθέσιμη μέσω της συλλογής</string>
+    <string name="attach_sheet_gallery">Συλλογή</string>
+    <string name="attach_sheet_camera">Κάμερα</string>
+    <string name="attach_sheet_video">Βίντεο</string>
+    <string name="attach_sheet_file">Αρχείο</string>
+    <string name="attach_sheet_location">Τοποθεσία</string>
+    <string name="attach_sheet_contact">Επαφή</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Δεν υπάρχουν κοινότητες ακόμα</string>
+    <string name="comm_empty_subtitle">Δημιουργήστε μια ομάδα ή κανάλι από το μενού</string>
+    <string name="comm_nothing_found">Δεν βρέθηκε τίποτα</string>
+    <string name="comm_members_count">%1$d μέλη</string>
+    <string name="comm_subscribers_count">%1$d συνδρομητές</string>
+    <string name="comm_info">Πληροφορίες</string>
+    <string name="comm_admin_only">Μόνο οι διαχειριστές μπορούν να δημοσιεύουν</string>
+    <string name="comm_selected_only">Μόνο τα επιλεγμένα μέλη μπορούν να γράφουν</string>
+    <string name="newchat_title">Επιλογή</string>
+    <string name="newchat_contacts_count">%1$d επαφές</string>
+    <string name="newchat_new_contact">Νέα επαφή</string>
+    <string name="newchat_new_community">Νέα κοινότητα</string>
+    <string name="newchat_invite">Πρόσκληση φίλου</string>
+    <string name="newchat_mesa_contacts">Επαφές στο MESA</string>
+    <string name="newchat_no_mesa_contacts">Δεν υπάρχουν επαφές MESA ακόμα</string>
+    <string name="newchat_all_contacts">Όλες οι επαφές</string>
+    <string name="newchat_all_in_mesa">Όλες οι επαφές είναι ήδη στο MESA</string>
+    <string name="newchat_invite_btn">Πρόσκληση</string>
+    <string name="newchat_qr_invalid">Αυτός δεν είναι κωδικός QR MESA</string>
+    <string name="newchat_qr_added">Η επαφή προστέθηκε</string>
+    <string name="newchat_qr_exists">Η επαφή υπάρχει ήδη</string>
+    <string name="newchat_share_error">Η κοινή χρήση απέτυχε</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Εμφάνιση</string>
+    <string name="appearance_wallpaper">Ταπετσαρία συνομιλίας</string>
+    <string name="appearance_wallpaper_desc">Φόντο στην περιοχή μηνυμάτων</string>
+    <string name="appearance_theme">Θέμα εφαρμογής</string>
+    <string name="appearance_selected_theme">Επιλεγμένο θέμα: %1$s</string>
+    <string name="appearance_preview">Προεπισκόπηση</string>
+    <string name="appearance_settings">Ρυθμίσεις</string>
+    <string name="appearance_use_bg">Χρήση ταπετσαρίας</string>
+    <string name="appearance_pick_gallery">Επιλογή από συλλογή</string>
+    <string name="appearance_reset_bg">Επαναφορά ταπετσαρίας</string>
+    <string name="appearance_reset_bg_desc">Επιστροφή στο χρώμα θέματος</string>
+    <string name="appearance_use_bg_desc">Εμφάνιση στην περιοχή μηνυμάτων</string>
+    <string name="appearance_pick_first">Επιλέξτε πρώτα ταπετσαρία</string>
+    <string name="appearance_custom_img">Προσαρμοσμένη εικόνα</string>
+    <string name="appearance_wallpaper_set">Η ταπετσαρία ορίστηκε</string>
+    <string name="appearance_preview_msg">Πώς θα φαίνεται η συνομιλία</string>
+    <string name="appearance_sent_msg">Εξαιρετικά!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Αποθήκευση</string>
+    <string name="data_mgmt">Διαχείριση αποθήκευσης</string>
+    <string name="data_clear_cache">Εκκαθάριση προσωρινής μνήμης</string>
+    <string name="data_app_settings">Ρυθμίσεις εφαρμογής</string>
+    <string name="data_app_settings_desc">Άδειες, μπαταρία, μνήμη</string>
+    <string name="data_auto_download">Αυτόματη λήψη</string>
+    <string name="data_auto_desc">Ό,τι είναι επιλεγμένο θα λαμβάνεται αυτόματα. Τα φωνητικά μηνύματα λαμβάνονται πάντα.</string>
+    <string name="data_mobile">Δεδομένα κινητής</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Περιαγωγή</string>
+    <string name="data_none">Κανένα</string>
+    <string name="data_clear_cache_confirm">Εκκαθάριση προσωρινής μνήμης;</string>
+    <string name="data_clear_cache_desc">Θα ελευθερωθούν %1$s. Τα μηνύματα ή τα αρχεία πολυμέσων δεν θα διαγραφούν.</string>
+    <string name="data_clear_btn">Εκκαθάριση</string>
+    <string name="data_occupied">χρησιμοποιείται από την εφαρμογή</string>
+    <string name="data_by_category">Ανά κατηγορία</string>
+    <string name="data_clear_all">Εκκαθάριση προσωρινής μνήμης και προσωρινών δεδομένων</string>
+    <string name="data_clear_category_confirm">Εκκαθάριση;</string>
+    <string name="data_clear_category_desc">Το περιεχόμενο του \"%1$s\" (%2$s) θα διαγραφεί.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Βοήθεια και σχόλια</string>
+    <string name="help_center">Κέντρο βοήθειας</string>
+    <string name="help_center_desc">Βοήθεια, σχόλια, επικοινωνήστε μαζί μας</string>
+    <string name="help_terms">Όροι και Απόρρητο</string>
+    <string name="help_report">Αναφορά καναλιών</string>
+    <string name="help_about">Σχετικά με την εφαρμογή</string>
+    <string name="help_faq">Συχνές ερωτήσεις</string>
+    <string name="help_feedback">Αποστολή σχολίων</string>
+    <string name="help_feedback_desc">Πείτε μας τι σας αρέσει ή τι θα μπορούσε να βελτιωθεί.</string>
+    <string name="help_contact_hint">Επαφή (email ή τηλέφωνο)</string>
+    <string name="help_message_hint">Μήνυμα</string>
+    <string name="help_message_placeholder">Περιγράψτε το πρόβλημα...</string>
+    <string name="help_send_btn">Αποστολή</string>
+    <string name="help_thanks">✓ Ευχαριστούμε! Τα σχόλιά σας στάλθηκαν.</string>
+    <string name="help_contact_direct">Άμεση επαφή</string>
+    <string name="help_support_email">Email υποστήριξης</string>
+    <string name="help_version">Έκδοση %1$s</string>
+    <string name="help_developed">Αναπτύχθηκε από τη SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Εισαγάγετε ένα μήνυμα</string>
+    <string name="help_session_err">Η συνεδρία έληξε. Συνδεθείτε ξανά.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Ειδοποιήσεις</string>
+    <string name="notif_enable">Ειδοποιήσεις</string>
+    <string name="notif_enable_desc">Εμφάνιση ειδοποιήσεων για νέα μηνύματα</string>
+    <string name="notif_sound">Ήχος</string>
+    <string name="notif_sound_desc">Αναπαραγωγή ήχου για νέα μηνύματα</string>
+    <string name="notif_sound_pick">Ήχος ειδοποίησης</string>
+    <string name="notif_vibe">Δόνηση</string>
+    <string name="notif_vibe_desc">Δόνηση για νέα μηνύματα</string>
+    <string name="notif_preview">Εμφάνιση κειμένου</string>
+    <string name="notif_preview_desc">Εμφάνιση κειμένου μηνύματος στην ειδοποίηση</string>
+    <string name="notif_calls">Κλήσεις</string>
+    <string name="notif_ringtone">Ήχος κλήσης</string>
+    <string name="notif_vibe_on">Ενεργό</string>
+    <string name="notif_vibe_off">Ανενεργό</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Απόρρητο</string>
+    <string name="privacy_who_sees">Ποιος βλέπει τις πληροφορίες μου</string>
+    <string name="privacy_last_seen">Τελευταία προβολή &amp; σε σύνδεση</string>
+    <string name="privacy_profile_photo">Φωτογραφία προφίλ</string>
+    <string name="privacy_info">Πληροφορίες</string>
+    <string name="privacy_links">Σύνδεσμοι</string>
+    <string name="privacy_read_receipts">Αποδείξεις ανάγνωσης</string>
+    <string name="privacy_read_receipts_desc">Αν τα απενεργοποιήσετε, δεν θα μπορείτε να τα στέλνετε ή να τα λαμβάνετε.</string>
+    <string name="privacy_calls">Κλήσεις</string>
+    <string name="privacy_calls_desc">Σίγαση άγνωστων αριθμών</string>
+    <string name="privacy_contacts">Επαφές</string>
+    <string name="privacy_contacts_desc">Αποκλεισμένοι λογαριασμοί</string>
+    <string name="privacy_everyone">Όλοι</string>
+    <string name="privacy_my_contacts">Οι επαφές μου</string>
+    <string name="privacy_nobody">Κανείς</string>
+    <string name="privacy_mute_unknown">Σίγαση άγνωστων αριθμών</string>
+    <string name="privacy_mute_unknown_desc">Ο ήχος των κλήσεων από άγνωστους αριθμούς θα σιγήσει.</string>
+    <string name="privacy_blocked_title">Αποκλεισμένες επαφές</string>
+    <string name="privacy_blocked_empty">Δεν υπάρχουν αποκλεισμένες επαφές</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Συχνές επαφές</string>
+    <string name="updates_active_comms">Ενεργές κοινότητες</string>
+    <string name="updates_msg_count">%1$d μηνύματα</string>
+    <string name="updates_empty">Οι τρέχουσες επαφές θα εμφανιστούν εδώ</string>
+    <string name="updates_no_found">Δεν βρέθηκε τίποτα</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Προώθηση σε...</string>
+    <string name="forward_title_count">Προώθηση σε... (%1$d)</string>
+    <string name="forward_btn">Προώθηση</string>
+    <string name="forward_not_found">Δεν βρέθηκε τίποτα</string>
+    <string name="forward_community">Κοινότητα</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Πολυμέσα</string>
+    <string name="media_image">Εικόνα</string>
+    <string name="media_video">Βίντεο</string>
+    <string name="media_file">Αρχείο</string>
+    <string name="media_error">Αποτυχία φόρτωσης αρχείου</string>
+    <string name="media_retry">Επανάληψη</string>
+    <string name="media_open">Άνοιγμα</string>
+    <string name="media_open_error">Δεν είναι δυνατό το άνοιγμα</string>
+    <string name="media_no_media">Δεν υπάρχουν πολυμέσα ακόμα</string>
+    <string name="media_no_media_desc">Φωτογραφίες, βίντεο και έγγραφα θα εμφανιστούν εδώ</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Αποστολή στο MESA</string>
+    <string name="share_sent">Στάλθηκε</string>
+    <string name="share_error">Σφάλμα: %1$s</string>
+    <string name="share_no_chats">Δεν υπάρχουν συνομιλίες για αποστολή</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Νέα ομάδα</string>
+    <string name="create_new_channel">Νέο κανάλι</string>
+    <string name="create_type">Τύπος</string>
+    <string name="create_group">Ομάδα</string>
+    <string name="create_channel">Κανάλι</string>
+    <string name="create_title">Τίτλος *</string>
+    <string name="create_desc">Περιγραφή (προαιρετικό)</string>
+    <string name="create_visibility">Ορατότητα μελών</string>
+    <string name="create_visibility_list">Λίστα μελών</string>
+    <string name="create_open">Ανοιχτή</string>
+    <string name="create_closed">Κλειστή</string>
+    <string name="create_write">Ποιος μπορεί να γράφει</string>
+    <string name="create_write_perm">Άδεια</string>
+    <string name="create_all">Όλα τα μέλη</string>
+    <string name="create_admins">Μόνο διαχειριστές</string>
+    <string name="create_selected">Επιλεγμένα μέλη</string>
+    <string name="create_members">Μέλη (%1$d)</string>
+    <string name="create_subscribers">Συνδρομητές (%1$d)</string>
+    <string name="create_no_contacts">Δεν βρέθηκαν επαφές</string>
+    <string name="create_btn">Δημιουργία</string>
+    <string name="create_error">Σφάλμα δημιουργίας</string>
+    <string name="create_choose_photo">Επιλογή φωτογραφίας</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Κανάλι</string>
+    <string name="comm_detail_group">Ομάδα</string>
+    <string name="comm_detail_edit">Επεξεργασία</string>
+    <string name="comm_detail_open_chat">Άνοιγμα συνομιλίας</string>
+    <string name="comm_detail_open_channel">Άνοιγμα καναλιού</string>
+    <string name="comm_detail_can_write">Μπορείτε να γράψετε</string>
+    <string name="comm_detail_admins_only">Μόνο οι διαχειριστές μπορούν να γράψουν</string>
+    <string name="comm_detail_write_perm">Ποιος μπορεί να γράφει</string>
+    <string name="comm_detail_visibility">Ορατότητα</string>
+    <string name="comm_detail_members">Μέλη</string>
+    <string name="comm_detail_members_hidden">Η λίστα μελών είναι κρυφή</string>
+    <string name="comm_detail_add_members">Προσθήκη μελών</string>
+    <string name="comm_detail_add_subscribers">Προσθήκη συνδρομητών</string>
+    <string name="comm_detail_remove">Αφαίρεση</string>
+    <string name="comm_detail_delete">Διαγραφή κοινότητας</string>
+    <string name="comm_detail_leave">Αποχώρηση από την κοινότητα</string>
+    <string name="comm_detail_delete_confirm">Διαγραφή κοινότητας;</string>
+    <string name="comm_detail_delete_desc">Όλα τα μηνύματα και τα μέλη θα διαγραφούν.</string>
+    <string name="comm_detail_leave_confirm">Αποχώρηση από την κοινότητα;</string>
+    <string name="comm_detail_leave_desc">Δεν θα μπορείτε πλέον να βλέπετε μηνύματα από αυτήν την κοινότητα.</string>
+    <string name="comm_detail_leave_btn">Αποχώρηση</string>
+    <string name="comm_detail_role_owner">Ιδιοκτήτης</string>
+    <string name="comm_detail_role_admin">Διαχειριστής</string>
+    <string name="comm_detail_role_member">Μέλος</string>
+    <string name="comm_detail_role_subscriber">Συνδρομητής</string>
+    <string name="comm_detail_verification">Επαλήθευση</string>
+    <string name="comm_detail_verified">Επίσημο κανάλι</string>
+    <string name="comm_detail_req_ver">Αίτημα επίσημης κατάστασης</string>
+    <string name="comm_detail_ver_pending">Υπό εξέταση</string>
+    <string name="comm_detail_ver_rejected">Απορρίφθηκε — κάντε κλικ για επανυποβολή</string>
+    <string name="comm_detail_ver_confirmed">Επιβεβαιώθηκε</string>
+    <string name="comm_detail_edit_title">Επεξεργασία</string>
+    <string name="comm_detail_edit_name">Όνομα</string>
+    <string name="comm_detail_edit_desc_hint">Περιγραφή</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Αγαπημένα</string>
+    <string name="favorites_empty">Δεν υπάρχουν αγαπημένα ακόμα</string>
+    <string name="favorites_person">Άτομο</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Λίστες</string>
+    <string name="lists_empty">Η λίστα είναι κενή</string>
+    <string name="lists_empty_desc">Προσθέστε συνομιλίες σε αυτήν τη λίστα</string>
+    <string name="lists_items_count">%1$d στοιχεία</string>
+    <string name="lists_add_to">Προσθήκη στη λίστα</string>
+    <string name="lists_no_custom">Δεν έχετε προσαρμοσμένες λίστες ακόμα. Δημιουργήστε μία στις Ρυθμίσεις → Λίστες.</string>
+    <string name="lists_select_lists">Επιλογή λιστών</string>
+    <string name="lists_edit">Επεξεργασία</string>
+    <string name="lists_list_filter_desc">Κάθε λίστα που δημιουργείτε γίνεται φίλτρο στο επάνω μέρος της καρτέλας \"Συνομιλίες\".</string>
+    <string name="lists_create_custom">Δημιουργία προσαρμοσμένης λίστας</string>
+    <string name="lists_your_lists">Οι λίστες σας</string>
+    <string name="lists_available_presets">Διαθέσιμες προεπιλογές</string>
+    <string name="lists_preset_desc">Αν διαγράψετε μια προεπιλογή, θα είναι διαθέσιμη εδώ.</string>
+    <string name="lists_click_to_restore">Πατήστε για επαναφορά</string>
+    <string name="lists_new_list">Νέα λίστα</string>
+    <string name="lists_enter_name_desc">Εισαγάγετε όνομα. Π.χ.: \"Εργασία\", \"Οικογένεια\".</string>
+    <string name="lists_name">Όνομα</string>
+    <string name="lists_too_short">Το όνομα είναι πολύ μικρό</string>
+    <string name="lists_create_btn">Δημιουργία</string>
+    <string name="lists_preset">Προεπιλογή</string>
+    <string name="lists_empty_subtitle">Η λίστα είναι κενή</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Ο κωδικός QR μου</string>
+    <string name="qr_show_to_add">Δείξτε αυτόν τον κωδικό QR για να σας προσθέσουν στο MESA</string>
+    <string name="qr_failed">Αποτυχία δημιουργίας κωδικού QR</string>
+    <string name="qr_name">Όνομα</string>
+    <string name="qr_phone">Τηλέφωνο</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Δεν έχει καθοριστεί</string>
+    <string name="qr_code_desc">Κωδικός QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Διεύθυνση διακομιστή</string>
+    <string name="login_username">Όνομα χρήστη</string>
+    <string name="login_password">Κωδικός πρόσβασης</string>
+    <string name="login_btn">Σύνδεση</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Επαλήθευση</string>
+    <string name="verify_req_title">Αίτημα επαλήθευσης</string>
+    <string name="verify_req_desc">Συμπληρώστε τη φόρμα για \"%1$s\".</string>
+    <string name="verify_contact">Επαφή</string>
+    <string name="verify_contact_hint">Τηλέφωνο ή email</string>
+    <string name="verify_reason">Λόγος</string>
+    <string name="verify_reason_hint">Γιατί πρέπει να επαληθευτεί;</string>
+    <string name="verify_docs">Έγγραφα (μέγ. %1$d, μέγ. %2$s)</string>
+    <string name="verify_attach">Επισύναψη εγγράφου</string>
+    <string name="verify_submit">Αποστολή αιτήματος</string>
+    <string name="verify_pending_title">Υπό εξέταση</string>
+    <string name="verify_pending_desc">Θα επικοινωνήσουμε μαζί σας σύντομα.</string>
+    <string name="verify_docs_attached">Επισυναπτόμενα έγγραφα: %1$d</string>
+    <string name="verify_approved_title">Η κοινότητα επαληθεύτηκε</string>
+    <string name="verify_approved_desc">Συγχαρητήρια!</string>
+    <string name="verify_rejected_title">Το αίτημα απορρίφθηκε</string>
+    <string name="verify_rejected_desc">Ελέγξτε τα έγγραφα και δοκιμάστε ξανά.</string>
+    <string name="verify_resubmit">Επανυποβολή</string>
+    <string name="verify_contact_err">Καθορίστε επαφή</string>
+    <string name="verify_reason_err">Περιγράψτε τον λόγο</string>
+    <string name="verify_submit_err">Αποτυχία αποστολής</string>
+    <string name="verify_docs_err">Στάλθηκε, %1$d έγγραφα απέτυχαν</string>
+    <string name="verify_submit_ok">Το αίτημα στάλθηκε</string>
+    <string name="verify_file_too_large">%1$s: μεγαλύτερο από %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Ακύρωση</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Διαγραφή</string>
+    <string name="qr_scan_title">Σάρωση κωδικού QR</string>
+    <string name="qr_scan_hint">Στρέψτε στον κωδικό QR MESA</string>
+    <string name="qr_scan_frame">Τοποθετήστε τον κωδικό QR στο παράθυρο της κάμερας</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Όροι χρήσης</string>
+    <string name="about_pd">Πολιτική προσωπικών δεδομένων</string>
+    <string name="about_privacy">Πολιτική απορρήτου</string>
+    
+    <string name="update_dialog_title">Μια ενημέρωση είναι διαθέσιμη</string>
+<string name="update_dialog_message">Μια νέα έκδοση της εφαρμογής είναι διαθέσιμη: %1$s\n\nΣυνιστούμε την ενημέρωση για σταθερή λειτουργία.</string>
+<string name="update_dialog_downloading">Λήψη: %1$d%%</string>
+<string name="update_dialog_btn_update">Λήψη και εγκατάσταση</string>
+<string name="update_dialog_btn_later">Μεταγενέστερη</string>
+<string name="crash_dialog_title">Σφάλμα εφαρμογής</string>
+<string name="settings_language">Γλώσσα</string>
+<string name="settings_language_desc">Αλλαγή της γλώσσας εφαρμογής</string>
+</resources>

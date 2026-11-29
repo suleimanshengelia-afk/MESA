@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- सामान्य -->
+    <string name="common_cancel">रद्द करें</string>
+    <string name="common_delete">हटाएं</string>
+    <string name="common_close">बंद करें</string>
+    <string name="common_search">खोजें</string>
+    <string name="common_yesterday">कल</string>
+    <string name="common_today">आज</string>
+    <string name="common_no_messages">कोई संदेश नहीं</string>
+    <string name="common_ok">ठीक है</string>
+    <string name="common_save">सेव करें</string>
+    <string name="common_error">त्रुटि</string>
+    <string name="common_loading">लोड हो रहा है...</string>
+    <string name="common_back">वापस</string>
+
+    <!-- लॉगिन और फ़ोन -->
+    <string name="auth_login_subtitle">अकाउंट में लॉग इन करें</string>
+    <string name="auth_register_subtitle">अकाउंट बनाएं</string>
+    <string name="auth_forgot_subtitle">पासवर्ड रिकवरी</string>
+    <string name="auth_tab_phone">फ़ोन</string>
+    <string name="auth_tab_email">ईमेल</string>
+    <string name="auth_first_name">नाम</string>
+    <string name="auth_last_name">उपनाम</string>
+    <string name="auth_password">पासवर्ड (कम से कम %1$d अक्षर)</string>
+    <string name="auth_new_password">नया पासवर्ड (कम से कम %1$d अक्षर)</string>
+    <string name="auth_phone_number">फ़ोन नंबर</string>
+    <string name="auth_reset_phone">रीसेट के लिए नंबर</string>
+    <string name="auth_login_btn">लॉग इन करें</string>
+    <string name="auth_register_btn">रजिस्टर करें</string>
+    <string name="auth_get_code_btn">कोड प्राप्त करें</string>
+    <string name="auth_change_pass_btn">पासवर्ड बदलें</string>
+    <string name="auth_or">या</string>
+    <string name="auth_google_login">Google से लॉग इन करें</string>
+    <string name="auth_google_register">Google से रजिस्टर करें</string>
+    <string name="auth_forgot_pass">पासवर्ड भूल गए?</string>
+    <string name="auth_no_account">अकाउंट नहीं है? रजिस्टर करें</string>
+    <string name="auth_have_account">पहले से अकाउंट है? लॉग इन करें</string>
+    <string name="auth_back_to_login">लॉगिन पर वापस जाएं</string>
+    <string name="auth_terms_text">मैं सहमत हूँ: </string>
+    <string name="auth_terms_link">उपयोग की शर्तें</string>
+    <string name="auth_privacy_link">गोपनीयता नीति</string>
+    <string name="auth_and">और</string>
+    <string name="auth_pd_link">व्यक्तिगत डेटा नीति</string>
+    <string name="auth_legal_info">कानूनी जानकारी</string>
+    <string name="auth_terms_short">शर्तें</string>
+    <string name="auth_pd_short">व्यक्तिगत डेटा</string>
+    <string name="auth_privacy_short">गोपनीयता</string>
+    <string name="select_country">देश चुनें</string>
+    <string name="search">खोजें...</string>
+    <string name="close">बंद करें</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- सेटिंग्स -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_account">अकाउंट</string>
+    <string name="settings_account_desc">सुरक्षा सूचनाएं, नंबर बदलना</string>
+    <string name="settings_privacy">गोपनीयता</string>
+    <string name="settings_privacy_desc">ब्लॉक किए गए अकाउंट, गायब होने वाले संदेश</string>
+    <string name="settings_lists">सूचियां</string>
+    <string name="settings_lists_desc">संपर्कों और समूहों का प्रबंधन</string>
+    <string name="settings_appearance">रूप-रंग</string>
+    <string name="settings_appearance_desc">चैट थीम, ऐप आइकन</string>
+    <string name="settings_notifications">सूचनाएं</string>
+    <string name="settings_notifications_desc">संदेश, समूह और कॉल की ध्वनियां</string>
+    <string name="settings_data">डेटा और स्टोरेज</string>
+    <string name="settings_data_desc">नेटवर्क उपयोग, ऑटो डाउनलोड</string>
+    <string name="settings_help">सहायता और फीडबैक</string>
+    <string name="settings_help_desc">सहायता केंद्र, हमसे संपर्क करें</string>
+    <string name="settings_version">वर्शन %1$s</string>
+    <string name="settings_user_fallback">MESA उपयोगकर्ता</string>
+
+    <!-- सेटिंग्स विवरण -->
+    <string name="acc_share">अकाउंट साझा करें</string>
+    <string name="acc_email">ईमेल</string>
+    <string name="acc_name">नाम और उपनाम</string>
+    <string name="acc_phone">फ़ोन नंबर बदलें</string>
+    <string name="acc_delete">अकाउंट हटाएं</string>
+    <string name="acc_logout">अकाउंट से लॉग आउट करें</string>
+    <string name="acc_logout_confirm">क्या आप वाकई लॉग आउट करना चाहते हैं? दोबारा लॉग इन करने के लिए फ़ोन नंबर और पासवर्ड फिर से दर्ज करने होंगे।</string>
+    <string name="acc_logout_btn">लॉग आउट</string>
+    <string name="btn_save">सेव करें</string>
+    <string name="session_expired">सेशन समाप्त हो गया</string>
+    <string name="error_occurred">त्रुटि</string>
+
+    <!-- मुख्य स्क्रीन -->
+    <string name="tab_chats">चैट</string>
+    <string name="tab_updates">अपडेट</string>
+    <string name="tab_communities">समुदाय</string>
+    <string name="tab_calls">कॉल</string>
+    <string name="menu_new_group">नया समूह</string>
+    <string name="menu_new_channel">नया चैनल</string>
+    <string name="menu_favorites">पसंदीदा</string>
+    <string name="menu_read_all">सब पढ़ें</string>
+    <string name="menu_settings">सेटिंग्स</string>
+
+    <!-- चैट सूची -->
+    <string name="chats_empty_title">अभी कोई चैट नहीं है</string>
+    <string name="chats_empty_subtitle">शुरू करने के लिए «+» दबाएं</string>
+    <string name="chats_nothing_found">कुछ नहीं मिला</string>
+    <string name="chat_mark_read">पढ़ा हुआ चिह्नित करें</string>
+    <string name="chat_delete">चैट हटाएं</string>
+    <string name="chat_block">ब्लॉक करें</string>
+    <string name="chat_info">जानकारी</string>
+    <string name="chat_delete_confirm">चैट हटाएं?</string>
+    <string name="chat_delete_desc">चैट इस डिवाइस और सर्वर दोनों से हट जाएगा।</string>
+    <string name="chat_block_confirm">ब्लॉक करें?</string>
+    <string name="chat_block_desc">संपर्क आपको संदेश नहीं भेज पाएगा, कॉल नहीं कर पाएगा और आपका «ऑनलाइन» स्टेटस नहीं देख पाएगा।</string>
+    <string name="chat_media_voice">🎤 वॉयस संदेश</string>
+    <string name="chat_media_image">🖼 चित्र</string>
+    <string name="chat_media_video">🎥 वीडियो</string>
+    <string name="chat_media_doc">📎 दस्तावेज़</string>
+    <string name="chat_media_location">📍 स्थान</string>
+
+    <!-- चैट स्क्रीन -->
+    <string name="chat_typing">टाइप कर रहा है...</string>
+    <string name="chat_online">ऑनलाइन</string>
+    <string name="chat_connecting">कनेक्ट हो रहा है...</string>
+    <string name="chat_profile">प्रोफ़ाइल</string>
+    <string name="chat_media_menu">मीडिया</string>
+    <string name="chat_mute">म्यूट</string>
+    <string name="chat_unmute">अनम्यूट</string>
+    <string name="chat_more">और</string>
+    <string name="chat_export">चैट निर्यात करें</string>
+    <string name="chat_report">शिकायत करें</string>
+    <string name="chat_block_btn">ब्लॉक करें</string>
+    <string name="chat_unblock_btn">अनब्लॉक करें</string>
+    <string name="chat_clear">चैट साफ़ करें</string>
+    <string name="chat_add_list">सूची में जोड़ें</string>
+    <string name="chat_loading">लोड हो रहा है...</string>
+    <string name="chat_no_messages">कोई संदेश नहीं</string>
+    <string name="chat_cancel_recording">← रद्द करें</string>
+    <string name="chat_sending">भेजा जा रहा है...</string>
+    <string name="chat_message_hint">संदेश...</string>
+    <string name="chat_uploading_files">फ़ाइलें लोड हो रही हैं...</string>
+    <string name="chat_blocked_msg">आपने इस संपर्क को ब्लॉक किया है</string>
+    <string name="msg_deleted">संदेश हटा दिया गया</string>
+    <string name="msg_edited">संपादित</string>
+    <string name="msg_forwarded">%1$s द्वारा फ़ॉरवर्ड किया गया</string>
+    <string name="msg_play">चलाएं</string>
+    <string name="msg_pause">रोकें</string>
+    <string name="msg_file">फ़ाइल</string>
+    <string name="msg_location">मेरा स्थान</string>
+    <string name="msg_saved_to">सेव हुआ: Download/MESA/%1$s</string>
+    <string name="msg_save_error">फ़ाइल सेव करना असफल रहा</string>
+    <string name="msg_forwarded_to">%1$d चैट में फ़ॉरवर्ड किया गया</string>
+    <string name="chat_select_all">सभी चुनें</string>
+    <string name="chat_edit_msg">संदेश संपादित करें</string>
+    <string name="chat_delete_msg">संदेश हटाएं?</string>
+    <string name="chat_delete_msg_desc">हटाए जाएंगे: %1$d। इस क्रिया को पूर्ववत नहीं किया जा सकता।</string>
+    <string name="chat_forward">फ़ॉरवर्ड करें</string>
+    <string name="chat_forward_to">फ़ॉरवर्ड करें... (%1$d)</string>
+    <string name="chat_forward_btn">फ़ॉरवर्ड करें</string>
+    <string name="chat_export_title">चैट निर्यात करें</string>
+    <string name="chat_export_desc">%1$d संदेश निर्यात किए जाएंगे।</string>
+    <string name="chat_export_path">फ़ाइल Download/MESA/Exports/ में सेव होगी</string>
+    <string name="chat_export_btn">निर्यात करें</string>
+    <string name="chat_export_success">निर्यात हुआ: %1$s</string>
+    <string name="chat_export_error">निर्यात करना असफल रहा</string>
+    <string name="chat_mute_title">सूचनाएं बंद करें</string>
+    <string name="chat_mute_1h">1 घंटा</string>
+    <string name="chat_mute_8h">8 घंटे</string>
+    <string name="chat_mute_1d">1 दिन</string>
+    <string name="chat_mute_1w">1 सप्ताह</string>
+    <string name="chat_mute_1m">1 महीना</string>
+    <string name="chat_mute_always">हमेशा</string>
+    <string name="chat_clear_title">चैट साफ़ करें?</string>
+    <string name="chat_clear_desc">सभी संदेश स्थानीय रूप से हटा दिए जाएंगे।</string>
+    <string name="chat_clear_btn">साफ़ करें</string>
+    <string name="chat_block_title">ब्लॉक करें?</string>
+    <string name="chat_block_title_unblock">अनब्लॉक करें?</string>
+    <string name="chat_block_desc_short">आप फिर से संदेश प्राप्त कर सकेंगे।</string>
+    <string name="chat_block_desc_long">संपर्क आपको संदेश नहीं भेज पाएगा।</string>
+    <string name="chat_block_confirm_btn">ब्लॉक करें</string>
+    <string name="chat_unblock_confirm_btn">अनब्लॉक करें</string>
+    <string name="chat_report_title">शिकायत करें</string>
+    <string name="chat_report_desc">शिकायत MESA सहायता टीम को भेजी जाएगी। हम अकाउंट की जांच करेंगे।</string>
+    <string name="chat_report_reason_spam">स्पैम</string>
+    <string name="chat_report_reason_abuse">अपमानजनक व्यवहार</string>
+    <string name="chat_report_reason_scam">धोखाधड़ी</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">अन्य</string>
+    <string name="chat_report_comment_hint">टिप्पणी (वैकल्पिक)</string>
+    <string name="chat_report_send">भेजें</string>
+    <string name="chat_report_success">शिकायत भेज दी गई</string>
+    <string name="chat_report_error">शिकायत भेजना असफल रहा</string>
+    <string name="chat_search_hint">खोजें</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- कॉल स्क्रीन -->
+    <string name="calls_empty_title">अभी कोई कॉल नहीं हुआ</string>
+    <string name="calls_nothing_found">कुछ नहीं मिला</string>
+    <string name="call_video_prefix">वीडियो</string>
+    <string name="call_audio_prefix">ऑडियो</string>
+    <string name="call_missed">छूटा हुआ</string>
+    <string name="call_failed">असफल</string>
+    <string name="call_declined">अस्वीकृत</string>
+    <string name="call_answered">संपन्न</string>
+    <string name="call_back">कॉल करें</string>
+
+    <!-- कॉल स्क्रीन विवरण -->
+    <string name="call_status_calling">कॉल हो रहा है...</string>
+    <string name="call_status_incoming">आने वाला कॉल</string>
+    <string name="call_status_connecting">कनेक्ट हो रहा है...</string>
+    <string name="call_status_declined">अस्वीकृत</string>
+    <string name="call_status_canceled">रद्द किया गया</string>
+    <string name="call_status_missed">छूट गया</string>
+    <string name="call_status_ended">समाप्त · %1$s</string>
+    <string name="call_decline_btn">अस्वीकार करें</string>
+    <string name="call_answer_btn">उत्तर दें</string>
+    <string name="call_cancel_btn">रद्द करें</string>
+    <string name="call_end_btn">समाप्त करें</string>
+    <string name="call_unknown_user">उपयोगकर्ता</string>
+
+    <!-- संपर्क प्रोफ़ाइल -->
+    <string name="profile_title">प्रोफ़ाइल</string>
+    <string name="profile_more">और</string>
+    <string name="profile_online">ऑनलाइन</string>
+    <string name="profile_last_seen_recently">हाल ही में ऑनलाइन थे</string>
+    <string name="profile_last_seen_just_now">अभी-अभी ऑनलाइन थे</string>
+    <string name="profile_last_seen_mins">%1$d मिनट पहले ऑनलाइन थे</string>
+    <string name="profile_last_seen_at">%1$s पर ऑनलाइन थे</string>
+    <string name="profile_call">कॉल</string>
+    <string name="profile_video">वीडियो</string>
+    <string name="profile_search">खोजें</string>
+    <string name="profile_media">मीडिया, लिंक और दस्तावेज़</string>
+    <string name="profile_notifications">सूचनाएं</string>
+    <string name="profile_no_common_groups">कोई साझा समूह नहीं</string>
+    <string name="profile_create_group">संपर्क के साथ समूह बनाएं</string>
+    <string name="profile_add_to_groups">समूहों में जोड़ें</string>
+    <string name="profile_add_favorites">पसंदीदा में जोड़ें</string>
+    <string name="profile_add_list">सूची में जोड़ें</string>
+    <string name="profile_clear_chat">चैट साफ़ करें</string>
+    <string name="profile_block_user">ब्लॉक करें: %1$s</string>
+    <string name="profile_unblock_user">अनब्लॉक करें: %1$s</string>
+    <string name="profile_report_user">%1$s पर शिकायत करें</string>
+    <string name="profile_clear_chat_confirm">चैट साफ़ करें?</string>
+    <string name="profile_clear_chat_desc">इस चैट के सभी संदेश हटा दिए जाएंगे।</string>
+    <string name="profile_clear_btn">साफ़ करें</string>
+    <string name="profile_unblock_confirm">संपर्क अनब्लॉक करें?</string>
+    <string name="profile_block_confirm">संपर्क ब्लॉक करें?</string>
+    <string name="profile_unblock_desc">आप फिर से संदेश प्राप्त कर सकेंगे।</string>
+    <string name="profile_block_desc">संपर्क आपको संदेश नहीं भेज पाएगा और कॉल नहीं कर पाएगा।</string>
+    <string name="profile_unblock_btn">अनब्लॉक करें</string>
+    <string name="profile_block_btn">ब्लॉक करें</string>
+    <string name="profile_report_title">शिकायत करें</string>
+    <string name="profile_report_desc">शिकायत MESA सहायता टीम को भेजी जाएगी। हम अकाउंट की नियम उल्लंघन के लिए जांच करेंगे।</string>
+    <string name="profile_report_send">भेजें</string>
+
+    <!-- अटैचमेंट मेनू -->
+    <string name="attach_gallery">गैलरी</string>
+    <string name="attach_camera">कैमरा</string>
+    <string name="attach_video">वीडियो</string>
+    <string name="attach_file">फ़ाइल</string>
+    <string name="attach_location">स्थान</string>
+    <string name="attach_contact">संपर्क</string>
+    <string name="attach_camera_toast">कैमरा गैलरी के ज़रिए उपलब्ध है</string>
+    <string name="attach_sheet_gallery">गैलरी</string>
+    <string name="attach_sheet_camera">कैमरा</string>
+    <string name="attach_sheet_video">वीडियो</string>
+    <string name="attach_sheet_file">फ़ाइल</string>
+    <string name="attach_sheet_location">स्थान</string>
+    <string name="attach_sheet_contact">संपर्क</string>
+
+    <!-- समुदाय और नई चैट -->
+    <string name="comm_empty_title">अभी कोई समुदाय नहीं है</string>
+    <string name="comm_empty_subtitle">ऊपर के मेनू से समूह या चैनल बनाएं</string>
+    <string name="comm_nothing_found">कुछ नहीं मिला</string>
+    <string name="comm_members_count">%1$d सदस्य</string>
+    <string name="comm_subscribers_count">%1$d ग्राहक</string>
+    <string name="comm_info">जानकारी</string>
+    <string name="comm_admin_only">केवल प्रशासक ही पोस्ट कर सकते हैं</string>
+    <string name="comm_selected_only">केवल चुने गए लोग ही लिख सकते हैं</string>
+    <string name="newchat_title">चुनें</string>
+    <string name="newchat_contacts_count">%1$d संपर्क</string>
+    <string name="newchat_new_contact">नया संपर्क</string>
+    <string name="newchat_new_community">नया समुदाय</string>
+    <string name="newchat_invite">दोस्त को आमंत्रित करें</string>
+    <string name="newchat_mesa_contacts">MESA में संपर्क</string>
+    <string name="newchat_no_mesa_contacts">अभी MESA संपर्क नहीं हैं</string>
+    <string name="newchat_all_contacts">सभी संपर्क</string>
+    <string name="newchat_all_in_mesa">सभी संपर्क पहले से MESA में हैं</string>
+    <string name="newchat_invite_btn">आमंत्रित करें</string>
+    <string name="newchat_qr_invalid">यह MESA का QR कोड नहीं है</string>
+    <string name="newchat_qr_added">संपर्क जोड़ा गया</string>
+    <string name="newchat_qr_exists">संपर्क पहले से मौजूद है</string>
+    <string name="newchat_share_error">साझा करना असफल रहा</string>
+
+    <!-- रूप-रंग स्क्रीन -->
+    <string name="appearance_title">रूप-रंग</string>
+    <string name="appearance_wallpaper">चैट वॉलपेपर</string>
+    <string name="appearance_wallpaper_desc">संदेश क्षेत्र का बैकग्राउंड</string>
+    <string name="appearance_theme">ऐप थीम</string>
+    <string name="appearance_selected_theme">चुनी गई थीम: %1$s</string>
+    <string name="appearance_preview">पूर्वावलोकन</string>
+    <string name="appearance_settings">सेटिंग्स</string>
+    <string name="appearance_use_bg">बैकग्राउंड उपयोग करें</string>
+    <string name="appearance_pick_gallery">गैलरी से चुनें</string>
+    <string name="appearance_reset_bg">बैकग्राउंड रीसेट करें</string>
+    <string name="appearance_reset_bg_desc">थीम के रंग पर वापस जाएं</string>
+    <string name="appearance_use_bg_desc">संदेश क्षेत्र में दिखाएं</string>
+    <string name="appearance_pick_first">पहले बैकग्राउंड चुनें</string>
+    <string name="appearance_custom_img">अपनी तस्वीर</string>
+    <string name="appearance_wallpaper_set">बैकग्राउंड सेट हो गया</string>
+    <string name="appearance_preview_msg">चैट कैसा दिखेगा</string>
+    <string name="appearance_sent_msg">बहुत बढ़िया!</string>
+
+    <!-- डेटा और स्टोरेज -->
+    <string name="data_storage">स्टोरेज</string>
+    <string name="data_mgmt">स्टोरेज प्रबंधन</string>
+    <string name="data_clear_cache">कैश साफ़ करें</string>
+    <string name="data_app_settings">ऐप सेटिंग्स</string>
+    <string name="data_app_settings_desc">अनुमतियां, बैटरी, मेमोरी (सिस्टम मेनू)</string>
+    <string name="data_auto_download">मीडिया ऑटो डाउनलोड</string>
+    <string name="data_auto_desc">जो चुना गया है वह सब ऐप के कैश में अपने आप डाउनलोड होगा। वॉयस संदेश हमेशा डाउनलोड होते हैं।</string>
+    <string name="data_mobile">मोबाइल ट्रैफ़िक</string>
+    <string name="data_wifi">वाई-फ़ाई</string>
+    <string name="data_roaming">रोमिंग में</string>
+    <string name="data_none">कोई नहीं</string>
+    <string name="data_clear_cache_confirm">कैश साफ़ करें?</string>
+    <string name="data_clear_cache_desc">%1$s खाली होगा। इससे संदेश या मीडिया फ़ाइलें नहीं हटेंगी।</string>
+    <string name="data_clear_btn">साफ़ करें</string>
+    <string name="data_occupied">ऐप द्वारा उपयोग में</string>
+    <string name="data_by_category">श्रेणी के अनुसार</string>
+    <string name="data_clear_all">कैश और अस्थायी डेटा साफ़ करें</string>
+    <string name="data_clear_category_confirm">साफ़ करें?</string>
+    <string name="data_clear_category_desc">«%1$s» (%2$s) की सामग्री हटा दी जाएगी। इस क्रिया को पूर्ववत नहीं किया जा सकता।</string>
+
+    <!-- सहायता स्क्रीन -->
+    <string name="help_title">सहायता और फीडबैक</string>
+    <string name="help_center">सहायता केंद्र</string>
+    <string name="help_center_desc">सहायता, फीडबैक, हमसे संपर्क</string>
+    <string name="help_terms">शर्तें और गोपनीयता नीति</string>
+    <string name="help_report">चैनलों पर शिकायतें</string>
+    <string name="help_about">ऐप के बारे में</string>
+    <string name="help_faq">अक्सर पूछे जाने वाले प्रश्न</string>
+    <string name="help_feedback">फीडबैक भेजें</string>
+    <string name="help_feedback_desc">बताएं कि क्या पसंद है या क्या सुधारना चाहिए। हम हर संदेश पढ़ते हैं।</string>
+    <string name="help_contact_hint">संपर्क (ईमेल या फ़ोन, वैकल्पिक)</string>
+    <string name="help_message_hint">संदेश</string>
+    <string name="help_message_placeholder">समस्या या सुझाव लिखें...</string>
+    <string name="help_send_btn">भेजें</string>
+    <string name="help_thanks">✓ धन्यवाद! आपका फीडबैक भेज दिया गया।</string>
+    <string name="help_contact_direct">सीधे संपर्क करें</string>
+    <string name="help_support_email">सहायता ईमेल</string>
+    <string name="help_version">वर्शन %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO में विकसित</string>
+    <string name="help_empty_msg">संदेश दर्ज करें</string>
+    <string name="help_session_err">सेशन समाप्त हो गया। दोबारा लॉग इन करें।</string>
+
+    <!-- सूचनाएं -->
+    <string name="notif_title">सूचनाएं</string>
+    <string name="notif_enable">सूचनाएं</string>
+    <string name="notif_enable_desc">नए संदेशों की सूचनाएं दिखाएं</string>
+    <string name="notif_sound">ध्वनि</string>
+    <string name="notif_sound_desc">नए संदेश पर ध्वनि बजाएं</string>
+    <string name="notif_sound_pick">सूचना ध्वनि</string>
+    <string name="notif_vibe">वाइब्रेशन</string>
+    <string name="notif_vibe_desc">नए संदेश पर वाइब्रेशन</string>
+    <string name="notif_preview">टेक्स्ट दिखाएं</string>
+    <string name="notif_preview_desc">सूचना में संदेश का टेक्स्ट दिखाएं</string>
+    <string name="notif_calls">कॉल</string>
+    <string name="notif_ringtone">रिंगटोन</string>
+    <string name="notif_vibe_on">चालू</string>
+    <string name="notif_vibe_off">बंद</string>
+
+    <!-- गोपनीयता -->
+    <string name="privacy_title">गोपनीयता</string>
+    <string name="privacy_who_sees">मेरी व्यक्तिगत जानकारी कौन देख सकता है</string>
+    <string name="privacy_last_seen">अंतिम विज़िट और «ऑनलाइन» स्टेटस</string>
+    <string name="privacy_profile_photo">प्रोफ़ाइल फ़ोटो</string>
+    <string name="privacy_info">जानकारी</string>
+    <string name="privacy_links">लिंक</string>
+    <string name="privacy_read_receipts">रीड रिसीप्ट</string>
+    <string name="privacy_read_receipts_desc">अगर आप रीड रिसीप्ट बंद करते हैं, तो आप इन्हें भेज या प्राप्त नहीं कर पाएंगे। समूह चैट के लिए यह विकल्प बंद नहीं किया जा सकता।</string>
+    <string name="privacy_calls">कॉल</string>
+    <string name="privacy_calls_desc">अज्ञात नंबरों के लिए ध्वनि बंद करें</string>
+    <string name="privacy_contacts">संपर्क</string>
+    <string name="privacy_contacts_desc">ब्लॉक किए गए अकाउंट, MESA संपर्क</string>
+    <string name="privacy_everyone">सभी</string>
+    <string name="privacy_my_contacts">मेरे संपर्क</string>
+    <string name="privacy_nobody">कोई नहीं</string>
+    <string name="privacy_mute_unknown">अज्ञात नंबरों के लिए ध्वनि बंद करें</string>
+    <string name="privacy_mute_unknown_desc">अज्ञात नंबरों से आने वाले कॉल की ध्वनि बंद रहेगी। वे फिर भी कॉल टैब और सूचनाओं में दिखेंगे।</string>
+    <string name="privacy_blocked_title">ब्लॉक किए गए संपर्क</string>
+    <string name="privacy_blocked_empty">ब्लैकलिस्ट में कोई संपर्क नहीं</string>
+
+    <!-- अपडेट -->
+    <string name="updates_freq_contacts">बार-बार संपर्क</string>
+    <string name="updates_active_comms">सक्रिय समुदाय</string>
+    <string name="updates_msg_count">%1$d संदेश</string>
+    <string name="updates_empty">यहां नए संपर्क दिखेंगे</string>
+    <string name="updates_no_found">कुछ नहीं मिला</string>
+
+    <!-- फ़ॉरवर्ड -->
+    <string name="forward_title">फ़ॉरवर्ड करें...</string>
+    <string name="forward_title_count">फ़ॉरवर्ड करें... (%1$d)</string>
+    <string name="forward_btn">फ़ॉरवर्ड करें</string>
+    <string name="forward_not_found">कुछ नहीं मिला</string>
+    <string name="forward_community">समुदाय</string>
+
+    <!-- मीडिया व्यूअर -->
+    <string name="media_title">मीडिया</string>
+    <string name="media_image">चित्र</string>
+    <string name="media_video">वीडियो</string>
+    <string name="media_file">फ़ाइल</string>
+    <string name="media_error">फ़ाइल लोड करना असफल रहा</string>
+    <string name="media_retry">पुनः प्रयास करें</string>
+    <string name="media_open">खोलें</string>
+    <string name="media_open_error">फ़ाइल खोलना असफल रहा</string>
+    <string name="media_no_media">अभी कोई मीडिया नहीं</string>
+    <string name="media_no_media_desc">यहां फ़ोटो, वीडियो, लिंक और दस्तावेज़ दिखेंगे</string>
+
+    <!-- साझा करें -->
+    <string name="share_title">MESA में भेजें</string>
+    <string name="share_sent">भेज दिया गया</string>
+    <string name="share_error">त्रुटि: %1$s</string>
+    <string name="share_no_chats">भेजने के लिए कोई चैट नहीं</string>
+
+    <!-- समुदाय बनाएं -->
+    <string name="create_new_group">नया समूह</string>
+    <string name="create_new_channel">नया चैनल</string>
+    <string name="create_type">प्रकार</string>
+    <string name="create_group">समूह</string>
+    <string name="create_channel">चैनल</string>
+    <string name="create_title">नाम *</string>
+    <string name="create_desc">विवरण (वैकल्पिक)</string>
+    <string name="create_visibility">सदस्यों की दृश्यता</string>
+    <string name="create_visibility_list">सदस्य सूची</string>
+    <string name="create_open">खुला</string>
+    <string name="create_closed">बंद</string>
+    <string name="create_write">कौन लिख सकता है</string>
+    <string name="create_write_perm">अनुमति</string>
+    <string name="create_all">सभी सदस्य</string>
+    <string name="create_admins">केवल प्रशासक</string>
+    <string name="create_selected">चुने गए सदस्य</string>
+    <string name="create_members">सदस्य (%1$d)</string>
+    <string name="create_subscribers">ग्राहक (%1$d)</string>
+    <string name="create_no_contacts">कोई संपर्क नहीं मिला</string>
+    <string name="create_btn">बनाएं</string>
+    <string name="create_error">बनाने में त्रुटि</string>
+    <string name="create_choose_photo">फ़ोटो चुनें</string>
+
+    <!-- समुदाय विवरण -->
+    <string name="comm_detail_channel">चैनल</string>
+    <string name="comm_detail_group">समूह</string>
+    <string name="comm_detail_edit">संपादित करें</string>
+    <string name="comm_detail_open_chat">चैट खोलें</string>
+    <string name="comm_detail_open_channel">चैनल खोलें</string>
+    <string name="comm_detail_can_write">आप लिख सकते हैं</string>
+    <string name="comm_detail_admins_only">केवल प्रशासक ही लिख सकते हैं</string>
+    <string name="comm_detail_write_perm">कौन लिख सकता है</string>
+    <string name="comm_detail_visibility">सदस्यों की दृश्यता</string>
+    <string name="comm_detail_members">सदस्य</string>
+    <string name="comm_detail_members_hidden">सदस्य सूची छिपी हुई है</string>
+    <string name="comm_detail_add_members">सदस्य जोड़ें</string>
+    <string name="comm_detail_add_subscribers">ग्राहक जोड़ें</string>
+    <string name="comm_detail_remove">हटाएं</string>
+    <string name="comm_detail_delete">समुदाय हटाएं</string>
+    <string name="comm_detail_leave">समुदाय छोड़ें</string>
+    <string name="comm_detail_delete_confirm">समुदाय हटाएं?</string>
+    <string name="comm_detail_delete_desc">सभी संदेश और सदस्य हटा दिए जाएंगे। इस क्रिया को पूर्ववत नहीं किया जा सकता।</string>
+    <string name="comm_detail_leave_confirm">समुदाय छोड़ें?</string>
+    <string name="comm_detail_leave_desc">आप इस समुदाय के संदेश अब नहीं देख पाएंगे।</string>
+    <string name="comm_detail_leave_btn">छोड़ें</string>
+    <string name="comm_detail_role_owner">स्वामी</string>
+    <string name="comm_detail_role_admin">प्रशासक</string>
+    <string name="comm_detail_role_member">सदस्य</string>
+    <string name="comm_detail_role_subscriber">ग्राहक</string>
+    <string name="comm_detail_verification">सत्यापन</string>
+    <string name="comm_detail_verified">आधिकारिक चैनल</string>
+    <string name="comm_detail_req_ver">आधिकारिक स्टेटस का अनुरोध करें</string>
+    <string name="comm_detail_ver_pending">विचाराधीन</string>
+    <string name="comm_detail_ver_rejected">अस्वीकृत — दोबारा भेजने के लिए दबाएं</string>
+    <string name="comm_detail_ver_confirmed">पुष्ट हुआ</string>
+    <string name="comm_detail_edit_title">संपादित करें</string>
+    <string name="comm_detail_edit_name">नाम</string>
+    <string name="comm_detail_edit_desc_hint">विवरण</string>
+
+    <!-- पसंदीदा -->
+    <string name="favorites_title">पसंदीदा</string>
+    <string name="favorites_empty">पसंदीदा में अभी कुछ नहीं है</string>
+    <string name="favorites_person">संपर्क</string>
+
+    <!-- सूचियां -->
+    <string name="lists_title">सूचियां</string>
+    <string name="lists_empty">सूची खाली है</string>
+    <string name="lists_empty_desc">इस सूची में चैट और समुदाय जोड़ें</string>
+    <string name="lists_items_count">%1$d आइटम</string>
+    <string name="lists_add_to">सूची में जोड़ें</string>
+    <string name="lists_no_custom">अभी आपकी अपनी सूचियां नहीं हैं।\nसेटिंग्स → सूचियां में सूची बनाएं।</string>
+    <string name="lists_select_lists">सूचियां चुनें</string>
+    <string name="lists_edit">संपादित करें</string>
+    <string name="lists_list_filter_desc">आपकी बनाई हर सूची «चैट» टैब के ऊपरी हिस्से में फ़िल्टर बन जाती है।</string>
+    <string name="lists_create_custom">अपनी सूची बनाएं</string>
+    <string name="lists_your_lists">आपकी सूचियां</string>
+    <string name="lists_available_presets">उपलब्ध प्रीसेट</string>
+    <string name="lists_preset_desc">अगर आप किसी प्रीसेट सूची को हटाते हैं, जैसे «अनपढ़े» या «समूह», तो वह यहां उपलब्ध होगी।</string>
+    <string name="lists_click_to_restore">सूची वापस लाने के लिए दबाएं</string>
+    <string name="lists_new_list">नई सूची</string>
+    <string name="lists_enter_name_desc">सूची का नाम दर्ज करें। उदाहरण: «काम», «परिवार», «दोस्त»।</string>
+    <string name="lists_name">नाम</string>
+    <string name="lists_too_short">नाम बहुत छोटा है</string>
+    <string name="lists_create_btn">बनाएं</string>
+    <string name="lists_preset">प्रीसेट</string>
+    <string name="lists_empty_subtitle">सूची खाली है</string>
+
+    <!-- QR और लॉगिन -->
+    <string name="qr_my_code">मेरा QR कोड</string>
+    <string name="qr_show_to_add">MESA में जोड़े जाने के लिए यह QR कोड दिखाएं</string>
+    <string name="qr_failed">QR बनाना असफल रहा</string>
+    <string name="qr_name">नाम</string>
+    <string name="qr_phone">फ़ोन</string>
+    <string name="qr_email">ईमेल</string>
+    <string name="qr_not_specified">निर्दिष्ट नहीं</string>
+    <string name="qr_code_desc">QR कोड</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">सर्वर पता</string>
+    <string name="login_username">उपयोगकर्ता नाम</string>
+    <string name="login_password">पासवर्ड</string>
+    <string name="login_btn">लॉग इन करें</string>
+
+    <!-- सत्यापन -->
+    <string name="verify_title">सत्यापन</string>
+    <string name="verify_req_title">सत्यापन अनुरोध</string>
+    <string name="verify_req_desc">फ़ॉर्म भरें और «%1$s» आधिकारिक स्टेटस के अधिकार की पुष्टि करने वाले दस्तावेज़ संलग्न करें।</string>
+    <string name="verify_contact">संपर्क विवरण</string>
+    <string name="verify_contact_hint">फ़ोन या ईमेल</string>
+    <string name="verify_reason">सत्यापन का कारण</string>
+    <string name="verify_reason_hint">लिखें कि आपका चैनल/समुदाय सत्यापित क्यों होना चाहिए</string>
+    <string name="verify_docs">दस्तावेज़ (अधिकतम %1$d, प्रत्येक अधिकतम %2$s)</string>
+    <string name="verify_attach">दस्तावेज़ संलग्न करें</string>
+    <string name="verify_submit">अनुरोध भेजें</string>
+    <string name="verify_pending_title">अनुरोध विचाराधीन है</string>
+    <string name="verify_pending_desc">हम दस्तावेज़ों की जांच करेंगे और जल्द उत्तर देंगे।</string>
+    <string name="verify_docs_attached">संलग्न दस्तावेज़: %1$d</string>
+    <string name="verify_approved_title">समुदाय सत्यापित हुआ</string>
+    <string name="verify_approved_desc">बधाई हो! आपके चैनल/समुदाय को आधिकारिक स्टेटस मिल गया।</string>
+    <string name="verify_rejected_title">अनुरोध अस्वीकृत हुआ</string>
+    <string name="verify_rejected_desc">अनुरोध अस्वीकृत हुआ। दस्तावेज़ जांचें और फिर से प्रयास करें।</string>
+    <string name="verify_resubmit">दोबारा भेजें</string>
+    <string name="verify_contact_err">संपर्क निर्दिष्ट करें</string>
+    <string name="verify_reason_err">सत्यापन का कारण लिखें</string>
+    <string name="verify_submit_err">अनुरोध भेजना असफल रहा</string>
+    <string name="verify_docs_err">अनुरोध भेजा गया, पर %1$d दस्तावेज़ लोड नहीं हुआ</string>
+    <string name="verify_submit_ok">अनुरोध भेज दिया गया</string>
+    <string name="verify_file_too_large">%1$s: %2$s से बड़ा</string>
+
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_ok">ठीक है</string>
+    <string name="btn_delete">हटाएं</string>
+    <string name="qr_scan_title">QR कोड स्कैन करें</string>
+    <string name="qr_scan_hint">MESA के QR कोड पर निर्देशित करें</string>
+    <string name="qr_scan_frame">QR कोड को कैमरा के फ़्रेम में रखें</string>
+    <string name="about_terms">उपयोग की शर्तें</string>
+    <string name="about_pd">व्यक्तिगत डेटा नीति</string>
+    <string name="about_privacy">गोपनीयता नीति</string>
+
+    <!-- अपडेट और त्रुटियां -->
+    <string name="update_dialog_title">अपडेट उपलब्ध है</string>
+    <string name="update_dialog_message">ऐप का नया वर्शन उपलब्ध है: %1$s\n\nस्थिर कामकाज के लिए अपडेट करने की सलाह देते हैं।</string>
+    <string name="update_dialog_downloading">डाउनलोड: %1$d%%</string>
+    <string name="update_dialog_btn_update">डाउनलोड और इंस्टॉल करें</string>
+    <string name="update_dialog_btn_later">बाद में</string>
+    <string name="crash_dialog_title">ऐप त्रुटि</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_desc">ऐप की भाषा बदलें</string>
+</resources>

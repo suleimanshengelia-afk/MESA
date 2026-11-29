@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Otkaži</string>
+    <string name="common_delete">Izbriši</string>
+    <string name="common_close">Zatvori</string>
+    <string name="common_search">Pretraži</string>
+    <string name="common_yesterday">Juče</string>
+    <string name="common_today">Danas</string>
+    <string name="common_no_messages">Nema poruka</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Sačuvaj</string>
+    <string name="common_error">Greška</string>
+    <string name="common_loading">Učitavanje...</string>
+    <string name="common_back">Nazad</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Prijavi se na račun</string>
+    <string name="auth_register_subtitle">Kreiraj račun</string>
+    <string name="auth_forgot_subtitle">Oporavak lozinke</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">E-mail</string>
+    <string name="auth_first_name">Ime</string>
+    <string name="auth_last_name">Prezime</string>
+    <string name="auth_password">Lozinka (min. %1$d znakova)</string>
+    <string name="auth_new_password">Nova lozinka (min. %1$d znakova)</string>
+    <string name="auth_phone_number">Broj telefona</string>
+    <string name="auth_reset_phone">Broj za resetovanje</string>
+    <string name="auth_login_btn">Prijavi se</string>
+    <string name="auth_register_btn">Registruj se</string>
+    <string name="auth_get_code_btn">Preuzmi kod</string>
+    <string name="auth_change_pass_btn">Promijeni lozinku</string>
+    <string name="auth_or">ili</string>
+    <string name="auth_google_login">Prijavi se putem Google-a</string>
+    <string name="auth_google_register">Registruj se putem Google-a</string>
+    <string name="auth_forgot_pass">Zaboravili ste lozinku?</string>
+    <string name="auth_no_account">Nemate račun? Registrujte se</string>
+    <string name="auth_have_account">Već imate račun? Prijavite se</string>
+    <string name="auth_back_to_login">Nazad na prijavu</string>
+    <string name="auth_terms_text">Prihvatam </string>
+    <string name="auth_terms_link">uslove korištenja</string>
+    <string name="auth_privacy_link">politiku privatnosti</string>
+    <string name="auth_and">i </string>
+    <string name="auth_pd_link">politiku ličnih podataka</string>
+    <string name="auth_legal_info">Pravne informacije</string>
+    <string name="auth_terms_short">Uslovi</string>
+    <string name="auth_pd_short">Lični podaci</string>
+    <string name="auth_privacy_short">Privatnost</string>
+    <string name="select_country">Odaberite zemlju</string>
+    <string name="search">Pretraži...</string>
+    <string name="close">Zatvori</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Postavke</string>
+    <string name="settings_account">Račun</string>
+    <string name="settings_account_desc">Sigurnost, promjena broja</string>
+    <string name="settings_privacy">Privatnost</string>
+    <string name="settings_privacy_desc">Blokirani računi, nestajuće poruke</string>
+    <string name="settings_lists">Liste</string>
+    <string name="settings_lists_desc">Upravljaj kontaktima i grupama</string>
+    <string name="settings_appearance">Izgled</string>
+    <string name="settings_appearance_desc">Tema razgovora, ikona aplikacije</string>
+    <string name="settings_notifications">Obavještenja</string>
+    <string name="settings_notifications_desc">Zvukovi za poruke, grupe i pozive</string>
+    <string name="settings_data">Podaci i pohrana</string>
+    <string name="settings_data_desc">Korištenje mreže, automatsko preuzimanje</string>
+    <string name="settings_help">Pomoć i povratne informacije</string>
+    <string name="settings_help_desc">Centar za pomoć, kontaktirajte nas</string>
+    <string name="settings_version">Verzija %1$s</string>
+    <string name="settings_user_fallback">MESA korisnik</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Podijeli račun</string>
+    <string name="acc_email">E-mail</string>
+    <string name="acc_name">Ime i prezime</string>
+    <string name="acc_phone">Promijeni broj telefona</string>
+    <string name="acc_delete">Izbriši račun</string>
+    <string name="acc_logout">Odjavi se</string>
+    <string name="acc_logout_confirm">Jeste li sigurni da se želite odjaviti? Morat ćete ponovo unijeti broj telefona i lozinku.</string>
+    <string name="acc_logout_btn">Odjavi se</string>
+    <string name="btn_save">Sačuvaj</string>
+    <string name="session_expired">Sesija je istekla</string>
+    <string name="error_occurred">Greška</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Razgovori</string>
+    <string name="tab_updates">Novosti</string>
+    <string name="tab_communities">Zajednice</string>
+    <string name="tab_calls">Pozivi</string>
+    <string name="menu_new_group">Nova grupa</string>
+    <string name="menu_new_channel">Novi kanal</string>
+    <string name="menu_favorites">Favoriti</string>
+    <string name="menu_read_all">Označi sve kao pročitano</string>
+    <string name="menu_settings">Postavke</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Još nema razgovora</string>
+    <string name="chats_empty_subtitle">Dodirnite \"+\" za početak</string>
+    <string name="chats_nothing_found">Ništa nije pronađeno</string>
+    <string name="chat_mark_read">Označi kao pročitano</string>
+    <string name="chat_delete">Izbriši razgovor</string>
+    <string name="chat_block">Blokiraj</string>
+    <string name="chat_info">Informacije</string>
+    <string name="chat_delete_confirm">Izbrisati razgovor?</string>
+    <string name="chat_delete_desc">Razgovor će biti izbrisan s ovog uređaja i sa servera.</string>
+    <string name="chat_block_confirm">Blokirati?</string>
+    <string name="chat_block_desc">Kontakt vam neće moći pisati, zvati vas ili vidjeti vaš status.</string>
+    <string name="chat_media_voice">🎤 Glasovna poruka</string>
+    <string name="chat_media_image">🖼 Slika</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Lokacija</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">piše...</string>
+    <string name="chat_online">na mreži</string>
+    <string name="chat_connecting">povezivanje...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Mediji</string>
+    <string name="chat_mute">Utišaj</string>
+    <string name="chat_unmute">Uključi zvuk</string>
+    <string name="chat_more">Više</string>
+    <string name="chat_export">Izvezi razgovor</string>
+    <string name="chat_report">Prijavi</string>
+    <string name="chat_block_btn">Blokiraj</string>
+    <string name="chat_unblock_btn">Odblokiraj</string>
+    <string name="chat_clear">Očisti razgovor</string>
+    <string name="chat_add_list">Dodaj na listu</string>
+    <string name="chat_loading">Učitavanje...</string>
+    <string name="chat_no_messages">Nema poruka</string>
+    <string name="chat_cancel_recording">← Otkaži</string>
+    <string name="chat_sending">Šalje se...</string>
+    <string name="chat_message_hint">Poruka...</string>
+    <string name="chat_uploading_files">Prijenos datoteka...</string>
+    <string name="chat_blocked_msg">Blokirali ste ovaj kontakt</string>
+    <string name="msg_deleted">Poruka izbrisana</string>
+    <string name="msg_edited">uređeno</string>
+    <string name="msg_forwarded">Proslijeđeno od %1$s</string>
+    <string name="msg_play">Pusti</string>
+    <string name="msg_pause">Pauza</string>
+    <string name="msg_file">Datoteka</string>
+    <string name="msg_location">Moja lokacija</string>
+    <string name="msg_saved_to">Sačuvano: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Čuvanje datoteke nije uspjelo</string>
+    <string name="msg_forwarded_to">Proslijeđeno u %1$d razgovora</string>
+    <string name="chat_select_all">Odaberi sve</string>
+    <string name="chat_edit_msg">Uredi poruku</string>
+    <string name="chat_delete_msg">Izbrisati poruke?</string>
+    <string name="chat_delete_msg_desc">Bit će izbrisano: %1$d. Ova radnja se ne može poništiti.</string>
+    <string name="chat_forward">Proslijedi</string>
+    <string name="chat_forward_to">Proslijedi u... (%1$d)</string>
+    <string name="chat_forward_btn">Proslijedi</string>
+    <string name="chat_export_title">Izvezi razgovor</string>
+    <string name="chat_export_desc">Bit će izvezeno %1$d poruka.</string>
+    <string name="chat_export_path">Datoteka će biti sačuvana u Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Izvezi</string>
+    <string name="chat_export_success">Izvezeno: %1$s</string>
+    <string name="chat_export_error">Izvoz nije uspio</string>
+    <string name="chat_mute_title">Utišaj obavještenja</string>
+    <string name="chat_mute_1h">1 sat</string>
+    <string name="chat_mute_8h">8 sati</string>
+    <string name="chat_mute_1d">1 dan</string>
+    <string name="chat_mute_1w">1 sedmica</string>
+    <string name="chat_mute_1m">1 mjesec</string>
+    <string name="chat_mute_always">Uvijek</string>
+    <string name="chat_clear_title">Očistiti razgovor?</string>
+    <string name="chat_clear_desc">Sve poruke bit će izbrisane lokalno.</string>
+    <string name="chat_clear_btn">Očisti</string>
+    <string name="chat_block_title">Blokirati?</string>
+    <string name="chat_block_title_unblock">Odblokirati?</string>
+    <string name="chat_block_desc_short">Ponovo ćete moći primati poruke.</string>
+    <string name="chat_block_desc_long">Kontakt vam neće moći pisati.</string>
+    <string name="chat_block_confirm_btn">Blokiraj</string>
+    <string name="chat_unblock_confirm_btn">Odblokiraj</string>
+    <string name="chat_report_title">Prijavi</string>
+    <string name="chat_report_desc">Prijava će biti poslana MESA podršci.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Zloupotreba</string>
+    <string name="chat_report_reason_scam">Prevara</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Ostalo</string>
+    <string name="chat_report_comment_hint">Komentar (opcionalno)</string>
+    <string name="chat_report_send">Pošalji</string>
+    <string name="chat_report_success">Prijava poslana</string>
+    <string name="chat_report_error">Slanje prijave nije uspjelo</string>
+    <string name="chat_search_hint">Pretraži</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Još nema poziva</string>
+    <string name="calls_nothing_found">Ništa nije pronađeno</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Propušten</string>
+    <string name="call_failed">Neuspješan</string>
+    <string name="call_declined">Odbijen</string>
+    <string name="call_answered">Prihvaćen</string>
+    <string name="call_back">Pozovi</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Pozivanje...</string>
+    <string name="call_status_incoming">Dolazni poziv</string>
+    <string name="call_status_connecting">Povezivanje...</string>
+    <string name="call_status_declined">Odbijen</string>
+    <string name="call_status_canceled">Otkazan</string>
+    <string name="call_status_missed">Propušten</string>
+    <string name="call_status_ended">Završen · %1$s</string>
+    <string name="call_decline_btn">Odbij</string>
+    <string name="call_answer_btn">Prihvati</string>
+    <string name="call_cancel_btn">Otkaži</string>
+    <string name="call_end_btn">Završi</string>
+    <string name="call_unknown_user">Korisnik</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Više</string>
+    <string name="profile_online">na mreži</string>
+    <string name="profile_last_seen_recently">viđen nedavno</string>
+    <string name="profile_last_seen_just_now">viđen upravo sad</string>
+    <string name="profile_last_seen_mins">viđen prije %1$d min</string>
+    <string name="profile_last_seen_at">viđen u %1$s</string>
+    <string name="profile_call">Poziv</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Pretraži</string>
+    <string name="profile_media">Mediji, linkovi i dokumenti</string>
+    <string name="profile_notifications">Obavještenja</string>
+    <string name="profile_no_common_groups">Nema zajedničkih grupa</string>
+    <string name="profile_create_group">Kreiraj grupu s kontaktom</string>
+    <string name="profile_add_to_groups">Dodaj u grupe</string>
+    <string name="profile_add_favorites">Dodaj u Favorite</string>
+    <string name="profile_add_list">Dodaj na listu</string>
+    <string name="profile_clear_chat">Očisti razgovor</string>
+    <string name="profile_block_user">Blokiraj: %1$s</string>
+    <string name="profile_unblock_user">Odblokiraj: %1$s</string>
+    <string name="profile_report_user">Prijavi %1$s</string>
+    <string name="profile_clear_chat_confirm">Očistiti razgovor?</string>
+    <string name="profile_clear_chat_desc">Sve poruke u ovom razgovoru bit će izbrisane.</string>
+    <string name="profile_clear_btn">Očisti</string>
+    <string name="profile_unblock_confirm">Odblokirati kontakt?</string>
+    <string name="profile_block_confirm">Blokirati kontakt?</string>
+    <string name="profile_unblock_desc">Ponovo ćete moći primati poruke.</string>
+    <string name="profile_block_desc">Kontakt vam neće moći slati poruke ili zvati vas.</string>
+    <string name="profile_unblock_btn">Odblokiraj</string>
+    <string name="profile_block_btn">Blokiraj</string>
+    <string name="profile_report_title">Prijavi</string>
+    <string name="profile_report_desc">Prijava će biti poslana MESA podršci.</string>
+    <string name="profile_report_send">Pošalji</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galerija</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Datoteka</string>
+    <string name="attach_location">Lokacija</string>
+    <string name="attach_contact">Kontakt</string>
+    <string name="attach_camera_toast">Kamera je dostupna putem galerije</string>
+    <string name="attach_sheet_gallery">Galerija</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Datoteka</string>
+    <string name="attach_sheet_location">Lokacija</string>
+    <string name="attach_sheet_contact">Kontakt</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Još nema zajednica</string>
+    <string name="comm_empty_subtitle">Kreirajte grupu ili kanal iz menija</string>
+    <string name="comm_nothing_found">Ništa nije pronađeno</string>
+    <string name="comm_members_count">%1$d članova</string>
+    <string name="comm_subscribers_count">%1$d pretplatnika</string>
+    <string name="comm_info">Info</string>
+    <string name="comm_admin_only">Samo administratori mogu objavljivati</string>
+    <string name="comm_selected_only">Samo odabrani članovi mogu pisati</string>
+    <string name="newchat_title">Odaberi</string>
+    <string name="newchat_contacts_count">%1$d kontakata</string>
+    <string name="newchat_new_contact">Novi kontakt</string>
+    <string name="newchat_new_community">Nova zajednica</string>
+    <string name="newchat_invite">Pozovi prijatelja</string>
+    <string name="newchat_mesa_contacts">Kontakti na MESA</string>
+    <string name="newchat_no_mesa_contacts">Još nema MESA kontakata</string>
+    <string name="newchat_all_contacts">Svi kontakti</string>
+    <string name="newchat_all_in_mesa">Svi kontakti su već na MESA</string>
+    <string name="newchat_invite_btn">Pozovi</string>
+    <string name="newchat_qr_invalid">Ovo nije MESA QR kod</string>
+    <string name="newchat_qr_added">Kontakt dodan</string>
+    <string name="newchat_qr_exists">Kontakt već postoji</string>
+    <string name="newchat_share_error">Dijeljenje nije uspjelo</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Izgled</string>
+    <string name="appearance_wallpaper">Pozadina razgovora</string>
+    <string name="appearance_wallpaper_desc">Pozadina u području poruka</string>
+    <string name="appearance_theme">Tema aplikacije</string>
+    <string name="appearance_selected_theme">Odabrana tema: %1$s</string>
+    <string name="appearance_preview">Pregled</string>
+    <string name="appearance_settings">Postavke</string>
+    <string name="appearance_use_bg">Koristi pozadinu</string>
+    <string name="appearance_pick_gallery">Odaberi iz galerije</string>
+    <string name="appearance_reset_bg">Resetuj pozadinu</string>
+    <string name="appearance_reset_bg_desc">Natrag na boju teme</string>
+    <string name="appearance_use_bg_desc">Prikaži u području poruka</string>
+    <string name="appearance_pick_first">Prvo odaberite pozadinu</string>
+    <string name="appearance_custom_img">Prilagođena slika</string>
+    <string name="appearance_wallpaper_set">Pozadina postavljena</string>
+    <string name="appearance_preview_msg">Kako će razgovor izgledati</string>
+    <string name="appearance_sent_msg">Odlično!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Pohrana</string>
+    <string name="data_mgmt">Upravljaj pohranom</string>
+    <string name="data_clear_cache">Očisti keš</string>
+    <string name="data_app_settings">Postavke aplikacije</string>
+    <string name="data_app_settings_desc">Dozvole, baterija, memorija</string>
+    <string name="data_auto_download">Automatsko preuzimanje</string>
+    <string name="data_auto_desc">Sve što je označeno bit će automatski preuzeto. Glasovne poruke se uvijek preuzimaju.</string>
+    <string name="data_mobile">Mobilni podaci</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Ništa</string>
+    <string name="data_clear_cache_confirm">Očistiti keš?</string>
+    <string name="data_clear_cache_desc">Oslobodit će se %1$s. Poruke ili medijske datoteke neće biti izbrisane.</string>
+    <string name="data_clear_btn">Očisti</string>
+    <string name="data_occupied">koristi aplikacija</string>
+    <string name="data_by_category">Po kategoriji</string>
+    <string name="data_clear_all">Očisti keš i privremene podatke</string>
+    <string name="data_clear_category_confirm">Očistiti?</string>
+    <string name="data_clear_category_desc">Sadržaj \"%1$s\" (%2$s) bit će izbrisan.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Pomoć i povratne informacije</string>
+    <string name="help_center">Centar za pomoć</string>
+    <string name="help_center_desc">Pomoć, povratne informacije, kontakt</string>
+    <string name="help_terms">Uslovi i Privatnost</string>
+    <string name="help_report">Prijavi kanale</string>
+    <string name="help_about">O aplikaciji</string>
+    <string name="help_faq">Često postavljana pitanja</string>
+    <string name="help_feedback">Pošalji povratne informacije</string>
+    <string name="help_feedback_desc">Recite nam šta vam se sviđa ili šta treba poboljšati.</string>
+    <string name="help_contact_hint">Kontakt (e-mail ili telefon)</string>
+    <string name="help_message_hint">Poruka</string>
+    <string name="help_message_placeholder">Opišite problem...</string>
+    <string name="help_send_btn">Pošalji</string>
+    <string name="help_thanks">✓ Hvala! Vaše povratne informacije su poslane.</string>
+    <string name="help_contact_direct">Direktan kontakt</string>
+    <string name="help_support_email">E-mail podrške</string>
+    <string name="help_version">Verzija %1$s</string>
+    <string name="help_developed">Razvio SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Unesite poruku</string>
+    <string name="help_session_err">Sesija je istekla. Prijavite se ponovo.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Obavještenja</string>
+    <string name="notif_enable">Obavještenja</string>
+    <string name="notif_enable_desc">Prikaži obavještenja za nove poruke</string>
+    <string name="notif_sound">Zvuk</string>
+    <string name="notif_sound_desc">Pusti zvuk za nove poruke</string>
+    <string name="notif_sound_pick">Zvuk obavještenja</string>
+    <string name="notif_vibe">Vibracija</string>
+    <string name="notif_vibe_desc">Vibriraj za nove poruke</string>
+    <string name="notif_preview">Prikaži tekst</string>
+    <string name="notif_preview_desc">Prikaži tekst poruke u obavještenju</string>
+    <string name="notif_calls">Pozivi</string>
+    <string name="notif_ringtone">Melodija zvona</string>
+    <string name="notif_vibe_on">Uključeno</string>
+    <string name="notif_vibe_off">Isključeno</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privatnost</string>
+    <string name="privacy_who_sees">Ko može vidjeti moje informacije</string>
+    <string name="privacy_last_seen">Posljednji put viđen &amp; na mreži</string>
+    <string name="privacy_profile_photo">Profilna fotografija</string>
+    <string name="privacy_info">Info</string>
+    <string name="privacy_links">Linkovi</string>
+    <string name="privacy_read_receipts">Potvrde čitanja</string>
+    <string name="privacy_read_receipts_desc">Ako ih isključite, nećete ih moći slati ili primati.</string>
+    <string name="privacy_calls">Pozivi</string>
+    <string name="privacy_calls_desc">Utišaj nepoznate brojeve</string>
+    <string name="privacy_contacts">Kontakti</string>
+    <string name="privacy_contacts_desc">Blokirani računi</string>
+    <string name="privacy_everyone">Svi</string>
+    <string name="privacy_my_contacts">Moji kontakti</string>
+    <string name="privacy_nobody">Niko</string>
+    <string name="privacy_mute_unknown">Utišaj nepoznate brojeve</string>
+    <string name="privacy_mute_unknown_desc">Zvuk poziva s nepoznatih brojeva bit će utišan.</string>
+    <string name="privacy_blocked_title">Blokirani kontakti</string>
+    <string name="privacy_blocked_empty">Nema blokiranih kontakata</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Česti kontakti</string>
+    <string name="updates_active_comms">Aktivne zajednice</string>
+    <string name="updates_msg_count">%1$d poruka</string>
+    <string name="updates_empty">Trenutni kontakti će se pojaviti ovdje</string>
+    <string name="updates_no_found">Ništa nije pronađeno</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Proslijedi u...</string>
+    <string name="forward_title_count">Proslijedi u... (%1$d)</string>
+    <string name="forward_btn">Proslijedi</string>
+    <string name="forward_not_found">Ništa nije pronađeno</string>
+    <string name="forward_community">Zajednica</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Mediji</string>
+    <string name="media_image">Slika</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Datoteka</string>
+    <string name="media_error">Učitavanje datoteke nije uspjelo</string>
+    <string name="media_retry">Pokušaj ponovo</string>
+    <string name="media_open">Otvori</string>
+    <string name="media_open_error">Nije moguće otvoriti datoteku</string>
+    <string name="media_no_media">Još nema medija</string>
+    <string name="media_no_media_desc">Fotografije, videozapisi i dokumenti pojavit će se ovdje</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Pošalji na MESA</string>
+    <string name="share_sent">Poslano</string>
+    <string name="share_error">Greška: %1$s</string>
+    <string name="share_no_chats">Nema razgovora za slanje</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Nova grupa</string>
+    <string name="create_new_channel">Novi kanal</string>
+    <string name="create_type">Tip</string>
+    <string name="create_group">Grupa</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Naslov *</string>
+    <string name="create_desc">Opis (opcionalno)</string>
+    <string name="create_visibility">Vidljivost članova</string>
+    <string name="create_visibility_list">Lista članova</string>
+    <string name="create_open">Otvorena</string>
+    <string name="create_closed">Zatvorena</string>
+    <string name="create_write">Ko može pisati</string>
+    <string name="create_write_perm">Dozvola</string>
+    <string name="create_all">Svi članovi</string>
+    <string name="create_admins">Samo administratori</string>
+    <string name="create_selected">Odabrani članovi</string>
+    <string name="create_members">Članovi (%1$d)</string>
+    <string name="create_subscribers">Pretplatnici (%1$d)</string>
+    <string name="create_no_contacts">Nema pronađenih kontakata</string>
+    <string name="create_btn">Kreiraj</string>
+    <string name="create_error">Greška pri kreiranju</string>
+    <string name="create_choose_photo">Odaberi fotografiju</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Grupa</string>
+    <string name="comm_detail_edit">Uredi</string>
+    <string name="comm_detail_open_chat">Otvori razgovor</string>
+    <string name="comm_detail_open_channel">Otvori kanal</string>
+    <string name="comm_detail_can_write">Možete pisati</string>
+    <string name="comm_detail_admins_only">Samo administratori mogu pisati</string>
+    <string name="comm_detail_write_perm">Ko može pisati</string>
+    <string name="comm_detail_visibility">Vidljivost</string>
+    <string name="comm_detail_members">Članovi</string>
+    <string name="comm_detail_members_hidden">Lista članova je skrivena</string>
+    <string name="comm_detail_add_members">Dodaj članove</string>
+    <string name="comm_detail_add_subscribers">Dodaj pretplatnike</string>
+    <string name="comm_detail_remove">Ukloni</string>
+    <string name="comm_detail_delete">Izbriši zajednicu</string>
+    <string name="comm_detail_leave">Napusti zajednicu</string>
+    <string name="comm_detail_delete_confirm">Izbrisati zajednicu?</string>
+    <string name="comm_detail_delete_desc">Sve poruke i članovi bit će izbrisani.</string>
+    <string name="comm_detail_leave_confirm">Napustiti zajednicu?</string>
+    <string name="comm_detail_leave_desc">Više nećete moći vidjeti poruke ove zajednice.</string>
+    <string name="comm_detail_leave_btn">Napusti</string>
+    <string name="comm_detail_role_owner">Vlasnik</string>
+    <string name="comm_detail_role_admin">Administrator</string>
+    <string name="comm_detail_role_member">Član</string>
+    <string name="comm_detail_role_subscriber">Pretplatnik</string>
+    <string name="comm_detail_verification">Verifikacija</string>
+    <string name="comm_detail_verified">Zvanični kanal</string>
+    <string name="comm_detail_req_ver">Zatraži zvanični status</string>
+    <string name="comm_detail_ver_pending">Na pregledu</string>
+    <string name="comm_detail_ver_rejected">Odbijeno — kliknite za ponovno slanje</string>
+    <string name="comm_detail_ver_confirmed">Potvrđeno</string>
+    <string name="comm_detail_edit_title">Uredi</string>
+    <string name="comm_detail_edit_name">Ime</string>
+    <string name="comm_detail_edit_desc_hint">Opis</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favoriti</string>
+    <string name="favorites_empty">Još nema favorita</string>
+    <string name="favorites_person">Osoba</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Liste</string>
+    <string name="lists_empty">Lista je prazna</string>
+    <string name="lists_empty_desc">Dodajte razgovore na ovu listu</string>
+    <string name="lists_items_count">%1$d stavki</string>
+    <string name="lists_add_to">Dodaj na listu</string>
+    <string name="lists_no_custom">Još nemate prilagođene liste. Kreirajte listu u Postavke → Liste.</string>
+    <string name="lists_select_lists">Odaberi liste</string>
+    <string name="lists_edit">Uredi</string>
+    <string name="lists_list_filter_desc">Svaka lista koju kreirate postaje filter na vrhu kartice \"Razgovori\".</string>
+    <string name="lists_create_custom">Kreiraj prilagođenu listu</string>
+    <string name="lists_your_lists">Vaše liste</string>
+    <string name="lists_available_presets">Dostupne unaprijed postavljene</string>
+    <string name="lists_preset_desc">Ako izbrišete unaprijed postavljenu, bit će dostupna ovdje.</string>
+    <string name="lists_click_to_restore">Dodirnite za vraćanje</string>
+    <string name="lists_new_list">Nova lista</string>
+    <string name="lists_enter_name_desc">Unesite naziv. Npr.: \"Posao\", \"Porodica\".</string>
+    <string name="lists_name">Naziv</string>
+    <string name="lists_too_short">Naziv je prekratak</string>
+    <string name="lists_create_btn">Kreiraj</string>
+    <string name="lists_preset">Unaprijed postavljeno</string>
+    <string name="lists_empty_subtitle">Lista je prazna</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Moj QR kod</string>
+    <string name="qr_show_to_add">Pokažite ovaj QR kod da vas dodaju na MESA</string>
+    <string name="qr_failed">Kreiranje QR koda nije uspjelo</string>
+    <string name="qr_name">Ime</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">E-mail</string>
+    <string name="qr_not_specified">Nije navedeno</string>
+    <string name="qr_code_desc">QR kod</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Adresa servera</string>
+    <string name="login_username">Korisničko ime</string>
+    <string name="login_password">Lozinka</string>
+    <string name="login_btn">Prijavi se</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifikacija</string>
+    <string name="verify_req_title">Zahtjev za verifikaciju</string>
+    <string name="verify_req_desc">Popunite obrazac za \"%1$s\".</string>
+    <string name="verify_contact">Kontakt</string>
+    <string name="verify_contact_hint">Telefon ili e-mail</string>
+    <string name="verify_reason">Razlog</string>
+    <string name="verify_reason_hint">Zašto kanal treba biti verifikovan?</string>
+    <string name="verify_docs">Dokumenti (maks. %1$d, maks. %2$s)</string>
+    <string name="verify_attach">Priloži dokument</string>
+    <string name="verify_submit">Pošalji zahtjev</string>
+    <string name="verify_pending_title">Na pregledu</string>
+    <string name="verify_pending_desc">Kontaktirat ćemo vas uskoro.</string>
+    <string name="verify_docs_attached">Priloženi dokumenti: %1$d</string>
+    <string name="verify_approved_title">Zajednica je verifikovana</string>
+    <string name="verify_approved_desc">Čestitamo!</string>
+    <string name="verify_rejected_title">Zahtjev odbijen</string>
+    <string name="verify_rejected_desc">Provjerite dokumente i pokušajte ponovo.</string>
+    <string name="verify_resubmit">Pošalji ponovo</string>
+    <string name="verify_contact_err">Navedite kontakt</string>
+    <string name="verify_reason_err">Opišite razlog</string>
+    <string name="verify_submit_err">Slanje nije uspjelo</string>
+    <string name="verify_docs_err">Poslano, %1$d dokumenata nije uspjelo</string>
+    <string name="verify_submit_ok">Zahtjev poslan</string>
+    <string name="verify_file_too_large">%1$s: veće od %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Otkaži</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Izbriši</string>
+    <string name="qr_scan_title">Skeniraj QR kod</string>
+    <string name="qr_scan_hint">Usmjeri na MESA QR kod</string>
+    <string name="qr_scan_frame">Postavite QR kod u prozor kamere</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Uslovi korištenja</string>
+    <string name="about_pd">Politika ličnih podataka</string>
+    <string name="about_privacy">Politika privatnosti</string>
+    
+    <string name="update_dialog_title">Ažuriranje je dostupno</string>
+<string name="update_dialog_message">Dostupna je nova verzija aplikacije: %1$s\n\nPreporučujemo ažuriranje za stabilan rad.</string>
+<string name="update_dialog_downloading">Sjenčanje: %1$d%%</string>
+<string name="update_dialog_btn_update">Preuzmite i instalirajte</string>
+<string name="update_dialog_btn_later">Kasnije</string>
+<string name="crash_dialog_title">Greška u programu</string>
+<string name="settings_language">Jezik</string>
+<string name="settings_language_desc">Promijenite jezik aplikacije</string>
+</resources>

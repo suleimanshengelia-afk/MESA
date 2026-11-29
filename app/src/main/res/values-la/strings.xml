@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Communia -->
+    <string name="common_cancel">Renuntia</string>
+    <string name="common_delete">Dele</string>
+    <string name="common_close">Claude</string>
+    <string name="common_search">Quaere</string>
+    <string name="common_yesterday">Heri</string>
+    <string name="common_today">Hodie</string>
+    <string name="common_no_messages">Nulli nuntii</string>
+    <string name="common_ok">Bene</string>
+    <string name="common_save">Serva</string>
+    <string name="common_error">Error</string>
+    <string name="common_loading">Oneratur...</string>
+    <string name="common_back">Retro</string>
+
+    <!-- Ingressus et Telephonium -->
+    <string name="auth_login_subtitle">In rationem ingredere</string>
+    <string name="auth_register_subtitle">Rationem crea</string>
+    <string name="auth_forgot_subtitle">Redditio tesserae</string>
+    <string name="auth_tab_phone">Telephonium</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Nomen</string>
+    <string name="auth_last_name">Cognomen</string>
+    <string name="auth_password">Tessera (saltem %1$d litterarum)</string>
+    <string name="auth_new_password">Tessera nova (saltem %1$d litterarum)</string>
+    <string name="auth_phone_number">Numerus telephonici</string>
+    <string name="auth_reset_phone">Numerus ad restituendum</string>
+    <string name="auth_login_btn">Ingredere</string>
+    <string name="auth_register_btn">Inscribe te</string>
+    <string name="auth_get_code_btn">Codicem accipe</string>
+    <string name="auth_change_pass_btn">Tesseram muta</string>
+    <string name="auth_or">aut</string>
+    <string name="auth_google_login">Per Google ingredere</string>
+    <string name="auth_google_register">Per Google te inscribe</string>
+    <string name="auth_forgot_pass">Tessera amissa?</string>
+    <string name="auth_no_account">Nulla ratio? Inscribe te</string>
+    <string name="auth_have_account">Iam ratio est? Ingredere</string>
+    <string name="auth_back_to_login">Redi ad ingressum</string>
+    <string name="auth_terms_text">Consentio cum </string>
+    <string name="auth_terms_link">conditionibus usus</string>
+    <string name="auth_privacy_link">politica privata</string>
+    <string name="auth_and">et</string>
+    <string name="auth_pd_link">politica datorum personalium</string>
+    <string name="auth_legal_info">Informatio iuridica</string>
+    <string name="auth_terms_short">Conditiones</string>
+    <string name="auth_pd_short">Data personalia</string>
+    <string name="auth_privacy_short">Privata</string>
+    <string name="select_country">Elige civitatem</string>
+    <string name="search">Quaere...</string>
+    <string name="close">Claude</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Praecepta -->
+    <string name="settings_title">Praecepta</string>
+    <string name="settings_account">Ratio</string>
+    <string name="settings_account_desc">Admonitiones securitatis, numeri mutatio</string>
+    <string name="settings_privacy">Vita privata</string>
+    <string name="settings_privacy_desc">Rationes obstructae, nuntii evanescentes</string>
+    <string name="settings_lists">Indices</string>
+    <string name="settings_lists_desc">Contactuum coetuumque administratio</string>
+    <string name="settings_appearance">Species</string>
+    <string name="settings_appearance_desc">Colloquii thema, insigne applicationis</string>
+    <string name="settings_notifications">Admonitiones</string>
+    <string name="settings_notifications_desc">Soni nuntiorum, coetuum, vocatiorum</string>
+    <string name="settings_data">Data et repositorium</string>
+    <string name="settings_data_desc">Usus retis, oneratio spontanea</string>
+    <string name="settings_help">Auxilium et responsa</string>
+    <string name="settings_help_desc">Centrum auxilii, scribe nobis</string>
+    <string name="settings_version">Versio %1$s</string>
+    <string name="settings_user_fallback">Usor MESA</string>
+
+    <!-- Praeceptorum detalia -->
+    <string name="acc_share">Rationem communica</string>
+    <string name="acc_email">Epistula electronica</string>
+    <string name="acc_name">Nomen et cognomen</string>
+    <string name="acc_phone">Numerum telephonici muta</string>
+    <string name="acc_delete">Rationem dele</string>
+    <string name="acc_logout">Exi e ratione</string>
+    <string name="acc_logout_confirm">Num vere exire vis? Ut rursus ingrederis, numerum telephonici et tesseram rursus inmittere oportebit.</string>
+    <string name="acc_logout_btn">Exi</string>
+    <string name="btn_save">Serva</string>
+    <string name="session_expired">Sessio exiit</string>
+    <string name="error_occurred">Error</string>
+
+    <!-- Screen principalis -->
+    <string name="tab_chats">Colloquia</string>
+    <string name="tab_updates">Novitates</string>
+    <string name="tab_communities">Communitates</string>
+    <string name="tab_calls">Vocationes</string>
+    <string name="menu_new_group">Coetus novus</string>
+    <string name="menu_new_channel">Canalis novus</string>
+    <string name="menu_favorites">Praelata</string>
+    <string name="menu_read_all">Omnia lege</string>
+    <string name="menu_settings">Praecepta</string>
+
+    <!-- Index colloquiorum -->
+    <string name="chats_empty_title">Nondum colloquia sunt</string>
+    <string name="chats_empty_subtitle">Tange «+» ut incipias</string>
+    <string name="chats_nothing_found">Nihil inventum est</string>
+    <string name="chat_mark_read">Nota ut lectum</string>
+    <string name="chat_delete">Colloquium dele</string>
+    <string name="chat_block">Obstrue</string>
+    <string name="chat_info">Informatio</string>
+    <string name="chat_delete_confirm">Colloquium delere?</string>
+    <string name="chat_delete_desc">Colloquium in hac machina et in servitore delebitur.</string>
+    <string name="chat_block_confirm">Obstruere?</string>
+    <string name="chat_block_desc">Contactus tibi scribere, vocare, statusque tuum «in rete» videre non poterit.</string>
+    <string name="chat_media_voice">🎤 Nuntius vocalis</string>
+    <string name="chat_media_image">🖼 Imago</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Documentum</string>
+    <string name="chat_media_location">📍 Locus</string>
+
+    <!-- Screen colloquii -->
+    <string name="chat_typing">scribit...</string>
+    <string name="chat_online">in rete</string>
+    <string name="chat_connecting">iungitur...</string>
+    <string name="chat_profile">Profilum</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Sine sono</string>
+    <string name="chat_unmute">Sonum admitte</string>
+    <string name="chat_more">Amplius</string>
+    <string name="chat_export">Colloquii exportatio</string>
+    <string name="chat_report">Quere</string>
+    <string name="chat_block_btn">Obstrue</string>
+    <string name="chat_unblock_btn">Deobstrue</string>
+    <string name="chat_clear">Colloquium purga</string>
+    <string name="chat_add_list">Ad indicem</string>
+    <string name="chat_loading">Oneratur...</string>
+    <string name="chat_no_messages">Nulli nuntii</string>
+    <string name="chat_cancel_recording">← Renuntia</string>
+    <string name="chat_sending">Mittitur...</string>
+    <string name="chat_message_hint">Nuntius...</string>
+    <string name="chat_uploading_files">Documenta onerantur...</string>
+    <string name="chat_blocked_msg">Hunc contactum obstruisti</string>
+    <string name="msg_deleted">Nuntius deletus est</string>
+    <string name="msg_edited">mutatum</string>
+    <string name="msg_forwarded">Transmissum ab %1$s</string>
+    <string name="msg_play">Audi</string>
+    <string name="msg_pause">Pausa</string>
+    <string name="msg_file">Fasciculus</string>
+    <string name="msg_location">Locus meus</string>
+    <string name="msg_saved_to">Servatum: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Fasciculum servare non licuit</string>
+    <string name="msg_forwarded_to">In %1$d colloquia transmissum est</string>
+    <string name="chat_select_all">Omnia elige</string>
+    <string name="chat_edit_msg">Nuntium muta</string>
+    <string name="chat_delete_msg">Nuntios delere?</string>
+    <string name="chat_delete_msg_desc">Delebuntur: %1$d. Hoc retro agi nequit.</string>
+    <string name="chat_forward">Transmitte</string>
+    <string name="chat_forward_to">Transmitte in... (%1$d)</string>
+    <string name="chat_forward_btn">Transmitte</string>
+    <string name="chat_export_title">Colloquii exportatio</string>
+    <string name="chat_export_desc">%1$d nuntii exportabuntur.</string>
+    <string name="chat_export_path">Fasciculum servabitur in Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Exporta</string>
+    <string name="chat_export_success">Exportatum: %1$s</string>
+    <string name="chat_export_error">Exportare non licuit</string>
+    <string name="chat_mute_title">Admonitiones desine</string>
+    <string name="chat_mute_1h">1 hora</string>
+    <string name="chat_mute_8h">8 horae</string>
+    <string name="chat_mute_1d">1 dies</string>
+    <string name="chat_mute_1w">1 septimana</string>
+    <string name="chat_mute_1m">1 mensis</string>
+    <string name="chat_mute_always">Semper</string>
+    <string name="chat_clear_title">Colloquium purgare?</string>
+    <string name="chat_clear_desc">Omnes nuntii localiter delebuntur.</string>
+    <string name="chat_clear_btn">Purga</string>
+    <string name="chat_block_title">Obstruere?</string>
+    <string name="chat_block_title_unblock">Deobstruere?</string>
+    <string name="chat_block_desc_short">Rursus nuntios accipies.</string>
+    <string name="chat_block_desc_long">Contactus tibi scribere non poterit.</string>
+    <string name="chat_block_confirm_btn">Obstrue</string>
+    <string name="chat_unblock_confirm_btn">Deobstrue</string>
+    <string name="chat_report_title">Quere</string>
+    <string name="chat_report_desc">Querela ad MESA auxilium mittetur. Rationem inspicemus.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Iniuriae</string>
+    <string name="chat_report_reason_scam">Fraus</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Aliud</string>
+    <string name="chat_report_comment_hint">Commentarium (non necessarium)</string>
+    <string name="chat_report_send">Mitte</string>
+    <string name="chat_report_success">Querela missa est</string>
+    <string name="chat_report_error">Querelam mittere non licuit</string>
+    <string name="chat_search_hint">Quaere</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Screen vocationum -->
+    <string name="calls_empty_title">Nondum vocationes fuerunt</string>
+    <string name="calls_nothing_found">Nihil inventum est</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Sonitus</string>
+    <string name="call_missed">Omissus</string>
+    <string name="call_failed">Non factus</string>
+    <string name="call_declined">Recusatus</string>
+    <string name="call_answered">Perfectus</string>
+    <string name="call_back">Voca</string>
+
+    <!-- Screen vocationis -->
+    <string name="call_status_calling">Vocatur...</string>
+    <string name="call_status_incoming">Vocatio adveniens</string>
+    <string name="call_status_connecting">Iungitur...</string>
+    <string name="call_status_declined">Recusatus</string>
+    <string name="call_status_canceled">Renuntiatus</string>
+    <string name="call_status_missed">Omissus</string>
+    <string name="call_status_ended">Perfectum · %1$s</string>
+    <string name="call_decline_btn">Recusa</string>
+    <string name="call_answer_btn">Responde</string>
+    <string name="call_cancel_btn">Renuntia</string>
+    <string name="call_end_btn">Conclude</string>
+    <string name="call_unknown_user">Usor</string>
+
+    <!-- Profilum contactus -->
+    <string name="profile_title">Profilum</string>
+    <string name="profile_more">Amplius</string>
+    <string name="profile_online">in rete</string>
+    <string name="profile_last_seen_recently">nuper praesens</string>
+    <string name="profile_last_seen_just_now">modo praesens</string>
+    <string name="profile_last_seen_mins">praesens ante %1$d minuta</string>
+    <string name="profile_last_seen_at">praesens: %1$s</string>
+    <string name="profile_call">Voca</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Quaere</string>
+    <string name="profile_media">Media, nexus, documenta</string>
+    <string name="profile_notifications">Admonitiones</string>
+    <string name="profile_no_common_groups">Coetus communes nulli</string>
+    <string name="profile_create_group">Coetum cum contactu crea</string>
+    <string name="profile_add_to_groups">Adde ad coetus</string>
+    <string name="profile_add_favorites">Adde ad praelata</string>
+    <string name="profile_add_list">Adde ad indicem</string>
+    <string name="profile_clear_chat">Colloquium purga</string>
+    <string name="profile_block_user">Obstrue: %1$s</string>
+    <string name="profile_unblock_user">Deobstrue: %1$s</string>
+    <string name="profile_report_user">De %1$s quere</string>
+    <string name="profile_clear_chat_confirm">Colloquium purgare?</string>
+    <string name="profile_clear_chat_desc">Omnes nuntii huius colloquii delebuntur.</string>
+    <string name="profile_clear_btn">Purga</string>
+    <string name="profile_unblock_confirm">Contactum deobstruere?</string>
+    <string name="profile_block_confirm">Contactum obstruere?</string>
+    <string name="profile_unblock_desc">Rursus nuntios accipies.</string>
+    <string name="profile_block_desc">Contactus tibi nuntios mittere et vocare non poterit.</string>
+    <string name="profile_unblock_btn">Deobstrue</string>
+    <string name="profile_block_btn">Obstrue</string>
+    <string name="profile_report_title">Quere</string>
+    <string name="profile_report_desc">Querela ad MESA auxilium mittetur. Rationem de regulis violatis inspicemus.</string>
+    <string name="profile_report_send">Mitte</string>
+
+    <!-- Mensa adiectionum -->
+    <string name="attach_gallery">Pinacotheca</string>
+    <string name="attach_camera">Camera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fasciculus</string>
+    <string name="attach_location">Locus</string>
+    <string name="attach_contact">Contactus</string>
+    <string name="attach_camera_toast">Camera per pinacothecam adhiberi potest</string>
+    <string name="attach_sheet_gallery">Pinacotheca</string>
+    <string name="attach_sheet_camera">Camera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fasciculus</string>
+    <string name="attach_sheet_location">Locus</string>
+    <string name="attach_sheet_contact">Contactus</string>
+
+    <!-- Communitates et Colloquium novum -->
+    <string name="comm_empty_title">Nondum communitates sunt</string>
+    <string name="comm_empty_subtitle">Coetum aut canalem per indicem summum crea</string>
+    <string name="comm_nothing_found">Nihil inventum est</string>
+    <string name="comm_members_count">%1$d sodales</string>
+    <string name="comm_subscribers_count">%1$d sectatores</string>
+    <string name="comm_info">Informatio</string>
+    <string name="comm_admin_only">Solum administratores edere possunt</string>
+    <string name="comm_selected_only">Solum electi scribere possunt</string>
+    <string name="newchat_title">Elige</string>
+    <string name="newchat_contacts_count">%1$d contactus</string>
+    <string name="newchat_new_contact">Contactus novus</string>
+    <string name="newchat_new_community">Communitas nova</string>
+    <string name="newchat_invite">Amicum invita</string>
+    <string name="newchat_mesa_contacts">Contactus in MESA</string>
+    <string name="newchat_no_mesa_contacts">Nondum contactus MESA sunt</string>
+    <string name="newchat_all_contacts">Omnes contactus</string>
+    <string name="newchat_all_in_mesa">Omnes contactus iam in MESA sunt</string>
+    <string name="newchat_invite_btn">Invita</string>
+    <string name="newchat_qr_invalid">Hoc non est QR MESA</string>
+    <string name="newchat_qr_added">Contactus adiectus est</string>
+    <string name="newchat_qr_exists">Contactus iam est</string>
+    <string name="newchat_share_error">Communicare non licuit</string>
+
+    <!-- Screen speciei -->
+    <string name="appearance_title">Species</string>
+    <string name="appearance_wallpaper">Colloquii fundus</string>
+    <string name="appearance_wallpaper_desc">Fundus in area nuntiorum</string>
+    <string name="appearance_theme">Thema applicationis</string>
+    <string name="appearance_selected_theme">Thema electum: %1$s</string>
+    <string name="appearance_preview">Praeaspectus</string>
+    <string name="appearance_settings">Praecepta</string>
+    <string name="appearance_use_bg">Fundo utere</string>
+    <string name="appearance_pick_gallery">Ex pinacotheca elige</string>
+    <string name="appearance_reset_bg">Fundum restitue</string>
+    <string name="appearance_reset_bg_desc">Colorem thematis redde</string>
+    <string name="appearance_use_bg_desc">In area nuntiorum ostende</string>
+    <string name="appearance_pick_first">Primum fundum elige</string>
+    <string name="appearance_custom_img">Imago propria</string>
+    <string name="appearance_wallpaper_set">Fundus positus est</string>
+    <string name="appearance_preview_msg">Quomodo colloquium apparebit</string>
+    <string name="appearance_sent_msg">Optime!</string>
+
+    <!-- Data et Repositorium -->
+    <string name="data_storage">Repositorium</string>
+    <string name="data_mgmt">Repositorii administratio</string>
+    <string name="data_clear_cache">Cache purga</string>
+    <string name="data_app_settings">Praecepta applicationis</string>
+    <string name="data_app_settings_desc">Licentiae, pila, memoria (index systematis)</string>
+    <string name="data_auto_download">Media sponte onerari</string>
+    <string name="data_auto_desc">Quod notatum est, sponte in cache applicationis onerabitur. Nuntii vocales semper onerantur.</string>
+    <string name="data_mobile">Traficus mobilis</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">In itinere</string>
+    <string name="data_none">Nullus</string>
+    <string name="data_clear_cache_confirm">Cache purgare?</string>
+    <string name="data_clear_cache_desc">%1$s liberabitur. Hoc nuntia aut media non delebit.</string>
+    <string name="data_clear_btn">Purga</string>
+    <string name="data_occupied">ab applicatione occupatum</string>
+    <string name="data_by_category">Per categorias</string>
+    <string name="data_clear_all">Cache et data temporaria purga</string>
+    <string name="data_clear_category_confirm">Purgare?</string>
+    <string name="data_clear_category_desc">Contentum «%1$s» (%2$s) delebitur. Hoc retro agi nequit.</string>
+
+    <!-- Screen auxilii -->
+    <string name="help_title">Auxilium et responsa</string>
+    <string name="help_center">Centrum auxilii</string>
+    <string name="help_center_desc">Auxilium, responsa, scribe nobis</string>
+    <string name="help_terms">Conditiones et politica privata</string>
+    <string name="help_report">Querelae de canalibus</string>
+    <string name="help_about">De applicatione</string>
+    <string name="help_faq">Quaestiones crebrae</string>
+    <string name="help_feedback">Responsum mitte</string>
+    <string name="help_feedback_desc">Dic quid tibi placeat aut quid emendari debeat. Omne nuntium legimus.</string>
+    <string name="help_contact_hint">Contactus (email aut telephonium, non necessarium)</string>
+    <string name="help_message_hint">Nuntius</string>
+    <string name="help_message_placeholder">Quaestionem aut votum describe...</string>
+    <string name="help_send_btn">Mitte</string>
+    <string name="help_thanks">✓ Gratias! Responsum tuum missum est.</string>
+    <string name="help_contact_direct">Directe ad nos</string>
+    <string name="help_support_email">Epistula auxilii</string>
+    <string name="help_version">Versio %1$s</string>
+    <string name="help_developed">In SHENSEL STUDIO factum</string>
+    <string name="help_empty_msg">Nuntium inscribe</string>
+    <string name="help_session_err">Sessio exiit. Rursus ingredere.</string>
+
+    <!-- Admonitiones -->
+    <string name="notif_title">Admonitiones</string>
+    <string name="notif_enable">Admonitiones</string>
+    <string name="notif_enable_desc">Admonitiones de nuntiis novis ostende</string>
+    <string name="notif_sound">Sonus</string>
+    <string name="notif_sound_desc">Sonum cum nuntio novo cane</string>
+    <string name="notif_sound_pick">Sonus admonitionis</string>
+    <string name="notif_vibe">Vibratio</string>
+    <string name="notif_vibe_desc">Vibratio cum nuntio novo</string>
+    <string name="notif_preview">Textum ostende</string>
+    <string name="notif_preview_desc">Textum nuntii in admonitione ostende</string>
+    <string name="notif_calls">Vocationes</string>
+    <string name="notif_ringtone">Sonus vocati</string>
+    <string name="notif_vibe_on">Activum</string>
+    <string name="notif_vibe_off">Inactivum</string>
+
+    <!-- Vita privata -->
+    <string name="privacy_title">Vita privata</string>
+    <string name="privacy_who_sees">Quis informationem meam privatam videt</string>
+    <string name="privacy_last_seen">Ult. adventio et status «in rete»</string>
+    <string name="privacy_profile_photo">Imago profil</string>
+    <string name="privacy_info">Informatio</string>
+    <string name="privacy_links">Nexus</string>
+    <string name="privacy_read_receipts">Notae lectionis</string>
+    <string name="privacy_read_receipts_desc">Si notas lectionis sustuleris, neque eas mittere neque accipere poteris. Pro coetibus haec notae tolli nequeunt.</string>
+    <string name="privacy_calls">Vocationes</string>
+    <string name="privacy_calls_desc">Sonum numeris ignotis desine</string>
+    <string name="privacy_contacts">Contactus</string>
+    <string name="privacy_contacts_desc">Rationes obstructae, contactus MESA</string>
+    <string name="privacy_everyone">Omnes</string>
+    <string name="privacy_my_contacts">Mei contactus</string>
+    <string name="privacy_nobody">Nemo</string>
+    <string name="privacy_mute_unknown">Sonum numeris ignotis desine</string>
+    <string name="privacy_mute_unknown_desc">Sonitus vocatiorum a numeris ignotis occultabitur. Illi in tabula Vocationum et in admonitionibus visentur.</string>
+    <string name="privacy_blocked_title">Contactus obstructi</string>
+    <string name="privacy_blocked_empty">In tabula nigra nulli contactus</string>
+
+    <!-- Novitates -->
+    <string name="updates_freq_contacts">Contactus crebri</string>
+    <string name="updates_active_comms">Communitates activae</string>
+    <string name="updates_msg_count">%1$d nuntii</string>
+    <string name="updates_empty">Hic contactus recentes apparebunt</string>
+    <string name="updates_no_found">Nihil inventum est</string>
+
+    <!-- Transmissio -->
+    <string name="forward_title">Transmitte in...</string>
+    <string name="forward_title_count">Transmitte in... (%1$d)</string>
+    <string name="forward_btn">Transmitte</string>
+    <string name="forward_not_found">Nihil inventum est</string>
+    <string name="forward_community">Communitas</string>
+
+    <!-- Spectator mediarum -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Imago</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fasciculus</string>
+    <string name="media_error">Fasciculum onerare non licuit</string>
+    <string name="media_retry">Rursus tenta</string>
+    <string name="media_open">Aperi</string>
+    <string name="media_open_error">Fasciculum aperire non licuit</string>
+    <string name="media_no_media">Nondum media sunt</string>
+    <string name="media_no_media_desc">Hic imagines, video, nexus, documenta apparebunt</string>
+
+    <!-- Communicatio -->
+    <string name="share_title">Ad MESA mitte</string>
+    <string name="share_sent">Missum</string>
+    <string name="share_error">Error: %1$s</string>
+    <string name="share_no_chats">Nulla colloquia ad mittendum</string>
+
+    <!-- Communitas creanda -->
+    <string name="create_new_group">Coetus novus</string>
+    <string name="create_new_channel">Canalis novus</string>
+    <string name="create_type">Genus</string>
+    <string name="create_group">Coetus</string>
+    <string name="create_channel">Canalis</string>
+    <string name="create_title">Titulus *</string>
+    <string name="create_desc">Descriptio (non necessaria)</string>
+    <string name="create_visibility">Sodalium conspectus</string>
+    <string name="create_visibility_list">Index sodalium</string>
+    <string name="create_open">Apertus</string>
+    <string name="create_closed">Clausus</string>
+    <string name="create_write">Quis scribere potest</string>
+    <string name="create_write_perm">Licentia</string>
+    <string name="create_all">Omnes sodales</string>
+    <string name="create_admins">Solum administratores</string>
+    <string name="create_selected">Sodales electi</string>
+    <string name="create_members">Sodales (%1$d)</string>
+    <string name="create_subscribers">Sectatores (%1$d)</string>
+    <string name="create_no_contacts">Contactus inventi non sunt</string>
+    <string name="create_btn">Crea</string>
+    <string name="create_error">Error creationis</string>
+    <string name="create_choose_photo">Imaginem elige</string>
+
+    <!-- Communitatis detalia -->
+    <string name="comm_detail_channel">Canalis</string>
+    <string name="comm_detail_group">Coetus</string>
+    <string name="comm_detail_edit">Muta</string>
+    <string name="comm_detail_open_chat">Colloquium aperi</string>
+    <string name="comm_detail_open_channel">Canalem aperi</string>
+    <string name="comm_detail_can_write">Scribere potes</string>
+    <string name="comm_detail_admins_only">Solum administratores scribere possunt</string>
+    <string name="comm_detail_write_perm">Quis scribere potest</string>
+    <string name="comm_detail_visibility">Sodalium conspectus</string>
+    <string name="comm_detail_members">Sodales</string>
+    <string name="comm_detail_members_hidden">Index sodalium occultatur</string>
+    <string name="comm_detail_add_members">Sodales adde</string>
+    <string name="comm_detail_add_subscribers">Sectatores adde</string>
+    <string name="comm_detail_remove">Amove</string>
+    <string name="comm_detail_delete">Communitatem dele</string>
+    <string name="comm_detail_leave">Communitatem relinque</string>
+    <string name="comm_detail_delete_confirm">Communitatem delere?</string>
+    <string name="comm_detail_delete_desc">Omnes nuntii sodalesque delebuntur. Hoc retro agi nequit.</string>
+    <string name="comm_detail_leave_confirm">Communitatem relinquere?</string>
+    <string name="comm_detail_leave_desc">Nuntios huius communitatis non iam videbis.</string>
+    <string name="comm_detail_leave_btn">Relinque</string>
+    <string name="comm_detail_role_owner">Dominus</string>
+    <string name="comm_detail_role_admin">Administrator</string>
+    <string name="comm_detail_role_member">Sodalis</string>
+    <string name="comm_detail_role_subscriber">Sectator</string>
+    <string name="comm_detail_verification">Verificatio</string>
+    <string name="comm_detail_verified">Canalis publicus</string>
+    <string name="comm_detail_req_ver">Statum publicum pete</string>
+    <string name="comm_detail_ver_pending">In examine</string>
+    <string name="comm_detail_ver_rejected">Recusatum — tange ut rursus mittas</string>
+    <string name="comm_detail_ver_confirmed">Confirmatum</string>
+    <string name="comm_detail_edit_title">Muta</string>
+    <string name="comm_detail_edit_name">Titulus</string>
+    <string name="comm_detail_edit_desc_hint">Descriptio</string>
+
+    <!-- Praelata -->
+    <string name="favorites_title">Praelata</string>
+    <string name="favorites_empty">In praelatis nondum quicquam est</string>
+    <string name="favorites_person">Contactus</string>
+
+    <!-- Indices -->
+    <string name="lists_title">Indices</string>
+    <string name="lists_empty">Index vacuus est</string>
+    <string name="lists_empty_desc">Colloquia communitatesque ad hunc indicem adde</string>
+    <string name="lists_items_count">%1$d res</string>
+    <string name="lists_add_to">Adde ad indicem</string>
+    <string name="lists_no_custom">Nondum indices proprios habes.\nCrea indicem in Praecepta → Indices.</string>
+    <string name="lists_select_lists">Indices elige</string>
+    <string name="lists_edit">Redige</string>
+    <string name="lists_list_filter_desc">Omnis index quem creas filtrum fit in summa parte tabulae «Colloquia».</string>
+    <string name="lists_create_custom">Indicem proprium crea</string>
+    <string name="lists_your_lists">Indices tui</string>
+    <string name="lists_available_presets">Praefinita apta</string>
+    <string name="lists_preset_desc">Si unum ex praefinitis deleveris, velut «Non lecta» aut «Coetus», hic rursus apparebit.</string>
+    <string name="lists_click_to_restore">Tange ut indicem reddas</string>
+    <string name="lists_new_list">Index novus</string>
+    <string name="lists_enter_name_desc">Titulum indicis inscribe. Exempli gratia: «Opus», «Familia», «Amici».</string>
+    <string name="lists_name">Titulus</string>
+    <string name="lists_too_short">Titulus nimis brevis</string>
+    <string name="lists_create_btn">Crea</string>
+    <string name="lists_preset">Praefinitum</string>
+    <string name="lists_empty_subtitle">Index vacuus est</string>
+
+    <!-- QR et Ingressus -->
+    <string name="qr_my_code">Meus QR</string>
+    <string name="qr_show_to_add">Ostende hoc QR ut in MESA addaris</string>
+    <string name="qr_failed">QR creare non licuit</string>
+    <string name="qr_name">Nomen</string>
+    <string name="qr_phone">Telephonium</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Non indicatum</string>
+    <string name="qr_code_desc">QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Servitoris inscriptio</string>
+    <string name="login_username">Nomen usoris</string>
+    <string name="login_password">Tessera</string>
+    <string name="login_btn">Ingredere</string>
+
+    <!-- Verificatio -->
+    <string name="verify_title">Verificatio</string>
+    <string name="verify_req_title">Postulatio verificationis</string>
+    <string name="verify_req_desc">Formam imple et documenta adiunge quae ius ad statum publicum «%1$s» probant.</string>
+    <string name="verify_contact">Contactus communicationis</string>
+    <string name="verify_contact_hint">Telephonium aut email</string>
+    <string name="verify_reason">Causa verificationis</string>
+    <string name="verify_reason_hint">Describe quare hoc canale/communitate verificari oporteat</string>
+    <string name="verify_docs">Documenta (usque ad %1$d, usque ad %2$s singula)</string>
+    <string name="verify_attach">Documentum adde</string>
+    <string name="verify_submit">Postula</string>
+    <string name="verify_pending_title">Postulatio in examine est</string>
+    <string name="verify_pending_desc">Documenta inspicemus et mox responsum dabimus.</string>
+    <string name="verify_docs_attached">Documenta adiuncta: %1$d</string>
+    <string name="verify_approved_title">Communitas verificata est</string>
+    <string name="verify_approved_desc">Gratulamur! Canalis aut communitas statum publicum accepit.</string>
+    <string name="verify_rejected_title">Postulatio recusata est</string>
+    <string name="verify_rejected_desc">Postulatio recusata est. Documenta inspicito et rursus tenta.</string>
+    <string name="verify_resubmit">Rursus mitte</string>
+    <string name="verify_contact_err">Contactum indica</string>
+    <string name="verify_reason_err">Causam verificationis describе</string>
+    <string name="verify_submit_err">Postulare non licuit</string>
+    <string name="verify_docs_err">Postulatio missa est, sed %1$d documenta non onerata sunt</string>
+    <string name="verify_submit_ok">Postulatio missa est</string>
+    <string name="verify_file_too_large">%1$s: maius quam %2$s</string>
+
+    <string name="btn_cancel">Renuntia</string>
+    <string name="btn_ok">Bene</string>
+    <string name="btn_delete">Dele</string>
+    <string name="qr_scan_title">QR perlege</string>
+    <string name="qr_scan_hint">Ad QR MESA verge</string>
+    <string name="qr_scan_frame">QR in fenestram camerae pone</string>
+    <string name="about_terms">Conditiones usus</string>
+    <string name="about_pd">Politica dat. personalium</string>
+    <string name="about_privacy">Politica privata</string>
+
+    <!-- Emendationes et errores -->
+    <string name="update_dialog_title">Emendatio adest</string>
+    <string name="update_dialog_message">Nova versio applicationis adest: %1$s\n\nConsilium damus ut emendes, ut stabiliter agat.</string>
+    <string name="update_dialog_downloading">Oneratio: %1$d%%</string>
+    <string name="update_dialog_btn_update">Onera et instrue</string>
+    <string name="update_dialog_btn_later">Postea</string>
+    <string name="crash_dialog_title">Error applicationis</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_language_desc">Linguam applicationis muta</string>
+</resources>

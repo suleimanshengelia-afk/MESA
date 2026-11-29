@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">취소</string>
+    <string name="common_delete">삭제</string>
+    <string name="common_close">닫기</string>
+    <string name="common_search">검색</string>
+    <string name="common_yesterday">어제</string>
+    <string name="common_today">오늘</string>
+    <string name="common_no_messages">메시지 없음</string>
+    <string name="common_ok">확인</string>
+    <string name="common_save">저장</string>
+    <string name="common_error">오류</string>
+    <string name="common_loading">로딩 중...</string>
+    <string name="common_back">뒤로</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">계정에 로그인</string>
+    <string name="auth_register_subtitle">계정 만들기</string>
+    <string name="auth_forgot_subtitle">비밀번호 재설정</string>
+    <string name="auth_tab_phone">전화번호</string>
+    <string name="auth_tab_email">이메일</string>
+    <string name="auth_first_name">이름</string>
+    <string name="auth_last_name">성</string>
+    <string name="auth_password">비밀번호 (%1$d자 이상)</string>
+    <string name="auth_new_password">새 비밀번호 (%1$d자 이상)</string>
+    <string name="auth_phone_number">전화번호</string>
+    <string name="auth_reset_phone">재설정용 전화번호</string>
+    <string name="auth_login_btn">로그인</string>
+    <string name="auth_register_btn">가입하기</string>
+    <string name="auth_get_code_btn">코드 받기</string>
+    <string name="auth_change_pass_btn">비밀번호 변경</string>
+    <string name="auth_or">또는</string>
+    <string name="auth_google_login">Google로 로그인</string>
+    <string name="auth_google_register">Google로 가입하기</string>
+    <string name="auth_forgot_pass">비밀번호를 잊으셨나요?</string>
+    <string name="auth_no_account">계정이 없으신가요? 가입하기</string>
+    <string name="auth_have_account">이미 계정이 있으신가요? 로그인</string>
+    <string name="auth_back_to_login">로그인으로 돌아가기</string>
+    <string name="auth_terms_text">다음에 동의합니다: </string>
+    <string name="auth_terms_link">이용약관</string>
+    <string name="auth_privacy_link">개인정보처리방침</string>
+    <string name="auth_and">및</string>
+    <string name="auth_pd_link">개인정보 정책</string>
+    <string name="auth_legal_info">법적 정보</string>
+    <string name="auth_terms_short">약관</string>
+    <string name="auth_pd_short">개인정보</string>
+    <string name="auth_privacy_short">개인정보</string>
+    <string name="select_country">국가 선택</string>
+    <string name="search">검색...</string>
+    <string name="close">닫기</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">설정</string>
+    <string name="settings_account">계정</string>
+    <string name="settings_account_desc">보안 알림, 전화번호 변경</string>
+    <string name="settings_privacy">개인정보</string>
+    <string name="settings_privacy_desc">차단된 계정, 사라지는 메시지</string>
+    <string name="settings_lists">목록</string>
+    <string name="settings_lists_desc">연락처 및 그룹 관리</string>
+    <string name="settings_appearance">화면</string>
+    <string name="settings_appearance_desc">채팅 테마, 앱 아이콘</string>
+    <string name="settings_notifications">알림</string>
+    <string name="settings_notifications_desc">메시지, 그룹 및 통화 소리</string>
+    <string name="settings_data">데이터 및 저장공간</string>
+    <string name="settings_data_desc">네트워크 사용량, 자동 다운로드</string>
+    <string name="settings_help">도움말 및 피드백</string>
+    <string name="settings_help_desc">도움말 센터, 문의하기</string>
+    <string name="settings_version">버전 %1$s</string>
+    <string name="settings_user_fallback">MESA 사용자</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">계정 공유</string>
+    <string name="acc_email">이메일</string>
+    <string name="acc_name">이름 및 성</string>
+    <string name="acc_phone">전화번호 변경</string>
+    <string name="acc_delete">계정 삭제</string>
+    <string name="acc_logout">로그아웃</string>
+    <string name="acc_logout_confirm">로그아웃하시겠습니까? 다시 로그인하려면 전화번호와 비밀번호를 다시 입력해야 합니다.</string>
+    <string name="acc_logout_btn">로그아웃</string>
+    <string name="btn_save">저장</string>
+    <string name="session_expired">세션이 만료되었습니다</string>
+    <string name="error_occurred">오류</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">채팅</string>
+    <string name="tab_updates">업데이트</string>
+    <string name="tab_communities">커뮤니티</string>
+    <string name="tab_calls">통화</string>
+    <string name="menu_new_group">새 그룹</string>
+    <string name="menu_new_channel">새 채널</string>
+    <string name="menu_favorites">즐겨찾기</string>
+    <string name="menu_read_all">모두 읽음 표시</string>
+    <string name="menu_settings">설정</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">아직 채팅이 없습니다</string>
+    <string name="chats_empty_subtitle">“+”를 눌러 시작하세요</string>
+    <string name="chats_nothing_found">검색 결과 없음</string>
+    <string name="chat_mark_read">읽음으로 표시</string>
+    <string name="chat_delete">채팅 삭제</string>
+    <string name="chat_block">차단</string>
+    <string name="chat_info">정보</string>
+    <string name="chat_delete_confirm">채팅을 삭제하시겠습니까?</string>
+    <string name="chat_delete_desc">이 기기와 서버에서 채팅이 삭제됩니다.</string>
+    <string name="chat_block_confirm">차단하시겠습니까?</string>
+    <string name="chat_block_desc">상대방은 메시지 전송, 통화, 온라인 상태 확인을 할 수 없게 됩니다.</string>
+    <string name="chat_media_voice">🎤 음성 메시지</string>
+    <string name="chat_media_image">🖼 이미지</string>
+    <string name="chat_media_video">🎥 동영상</string>
+    <string name="chat_media_doc">📎 문서</string>
+    <string name="chat_media_location">📍 위치</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">입력 중...</string>
+    <string name="chat_online">온라인</string>
+    <string name="chat_connecting">연결 중...</string>
+    <string name="chat_profile">프로필</string>
+    <string name="chat_media_menu">미디어</string>
+    <string name="chat_mute">알림 끄기</string>
+    <string name="chat_unmute">알림 켜기</string>
+    <string name="chat_more">더보기</string>
+    <string name="chat_export">채팅 내보내기</string>
+    <string name="chat_report">신고</string>
+    <string name="chat_block_btn">차단</string>
+    <string name="chat_unblock_btn">차단 해제</string>
+    <string name="chat_clear">채팅 지우기</string>
+    <string name="chat_add_list">목록에 추가</string>
+    <string name="chat_loading">로딩 중...</string>
+    <string name="chat_no_messages">메시지 없음</string>
+    <string name="chat_cancel_recording">← 취소</string>
+    <string name="chat_sending">전송 중...</string>
+    <string name="chat_message_hint">메시지...</string>
+    <string name="chat_uploading_files">파일 업로드 중...</string>
+    <string name="chat_blocked_msg">이 연락처를 차단했습니다</string>
+    <string name="msg_deleted">메시지가 삭제되었습니다</string>
+    <string name="msg_edited">수정됨</string>
+    <string name="msg_forwarded">%1$s 님이 전달함</string>
+    <string name="msg_play">재생</string>
+    <string name="msg_pause">일시정지</string>
+    <string name="msg_file">파일</string>
+    <string name="msg_location">내 위치</string>
+    <string name="msg_saved_to">저장됨: Download/MESA/%1$s</string>
+    <string name="msg_save_error">파일을 저장하지 못했습니다</string>
+    <string name="msg_forwarded_to">%1$d개 채팅으로 전달됨</string>
+    <string name="chat_select_all">전체 선택</string>
+    <string name="chat_edit_msg">메시지 수정</string>
+    <string name="chat_delete_msg">메시지를 삭제하시겠습니까?</string>
+    <string name="chat_delete_msg_desc">%1$d개가 삭제됩니다. 이 작업은 취소할 수 없습니다.</string>
+    <string name="chat_forward">전달</string>
+    <string name="chat_forward_to">전달 대상... (%1$d)</string>
+    <string name="chat_forward_btn">전달</string>
+    <string name="chat_export_title">채팅 내보내기</string>
+    <string name="chat_export_desc">%1$d개의 메시지를 내보냅니다.</string>
+    <string name="chat_export_path">파일은 Download/MESA/Exports/에 저장됩니다</string>
+    <string name="chat_export_btn">내보내기</string>
+    <string name="chat_export_success">내보냄: %1$s</string>
+    <string name="chat_export_error">내보내지 못했습니다</string>
+    <string name="chat_mute_title">알림 끄기</string>
+    <string name="chat_mute_1h">1시간</string>
+    <string name="chat_mute_8h">8시간</string>
+    <string name="chat_mute_1d">1일</string>
+    <string name="chat_mute_1w">1주</string>
+    <string name="chat_mute_1m">1개월</string>
+    <string name="chat_mute_always">항상</string>
+    <string name="chat_clear_title">채팅을 지우시겠습니까?</string>
+    <string name="chat_clear_desc">모든 메시지가 기기에서 삭제됩니다.</string>
+    <string name="chat_clear_btn">지우기</string>
+    <string name="chat_block_title">차단하시겠습니까?</string>
+    <string name="chat_block_title_unblock">차단을 해제하시겠습니까?</string>
+    <string name="chat_block_desc_short">다시 메시지를 받을 수 있게 됩니다.</string>
+    <string name="chat_block_desc_long">상대방이 메시지를 보낼 수 없게 됩니다.</string>
+    <string name="chat_block_confirm_btn">차단</string>
+    <string name="chat_unblock_confirm_btn">차단 해제</string>
+    <string name="chat_report_title">신고</string>
+    <string name="chat_report_desc">신고는 MESA 지원팀으로 전송됩니다. 계정을 검토하겠습니다.</string>
+    <string name="chat_report_reason_spam">스팸</string>
+    <string name="chat_report_reason_abuse">욕설</string>
+    <string name="chat_report_reason_scam">사기</string>
+    <string name="chat_report_reason_18">19+</string>
+    <string name="chat_report_reason_other">기타</string>
+    <string name="chat_report_comment_hint">코멘트 (선택)</string>
+    <string name="chat_report_send">보내기</string>
+    <string name="chat_report_success">신고가 접수되었습니다</string>
+    <string name="chat_report_error">신고를 보내지 못했습니다</string>
+    <string name="chat_search_hint">검색</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">아직 통화 기록이 없습니다</string>
+    <string name="calls_nothing_found">검색 결과 없음</string>
+    <string name="call_video_prefix">영상</string>
+    <string name="call_audio_prefix">음성</string>
+    <string name="call_missed">부재중</string>
+    <string name="call_failed">실패</string>
+    <string name="call_declined">거절됨</string>
+    <string name="call_answered">통화 완료</string>
+    <string name="call_back">전화 걸기</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">발신 중...</string>
+    <string name="call_status_incoming">수신 전화</string>
+    <string name="call_status_connecting">연결 중...</string>
+    <string name="call_status_declined">거절됨</string>
+    <string name="call_status_canceled">취소됨</string>
+    <string name="call_status_missed">부재중</string>
+    <string name="call_status_ended">종료됨 · %1$s</string>
+    <string name="call_decline_btn">거절</string>
+    <string name="call_answer_btn">받기</string>
+    <string name="call_cancel_btn">취소</string>
+    <string name="call_end_btn">종료</string>
+    <string name="call_unknown_user">사용자</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">프로필</string>
+    <string name="profile_more">더보기</string>
+    <string name="profile_online">온라인</string>
+    <string name="profile_last_seen_recently">최근 접속</string>
+    <string name="profile_last_seen_just_now">방금 접속</string>
+    <string name="profile_last_seen_mins">%1$d분 전 접속</string>
+    <string name="profile_last_seen_at">%1$s에 접속</string>
+    <string name="profile_call">통화</string>
+    <string name="profile_video">영상</string>
+    <string name="profile_search">검색</string>
+    <string name="profile_media">미디어, 링크 및 문서</string>
+    <string name="profile_notifications">알림</string>
+    <string name="profile_no_common_groups">공통 그룹 없음</string>
+    <string name="profile_create_group">연락처와 그룹 만들기</string>
+    <string name="profile_add_to_groups">그룹에 추가</string>
+    <string name="profile_add_favorites">즐겨찾기에 추가</string>
+    <string name="profile_add_list">목록에 추가</string>
+    <string name="profile_clear_chat">채팅 지우기</string>
+    <string name="profile_block_user">차단: %1$s</string>
+    <string name="profile_unblock_user">차단 해제: %1$s</string>
+    <string name="profile_report_user">%1$s 신고</string>
+    <string name="profile_clear_chat_confirm">채팅을 지우시겠습니까?</string>
+    <string name="profile_clear_chat_desc">이 채팅의 모든 메시지가 삭제됩니다.</string>
+    <string name="profile_clear_btn">지우기</string>
+    <string name="profile_unblock_confirm">연락처 차단을 해제하시겠습니까?</string>
+    <string name="profile_block_confirm">연락처를 차단하시겠습니까?</string>
+    <string name="profile_unblock_desc">다시 메시지를 받을 수 있게 됩니다.</string>
+    <string name="profile_block_desc">상대방이 메시지를 보내거나 전화를 걸 수 없게 됩니다.</string>
+    <string name="profile_unblock_btn">차단 해제</string>
+    <string name="profile_block_btn">차단</string>
+    <string name="profile_report_title">신고</string>
+    <string name="profile_report_desc">신고는 MESA 지원팀으로 전송됩니다. 규칙 위반 여부를 확인하겠습니다.</string>
+    <string name="profile_report_send">보내기</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">갤러리</string>
+    <string name="attach_camera">카메라</string>
+    <string name="attach_video">동영상</string>
+    <string name="attach_file">파일</string>
+    <string name="attach_location">위치</string>
+    <string name="attach_contact">연락처</string>
+    <string name="attach_camera_toast">카메라는 갤러리를 통해 사용할 수 있습니다</string>
+    <string name="attach_sheet_gallery">갤러리</string>
+    <string name="attach_sheet_camera">카메라</string>
+    <string name="attach_sheet_video">동영상</string>
+    <string name="attach_sheet_file">파일</string>
+    <string name="attach_sheet_location">위치</string>
+    <string name="attach_sheet_contact">연락처</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">아직 커뮤니티가 없습니다</string>
+    <string name="comm_empty_subtitle">상단 메뉴에서 그룹 또는 채널을 만드세요</string>
+    <string name="comm_nothing_found">검색 결과 없음</string>
+    <string name="comm_members_count">참여자 %1$d명</string>
+    <string name="comm_subscribers_count">구독자 %1$d명</string>
+    <string name="comm_info">정보</string>
+    <string name="comm_admin_only">관리자만 게시할 수 있습니다</string>
+    <string name="comm_selected_only">선택된 사용자만 작성할 수 있습니다</string>
+    <string name="newchat_title">선택</string>
+    <string name="newchat_contacts_count">연락처 %1$d개</string>
+    <string name="newchat_new_contact">새 연락처</string>
+    <string name="newchat_new_community">새 커뮤니티</string>
+    <string name="newchat_invite">친구 초대</string>
+    <string name="newchat_mesa_contacts">MESA 연락처</string>
+    <string name="newchat_no_mesa_contacts">아직 MESA 연락처가 없습니다</string>
+    <string name="newchat_all_contacts">모든 연락처</string>
+    <string name="newchat_all_in_mesa">모든 연락처가 이미 MESA에 있습니다</string>
+    <string name="newchat_invite_btn">초대</string>
+    <string name="newchat_qr_invalid">MESA QR 코드가 아닙니다</string>
+    <string name="newchat_qr_added">연락처가 추가되었습니다</string>
+    <string name="newchat_qr_exists">연락처가 이미 존재합니다</string>
+    <string name="newchat_share_error">공유하지 못했습니다</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">화면</string>
+    <string name="appearance_wallpaper">채팅 배경</string>
+    <string name="appearance_wallpaper_desc">메시지 영역의 배경</string>
+    <string name="appearance_theme">앱 테마</string>
+    <string name="appearance_selected_theme">선택한 테마: %1$s</string>
+    <string name="appearance_preview">미리보기</string>
+    <string name="appearance_settings">설정</string>
+    <string name="appearance_use_bg">배경 사용</string>
+    <string name="appearance_pick_gallery">갤러리에서 선택</string>
+    <string name="appearance_reset_bg">배경 초기화</string>
+    <string name="appearance_reset_bg_desc">테마 색상으로 되돌리기</string>
+    <string name="appearance_use_bg_desc">메시지 영역에 표시</string>
+    <string name="appearance_pick_first">먼저 배경을 선택하세요</string>
+    <string name="appearance_custom_img">사용자 이미지</string>
+    <string name="appearance_wallpaper_set">배경이 설정되었습니다</string>
+    <string name="appearance_preview_msg">채팅 표시 예시</string>
+    <string name="appearance_sent_msg">좋아요!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">저장공간</string>
+    <string name="data_mgmt">저장공간 관리</string>
+    <string name="data_clear_cache">캐시 지우기</string>
+    <string name="data_app_settings">앱 설정</string>
+    <string name="data_app_settings_desc">권한, 배터리, 메모리 (시스템 메뉴)</string>
+    <string name="data_auto_download">미디어 자동 다운로드</string>
+    <string name="data_auto_desc">체크된 항목은 앱 캐시에 자동으로 다운로드됩니다. 음성 메시지는 항상 다운로드됩니다.</string>
+    <string name="data_mobile">모바일 데이터</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">로밍</string>
+    <string name="data_none">없음</string>
+    <string name="data_clear_cache_confirm">캐시를 지우시겠습니까?</string>
+    <string name="data_clear_cache_desc">%1$s가 확보됩니다. 메시지나 미디어 파일은 삭제되지 않습니다.</string>
+    <string name="data_clear_btn">지우기</string>
+    <string name="data_occupied">앱 사용 중</string>
+    <string name="data_by_category">카테고리별</string>
+    <string name="data_clear_all">캐시 및 임시 데이터 지우기</string>
+    <string name="data_clear_category_confirm">지우시겠습니까?</string>
+    <string name="data_clear_category_desc">“%1$s”(%2$s) 내용이 삭제됩니다. 이 작업은 취소할 수 없습니다.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">도움말 및 피드백</string>
+    <string name="help_center">도움말 센터</string>
+    <string name="help_center_desc">도움말, 피드백, 문의하기</string>
+    <string name="help_terms">이용약관 및 개인정보처리방침</string>
+    <string name="help_report">채널 신고</string>
+    <string name="help_about">앱 정보</string>
+    <string name="help_faq">자주 묻는 질문</string>
+    <string name="help_feedback">피드백 보내기</string>
+    <string name="help_feedback_desc">좋은 점이나 개선할 점을 알려주세요. 모든 메시지를 읽고 있습니다.</string>
+    <string name="help_contact_hint">연락처 (이메일 또는 전화번호, 선택)</string>
+    <string name="help_message_hint">메시지</string>
+    <string name="help_message_placeholder">문제나 요청 사항을 입력하세요...</string>
+    <string name="help_send_btn">보내기</string>
+    <string name="help_thanks">✓ 감사합니다! 피드백이 전송되었습니다.</string>
+    <string name="help_contact_direct">직접 문의하기</string>
+    <string name="help_support_email">지원 이메일</string>
+    <string name="help_version">버전 %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO에서 개발</string>
+    <string name="help_empty_msg">메시지를 입력하세요</string>
+    <string name="help_session_err">세션이 만료되었습니다. 다시 로그인하세요.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">알림</string>
+    <string name="notif_enable">알림</string>
+    <string name="notif_enable_desc">새 메시지 알림 표시</string>
+    <string name="notif_sound">소리</string>
+    <string name="notif_sound_desc">새 메시지 시 소리 재생</string>
+    <string name="notif_sound_pick">알림음</string>
+    <string name="notif_vibe">진동</string>
+    <string name="notif_vibe_desc">새 메시지 시 진동</string>
+    <string name="notif_preview">텍스트 표시</string>
+    <string name="notif_preview_desc">알림에 메시지 내용 표시</string>
+    <string name="notif_calls">통화</string>
+    <string name="notif_ringtone">벨소리</string>
+    <string name="notif_vibe_on">켜짐</string>
+    <string name="notif_vibe_off">꺼짐</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">개인정보</string>
+    <string name="privacy_who_sees">내 개인정보를 볼 수 있는 사람</string>
+    <string name="privacy_last_seen">마지막 접속 및 온라인 상태</string>
+    <string name="privacy_profile_photo">프로필 사진</string>
+    <string name="privacy_info">정보</string>
+    <string name="privacy_links">링크</string>
+    <string name="privacy_read_receipts">읽음 확인</string>
+    <string name="privacy_read_receipts_desc">읽음 확인을 끄면 읽음 확인을 보내거나 받을 수 없습니다. 그룹 채팅에서는 이 알림을 끌 수 없습니다.</string>
+    <string name="privacy_calls">통화</string>
+    <string name="privacy_calls_desc">알 수 없는 번호의 벨소리 끄기</string>
+    <string name="privacy_contacts">연락처</string>
+    <string name="privacy_contacts_desc">차단된 계정, MESA 연락처</string>
+    <string name="privacy_everyone">모든 사람</string>
+    <string name="privacy_my_contacts">내 연락처</string>
+    <string name="privacy_nobody">아무도 없음</string>
+    <string name="privacy_mute_unknown">알 수 없는 번호의 벨소리 끄기</string>
+    <string name="privacy_mute_unknown_desc">알 수 없는 번호의 벨소리가 꺼집니다. 통화 탭과 알림에는 계속 표시됩니다.</string>
+    <string name="privacy_blocked_title">차단된 연락처</string>
+    <string name="privacy_blocked_empty">차단 목록에 연락처가 없습니다</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">자주 연락하는 사람</string>
+    <string name="updates_active_comms">활성 커뮤니티</string>
+    <string name="updates_msg_count">메시지 %1$d개</string>
+    <string name="updates_empty">여기에 최근 연락처가 표시됩니다</string>
+    <string name="updates_no_found">검색 결과 없음</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">전달 대상...</string>
+    <string name="forward_title_count">전달 대상... (%1$d)</string>
+    <string name="forward_btn">전달</string>
+    <string name="forward_not_found">검색 결과 없음</string>
+    <string name="forward_community">커뮤니티</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">미디어</string>
+    <string name="media_image">이미지</string>
+    <string name="media_video">동영상</string>
+    <string name="media_file">파일</string>
+    <string name="media_error">파일을 불러오지 못했습니다</string>
+    <string name="media_retry">재시도</string>
+    <string name="media_open">열기</string>
+    <string name="media_open_error">파일을 열지 못했습니다</string>
+    <string name="media_no_media">아직 미디어가 없습니다</string>
+    <string name="media_no_media_desc">여기에 사진, 동영상, 링크 및 문서가 표시됩니다</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA로 보내기</string>
+    <string name="share_sent">전송됨</string>
+    <string name="share_error">오류: %1$s</string>
+    <string name="share_no_chats">보낼 채팅이 없습니다</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">새 그룹</string>
+    <string name="create_new_channel">새 채널</string>
+    <string name="create_type">유형</string>
+    <string name="create_group">그룹</string>
+    <string name="create_channel">채널</string>
+    <string name="create_title">이름 *</string>
+    <string name="create_desc">설명 (선택)</string>
+    <string name="create_visibility">참여자 공개 범위</string>
+    <string name="create_visibility_list">참여자 목록</string>
+    <string name="create_open">공개</string>
+    <string name="create_closed">비공개</string>
+    <string name="create_write">작성 가능한 사용자</string>
+    <string name="create_write_perm">권한</string>
+    <string name="create_all">모든 참여자</string>
+    <string name="create_admins">관리자만</string>
+    <string name="create_selected">선택된 참여자</string>
+    <string name="create_members">참여자 (%1$d)</string>
+    <string name="create_subscribers">구독자 (%1$d)</string>
+    <string name="create_no_contacts">연락처를 찾을 수 없습니다</string>
+    <string name="create_btn">만들기</string>
+    <string name="create_error">생성 오류</string>
+    <string name="create_choose_photo">사진 선택</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">채널</string>
+    <string name="comm_detail_group">그룹</string>
+    <string name="comm_detail_edit">편집</string>
+    <string name="comm_detail_open_chat">채팅 열기</string>
+    <string name="comm_detail_open_channel">채널 열기</string>
+    <string name="comm_detail_can_write">작성할 수 있습니다</string>
+    <string name="comm_detail_admins_only">관리자만 작성할 수 있습니다</string>
+    <string name="comm_detail_write_perm">작성 가능한 사용자</string>
+    <string name="comm_detail_visibility">참여자 공개 범위</string>
+    <string name="comm_detail_members">참여자</string>
+    <string name="comm_detail_members_hidden">참여자 목록이 숨겨져 있습니다</string>
+    <string name="comm_detail_add_members">참여자 추가</string>
+    <string name="comm_detail_add_subscribers">구독자 추가</string>
+    <string name="comm_detail_remove">제거</string>
+    <string name="comm_detail_delete">커뮤니티 삭제</string>
+    <string name="comm_detail_leave">커뮤니티 나가기</string>
+    <string name="comm_detail_delete_confirm">커뮤니티를 삭제하시겠습니까?</string>
+    <string name="comm_detail_delete_desc">모든 메시지와 참여자가 삭제됩니다. 이 작업은 취소할 수 없습니다.</string>
+    <string name="comm_detail_leave_confirm">커뮤니티를 나가시겠습니까?</string>
+    <string name="comm_detail_leave_desc">이 커뮤니티의 메시지를 볼 수 없게 됩니다.</string>
+    <string name="comm_detail_leave_btn">나가기</string>
+    <string name="comm_detail_role_owner">소유자</string>
+    <string name="comm_detail_role_admin">관리자</string>
+    <string name="comm_detail_role_member">참여자</string>
+    <string name="comm_detail_role_subscriber">구독자</string>
+    <string name="comm_detail_verification">인증</string>
+    <string name="comm_detail_verified">공식 채널</string>
+    <string name="comm_detail_req_ver">공식 상태 요청</string>
+    <string name="comm_detail_ver_pending">검토 중</string>
+    <string name="comm_detail_ver_rejected">거부됨 — 탭하여 다시 신청</string>
+    <string name="comm_detail_ver_confirmed">확인됨</string>
+    <string name="comm_detail_edit_title">편집</string>
+    <string name="comm_detail_edit_name">이름</string>
+    <string name="comm_detail_edit_desc_hint">설명</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">즐겨찾기</string>
+    <string name="favorites_empty">즐겨찾기가 아직 없습니다</string>
+    <string name="favorites_person">연락처</string>
+
+    <!-- Lists -->
+    <string name="lists_title">목록</string>
+    <string name="lists_empty">목록이 비어 있습니다</string>
+    <string name="lists_empty_desc">이 목록에 채팅과 커뮤니티를 추가하세요</string>
+    <string name="lists_items_count">%1$d개 항목</string>
+    <string name="lists_add_to">목록에 추가</string>
+    <string name="lists_no_custom">사용자 목록이 아직 없습니다.\n설정 → 목록에서 목록을 만드세요.</string>
+    <string name="lists_select_lists">목록 선택</string>
+    <string name="lists_edit">편집</string>
+    <string name="lists_list_filter_desc">만든 목록은 “채팅” 탭 상단의 필터가 됩니다.</string>
+    <string name="lists_create_custom">사용자 목록 만들기</string>
+    <string name="lists_your_lists">내 목록</string>
+    <string name="lists_available_presets">사용 가능한 프리셋</string>
+    <string name="lists_preset_desc">“읽지 않음”이나 “그룹” 같은 프리셋 목록을 삭제하면 여기에서 사용할 수 있습니다.</string>
+    <string name="lists_click_to_restore">탭하여 목록 복원</string>
+    <string name="lists_new_list">새 목록</string>
+    <string name="lists_enter_name_desc">목록 이름을 입력하세요. 예: “업무”, “가족”, “친구”.</string>
+    <string name="lists_name">이름</string>
+    <string name="lists_too_short">이름이 너무 짧습니다</string>
+    <string name="lists_create_btn">만들기</string>
+    <string name="lists_preset">프리셋</string>
+    <string name="lists_empty_subtitle">목록이 비어 있습니다</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">내 QR 코드</string>
+    <string name="qr_show_to_add">이 QR 코드를 보여주면 MESA에 추가될 수 있습니다</string>
+    <string name="qr_failed">QR을 생성하지 못했습니다</string>
+    <string name="qr_name">이름</string>
+    <string name="qr_phone">전화번호</string>
+    <string name="qr_email">이메일</string>
+    <string name="qr_not_specified">지정되지 않음</string>
+    <string name="qr_code_desc">QR 코드</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">서버 주소</string>
+    <string name="login_username">사용자 이름</string>
+    <string name="login_password">비밀번호</string>
+    <string name="login_btn">로그인</string>
+
+    <!-- Verification -->
+    <string name="verify_title">인증</string>
+    <string name="verify_req_title">인증 요청</string>
+    <string name="verify_req_desc">양식을 작성하고 공식 상태 “%1$s”에 대한 권리를 증명하는 서류를 첨부하세요.</string>
+    <string name="verify_contact">연락처</string>
+    <string name="verify_contact_hint">전화번호 또는 이메일</string>
+    <string name="verify_reason">인증 사유</string>
+    <string name="verify_reason_hint">채널/커뮤니티가 인증되어야 하는 이유를 설명하세요</string>
+    <string name="verify_docs">서류 (최대 %1$d개, 각 %2$s까지)</string>
+    <string name="verify_attach">서류 첨부</string>
+    <string name="verify_submit">요청 보내기</string>
+    <string name="verify_pending_title">요청이 검토 중입니다</string>
+    <string name="verify_pending_desc">서류를 확인하고 가능한 한 빨리 답변드리겠습니다.</string>
+    <string name="verify_docs_attached">첨부된 서류: %1$d개</string>
+    <string name="verify_approved_title">커뮤니티가 인증되었습니다</string>
+    <string name="verify_approved_desc">축하합니다! 채널/커뮤니티가 공식 상태를 획득했습니다.</string>
+    <string name="verify_rejected_title">요청이 거부되었습니다</string>
+    <string name="verify_rejected_desc">요청이 거부되었습니다. 서류를 확인하고 다시 시도하세요.</string>
+    <string name="verify_resubmit">다시 신청</string>
+    <string name="verify_contact_err">연락처를 입력하세요</string>
+    <string name="verify_reason_err">인증 사유를 입력하세요</string>
+    <string name="verify_submit_err">요청을 보내지 못했습니다</string>
+    <string name="verify_docs_err">요청은 전송되었지만 %1$d개의 서류가 업로드되지 않았습니다</string>
+    <string name="verify_submit_ok">요청이 전송되었습니다</string>
+    <string name="verify_file_too_large">%1$s: %2$s 초과</string>
+
+    <string name="btn_cancel">취소</string>
+    <string name="btn_ok">확인</string>
+    <string name="btn_delete">삭제</string>
+    <string name="qr_scan_title">QR 코드 스캔</string>
+    <string name="qr_scan_hint">MESA QR 코드를 비춰주세요</string>
+    <string name="qr_scan_frame">QR 코드를 카메라 프레임에 맞추세요</string>
+    <string name="about_terms">이용약관</string>
+    <string name="about_pd">개인정보 정책</string>
+    <string name="about_privacy">개인정보처리방침</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">업데이트가 있습니다</string>
+    <string name="update_dialog_message">새 버전이 출시되었습니다: %1$s\n\n안정적인 사용을 위해 업데이트를 권장합니다.</string>
+    <string name="update_dialog_downloading">다운로드 중: %1$d%%</string>
+    <string name="update_dialog_btn_update">다운로드 및 설치</string>
+    <string name="update_dialog_btn_later">나중에</string>
+    <string name="crash_dialog_title">앱 오류</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_language_desc">앱 언어 변경</string>
+</resources>

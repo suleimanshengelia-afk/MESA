@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Бас тарту</string>
+    <string name="common_delete">Жою</string>
+    <string name="common_close">Жабу</string>
+    <string name="common_search">Іздеу</string>
+    <string name="common_yesterday">Кеше</string>
+    <string name="common_today">Бүгін</string>
+    <string name="common_no_messages">Хабарламалар жоқ</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Сақтау</string>
+    <string name="common_error">Қате</string>
+    <string name="common_loading">Жүктелуде...</string>
+    <string name="common_back">Артқа</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Аккаунтқа кіру</string>
+    <string name="auth_register_subtitle">Аккаунт құру</string>
+    <string name="auth_forgot_subtitle">Құпия сөзді қалпына келтіру</string>
+    <string name="auth_tab_phone">Телефон</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Аты</string>
+    <string name="auth_last_name">Тегі</string>
+    <string name="auth_password">Құпия сөз (мин. %1$d таңба)</string>
+    <string name="auth_new_password">Жаңа құпия сөз (мин. %1$d таңба)</string>
+    <string name="auth_phone_number">Телефон нөмірі</string>
+    <string name="auth_reset_phone">Қалпына келтіру нөмірі</string>
+    <string name="auth_login_btn">Кіру</string>
+    <string name="auth_register_btn">Тіркелу</string>
+    <string name="auth_get_code_btn">Код алу</string>
+    <string name="auth_change_pass_btn">Құпия сөзді өзгерту</string>
+    <string name="auth_or">немесе</string>
+    <string name="auth_google_login">Google арқылы кіру</string>
+    <string name="auth_google_register">Google арқылы тіркелу</string>
+    <string name="auth_forgot_pass">Құпия сөзді ұмыттыңыз ба?</string>
+    <string name="auth_no_account">Аккаунтыңыз жоқ па? Тіркеліңіз</string>
+    <string name="auth_have_account">Аккаунтыңыз бар ма? Кіріңіз</string>
+    <string name="auth_back_to_login">Кіруге оралу</string>
+    <string name="auth_terms_text">Мен келесі шарттармен </string>
+    <string name="auth_terms_link">келісемін: пайдалану шарттары</string>
+    <string name="auth_privacy_link">құпиялылық саясаты</string>
+    <string name="auth_and">және </string>
+    <string name="auth_pd_link">жеке деректер саясаты</string>
+    <string name="auth_legal_info">Құқықтық ақпарат</string>
+    <string name="auth_terms_short">Шарттар</string>
+    <string name="auth_pd_short">Жеке деректер</string>
+    <string name="auth_privacy_short">Құпиялылық</string>
+    <string name="select_country">Елді таңдаңыз</string>
+    <string name="search">Іздеу...</string>
+    <string name="close">Жабу</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Параметрлер</string>
+    <string name="settings_account">Аккаунт</string>
+    <string name="settings_account_desc">Қауіпсіздік, нөмірді өзгерту</string>
+    <string name="settings_privacy">Құпиялылық</string>
+    <string name="settings_privacy_desc">Бұғатталған аккаунттар</string>
+    <string name="settings_lists">Тізімдер</string>
+    <string name="settings_lists_desc">Контактілер мен топтарды басқару</string>
+    <string name="settings_appearance">Сыртқы түрі</string>
+    <string name="settings_appearance_desc">Чат тақырыбы, қолданба белгішесі</string>
+    <string name="settings_notifications">Хабарламалар</string>
+    <string name="settings_notifications_desc">Хабарлама, топ және қоңырау дыбыстары</string>
+    <string name="settings_data">Деректер және жады</string>
+    <string name="settings_data_desc">Желіні пайдалану, авто жүктеу</string>
+    <string name="settings_help">Көмек және пікірлер</string>
+    <string name="settings_help_desc">Анықтама орталығы, бізбен байланысыңыз</string>
+    <string name="settings_version">Нұсқа %1$s</string>
+    <string name="settings_user_fallback">MESA пайдаланушысы</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Аккаунтпен бөлісу</string>
+    <string name="acc_email">Электрондық пошта</string>
+    <string name="acc_name">Аты және тегі</string>
+    <string name="acc_phone">Телефон нөмірін өзгерту</string>
+    <string name="acc_delete">Аккаунтты жою</string>
+    <string name="acc_logout">Аккаунттан шығу</string>
+    <string name="acc_logout_confirm">Шынымен шыққыңыз келе ме? Кіру үшін телефон нөміріңізді және құпия сөзіңізді қайта енгізуіңіз керек.</string>
+    <string name="acc_logout_btn">Шығу</string>
+    <string name="btn_save">Сақтау</string>
+    <string name="session_expired">Сеанс аяқталды</string>
+    <string name="error_occurred">Қате</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Чаттар</string>
+    <string name="tab_updates">Жаңалықтар</string>
+    <string name="tab_communities">Қауымдастықтар</string>
+    <string name="tab_calls">Қоңыраулар</string>
+    <string name="menu_new_group">Жаңа топ</string>
+    <string name="menu_new_channel">Жаңа арна</string>
+    <string name="menu_favorites">Таңдаулылар</string>
+    <string name="menu_read_all">Барлығын оқылды деп белгілеу</string>
+    <string name="menu_settings">Параметрлер</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Әзірге чаттар жоқ</string>
+    <string name="chats_empty_subtitle">Бастау үшін \"+\" түймесін басыңыз</string>
+    <string name="chats_nothing_found">Ештеңе табылмады</string>
+    <string name="chat_mark_read">Оқылды деп белгілеу</string>
+    <string name="chat_delete">Чатты жою</string>
+    <string name="chat_block">Бұғаттау</string>
+    <string name="chat_info">Ақпарат</string>
+    <string name="chat_delete_confirm">Чатты жою керек пе?</string>
+    <string name="chat_delete_desc">Чат осы құрылғыдан және серверден жойылады.</string>
+    <string name="chat_block_confirm">Бұғаттау керек пе?</string>
+    <string name="chat_block_desc">Контакт сізге жаза алмайды, қоңырау шалмайды немесе желідегі мәртебеңізді көре алмайды.</string>
+    <string name="chat_media_voice">🎤 Дауыстық хабарлама</string>
+    <string name="chat_media_image">🖼 Сурет</string>
+    <string name="chat_media_video">🎥 Бейне</string>
+    <string name="chat_media_doc">📎 Құжат</string>
+    <string name="chat_media_location">📍 Орналасуы</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">жазып жатыр...</string>
+    <string name="chat_online">желіде</string>
+    <string name="chat_connecting">қосылуда...</string>
+    <string name="chat_profile">Профиль</string>
+    <string name="chat_media_menu">Медиа</string>
+    <string name="chat_mute">Дыбысты өшіру</string>
+    <string name="chat_unmute">Дыбысты қосу</string>
+    <string name="chat_more">Қосымша</string>
+    <string name="chat_export">Чатты экспорттау</string>
+    <string name="chat_report">Шағымдану</string>
+    <string name="chat_block_btn">Бұғаттау</string>
+    <string name="chat_unblock_btn">Бұғаттан шығару</string>
+    <string name="chat_clear">Чатты тазалау</string>
+    <string name="chat_add_list">Тізімге қосу</string>
+    <string name="chat_loading">Жүктелуде...</string>
+    <string name="chat_no_messages">Хабарламалар жоқ</string>
+    <string name="chat_cancel_recording">← Бас тарту</string>
+    <string name="chat_sending">Жіберілуде...</string>
+    <string name="chat_message_hint">Хабарлама...</string>
+    <string name="chat_uploading_files">Файлдар жүктелуде...</string>
+    <string name="chat_blocked_msg">Сіз бұл контактіні бұғаттадыңыз</string>
+    <string name="msg_deleted">Хабарлама жойылды</string>
+    <string name="msg_edited">өңделді</string>
+    <string name="msg_forwarded">%1$s ішінен жіберілді</string>
+    <string name="msg_play">Ойнату</string>
+    <string name="msg_pause">Кідірту</string>
+    <string name="msg_file">Файл</string>
+    <string name="msg_location">Менің орналасуым</string>
+    <string name="msg_saved_to">Сақталды: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Файлды сақтау мүмкін болмады</string>
+    <string name="msg_forwarded_to">%1$d чатқа жіберілді</string>
+    <string name="chat_select_all">Барлығын таңдау</string>
+    <string name="chat_edit_msg">Хабарламаны өңдеу</string>
+    <string name="chat_delete_msg">Хабарламаларды жою керек пе?</string>
+    <string name="chat_delete_msg_desc">Жойылады: %1$d. Бұл әрекетті болдырмау мүмкін емес.</string>
+    <string name="chat_forward">Жіберу</string>
+    <string name="chat_forward_to">Жіберу... (%1$d)</string>
+    <string name="chat_forward_btn">Жіберу</string>
+    <string name="chat_export_title">Чатты экспорттау</string>
+    <string name="chat_export_desc">%1$d хабарлама экспортталады.</string>
+    <string name="chat_export_path">Файл Download/MESA/Exports/ ішінде сақталады</string>
+    <string name="chat_export_btn">Экспорттау</string>
+    <string name="chat_export_success">Экспортталды: %1$s</string>
+    <string name="chat_export_error">Экспорттау мүмкін болмады</string>
+    <string name="chat_mute_title">Хабарламаларды өшіру</string>
+    <string name="chat_mute_1h">1 сағат</string>
+    <string name="chat_mute_8h">8 сағат</string>
+    <string name="chat_mute_1d">1 күн</string>
+    <string name="chat_mute_1w">1 апта</string>
+    <string name="chat_mute_1m">1 ай</string>
+    <string name="chat_mute_always">Әрқашан</string>
+    <string name="chat_clear_title">Чатты тазалау керек пе?</string>
+    <string name="chat_clear_desc">Барлық хабарламалар жергілікті түрде жойылады.</string>
+    <string name="chat_clear_btn">Тазалау</string>
+    <string name="chat_block_title">Бұғаттау керек пе?</string>
+    <string name="chat_block_title_unblock">Бұғаттан шығару керек пе?</string>
+    <string name="chat_block_desc_short">Сіз қайтадан хабарламаларды ала аласыз.</string>
+    <string name="chat_block_desc_long">Контакт сізге жаза алмайды.</string>
+    <string name="chat_block_confirm_btn">Бұғаттау</string>
+    <string name="chat_unblock_confirm_btn">Бұғаттан шығару</string>
+    <string name="chat_report_title">Шағымдану</string>
+    <string name="chat_report_desc">Шағым MESA қолдау қызметіне жіберіледі.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">Қорлық</string>
+    <string name="chat_report_reason_scam">Алаяқтық</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Басқа</string>
+    <string name="chat_report_comment_hint">Пікір (міндетті емес)</string>
+    <string name="chat_report_send">Жіберу</string>
+    <string name="chat_report_success">Шағым жіберілді</string>
+    <string name="chat_report_error">Шағымды жіберу мүмкін болмады</string>
+    <string name="chat_search_hint">Іздеу</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Әзірге қоңыраулар жоқ</string>
+    <string name="calls_nothing_found">Ештеңе табылмады</string>
+    <string name="call_video_prefix">Бейне</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Қабылданбаған</string>
+    <string name="call_failed">Сәтсіз</string>
+    <string name="call_declined">Бас тартылды</string>
+    <string name="call_answered">Қабылданды</string>
+    <string name="call_back">Қоңырау шалу</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Қоңырау шалуда...</string>
+    <string name="call_status_incoming">Кіріс қоңырауы</string>
+    <string name="call_status_connecting">Қосылуда...</string>
+    <string name="call_status_declined">Бас тартылды</string>
+    <string name="call_status_canceled">Бас тартылды</string>
+    <string name="call_status_missed">Қабылданбады</string>
+    <string name="call_status_ended">Аяқталды · %1$s</string>
+    <string name="call_decline_btn">Бас тарту</string>
+    <string name="call_answer_btn">Жауап беру</string>
+    <string name="call_cancel_btn">Бас тарту</string>
+    <string name="call_end_btn">Аяқтау</string>
+    <string name="call_unknown_user">Пайдаланушы</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_more">Қосымша</string>
+    <string name="profile_online">желіде</string>
+    <string name="profile_last_seen_recently">жақында көрінді</string>
+    <string name="profile_last_seen_just_now">жаңа ғана көрінді</string>
+    <string name="profile_last_seen_mins">%1$d минут бұрын көрінді</string>
+    <string name="profile_last_seen_at">%1$s кезінде көрінді</string>
+    <string name="profile_call">Қоңырау</string>
+    <string name="profile_video">Бейне</string>
+    <string name="profile_search">Іздеу</string>
+    <string name="profile_media">Медиа, сілтемелер және құжаттар</string>
+    <string name="profile_notifications">Хабарламалар</string>
+    <string name="profile_no_common_groups">Ортақ топтар жоқ</string>
+    <string name="profile_create_group">Контактімен топ құру</string>
+    <string name="profile_add_to_groups">Топтарға қосу</string>
+    <string name="profile_add_favorites">Таңдаулыларға қосу</string>
+    <string name="profile_add_list">Тізімге қосу</string>
+    <string name="profile_clear_chat">Чатты тазалау</string>
+    <string name="profile_block_user">Бұғаттау: %1$s</string>
+    <string name="profile_unblock_user">Бұғаттан шығару: %1$s</string>
+    <string name="profile_report_user">%1$s шағымдану</string>
+    <string name="profile_clear_chat_confirm">Чатты тазалау керек пе?</string>
+    <string name="profile_clear_chat_desc">Бұл чаттағы барлық хабарламалар жойылады.</string>
+    <string name="profile_clear_btn">Тазалау</string>
+    <string name="profile_unblock_confirm">Контактіні бұғаттан шығару керек пе?</string>
+    <string name="profile_block_confirm">Контактіні бұғаттау керек пе?</string>
+    <string name="profile_unblock_desc">Сіз қайтадан хабарламаларды ала аласыз.</string>
+    <string name="profile_block_desc">Контакт сізге хабарлама жібере алмайды немесе қоңырау шалмайды.</string>
+    <string name="profile_unblock_btn">Бұғаттан шығару</string>
+    <string name="profile_block_btn">Бұғаттау</string>
+    <string name="profile_report_title">Шағымдану</string>
+    <string name="profile_report_desc">Шағым MESA қолдау қызметіне жіберіледі.</string>
+    <string name="profile_report_send">Жіберу</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Галерея</string>
+    <string name="attach_camera">Камера</string>
+    <string name="attach_video">Бейне</string>
+    <string name="attach_file">Файл</string>
+    <string name="attach_location">Орналасуы</string>
+    <string name="attach_contact">Контакт</string>
+    <string name="attach_camera_toast">Камера галерея арқылы қолжетімді</string>
+    <string name="attach_sheet_gallery">Галерея</string>
+    <string name="attach_sheet_camera">Камера</string>
+    <string name="attach_sheet_video">Бейне</string>
+    <string name="attach_sheet_file">Файл</string>
+    <string name="attach_sheet_location">Орналасуы</string>
+    <string name="attach_sheet_contact">Контакт</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Әзірге қауымдастықтар жоқ</string>
+    <string name="comm_empty_subtitle">Жоғарғы мәзір арқылы топ немесе арна құрыңыз</string>
+    <string name="comm_nothing_found">Ештеңе табылмады</string>
+    <string name="comm_members_count">%1$d мүше</string>
+    <string name="comm_subscribers_count">%1$d жазылушы</string>
+    <string name="comm_info">Ақпарат</string>
+    <string name="comm_admin_only">Тек әкімшілер жариялай алады</string>
+    <string name="comm_selected_only">Тек таңдаулы мүшелер жаза алады</string>
+    <string name="newchat_title">Таңдау</string>
+    <string name="newchat_contacts_count">%1$d контакт</string>
+    <string name="newchat_new_contact">Жаңа контакт</string>
+    <string name="newchat_new_community">Жаңа қауымдастық</string>
+    <string name="newchat_invite">Досыңызды шақырыңыз</string>
+    <string name="newchat_mesa_contacts">MESA-дағы контактілер</string>
+    <string name="newchat_no_mesa_contacts">MESA контактілері әзірге жоқ</string>
+    <string name="newchat_all_contacts">Барлық контактілер</string>
+    <string name="newchat_all_in_mesa">Барлық контактілер MESA-да</string>
+    <string name="newchat_invite_btn">Шақыру</string>
+    <string name="newchat_qr_invalid">Бұл MESA QR коды емес</string>
+    <string name="newchat_qr_added">Контакт қосылды</string>
+    <string name="newchat_qr_exists">Контакт бұрыннан бар</string>
+    <string name="newchat_share_error">Бөлісу мүмкін болмады</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Сыртқы түрі</string>
+    <string name="appearance_wallpaper">Чат тұсқағазы</string>
+    <string name="appearance_wallpaper_desc">Хабарлама аймағындағы фон</string>
+    <string name="appearance_theme">Қолданба тақырыбы</string>
+    <string name="appearance_selected_theme">Таңдалған тақырып: %1$s</string>
+    <string name="appearance_preview">Алдын ала қарау</string>
+    <string name="appearance_settings">Параметрлер</string>
+    <string name="appearance_use_bg">Тұсқағазды пайдалану</string>
+    <string name="appearance_pick_gallery">Галереядан таңдау</string>
+    <string name="appearance_reset_bg">Тұсқағазды қалпына келтіру</string>
+    <string name="appearance_reset_bg_desc">Тақырып түсіне оралу</string>
+    <string name="appearance_use_bg_desc">Хабарлама аймағында көрсету</string>
+    <string name="appearance_pick_first">Алдымен тұсқағазды таңдаңыз</string>
+    <string name="appearance_custom_img">Жеке сурет</string>
+    <string name="appearance_wallpaper_set">Тұсқағаз орнатылды</string>
+    <string name="appearance_preview_msg">Чат қалай көрінеді</string>
+    <string name="appearance_sent_msg">Керемет!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Жады</string>
+    <string name="data_mgmt">Жадыны басқару</string>
+    <string name="data_clear_cache">Кэшті тазалау</string>
+    <string name="data_app_settings">Қолданба параметрлері</string>
+    <string name="data_app_settings_desc">Рұқсаттар, батарея, жады</string>
+    <string name="data_auto_download">Медианы авто жүктеу</string>
+    <string name="data_auto_desc">Белгіленгеннің барлығы автоматты түрде жүктеледі. Дауыстық хабарламалар әрқашан жүктеледі.</string>
+    <string name="data_mobile">Мобильді трафик</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Роумингте</string>
+    <string name="data_none">Жоқ</string>
+    <string name="data_clear_cache_confirm">Кэшті тазалау керек пе?</string>
+    <string name="data_clear_cache_desc">%1$s босатылады. Бұл хабарламаларды немесе медиа файлдарды жоймайды.</string>
+    <string name="data_clear_btn">Тазалау</string>
+    <string name="data_occupied">қолданбамен алынған</string>
+    <string name="data_by_category">Санат бойынша</string>
+    <string name="data_clear_all">Кэш пен уақытша деректерді тазалау</string>
+    <string name="data_clear_category_confirm">Тазалау керек пе?</string>
+    <string name="data_clear_category_desc">\"%1$s\" (%2$s) мазмұны жойылады.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Көмек және пікірлер</string>
+    <string name="help_center">Анықтама орталығы</string>
+    <string name="help_center_desc">Көмек, пікірлер, бізбен байланысыңыз</string>
+    <string name="help_terms">Шарттар және Құпиялылық саясаты</string>
+    <string name="help_report">Арналарға шағымдану</string>
+    <string name="help_about">Қолданба туралы</string>
+    <string name="help_faq">Жиі қойылатын сұрақтар</string>
+    <string name="help_feedback">Пікір жіберу</string>
+    <string name="help_feedback_desc">Не ұнайтынын немесе нені жақсарту керектігін айтыңыз.</string>
+    <string name="help_contact_hint">Контакт (email немесе телефон)</string>
+    <string name="help_message_hint">Хабарлама</string>
+    <string name="help_message_placeholder">Мәселені сипаттаңыз...</string>
+    <string name="help_send_btn">Жіберу</string>
+    <string name="help_thanks">✓ Рақмет! Сіздің пікіріңіз жіберілді.</string>
+    <string name="help_contact_direct">Тікелей байланыс</string>
+    <string name="help_support_email">Қолдау поштасы</string>
+    <string name="help_version">Нұсқа %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO-да әзірленген</string>
+    <string name="help_empty_msg">Хабарлама енгізіңіз</string>
+    <string name="help_session_err">Сеанс аяқталды. Қайта кіріңіз.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Хабарламалар</string>
+    <string name="notif_enable">Хабарламалар</string>
+    <string name="notif_enable_desc">Жаңа хабарламалар туралы хабарламаларды көрсету</string>
+    <string name="notif_sound">Дыбыс</string>
+    <string name="notif_sound_desc">Жаңа хабарлама кезінде дыбыс ойнату</string>
+    <string name="notif_sound_pick">Хабарлама дыбысы</string>
+    <string name="notif_vibe">Діріл</string>
+    <string name="notif_vibe_desc">Жаңа хабарлама кезінде дірілдеу</string>
+    <string name="notif_preview">Мәтінді көрсету</string>
+    <string name="notif_preview_desc">Хабарлама мәтінін хабарламада көрсету</string>
+    <string name="notif_calls">Қоңыраулар</string>
+    <string name="notif_ringtone">Қоңырау үні</string>
+    <string name="notif_vibe_on">Қосулы</string>
+    <string name="notif_vibe_off">Өшірулі</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Құпиялылық</string>
+    <string name="privacy_who_sees">Менің жеке ақпаратымды кім көреді</string>
+    <string name="privacy_last_seen">Соңғы кіру &amp; желіде</string>
+    <string name="privacy_profile_photo">Профиль фотосы</string>
+    <string name="privacy_info">Ақпарат</string>
+    <string name="privacy_links">Сілтемелер</string>
+    <string name="privacy_read_receipts">Оқу туралы есептер</string>
+    <string name="privacy_read_receipts_desc">Егер өшірсеңіз, оларды жібере алмайсыз немесе ала алмайсыз.</string>
+    <string name="privacy_calls">Қоңыраулар</string>
+    <string name="privacy_calls_desc">Белгісіз нөмірлердің дыбысын өшіру</string>
+    <string name="privacy_contacts">Контактілер</string>
+    <string name="privacy_contacts_desc">Бұғатталған аккаунттар</string>
+    <string name="privacy_everyone">Барлығы</string>
+    <string name="privacy_my_contacts">Менің контактілерім</string>
+    <string name="privacy_nobody">Ешкім</string>
+    <string name="privacy_mute_unknown">Белгісіз нөмірлерді өшіру</string>
+    <string name="privacy_mute_unknown_desc">Белгісіз нөмірлерден қоңырау дыбысы өшіріледі.</string>
+    <string name="privacy_blocked_title">Бұғатталған контактілер</string>
+    <string name="privacy_blocked_empty">Бұғатталған контактілер жоқ</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Жиі контактілер</string>
+    <string name="updates_active_comms">Белсенді қауымдастықтар</string>
+    <string name="updates_msg_count">%1$d хабарлама</string>
+    <string name="updates_empty">Мұнда өзекті контактілер пайда болады</string>
+    <string name="updates_no_found">Ештеңе табылмады</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Жіберу...</string>
+    <string name="forward_title_count">Жіберу... (%1$d)</string>
+    <string name="forward_btn">Жіберу</string>
+    <string name="forward_not_found">Ештеңе табылмады</string>
+    <string name="forward_community">Қауымдастық</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Медиа</string>
+    <string name="media_image">Сурет</string>
+    <string name="media_video">Бейне</string>
+    <string name="media_file">Файл</string>
+    <string name="media_error">Файлды жүктеу мүмкін болмады</string>
+    <string name="media_retry">Қайталау</string>
+    <string name="media_open">Ашу</string>
+    <string name="media_open_error">Файлды ашу мүмкін болмады</string>
+    <string name="media_no_media">Медиа әзірге жоқ</string>
+    <string name="media_no_media_desc">Мұнда фотосуреттер, бейнелер және құжаттар пайда болады</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA-ға жіберу</string>
+    <string name="share_sent">Жіберілді</string>
+    <string name="share_error">Қате: %1$s</string>
+    <string name="share_no_chats">Жіберу үшін чаттар жоқ</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Жаңа топ</string>
+    <string name="create_new_channel">Жаңа арна</string>
+    <string name="create_type">Түрі</string>
+    <string name="create_group">Топ</string>
+    <string name="create_channel">Арна</string>
+    <string name="create_title">Атауы *</string>
+    <string name="create_desc">Сипаттама (міндетті емес)</string>
+    <string name="create_visibility">Мүшелердің көрінуі</string>
+    <string name="create_visibility_list">Мүшелер тізімі</string>
+    <string name="create_open">Ашық</string>
+    <string name="create_closed">Жабық</string>
+    <string name="create_write">Кім жаза алады</string>
+    <string name="create_write_perm">Рұқсат</string>
+    <string name="create_all">Барлық мүшелер</string>
+    <string name="create_admins">Тек әкімшілер</string>
+    <string name="create_selected">Таңдаулы мүшелер</string>
+    <string name="create_members">Мүшелер (%1$d)</string>
+    <string name="create_subscribers">Жазылушылар (%1$d)</string>
+    <string name="create_no_contacts">Контактілер табылмады</string>
+    <string name="create_btn">Құру</string>
+    <string name="create_error">Құру қатесі</string>
+    <string name="create_choose_photo">Фото таңдау</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Арна</string>
+    <string name="comm_detail_group">Топ</string>
+    <string name="comm_detail_edit">Өңдеу</string>
+    <string name="comm_detail_open_chat">Чатты ашу</string>
+    <string name="comm_detail_open_channel">Арнаны ашу</string>
+    <string name="comm_detail_can_write">Сіз жаза аласыз</string>
+    <string name="comm_detail_admins_only">Тек әкімшілер жаза алады</string>
+    <string name="comm_detail_write_perm">Кім жаза алады</string>
+    <string name="comm_detail_visibility">Көрінуі</string>
+    <string name="comm_detail_members">Мүшелер</string>
+    <string name="comm_detail_members_hidden">Мүшелер тізімі жасырылған</string>
+    <string name="comm_detail_add_members">Мүшелерді қосу</string>
+    <string name="comm_detail_add_subscribers">Жазылушыларды қосу</string>
+    <string name="comm_detail_remove">Жою</string>
+    <string name="comm_detail_delete">Қауымдастықты жою</string>
+    <string name="comm_detail_leave">Қауымдастықтан шығу</string>
+    <string name="comm_detail_delete_confirm">Қауымдастықты жою керек пе?</string>
+    <string name="comm_detail_delete_desc">Барлық хабарламалар мен мүшелер жойылады.</string>
+    <string name="comm_detail_leave_confirm">Қауымдастықтан шығу керек пе?</string>
+    <string name="comm_detail_leave_desc">Сіз енді бұл қауымдастықтың хабарламаларын көре алмайсыз.</string>
+    <string name="comm_detail_leave_btn">Шығу</string>
+    <string name="comm_detail_role_owner">Иесі</string>
+    <string name="comm_detail_role_admin">Әкімші</string>
+    <string name="comm_detail_role_member">Мүше</string>
+    <string name="comm_detail_role_subscriber">Жазылушы</string>
+    <string name="comm_detail_verification">Верификация</string>
+    <string name="comm_detail_verified">Ресми арна</string>
+    <string name="comm_detail_req_ver">Ресми мәртебе сұрау</string>
+    <string name="comm_detail_ver_pending">Қаралуда</string>
+    <string name="comm_detail_ver_rejected">Қабылданбады — қайта жіберу үшін басыңыз</string>
+    <string name="comm_detail_ver_confirmed">Расталды</string>
+    <string name="comm_detail_edit_title">Өңдеу</string>
+    <string name="comm_detail_edit_name">Аты</string>
+    <string name="comm_detail_edit_desc_hint">Сипаттама</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Таңдаулылар</string>
+    <string name="favorites_empty">Таңдаулыларда әзірге ештеңе жоқ</string>
+    <string name="favorites_person">Тұлға</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Тізімдер</string>
+    <string name="lists_empty">Тізім бос</string>
+    <string name="lists_empty_desc">Осы тізімге чаттар қосыңыз</string>
+    <string name="lists_items_count">%1$d элемент</string>
+    <string name="lists_add_to">Тізімге қосу</string>
+    <string name="lists_no_custom">Сізде әзірге жеке тізімдер жоқ. Параметрлер → Тізімдер бөлімінде тізім құрыңыз.</string>
+    <string name="lists_select_lists">Тізімдерді таңдау</string>
+    <string name="lists_edit">Өңдеу</string>
+    <string name="lists_list_filter_desc">Сіз жасаған кез келген тізім \"Чаттар\" қойындысының жоғарғы жағында сүзгіге айналады.</string>
+    <string name="lists_create_custom">Жеке тізім құру</string>
+    <string name="lists_your_lists">Сіздің тізімдеріңіз</string>
+    <string name="lists_available_presets">Қолжетімді алдын ала орнатулар</string>
+    <string name="lists_preset_desc">Егер алдын ала орнатылған тізімдердің бірін жойсаңыз, ол осында қолжетімді болады.</string>
+    <string name="lists_click_to_restore">Тізімді қалпына келтіру үшін басыңыз</string>
+    <string name="lists_new_list">Жаңа тізім</string>
+    <string name="lists_enter_name_desc">Тізім атауын енгізіңіз. Мысалы: \"Жұмыс\", \"Отбасы\".</string>
+    <string name="lists_name">Атауы</string>
+    <string name="lists_too_short">Тым қысқа атау</string>
+    <string name="lists_create_btn">Құру</string>
+    <string name="lists_preset">Алдын ала орнату</string>
+    <string name="lists_empty_subtitle">Тізім бос</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Менің QR кодым</string>
+    <string name="qr_show_to_add">MESA-ға қосылу үшін осы QR кодын көрсетіңіз</string>
+    <string name="qr_failed">QR кодын құру мүмкін болмады</string>
+    <string name="qr_name">Аты</string>
+    <string name="qr_phone">Телефон</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Көрсетілмеген</string>
+    <string name="qr_code_desc">QR код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Сервер мекенжайы</string>
+    <string name="login_username">Пайдаланушы аты</string>
+    <string name="login_password">Құпия сөз</string>
+    <string name="login_btn">Кіру</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Верификация</string>
+    <string name="verify_req_title">Верификация сұранысы</string>
+    <string name="verify_req_desc">\"%1$s\" үшін нысанды толтырып, құжаттарды тіркеңіз.</string>
+    <string name="verify_contact">Байланыс</string>
+    <string name="verify_contact_hint">Телефон немесе email</string>
+    <string name="verify_reason">Себебі</string>
+    <string name="verify_reason_hint">Неге верификациялау керектігін сипаттаңыз</string>
+    <string name="verify_docs">Құжаттар (макс. %1$d, әрқайсысы макс. %2$s)</string>
+    <string name="verify_attach">Құжат тіркеу</string>
+    <string name="verify_submit">Сұраныс жіберу</string>
+    <string name="verify_pending_title">Сұраныс қаралуда</string>
+    <string name="verify_pending_desc">Біз құжаттарды қарап, жақын арада хабарласамыз.</string>
+    <string name="verify_docs_attached">Тіркелген құжаттар: %1$d</string>
+    <string name="verify_approved_title">Қауымдастық верификацияланды</string>
+    <string name="verify_approved_desc">Құттықтаймыз!</string>
+    <string name="verify_rejected_title">Сұраныс қабылданбады</string>
+    <string name="verify_rejected_desc">Сұраныс қабылданбады. Құжаттарды тексеріп, қайталап көріңіз.</string>
+    <string name="verify_resubmit">Қайта жіберу</string>
+    <string name="verify_contact_err">Контактіні көрсетіңіз</string>
+    <string name="verify_reason_err">Себебін сипаттаңыз</string>
+    <string name="verify_submit_err">Сұранысты жіберу мүмкін болмады</string>
+    <string name="verify_docs_err">Сұраныс жіберілді, бірақ %1$d құжат жүктелмеді</string>
+    <string name="verify_submit_ok">Сұраныс жіберілді</string>
+    <string name="verify_file_too_large">%1$s: %2$s-ден үлкен</string>
+    <string name="btn_cancel">Бас тарту</string>
+<string name="btn_ok">OK</string>
+<string name="btn_delete">Жою</string>
+<string name="qr_scan_title">QR кодты сканерлеу</string>
+<string name="qr_scan_hint">MESA QR кодына бағыттаңыз</string>
+<string name="qr_scan_frame">QR кодты камера терезесіне орналастырыңыз</string>
+    <string name="about_terms">Пайдалану шарттары</string>
+<string name="about_pd">Жеке деректер саясаты</string>
+<string name="about_privacy">Құпиялылық саясаты</string>
+    <string name="update_dialog_title">Жаңарту қол жетімді</string>
+<string name="update_dialog_message">Қолданбаның жаңа нұсқасы қол жетімді: %1$s\n\nТұрақты жұмыс үшін жаңартуды ұсынамыз.</string>
+<string name="update_dialog_downloading">Жүктеу: %1$d%%</string>
+<string name="update_dialog_btn_update">Жүктеу және орнату</string>
+<string name="update_dialog_btn_later">Кейінірек</string>
+<string name="crash_dialog_title">Қолданба қатесі</string>
+    <string name="settings_language">Тіл</string>
+<string name="settings_language_desc">Қолданба тілін өзгерту</string>
+</resources>

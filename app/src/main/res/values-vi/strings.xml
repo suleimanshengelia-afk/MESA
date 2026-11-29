@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Hủy</string>
+    <string name="common_delete">Xóa</string>
+    <string name="common_close">Đóng</string>
+    <string name="common_search">Tìm kiếm</string>
+    <string name="common_yesterday">Hôm qua</string>
+    <string name="common_today">Hôm nay</string>
+    <string name="common_no_messages">Không có tin nhắn</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Lưu</string>
+    <string name="common_error">Lỗi</string>
+    <string name="common_loading">Đang tải...</string>
+    <string name="common_back">Quay lại</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Đăng nhập vào tài khoản</string>
+    <string name="auth_register_subtitle">Tạo tài khoản</string>
+    <string name="auth_forgot_subtitle">Khôi phục mật khẩu</string>
+    <string name="auth_tab_phone">Điện thoại</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Tên</string>
+    <string name="auth_last_name">Họ</string>
+    <string name="auth_password">Mật khẩu (tối thiểu %1$d ký tự)</string>
+    <string name="auth_new_password">Mật khẩu mới (tối thiểu %1$d ký tự)</string>
+    <string name="auth_phone_number">Số điện thoại</string>
+    <string name="auth_reset_phone">Số để đặt lại</string>
+    <string name="auth_login_btn">Đăng nhập</string>
+    <string name="auth_register_btn">Đăng ký</string>
+    <string name="auth_get_code_btn">Nhận mã</string>
+    <string name="auth_change_pass_btn">Đổi mật khẩu</string>
+    <string name="auth_or">hoặc</string>
+    <string name="auth_google_login">Đăng nhập bằng Google</string>
+    <string name="auth_google_register">Đăng ký bằng Google</string>
+    <string name="auth_forgot_pass">Quên mật khẩu?</string>
+    <string name="auth_no_account">Chưa có tài khoản? Đăng ký</string>
+    <string name="auth_have_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="auth_back_to_login">Quay lại đăng nhập</string>
+    <string name="auth_terms_text">Tôi đồng ý với </string>
+    <string name="auth_terms_link">điều khoản sử dụng</string>
+    <string name="auth_privacy_link">chính sách quyền riêng tư</string>
+    <string name="auth_and">và</string>
+    <string name="auth_pd_link">chính sách dữ liệu cá nhân</string>
+    <string name="auth_legal_info">Thông tin pháp lý</string>
+    <string name="auth_terms_short">Điều khoản</string>
+    <string name="auth_pd_short">Dữ liệu cá nhân</string>
+    <string name="auth_privacy_short">Quyền riêng tư</string>
+    <string name="select_country">Chọn quốc gia</string>
+    <string name="search">Tìm kiếm...</string>
+    <string name="close">Đóng</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_account">Tài khoản</string>
+    <string name="settings_account_desc">Thông báo bảo mật, thay đổi số</string>
+    <string name="settings_privacy">Quyền riêng tư</string>
+    <string name="settings_privacy_desc">Tài khoản bị chặn, tin nhắn tự biến mất</string>
+    <string name="settings_lists">Danh sách</string>
+    <string name="settings_lists_desc">Quản lý danh bạ và nhóm</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_appearance_desc">Chủ đề trò chuyện, biểu tượng ứng dụng</string>
+    <string name="settings_notifications">Thông báo</string>
+    <string name="settings_notifications_desc">Âm thanh tin nhắn, nhóm và cuộc gọi</string>
+    <string name="settings_data">Dữ liệu và dung lượng</string>
+    <string name="settings_data_desc">Sử dụng mạng, tự động tải xuống</string>
+    <string name="settings_help">Trợ giúp và phản hồi</string>
+    <string name="settings_help_desc">Trung tâm trợ giúp, liên hệ với chúng tôi</string>
+    <string name="settings_version">Phiên bản %1$s</string>
+    <string name="settings_user_fallback">Người dùng MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Chia sẻ tài khoản</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Tên và họ</string>
+    <string name="acc_phone">Thay đổi số điện thoại</string>
+    <string name="acc_delete">Xóa tài khoản</string>
+    <string name="acc_logout">Đăng xuất</string>
+    <string name="acc_logout_confirm">Bạn có chắc muốn đăng xuất? Để đăng nhập lại, bạn sẽ cần nhập lại số điện thoại và mật khẩu.</string>
+    <string name="acc_logout_btn">Đăng xuất</string>
+    <string name="btn_save">Lưu</string>
+    <string name="session_expired">Phiên đã hết hạn</string>
+    <string name="error_occurred">Lỗi</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Trò chuyện</string>
+    <string name="tab_updates">Cập nhật</string>
+    <string name="tab_communities">Cộng đồng</string>
+    <string name="tab_calls">Cuộc gọi</string>
+    <string name="menu_new_group">Nhóm mới</string>
+    <string name="menu_new_channel">Kênh mới</string>
+    <string name="menu_favorites">Yêu thích</string>
+    <string name="menu_read_all">Đánh dấu tất cả là đã đọc</string>
+    <string name="menu_settings">Cài đặt</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Chưa có cuộc trò chuyện</string>
+    <string name="chats_empty_subtitle">Nhấn “+” để bắt đầu</string>
+    <string name="chats_nothing_found">Không tìm thấy gì</string>
+    <string name="chat_mark_read">Đánh dấu là đã đọc</string>
+    <string name="chat_delete">Xóa cuộc trò chuyện</string>
+    <string name="chat_block">Chặn</string>
+    <string name="chat_info">Thông tin</string>
+    <string name="chat_delete_confirm">Xóa cuộc trò chuyện?</string>
+    <string name="chat_delete_desc">Cuộc trò chuyện sẽ bị xóa trên thiết bị này và trên máy chủ.</string>
+    <string name="chat_block_confirm">Chặn?</string>
+    <string name="chat_block_desc">Liên hệ sẽ không thể nhắn tin, gọi cho bạn hoặc xem trạng thái “trực tuyến” của bạn.</string>
+    <string name="chat_media_voice">🎤 Tin nhắn thoại</string>
+    <string name="chat_media_image">🖼 Hình ảnh</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Tài liệu</string>
+    <string name="chat_media_location">📍 Vị trí</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">đang nhập...</string>
+    <string name="chat_online">trực tuyến</string>
+    <string name="chat_connecting">đang kết nối...</string>
+    <string name="chat_profile">Hồ sơ</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Tắt tiếng</string>
+    <string name="chat_unmute">Bật tiếng</string>
+    <string name="chat_more">Thêm</string>
+    <string name="chat_export">Xuất cuộc trò chuyện</string>
+    <string name="chat_report">Báo cáo</string>
+    <string name="chat_block_btn">Chặn</string>
+    <string name="chat_unblock_btn">Bỏ chặn</string>
+    <string name="chat_clear">Xóa lịch sử trò chuyện</string>
+    <string name="chat_add_list">Thêm vào danh sách</string>
+    <string name="chat_loading">Đang tải...</string>
+    <string name="chat_no_messages">Không có tin nhắn</string>
+    <string name="chat_cancel_recording">← Hủy</string>
+    <string name="chat_sending">Đang gửi...</string>
+    <string name="chat_message_hint">Tin nhắn...</string>
+    <string name="chat_uploading_files">Đang tải tệp lên...</string>
+    <string name="chat_blocked_msg">Bạn đã chặn liên hệ này</string>
+    <string name="msg_deleted">Tin nhắn đã bị xóa</string>
+    <string name="msg_edited">đã chỉnh sửa</string>
+    <string name="msg_forwarded">Chuyển tiếp từ %1$s</string>
+    <string name="msg_play">Phát</string>
+    <string name="msg_pause">Tạm dừng</string>
+    <string name="msg_file">Tệp</string>
+    <string name="msg_location">Vị trí của tôi</string>
+    <string name="msg_saved_to">Đã lưu: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Không thể lưu tệp</string>
+    <string name="msg_forwarded_to">Đã chuyển tiếp đến %1$d cuộc trò chuyện</string>
+    <string name="chat_select_all">Chọn tất cả</string>
+    <string name="chat_edit_msg">Chỉnh sửa tin nhắn</string>
+    <string name="chat_delete_msg">Xóa tin nhắn?</string>
+    <string name="chat_delete_msg_desc">Sẽ xóa: %1$d. Không thể hoàn tác thao tác này.</string>
+    <string name="chat_forward">Chuyển tiếp</string>
+    <string name="chat_forward_to">Chuyển tiếp đến... (%1$d)</string>
+    <string name="chat_forward_btn">Chuyển tiếp</string>
+    <string name="chat_export_title">Xuất cuộc trò chuyện</string>
+    <string name="chat_export_desc">Sẽ xuất %1$d tin nhắn.</string>
+    <string name="chat_export_path">Tệp sẽ được lưu vào Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Xuất</string>
+    <string name="chat_export_success">Đã xuất: %1$s</string>
+    <string name="chat_export_error">Không thể xuất</string>
+    <string name="chat_mute_title">Tắt thông báo</string>
+    <string name="chat_mute_1h">1 giờ</string>
+    <string name="chat_mute_8h">8 giờ</string>
+    <string name="chat_mute_1d">1 ngày</string>
+    <string name="chat_mute_1w">1 tuần</string>
+    <string name="chat_mute_1m">1 tháng</string>
+    <string name="chat_mute_always">Luôn luôn</string>
+    <string name="chat_clear_title">Xóa lịch sử trò chuyện?</string>
+    <string name="chat_clear_desc">Tất cả tin nhắn sẽ bị xóa cục bộ.</string>
+    <string name="chat_clear_btn">Xóa</string>
+    <string name="chat_block_title">Chặn?</string>
+    <string name="chat_block_title_unblock">Bỏ chặn?</string>
+    <string name="chat_block_desc_short">Bạn sẽ có thể nhận tin nhắn trở lại.</string>
+    <string name="chat_block_desc_long">Liên hệ sẽ không thể nhắn tin cho bạn.</string>
+    <string name="chat_block_confirm_btn">Chặn</string>
+    <string name="chat_unblock_confirm_btn">Bỏ chặn</string>
+    <string name="chat_report_title">Báo cáo</string>
+    <string name="chat_report_desc">Báo cáo sẽ được gửi đến bộ phận hỗ trợ MESA. Chúng tôi sẽ kiểm tra tài khoản.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Xúc phạm</string>
+    <string name="chat_report_reason_scam">Lừa đảo</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Khác</string>
+    <string name="chat_report_comment_hint">Bình luận (không bắt buộc)</string>
+    <string name="chat_report_send">Gửi</string>
+    <string name="chat_report_success">Đã gửi báo cáo</string>
+    <string name="chat_report_error">Không thể gửi báo cáo</string>
+    <string name="chat_search_hint">Tìm kiếm</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Chưa có cuộc gọi nào</string>
+    <string name="calls_nothing_found">Không tìm thấy gì</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Âm thanh</string>
+    <string name="call_missed">Bị lỡ</string>
+    <string name="call_failed">Thất bại</string>
+    <string name="call_declined">Bị từ chối</string>
+    <string name="call_answered">Đã kết nối</string>
+    <string name="call_back">Gọi lại</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Đang gọi...</string>
+    <string name="call_status_incoming">Cuộc gọi đến</string>
+    <string name="call_status_connecting">Đang kết nối...</string>
+    <string name="call_status_declined">Bị từ chối</string>
+    <string name="call_status_canceled">Đã hủy</string>
+    <string name="call_status_missed">Bị lỡ</string>
+    <string name="call_status_ended">Đã kết thúc · %1$s</string>
+    <string name="call_decline_btn">Từ chối</string>
+    <string name="call_answer_btn">Trả lời</string>
+    <string name="call_cancel_btn">Hủy</string>
+    <string name="call_end_btn">Kết thúc</string>
+    <string name="call_unknown_user">Người dùng</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Hồ sơ</string>
+    <string name="profile_more">Thêm</string>
+    <string name="profile_online">trực tuyến</string>
+    <string name="profile_last_seen_recently">truy cập gần đây</string>
+    <string name="profile_last_seen_just_now">truy cập vừa xong</string>
+    <string name="profile_last_seen_mins">truy cập %1$d phút trước</string>
+    <string name="profile_last_seen_at">truy cập lúc %1$s</string>
+    <string name="profile_call">Gọi</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Tìm kiếm</string>
+    <string name="profile_media">Media, liên kết và tài liệu</string>
+    <string name="profile_notifications">Thông báo</string>
+    <string name="profile_no_common_groups">Không có nhóm chung</string>
+    <string name="profile_create_group">Tạo nhóm với liên hệ</string>
+    <string name="profile_add_to_groups">Thêm vào nhóm</string>
+    <string name="profile_add_favorites">Thêm vào Yêu thích</string>
+    <string name="profile_add_list">Thêm vào danh sách</string>
+    <string name="profile_clear_chat">Xóa lịch sử trò chuyện</string>
+    <string name="profile_block_user">Chặn: %1$s</string>
+    <string name="profile_unblock_user">Bỏ chặn: %1$s</string>
+    <string name="profile_report_user">Báo cáo %1$s</string>
+    <string name="profile_clear_chat_confirm">Xóa lịch sử trò chuyện?</string>
+    <string name="profile_clear_chat_desc">Tất cả tin nhắn trong cuộc trò chuyện này sẽ bị xóa.</string>
+    <string name="profile_clear_btn">Xóa</string>
+    <string name="profile_unblock_confirm">Bỏ chặn liên hệ?</string>
+    <string name="profile_block_confirm">Chặn liên hệ?</string>
+    <string name="profile_unblock_desc">Bạn sẽ có thể nhận tin nhắn trở lại.</string>
+    <string name="profile_block_desc">Liên hệ sẽ không thể gửi tin nhắn hoặc gọi cho bạn.</string>
+    <string name="profile_unblock_btn">Bỏ chặn</string>
+    <string name="profile_block_btn">Chặn</string>
+    <string name="profile_report_title">Báo cáo</string>
+    <string name="profile_report_desc">Báo cáo sẽ được gửi đến bộ phận hỗ trợ MESA. Chúng tôi sẽ kiểm tra tài khoản xem có vi phạm quy định không.</string>
+    <string name="profile_report_send">Gửi</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Thư viện</string>
+    <string name="attach_camera">Máy ảnh</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Tệp</string>
+    <string name="attach_location">Vị trí</string>
+    <string name="attach_contact">Liên hệ</string>
+    <string name="attach_camera_toast">Máy ảnh có thể dùng qua thư viện</string>
+    <string name="attach_sheet_gallery">Thư viện</string>
+    <string name="attach_sheet_camera">Máy ảnh</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Tệp</string>
+    <string name="attach_sheet_location">Vị trí</string>
+    <string name="attach_sheet_contact">Liên hệ</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Chưa có cộng đồng</string>
+    <string name="comm_empty_subtitle">Tạo nhóm hoặc kênh qua menu phía trên</string>
+    <string name="comm_nothing_found">Không tìm thấy gì</string>
+    <string name="comm_members_count">%1$d thành viên</string>
+    <string name="comm_subscribers_count">%1$d người đăng ký</string>
+    <string name="comm_info">Thông tin</string>
+    <string name="comm_admin_only">Chỉ quản trị viên mới có thể đăng</string>
+    <string name="comm_selected_only">Chỉ những người được chọn mới có thể viết</string>
+    <string name="newchat_title">Chọn</string>
+    <string name="newchat_contacts_count">%1$d liên hệ</string>
+    <string name="newchat_new_contact">Liên hệ mới</string>
+    <string name="newchat_new_community">Cộng đồng mới</string>
+    <string name="newchat_invite">Mời bạn bè</string>
+    <string name="newchat_mesa_contacts">Liên hệ trên MESA</string>
+    <string name="newchat_no_mesa_contacts">Chưa có liên hệ MESA</string>
+    <string name="newchat_all_contacts">Tất cả liên hệ</string>
+    <string name="newchat_all_in_mesa">Tất cả liên hệ đã có trên MESA</string>
+    <string name="newchat_invite_btn">Mời</string>
+    <string name="newchat_qr_invalid">Đây không phải mã QR MESA</string>
+    <string name="newchat_qr_added">Đã thêm liên hệ</string>
+    <string name="newchat_qr_exists">Liên hệ đã tồn tại</string>
+    <string name="newchat_share_error">Không thể chia sẻ</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Giao diện</string>
+    <string name="appearance_wallpaper">Hình nền trò chuyện</string>
+    <string name="appearance_wallpaper_desc">Hình nền trong vùng tin nhắn</string>
+    <string name="appearance_theme">Chủ đề ứng dụng</string>
+    <string name="appearance_selected_theme">Chủ đề đã chọn: %1$s</string>
+    <string name="appearance_preview">Xem trước</string>
+    <string name="appearance_settings">Cài đặt</string>
+    <string name="appearance_use_bg">Dùng hình nền</string>
+    <string name="appearance_pick_gallery">Chọn từ thư viện</string>
+    <string name="appearance_reset_bg">Đặt lại hình nền</string>
+    <string name="appearance_reset_bg_desc">Quay lại màu chủ đề</string>
+    <string name="appearance_use_bg_desc">Hiển thị trong vùng tin nhắn</string>
+    <string name="appearance_pick_first">Chọn hình nền trước</string>
+    <string name="appearance_custom_img">Ảnh tùy chỉnh</string>
+    <string name="appearance_wallpaper_set">Đã đặt hình nền</string>
+    <string name="appearance_preview_msg">Cuộc trò chuyện sẽ trông như thế nào</string>
+    <string name="appearance_sent_msg">Tuyệt vời!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Dung lượng lưu trữ</string>
+    <string name="data_mgmt">Quản lý dung lượng lưu trữ</string>
+    <string name="data_clear_cache">Xóa bộ nhớ đệm</string>
+    <string name="data_app_settings">Cài đặt ứng dụng</string>
+    <string name="data_app_settings_desc">Quyền, pin, bộ nhớ (menu hệ thống)</string>
+    <string name="data_auto_download">Tự động tải media</string>
+    <string name="data_auto_desc">Mọi thứ được đánh dấu sẽ tự động tải vào bộ nhớ đệm của ứng dụng. Tin nhắn thoại luôn được tải xuống.</string>
+    <string name="data_mobile">Dữ liệu di động</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Chuyển vùng</string>
+    <string name="data_none">Không có</string>
+    <string name="data_clear_cache_confirm">Xóa bộ nhớ đệm?</string>
+    <string name="data_clear_cache_desc">Sẽ giải phóng %1$s. Thao tác này không xóa tin nhắn hoặc tệp media.</string>
+    <string name="data_clear_btn">Xóa</string>
+    <string name="data_occupied">được ứng dụng sử dụng</string>
+    <string name="data_by_category">Theo danh mục</string>
+    <string name="data_clear_all">Xóa bộ nhớ đệm và dữ liệu tạm thời</string>
+    <string name="data_clear_category_confirm">Xóa?</string>
+    <string name="data_clear_category_desc">Nội dung của “%1$s” (%2$s) sẽ bị xóa. Không thể hoàn tác thao tác này.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Trợ giúp và phản hồi</string>
+    <string name="help_center">Trung tâm trợ giúp</string>
+    <string name="help_center_desc">Trợ giúp, phản hồi, liên hệ với chúng tôi</string>
+    <string name="help_terms">Điều khoản và Chính sách quyền riêng tư</string>
+    <string name="help_report">Báo cáo kênh</string>
+    <string name="help_about">Giới thiệu ứng dụng</string>
+    <string name="help_faq">Câu hỏi thường gặp</string>
+    <string name="help_feedback">Gửi phản hồi</string>
+    <string name="help_feedback_desc">Cho chúng tôi biết bạn thích điều gì hoặc điều gì cần cải thiện. Chúng tôi đọc mọi tin nhắn.</string>
+    <string name="help_contact_hint">Liên hệ (email hoặc điện thoại, không bắt buộc)</string>
+    <string name="help_message_hint">Tin nhắn</string>
+    <string name="help_message_placeholder">Mô tả vấn đề hoặc đề xuất...</string>
+    <string name="help_send_btn">Gửi</string>
+    <string name="help_thanks">✓ Cảm ơn! Phản hồi của bạn đã được gửi.</string>
+    <string name="help_contact_direct">Liên hệ trực tiếp</string>
+    <string name="help_support_email">Email hỗ trợ</string>
+    <string name="help_version">Phiên bản %1$s</string>
+    <string name="help_developed">Được phát triển tại SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Nhập tin nhắn</string>
+    <string name="help_session_err">Phiên đã hết hạn. Vui lòng đăng nhập lại.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Thông báo</string>
+    <string name="notif_enable">Thông báo</string>
+    <string name="notif_enable_desc">Hiển thị thông báo cho tin nhắn mới</string>
+    <string name="notif_sound">Âm thanh</string>
+    <string name="notif_sound_desc">Phát âm thanh khi có tin nhắn mới</string>
+    <string name="notif_sound_pick">Âm thanh thông báo</string>
+    <string name="notif_vibe">Rung</string>
+    <string name="notif_vibe_desc">Rung khi có tin nhắn mới</string>
+    <string name="notif_preview">Hiển thị văn bản</string>
+    <string name="notif_preview_desc">Hiển thị nội dung tin nhắn trong thông báo</string>
+    <string name="notif_calls">Cuộc gọi</string>
+    <string name="notif_ringtone">Nhạc chuông</string>
+    <string name="notif_vibe_on">Bật</string>
+    <string name="notif_vibe_off">Tắt</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Quyền riêng tư</string>
+    <string name="privacy_who_sees">Ai có thể thấy thông tin cá nhân của tôi</string>
+    <string name="privacy_last_seen">Truy cập cuối và trạng thái trực tuyến</string>
+    <string name="privacy_profile_photo">Ảnh hồ sơ</string>
+    <string name="privacy_info">Thông tin</string>
+    <string name="privacy_links">Liên kết</string>
+    <string name="privacy_read_receipts">Báo cáo đã đọc</string>
+    <string name="privacy_read_receipts_desc">Nếu bạn tắt báo cáo đã đọc, bạn sẽ không thể gửi và nhận các báo cáo này. Không thể tắt thông báo này cho trò chuyện nhóm.</string>
+    <string name="privacy_calls">Cuộc gọi</string>
+    <string name="privacy_calls_desc">Tắt tiếng cho số không xác định</string>
+    <string name="privacy_contacts">Danh bạ</string>
+    <string name="privacy_contacts_desc">Tài khoản bị chặn, liên hệ MESA</string>
+    <string name="privacy_everyone">Mọi người</string>
+    <string name="privacy_my_contacts">Danh bạ của tôi</string>
+    <string name="privacy_nobody">Không ai</string>
+    <string name="privacy_mute_unknown">Tắt tiếng cho số không xác định</string>
+    <string name="privacy_mute_unknown_desc">Âm thanh cuộc gọi từ số không xác định sẽ bị tắt. Chúng vẫn sẽ hiển thị trong tab Cuộc gọi và thông báo.</string>
+    <string name="privacy_blocked_title">Liên hệ bị chặn</string>
+    <string name="privacy_blocked_empty">Không có liên hệ trong danh sách chặn</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Liên hệ thường xuyên</string>
+    <string name="updates_active_comms">Cộng đồng hoạt động</string>
+    <string name="updates_msg_count">%1$d tin nhắn</string>
+    <string name="updates_empty">Liên hệ gần đây sẽ xuất hiện ở đây</string>
+    <string name="updates_no_found">Không tìm thấy gì</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Chuyển tiếp đến...</string>
+    <string name="forward_title_count">Chuyển tiếp đến... (%1$d)</string>
+    <string name="forward_btn">Chuyển tiếp</string>
+    <string name="forward_not_found">Không tìm thấy gì</string>
+    <string name="forward_community">Cộng đồng</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Hình ảnh</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Tệp</string>
+    <string name="media_error">Không thể tải tệp</string>
+    <string name="media_retry">Thử lại</string>
+    <string name="media_open">Mở</string>
+    <string name="media_open_error">Không thể mở tệp</string>
+    <string name="media_no_media">Chưa có media</string>
+    <string name="media_no_media_desc">Ảnh, video, liên kết và tài liệu sẽ xuất hiện ở đây</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Gửi đến MESA</string>
+    <string name="share_sent">Đã gửi</string>
+    <string name="share_error">Lỗi: %1$s</string>
+    <string name="share_no_chats">Không có cuộc trò chuyện để gửi</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Nhóm mới</string>
+    <string name="create_new_channel">Kênh mới</string>
+    <string name="create_type">Loại</string>
+    <string name="create_group">Nhóm</string>
+    <string name="create_channel">Kênh</string>
+    <string name="create_title">Tên *</string>
+    <string name="create_desc">Mô tả (không bắt buộc)</string>
+    <string name="create_visibility">Hiển thị thành viên</string>
+    <string name="create_visibility_list">Danh sách thành viên</string>
+    <string name="create_open">Mở</string>
+    <string name="create_closed">Đóng</string>
+    <string name="create_write">Ai có thể viết</string>
+    <string name="create_write_perm">Quyền</string>
+    <string name="create_all">Tất cả thành viên</string>
+    <string name="create_admins">Chỉ quản trị viên</string>
+    <string name="create_selected">Thành viên được chọn</string>
+    <string name="create_members">Thành viên (%1$d)</string>
+    <string name="create_subscribers">Người đăng ký (%1$d)</string>
+    <string name="create_no_contacts">Không tìm thấy liên hệ</string>
+    <string name="create_btn">Tạo</string>
+    <string name="create_error">Lỗi khi tạo</string>
+    <string name="create_choose_photo">Chọn ảnh</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kênh</string>
+    <string name="comm_detail_group">Nhóm</string>
+    <string name="comm_detail_edit">Chỉnh sửa</string>
+    <string name="comm_detail_open_chat">Mở trò chuyện</string>
+    <string name="comm_detail_open_channel">Mở kênh</string>
+    <string name="comm_detail_can_write">Bạn có thể viết</string>
+    <string name="comm_detail_admins_only">Chỉ quản trị viên mới có thể viết</string>
+    <string name="comm_detail_write_perm">Ai có thể viết</string>
+    <string name="comm_detail_visibility">Hiển thị thành viên</string>
+    <string name="comm_detail_members">Thành viên</string>
+    <string name="comm_detail_members_hidden">Danh sách thành viên bị ẩn</string>
+    <string name="comm_detail_add_members">Thêm thành viên</string>
+    <string name="comm_detail_add_subscribers">Thêm người đăng ký</string>
+    <string name="comm_detail_remove">Xóa</string>
+    <string name="comm_detail_delete">Xóa cộng đồng</string>
+    <string name="comm_detail_leave">Rời cộng đồng</string>
+    <string name="comm_detail_delete_confirm">Xóa cộng đồng?</string>
+    <string name="comm_detail_delete_desc">Tất cả tin nhắn và thành viên sẽ bị xóa. Không thể hoàn tác thao tác này.</string>
+    <string name="comm_detail_leave_confirm">Rời cộng đồng?</string>
+    <string name="comm_detail_leave_desc">Bạn sẽ không thể thấy tin nhắn của cộng đồng này nữa.</string>
+    <string name="comm_detail_leave_btn">Rời</string>
+    <string name="comm_detail_role_owner">Chủ sở hữu</string>
+    <string name="comm_detail_role_admin">Quản trị viên</string>
+    <string name="comm_detail_role_member">Thành viên</string>
+    <string name="comm_detail_role_subscriber">Người đăng ký</string>
+    <string name="comm_detail_verification">Xác minh</string>
+    <string name="comm_detail_verified">Kênh chính thức</string>
+    <string name="comm_detail_req_ver">Yêu cầu trạng thái chính thức</string>
+    <string name="comm_detail_ver_pending">Đang xem xét</string>
+    <string name="comm_detail_ver_rejected">Bị từ chối — nhấn để gửi lại</string>
+    <string name="comm_detail_ver_confirmed">Đã xác nhận</string>
+    <string name="comm_detail_edit_title">Chỉnh sửa</string>
+    <string name="comm_detail_edit_name">Tên</string>
+    <string name="comm_detail_edit_desc_hint">Mô tả</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Yêu thích</string>
+    <string name="favorites_empty">Chưa có mục yêu thích</string>
+    <string name="favorites_person">Liên hệ</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Danh sách</string>
+    <string name="lists_empty">Danh sách trống</string>
+    <string name="lists_empty_desc">Thêm cuộc trò chuyện và cộng đồng vào danh sách này</string>
+    <string name="lists_items_count">%1$d mục</string>
+    <string name="lists_add_to">Thêm vào danh sách</string>
+    <string name="lists_no_custom">Bạn chưa có danh sách tùy chỉnh.\nTạo danh sách trong Cài đặt → Danh sách.</string>
+    <string name="lists_select_lists">Chọn danh sách</string>
+    <string name="lists_edit">Chỉnh sửa</string>
+    <string name="lists_list_filter_desc">Mọi danh sách bạn tạo sẽ trở thành bộ lọc ở đầu tab “Trò chuyện”.</string>
+    <string name="lists_create_custom">Tạo danh sách tùy chỉnh</string>
+    <string name="lists_your_lists">Danh sách của bạn</string>
+    <string name="lists_available_presets">Các preset có sẵn</string>
+    <string name="lists_preset_desc">Nếu bạn xóa một trong các danh sách preset, ví dụ “Chưa đọc” hoặc “Nhóm”, danh sách đó sẽ có sẵn ở đây.</string>
+    <string name="lists_click_to_restore">Nhấn để khôi phục danh sách</string>
+    <string name="lists_new_list">Danh sách mới</string>
+    <string name="lists_enter_name_desc">Nhập tên danh sách. Ví dụ: “Công việc”, “Gia đình”, “Bạn bè”.</string>
+    <string name="lists_name">Tên</string>
+    <string name="lists_too_short">Tên quá ngắn</string>
+    <string name="lists_create_btn">Tạo</string>
+    <string name="lists_preset">Preset</string>
+    <string name="lists_empty_subtitle">Danh sách trống</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Mã QR của tôi</string>
+    <string name="qr_show_to_add">Hiển thị mã QR này để được thêm vào MESA</string>
+    <string name="qr_failed">Không thể tạo mã QR</string>
+    <string name="qr_name">Tên</string>
+    <string name="qr_phone">Điện thoại</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Không được chỉ định</string>
+    <string name="qr_code_desc">Mã QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Địa chỉ máy chủ</string>
+    <string name="login_username">Tên người dùng</string>
+    <string name="login_password">Mật khẩu</string>
+    <string name="login_btn">Đăng nhập</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Xác minh</string>
+    <string name="verify_req_title">Yêu cầu xác minh</string>
+    <string name="verify_req_desc">Điền vào biểu mẫu và đính kèm tài liệu xác nhận quyền đối với trạng thái chính thức “%1$s”.</string>
+    <string name="verify_contact">Liên hệ để trao đổi</string>
+    <string name="verify_contact_hint">Điện thoại hoặc email</string>
+    <string name="verify_reason">Lý do xác minh</string>
+    <string name="verify_reason_hint">Mô tả lý do kênh/cộng đồng của bạn cần được xác minh</string>
+    <string name="verify_docs">Tài liệu (tối đa %1$d, mỗi tệp tối đa %2$s)</string>
+    <string name="verify_attach">Đính kèm tài liệu</string>
+    <string name="verify_submit">Gửi yêu cầu</string>
+    <string name="verify_pending_title">Yêu cầu đang được xem xét</string>
+    <string name="verify_pending_desc">Chúng tôi sẽ kiểm tra tài liệu và phản hồi trong thời gian sớm nhất.</string>
+    <string name="verify_docs_attached">Số tài liệu đã đính kèm: %1$d</string>
+    <string name="verify_approved_title">Cộng đồng đã được xác minh</string>
+    <string name="verify_approved_desc">Chúc mừng! Kênh/cộng đồng của bạn đã nhận được trạng thái chính thức.</string>
+    <string name="verify_rejected_title">Yêu cầu bị từ chối</string>
+    <string name="verify_rejected_desc">Yêu cầu đã bị từ chối. Vui lòng kiểm tra tài liệu và thử lại.</string>
+    <string name="verify_resubmit">Gửi lại</string>
+    <string name="verify_contact_err">Vui lòng nhập liên hệ</string>
+    <string name="verify_reason_err">Vui lòng mô tả lý do xác minh</string>
+    <string name="verify_submit_err">Không thể gửi yêu cầu</string>
+    <string name="verify_docs_err">Yêu cầu đã được gửi, nhưng %1$d tài liệu chưa được tải lên</string>
+    <string name="verify_submit_ok">Yêu cầu đã được gửi</string>
+    <string name="verify_file_too_large">%1$s: lớn hơn %2$s</string>
+
+    <string name="btn_cancel">Hủy</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="qr_scan_title">Quét mã QR</string>
+    <string name="qr_scan_hint">Hướng vào mã QR MESA</string>
+    <string name="qr_scan_frame">Đặt mã QR trong khung camera</string>
+    <string name="about_terms">Điều khoản sử dụng</string>
+    <string name="about_pd">Chính sách dữ liệu cá nhân</string>
+    <string name="about_privacy">Chính sách quyền riêng tư</string>
+
+    <!-- Cập nhật và lỗi -->
+    <string name="update_dialog_title">Có bản cập nhật</string>
+    <string name="update_dialog_message">Đã có phiên bản mới của ứng dụng: %1$s\n\nKhuyến nghị cập nhật để ứng dụng hoạt động ổn định.</string>
+    <string name="update_dialog_downloading">Đang tải xuống: %1$d%%</string>
+    <string name="update_dialog_btn_update">Tải xuống và cài đặt</string>
+    <string name="update_dialog_btn_later">Để sau</string>
+    <string name="crash_dialog_title">Lỗi ứng dụng</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_language_desc">Thay đổi ngôn ngữ ứng dụng</string>
+</resources>

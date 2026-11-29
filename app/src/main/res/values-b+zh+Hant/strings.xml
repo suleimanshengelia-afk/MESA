@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">取消</string>
+    <string name="common_delete">刪除</string>
+    <string name="common_close">關閉</string>
+    <string name="common_search">搜尋</string>
+    <string name="common_yesterday">昨天</string>
+    <string name="common_today">今天</string>
+    <string name="common_no_messages">無訊息</string>
+    <string name="common_ok">確定</string>
+    <string name="common_save">儲存</string>
+    <string name="common_error">錯誤</string>
+    <string name="common_loading">載入中...</string>
+    <string name="common_back">返回</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">登入帳戶</string>
+    <string name="auth_register_subtitle">建立帳戶</string>
+    <string name="auth_forgot_subtitle">恢復密碼</string>
+    <string name="auth_tab_phone">電話</string>
+    <string name="auth_tab_email">電子郵件</string>
+    <string name="auth_first_name">名字</string>
+    <string name="auth_last_name">姓氏</string>
+    <string name="auth_password">密碼（至少 %1$d 個字元）</string>
+    <string name="auth_new_password">新密碼（至少 %1$d 個字元）</string>
+    <string name="auth_phone_number">電話號碼</string>
+    <string name="auth_reset_phone">重設號碼</string>
+    <string name="auth_login_btn">登入</string>
+    <string name="auth_register_btn">註冊</string>
+    <string name="auth_get_code_btn">取得驗證碼</string>
+    <string name="auth_change_pass_btn">變更密碼</string>
+    <string name="auth_or">或</string>
+    <string name="auth_google_login">使用 Google 登入</string>
+    <string name="auth_google_register">使用 Google 註冊</string>
+    <string name="auth_forgot_pass">忘記密碼？</string>
+    <string name="auth_no_account">沒有帳戶？註冊</string>
+    <string name="auth_have_account">已有帳戶？登入</string>
+    <string name="auth_back_to_login">返回登入</string>
+    <string name="auth_terms_text">我同意 </string>
+    <string name="auth_terms_link">使用條款</string>
+    <string name="auth_privacy_link">隱私權政策</string>
+    <string name="auth_and">和</string>
+    <string name="auth_pd_link">個人資料政策</string>
+    <string name="auth_legal_info">法律資訊</string>
+    <string name="auth_terms_short">條款</string>
+    <string name="auth_pd_short">個人資料</string>
+    <string name="auth_privacy_short">隱私</string>
+    <string name="select_country">選擇國家</string>
+    <string name="search">搜尋...</string>
+    <string name="close">關閉</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_account">帳戶</string>
+    <string name="settings_account_desc">安全通知，變更號碼</string>
+    <string name="settings_privacy">隱私</string>
+    <string name="settings_privacy_desc">已封鎖的帳戶，消失的訊息</string>
+    <string name="settings_lists">清單</string>
+    <string name="settings_lists_desc">管理聯絡人和群組</string>
+    <string name="settings_appearance">外觀</string>
+    <string name="settings_appearance_desc">聊天主題，應用程式圖示</string>
+    <string name="settings_notifications">通知</string>
+    <string name="settings_notifications_desc">訊息、群組和通話鈴聲</string>
+    <string name="settings_data">資料與儲存空間</string>
+    <string name="settings_data_desc">網路使用，自動下載</string>
+    <string name="settings_help">說明與意見回饋</string>
+    <string name="settings_help_desc">說明中心，聯絡我們</string>
+    <string name="settings_version">版本 %1$s</string>
+    <string name="settings_user_fallback">MESA 使用者</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">分享帳戶</string>
+    <string name="acc_email">電子郵件</string>
+    <string name="acc_name">姓名</string>
+    <string name="acc_phone">變更電話號碼</string>
+    <string name="acc_delete">刪除帳戶</string>
+    <string name="acc_logout">登出帳戶</string>
+    <string name="acc_logout_confirm">您確定要登出嗎？登入時需要重新輸入電話號碼和密碼。</string>
+    <string name="acc_logout_btn">登出</string>
+    <string name="btn_save">儲存</string>
+    <string name="session_expired">工作階段已過期</string>
+    <string name="error_occurred">錯誤</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">聊天</string>
+    <string name="tab_updates">更新</string>
+    <string name="tab_communities">社群</string>
+    <string name="tab_calls">通話</string>
+    <string name="menu_new_group">新增群組</string>
+    <string name="menu_new_channel">新增頻道</string>
+    <string name="menu_favorites">我的最愛</string>
+    <string name="menu_read_all">全部標為已讀</string>
+    <string name="menu_settings">設定</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">尚無聊天</string>
+    <string name="chats_empty_subtitle">點選「+」開始</string>
+    <string name="chats_nothing_found">找不到任何內容</string>
+    <string name="chat_mark_read">標記為已讀</string>
+    <string name="chat_delete">刪除聊天</string>
+    <string name="chat_block">封鎖</string>
+    <string name="chat_info">資訊</string>
+    <string name="chat_delete_confirm">刪除聊天？</string>
+    <string name="chat_delete_desc">聊天將在此裝置和伺服器上刪除。</string>
+    <string name="chat_block_confirm">封鎖？</string>
+    <string name="chat_block_desc">聯絡人將無法傳送訊息給您、撥打電話或查看您的「線上」狀態。</string>
+    <string name="chat_media_voice">🎤 語音訊息</string>
+    <string name="chat_media_image">🖼 圖片</string>
+    <string name="chat_media_video">🎥 影片</string>
+    <string name="chat_media_doc">📎 文件</string>
+    <string name="chat_media_location">📍 位置</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">正在輸入...</string>
+    <string name="chat_online">線上</string>
+    <string name="chat_connecting">連線中...</string>
+    <string name="chat_profile">個人檔案</string>
+    <string name="chat_media_menu">媒體</string>
+    <string name="chat_mute">靜音</string>
+    <string name="chat_unmute">取消靜音</string>
+    <string name="chat_more">更多</string>
+    <string name="chat_export">匯出聊天</string>
+    <string name="chat_report">檢舉</string>
+    <string name="chat_block_btn">封鎖</string>
+    <string name="chat_unblock_btn">解除封鎖</string>
+    <string name="chat_clear">清除聊天</string>
+    <string name="chat_add_list">加入清單</string>
+    <string name="chat_loading">載入中...</string>
+    <string name="chat_no_messages">無訊息</string>
+    <string name="chat_cancel_recording">← 取消</string>
+    <string name="chat_sending">傳送中...</string>
+    <string name="chat_message_hint">訊息...</string>
+    <string name="chat_uploading_files">正在上傳檔案...</string>
+    <string name="chat_blocked_msg">您已封鎖此聯絡人</string>
+    <string name="msg_deleted">訊息已刪除</string>
+    <string name="msg_edited">已編輯</string>
+    <string name="msg_forwarded">轉寄自 %1$s</string>
+    <string name="msg_play">播放</string>
+    <string name="msg_pause">暫停</string>
+    <string name="msg_file">檔案</string>
+    <string name="msg_location">我的位置</string>
+    <string name="msg_saved_to">已儲存：Download/MESA/%1$s</string>
+    <string name="msg_save_error">無法儲存檔案</string>
+    <string name="msg_forwarded_to">已轉寄至 %1$d 個聊天</string>
+    <string name="chat_select_all">全選</string>
+    <string name="chat_edit_msg">編輯訊息</string>
+    <string name="chat_delete_msg">刪除訊息？</string>
+    <string name="chat_delete_msg_desc">將刪除：%1$d。此操作無法復原。</string>
+    <string name="chat_forward">轉寄</string>
+    <string name="chat_forward_to">轉寄至... (%1$d)</string>
+    <string name="chat_forward_btn">轉寄</string>
+    <string name="chat_export_title">匯出聊天</string>
+    <string name="chat_export_desc">將匯出 %1$d 則訊息。</string>
+    <string name="chat_export_path">檔案將儲存至 Download/MESA/Exports/</string>
+    <string name="chat_export_btn">匯出</string>
+    <string name="chat_export_success">已匯出：%1$s</string>
+    <string name="chat_export_error">匯出失敗</string>
+    <string name="chat_mute_title">關閉通知</string>
+    <string name="chat_mute_1h">1 小時</string>
+    <string name="chat_mute_8h">8 小時</string>
+    <string name="chat_mute_1d">1 天</string>
+    <string name="chat_mute_1w">1 週</string>
+    <string name="chat_mute_1m">1 個月</string>
+    <string name="chat_mute_always">永遠</string>
+    <string name="chat_clear_title">清除聊天？</string>
+    <string name="chat_clear_desc">所有訊息將在本機刪除。</string>
+    <string name="chat_clear_btn">清除</string>
+    <string name="chat_block_title">封鎖？</string>
+    <string name="chat_block_title_unblock">解除封鎖？</string>
+    <string name="chat_block_desc_short">您將能夠再次接收訊息。</string>
+    <string name="chat_block_desc_long">聯絡人將無法傳送訊息給您。</string>
+    <string name="chat_block_confirm_btn">封鎖</string>
+    <string name="chat_unblock_confirm_btn">解除封鎖</string>
+    <string name="chat_report_title">檢舉</string>
+    <string name="chat_report_desc">檢舉將傳送給 MESA 支援團隊。我們將檢查該帳戶。</string>
+    <string name="chat_report_reason_spam">垃圾訊息</string>
+    <string name="chat_report_reason_abuse">侮辱</string>
+    <string name="chat_report_reason_scam">詐騙</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">其他</string>
+    <string name="chat_report_comment_hint">留言（選填）</string>
+    <string name="chat_report_send">傳送</string>
+    <string name="chat_report_success">檢舉已傳送</string>
+    <string name="chat_report_error">無法傳送檢舉</string>
+    <string name="chat_search_hint">搜尋</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">尚無通話記錄</string>
+    <string name="calls_nothing_found">找不到任何內容</string>
+    <string name="call_video_prefix">視訊</string>
+    <string name="call_audio_prefix">語音</string>
+    <string name="call_missed">未接</string>
+    <string name="call_failed">失敗</string>
+    <string name="call_declined">已拒絕</string>
+    <string name="call_answered">已接通</string>
+    <string name="call_back">撥打</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">正在撥號...</string>
+    <string name="call_status_incoming">來電</string>
+    <string name="call_status_connecting">連線中...</string>
+    <string name="call_status_declined">已拒絕</string>
+    <string name="call_status_canceled">已取消</string>
+    <string name="call_status_missed">未接</string>
+    <string name="call_status_ended">已結束 · %1$s</string>
+    <string name="call_decline_btn">拒絕</string>
+    <string name="call_answer_btn">接聽</string>
+    <string name="call_cancel_btn">取消</string>
+    <string name="call_end_btn">結束</string>
+    <string name="call_unknown_user">使用者</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">個人檔案</string>
+    <string name="profile_more">更多</string>
+    <string name="profile_online">線上</string>
+    <string name="profile_last_seen_recently">最近上線</string>
+    <string name="profile_last_seen_just_now">剛剛上線</string>
+    <string name="profile_last_seen_mins">%1$d 分鐘前上線</string>
+    <string name="profile_last_seen_at">上線於 %1$s</string>
+    <string name="profile_call">通話</string>
+    <string name="profile_video">視訊</string>
+    <string name="profile_search">搜尋</string>
+    <string name="profile_media">媒體、連結和文件</string>
+    <string name="profile_notifications">通知</string>
+    <string name="profile_no_common_groups">無共同群組</string>
+    <string name="profile_create_group">與此聯絡人建立群組</string>
+    <string name="profile_add_to_groups">加入群組</string>
+    <string name="profile_add_favorites">加入我的最愛</string>
+    <string name="profile_add_list">加入清單</string>
+    <string name="profile_clear_chat">清除聊天</string>
+    <string name="profile_block_user">封鎖：%1$s</string>
+    <string name="profile_unblock_user">解除封鎖：%1$s</string>
+    <string name="profile_report_user">檢舉 %1$s</string>
+    <string name="profile_clear_chat_confirm">清除聊天？</string>
+    <string name="profile_clear_chat_desc">此聊天中的所有訊息將被刪除。</string>
+    <string name="profile_clear_btn">清除</string>
+    <string name="profile_unblock_confirm">解除封鎖聯絡人？</string>
+    <string name="profile_block_confirm">封鎖聯絡人？</string>
+    <string name="profile_unblock_desc">您將能夠再次接收訊息。</string>
+    <string name="profile_block_desc">聯絡人將無法傳送訊息給您或撥打電話。</string>
+    <string name="profile_unblock_btn">解除封鎖</string>
+    <string name="profile_block_btn">封鎖</string>
+    <string name="profile_report_title">檢舉</string>
+    <string name="profile_report_desc">檢舉將傳送給 MESA 支援團隊。我們將檢查該帳戶是否違反規則。</string>
+    <string name="profile_report_send">傳送</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">相簿</string>
+    <string name="attach_camera">相機</string>
+    <string name="attach_video">影片</string>
+    <string name="attach_file">檔案</string>
+    <string name="attach_location">位置</string>
+    <string name="attach_contact">聯絡人</string>
+    <string name="attach_camera_toast">相機可透過相簿使用</string>
+    <string name="attach_sheet_gallery">相簿</string>
+    <string name="attach_sheet_camera">相機</string>
+    <string name="attach_sheet_video">影片</string>
+    <string name="attach_sheet_file">檔案</string>
+    <string name="attach_sheet_location">位置</string>
+    <string name="attach_sheet_contact">聯絡人</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">尚無社群</string>
+    <string name="comm_empty_subtitle">透過上方選單建立群組或頻道</string>
+    <string name="comm_nothing_found">找不到任何內容</string>
+    <string name="comm_members_count">%1$d 位成員</string>
+    <string name="comm_subscribers_count">%1$d 位訂閱者</string>
+    <string name="comm_info">資訊</string>
+    <string name="comm_admin_only">僅管理員可以發布</string>
+    <string name="comm_selected_only">僅選定的使用者可以傳送訊息</string>
+    <string name="newchat_title">選擇</string>
+    <string name="newchat_contacts_count">%1$d 個聯絡人</string>
+    <string name="newchat_new_contact">新增聯絡人</string>
+    <string name="newchat_new_community">新增社群</string>
+    <string name="newchat_invite">邀請朋友</string>
+    <string name="newchat_mesa_contacts">MESA 中的聯絡人</string>
+    <string name="newchat_no_mesa_contacts">尚無 MESA 聯絡人</string>
+    <string name="newchat_all_contacts">所有聯絡人</string>
+    <string name="newchat_all_in_mesa">所有聯絡人已在 MESA 中</string>
+    <string name="newchat_invite_btn">邀請</string>
+    <string name="newchat_qr_invalid">這不是 MESA 的二維碼</string>
+    <string name="newchat_qr_added">聯絡人已新增</string>
+    <string name="newchat_qr_exists">聯絡人已存在</string>
+    <string name="newchat_share_error">分享失敗</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">外觀</string>
+    <string name="appearance_wallpaper">聊天背景</string>
+    <string name="appearance_wallpaper_desc">訊息區域背景</string>
+    <string name="appearance_theme">應用程式主題</string>
+    <string name="appearance_selected_theme">已選主題：%1$s</string>
+    <string name="appearance_preview">預覽</string>
+    <string name="appearance_settings">設定</string>
+    <string name="appearance_use_bg">使用背景</string>
+    <string name="appearance_pick_gallery">從相簿選擇</string>
+    <string name="appearance_reset_bg">重設背景</string>
+    <string name="appearance_reset_bg_desc">恢復主題顏色</string>
+    <string name="appearance_use_bg_desc">在訊息區域顯示</string>
+    <string name="appearance_pick_first">請先選擇背景</string>
+    <string name="appearance_custom_img">自訂圖片</string>
+    <string name="appearance_wallpaper_set">背景已設定</string>
+    <string name="appearance_preview_msg">聊天預覽效果</string>
+    <string name="appearance_sent_msg">太棒了！</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">儲存空間</string>
+    <string name="data_mgmt">管理儲存空間</string>
+    <string name="data_clear_cache">清除快取</string>
+    <string name="data_app_settings">應用程式設定</string>
+    <string name="data_app_settings_desc">權限、電池、記憶體（系統選單）</string>
+    <string name="data_auto_download">自動下載媒體</string>
+    <string name="data_auto_desc">所有勾選的內容將自動下載到應用程式快取。語音訊息一律下載。</string>
+    <string name="data_mobile">行動數據</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">漫遊</string>
+    <string name="data_none">無</string>
+    <string name="data_clear_cache_confirm">清除快取？</string>
+    <string name="data_clear_cache_desc">將釋放 %1$s。這不會刪除訊息或媒體檔案。</string>
+    <string name="data_clear_btn">清除</string>
+    <string name="data_occupied">應用程式佔用</string>
+    <string name="data_by_category">依類別</string>
+    <string name="data_clear_all">清除快取和暫存資料</string>
+    <string name="data_clear_category_confirm">清除？</string>
+    <string name="data_clear_category_desc">將刪除「%1$s」（%2$s）的內容。此操作無法復原。</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">說明與意見回饋</string>
+    <string name="help_center">說明中心</string>
+    <string name="help_center_desc">說明、意見回饋、聯絡我們</string>
+    <string name="help_terms">條款和隱私權政策</string>
+    <string name="help_report">檢舉頻道</string>
+    <string name="help_about">關於應用程式</string>
+    <string name="help_faq">常見問題</string>
+    <string name="help_feedback">傳送意見回饋</string>
+    <string name="help_feedback_desc">告訴我們您喜歡什麼或哪些需要改進。我們會閱讀每一則訊息。</string>
+    <string name="help_contact_hint">聯絡方式（電子郵件或電話，選填）</string>
+    <string name="help_message_hint">訊息</string>
+    <string name="help_message_placeholder">描述問題或建議...</string>
+    <string name="help_send_btn">傳送</string>
+    <string name="help_thanks">✓ 謝謝！您的意見回饋已傳送。</string>
+    <string name="help_contact_direct">直接聯絡</string>
+    <string name="help_support_email">支援電子郵件</string>
+    <string name="help_version">版本 %1$s</string>
+    <string name="help_developed">由 SHENSEL STUDIO 開發</string>
+    <string name="help_empty_msg">輸入訊息</string>
+    <string name="help_session_err">工作階段已過期。請重新登入。</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">通知</string>
+    <string name="notif_enable">通知</string>
+    <string name="notif_enable_desc">顯示新訊息通知</string>
+    <string name="notif_sound">聲音</string>
+    <string name="notif_sound_desc">新訊息時播放聲音</string>
+    <string name="notif_sound_pick">通知音效</string>
+    <string name="notif_vibe">震動</string>
+    <string name="notif_vibe_desc">新訊息時震動</string>
+    <string name="notif_preview">顯示文字</string>
+    <string name="notif_preview_desc">在通知中顯示訊息文字</string>
+    <string name="notif_calls">通話</string>
+    <string name="notif_ringtone">鈴聲</string>
+    <string name="notif_vibe_on">開啟</string>
+    <string name="notif_vibe_off">關閉</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">隱私</string>
+    <string name="privacy_who_sees">誰可以看到我的個人資訊</string>
+    <string name="privacy_last_seen">最後上線時間和在線狀態</string>
+    <string name="privacy_profile_photo">個人檔案相片</string>
+    <string name="privacy_info">資訊</string>
+    <string name="privacy_links">連結</string>
+    <string name="privacy_read_receipts">已讀回條</string>
+    <string name="privacy_read_receipts_desc">如果您關閉已讀回條，將無法傳送和接收這些回條。群組聊天無法關閉此通知。</string>
+    <string name="privacy_calls">通話</string>
+    <string name="privacy_calls_desc">對未知號碼靜音</string>
+    <string name="privacy_contacts">聯絡人</string>
+    <string name="privacy_contacts_desc">已封鎖的帳戶，MESA 聯絡人</string>
+    <string name="privacy_everyone">所有人</string>
+    <string name="privacy_my_contacts">我的聯絡人</string>
+    <string name="privacy_nobody">沒有人</string>
+    <string name="privacy_mute_unknown">對未知號碼靜音</string>
+    <string name="privacy_mute_unknown_desc">來自未知號碼的鈴聲將被關閉。它們仍會顯示在「通話」標籤和通知中。</string>
+    <string name="privacy_blocked_title">已封鎖的聯絡人</string>
+    <string name="privacy_blocked_empty">黑名單中沒有聯絡人</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">常用聯絡人</string>
+    <string name="updates_active_comms">活躍社群</string>
+    <string name="updates_msg_count">%1$d 則訊息</string>
+    <string name="updates_empty">此處將顯示最新聯絡人</string>
+    <string name="updates_no_found">找不到任何內容</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">轉寄至...</string>
+    <string name="forward_title_count">轉寄至... (%1$d)</string>
+    <string name="forward_btn">轉寄</string>
+    <string name="forward_not_found">找不到任何內容</string>
+    <string name="forward_community">社群</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">媒體</string>
+    <string name="media_image">圖片</string>
+    <string name="media_video">影片</string>
+    <string name="media_file">檔案</string>
+    <string name="media_error">無法載入檔案</string>
+    <string name="media_retry">重試</string>
+    <string name="media_open">開啟</string>
+    <string name="media_open_error">無法開啟檔案</string>
+    <string name="media_no_media">尚無媒體</string>
+    <string name="media_no_media_desc">此處將顯示相片、影片、連結和文件</string>
+
+    <!-- Share Target -->
+    <string name="share_title">傳送至 MESA</string>
+    <string name="share_sent">已傳送</string>
+    <string name="share_error">錯誤：%1$s</string>
+    <string name="share_no_chats">沒有可傳送的聊天</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">新增群組</string>
+    <string name="create_new_channel">新增頻道</string>
+    <string name="create_type">類型</string>
+    <string name="create_group">群組</string>
+    <string name="create_channel">頻道</string>
+    <string name="create_title">名稱 *</string>
+    <string name="create_desc">描述（選填）</string>
+    <string name="create_visibility">成員可見性</string>
+    <string name="create_visibility_list">成員清單</string>
+    <string name="create_open">公開</string>
+    <string name="create_closed">私密</string>
+    <string name="create_write">誰可以傳送訊息</string>
+    <string name="create_write_perm">權限</string>
+    <string name="create_all">所有成員</string>
+    <string name="create_admins">僅管理員</string>
+    <string name="create_selected">選定成員</string>
+    <string name="create_members">成員 (%1$d)</string>
+    <string name="create_subscribers">訂閱者 (%1$d)</string>
+    <string name="create_no_contacts">找不到聯絡人</string>
+    <string name="create_btn">建立</string>
+    <string name="create_error">建立錯誤</string>
+    <string name="create_choose_photo">選擇相片</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">頻道</string>
+    <string name="comm_detail_group">群組</string>
+    <string name="comm_detail_edit">編輯</string>
+    <string name="comm_detail_open_chat">開啟聊天</string>
+    <string name="comm_detail_open_channel">開啟頻道</string>
+    <string name="comm_detail_can_write">您可以傳送訊息</string>
+    <string name="comm_detail_admins_only">僅管理員可以傳送訊息</string>
+    <string name="comm_detail_write_perm">誰可以傳送訊息</string>
+    <string name="comm_detail_visibility">成員可見性</string>
+    <string name="comm_detail_members">成員</string>
+    <string name="comm_detail_members_hidden">成員清單已隱藏</string>
+    <string name="comm_detail_add_members">新增成員</string>
+    <string name="comm_detail_add_subscribers">新增訂閱者</string>
+    <string name="comm_detail_remove">移除</string>
+    <string name="comm_detail_delete">刪除社群</string>
+    <string name="comm_detail_leave">退出社群</string>
+    <string name="comm_detail_delete_confirm">刪除社群？</string>
+    <string name="comm_detail_delete_desc">所有訊息和成員將被刪除。此操作無法復原。</string>
+    <string name="comm_detail_leave_confirm">退出社群？</string>
+    <string name="comm_detail_leave_desc">您將無法再看到此社群的訊息。</string>
+    <string name="comm_detail_leave_btn">退出</string>
+    <string name="comm_detail_role_owner">擁有者</string>
+    <string name="comm_detail_role_admin">管理員</string>
+    <string name="comm_detail_role_member">成員</string>
+    <string name="comm_detail_role_subscriber">訂閱者</string>
+    <string name="comm_detail_verification">驗證</string>
+    <string name="comm_detail_verified">官方頻道</string>
+    <string name="comm_detail_req_ver">申請官方狀態</string>
+    <string name="comm_detail_ver_pending">審核中</string>
+    <string name="comm_detail_ver_rejected">已拒絕 — 點選重新提交</string>
+    <string name="comm_detail_ver_confirmed">已確認</string>
+    <string name="comm_detail_edit_title">編輯</string>
+    <string name="comm_detail_edit_name">名稱</string>
+    <string name="comm_detail_edit_desc_hint">描述</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">我的最愛</string>
+    <string name="favorites_empty">我的最愛中尚無內容</string>
+    <string name="favorites_person">聯絡人</string>
+
+    <!-- Lists -->
+    <string name="lists_title">清單</string>
+    <string name="lists_empty">清單為空</string>
+    <string name="lists_empty_desc">將聊天和社群加入此清單</string>
+    <string name="lists_items_count">%1$d 個項目</string>
+    <string name="lists_add_to">加入清單</string>
+    <string name="lists_no_custom">您尚無自訂清單。\n在設定 → 清單中建立清單。</string>
+    <string name="lists_select_lists">選擇清單</string>
+    <string name="lists_edit">編輯</string>
+    <string name="lists_list_filter_desc">您建立的任何清單都會成為「聊天」標籤頂部的篩選器。</string>
+    <string name="lists_create_custom">建立自訂清單</string>
+    <string name="lists_your_lists">您的清單</string>
+    <string name="lists_available_presets">可用的預設集</string>
+    <string name="lists_preset_desc">如果您刪除某個預設清單（例如「未讀」或「群組」），它將在此處可用。</string>
+    <string name="lists_click_to_restore">點選以還原清單</string>
+    <string name="lists_new_list">新增清單</string>
+    <string name="lists_enter_name_desc">輸入清單名稱。例如：「工作」、「家庭」、「朋友」。</string>
+    <string name="lists_name">名稱</string>
+    <string name="lists_too_short">名稱太短</string>
+    <string name="lists_create_btn">建立</string>
+    <string name="lists_preset">預設集</string>
+    <string name="lists_empty_subtitle">清單為空</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">我的二維碼</string>
+    <string name="qr_show_to_add">出示此二維碼以便他人將您加入 MESA</string>
+    <string name="qr_failed">無法產生二維碼</string>
+    <string name="qr_name">姓名</string>
+    <string name="qr_phone">電話</string>
+    <string name="qr_email">電子郵件</string>
+    <string name="qr_not_specified">未指定</string>
+    <string name="qr_code_desc">二維碼</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">伺服器位址</string>
+    <string name="login_username">使用者名稱</string>
+    <string name="login_password">密碼</string>
+    <string name="login_btn">登入</string>
+
+    <!-- Verification -->
+    <string name="verify_title">驗證</string>
+    <string name="verify_req_title">驗證請求</string>
+    <string name="verify_req_desc">填寫表格並附上證明您有權獲得官方狀態「%1$s」的文件。</string>
+    <string name="verify_contact">聯絡方式</string>
+    <string name="verify_contact_hint">電話或電子郵件</string>
+    <string name="verify_reason">驗證原因</string>
+    <string name="verify_reason_hint">描述為什麼您的頻道/社群需要驗證</string>
+    <string name="verify_docs">文件（最多 %1$d 個，每個不超過 %2$s）</string>
+    <string name="verify_attach">附加文件</string>
+    <string name="verify_submit">傳送請求</string>
+    <string name="verify_pending_title">請求正在審核中</string>
+    <string name="verify_pending_desc">我們將檢查文件並儘快回覆。</string>
+    <string name="verify_docs_attached">已附加文件：%1$d</string>
+    <string name="verify_approved_title">社群已驗證</string>
+    <string name="verify_approved_desc">恭喜！您的頻道/社群已獲得官方狀態。</string>
+    <string name="verify_rejected_title">請求被拒絕</string>
+    <string name="verify_rejected_desc">請求已被拒絕。請檢查文件並重試。</string>
+    <string name="verify_resubmit">重新提交</string>
+    <string name="verify_contact_err">請提供聯絡方式</string>
+    <string name="verify_reason_err">請描述驗證原因</string>
+    <string name="verify_submit_err">無法傳送請求</string>
+    <string name="verify_docs_err">請求已傳送，但 %1$d 個文件未上傳</string>
+    <string name="verify_submit_ok">請求已傳送</string>
+    <string name="verify_file_too_large">%1$s：大於 %2$s</string>
+    
+    <string name="btn_cancel">取消</string>
+    <string name="btn_ok">確定</string>
+    <string name="btn_delete">刪除</string>
+    <string name="qr_scan_title">掃描二維碼</string>
+    <string name="qr_scan_hint">對準 MESA 二維碼</string>
+    <string name="qr_scan_frame">將二維碼放入相機取景框內</string>
+    <string name="about_terms">使用條款</string>
+    <string name="about_pd">個人資料政策</string>
+    <string name="about_privacy">隱私權政策</string>
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">有可用更新</string>
+    <string name="update_dialog_message">有新版本的應用程式可用：%1$s\n\n建議更新以獲得穩定運作。</string>
+    <string name="update_dialog_downloading">下載中：%1$d%%</string>
+    <string name="update_dialog_btn_update">下載並安裝</string>
+    <string name="update_dialog_btn_later">稍後</string>
+    <string name="crash_dialog_title">應用程式錯誤</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_language_desc">變更應用程式語言</string>
+</resources>

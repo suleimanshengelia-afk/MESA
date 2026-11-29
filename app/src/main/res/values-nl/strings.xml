@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Annuleren</string>
+    <string name="common_delete">Verwijderen</string>
+    <string name="common_close">Sluiten</string>
+    <string name="common_search">Zoeken</string>
+    <string name="common_yesterday">Gisteren</string>
+    <string name="common_today">Vandaag</string>
+    <string name="common_no_messages">Geen berichten</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Opslaan</string>
+    <string name="common_error">Fout</string>
+    <string name="common_loading">Laden...</string>
+    <string name="common_back">Terug</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Inloggen op account</string>
+    <string name="auth_register_subtitle">Account aanmaken</string>
+    <string name="auth_forgot_subtitle">Wachtwoord herstellen</string>
+    <string name="auth_tab_phone">Telefoon</string>
+    <string name="auth_tab_email">E-mail</string>
+    <string name="auth_first_name">Voornaam</string>
+    <string name="auth_last_name">Achternaam</string>
+    <string name="auth_password">Wachtwoord (min. %1$d tekens)</string>
+    <string name="auth_new_password">Nieuw wachtwoord (min. %1$d tekens)</string>
+    <string name="auth_phone_number">Telefoonnummer</string>
+    <string name="auth_reset_phone">Nummer voor herstel</string>
+    <string name="auth_login_btn">Inloggen</string>
+    <string name="auth_register_btn">Registreren</string>
+    <string name="auth_get_code_btn">Code ophalen</string>
+    <string name="auth_change_pass_btn">Wachtwoord wijzigen</string>
+    <string name="auth_or">of</string>
+    <string name="auth_google_login">Inloggen met Google</string>
+    <string name="auth_google_register">Registreren met Google</string>
+    <string name="auth_forgot_pass">Wachtwoord vergeten?</string>
+    <string name="auth_no_account">Geen account? Registreer</string>
+    <string name="auth_have_account">Heb je al een account? Log in</string>
+    <string name="auth_back_to_login">Terug naar inloggen</string>
+    <string name="auth_terms_text">Ik ga akkoord met de </string>
+    <string name="auth_terms_link">gebruiksvoorwaarden</string>
+    <string name="auth_privacy_link">privacybeleid</string>
+    <string name="auth_and">en het </string>
+    <string name="auth_pd_link">beleid voor persoonsgegevens</string>
+    <string name="auth_legal_info">Juridische informatie</string>
+    <string name="auth_terms_short">Voorwaarden</string>
+    <string name="auth_pd_short">Pers. gegevens</string>
+    <string name="auth_privacy_short">Privacy</string>
+    <string name="select_country">Selecteer land</string>
+    <string name="search">Zoeken...</string>
+    <string name="close">Sluiten</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_account_desc">Veiligheid, nummer wijzigen</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_desc">Geblokkeerde accounts, verdwijnende berichten</string>
+    <string name="settings_lists">Lijsten</string>
+    <string name="settings_lists_desc">Beheer contacten en groepen</string>
+    <string name="settings_appearance">Weergave</string>
+    <string name="settings_appearance_desc">Chat-thema, app-pictogram</string>
+    <string name="settings_notifications">Meldingen</string>
+    <string name="settings_notifications_desc">Geluiden voor berichten, groepen en oproepen</string>
+    <string name="settings_data">Gegevens en opslag</string>
+    <string name="settings_data_desc">Netwerkgebruik, automatisch downloaden</string>
+    <string name="settings_help">Help en feedback</string>
+    <string name="settings_help_desc">Helpcentrum, neem contact op</string>
+    <string name="settings_version">Versie %1$s</string>
+    <string name="settings_user_fallback">MESA-gebruiker</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Account delen</string>
+    <string name="acc_email">E-mail</string>
+    <string name="acc_name">Naam en achternaam</string>
+    <string name="acc_phone">Telefoonnummer wijzigen</string>
+    <string name="acc_delete">Account verwijderen</string>
+    <string name="acc_logout">Uitloggen</string>
+    <string name="acc_logout_confirm">Weet je zeker dat je wilt uitloggen? Je moet je telefoonnummer en wachtwoord opnieuw invoeren om in te loggen.</string>
+    <string name="acc_logout_btn">Uitloggen</string>
+    <string name="btn_save">Opslaan</string>
+    <string name="session_expired">Sessie verlopen</string>
+    <string name="error_occurred">Fout</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Updates</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_calls">Oproepen</string>
+    <string name="menu_new_group">Nieuwe groep</string>
+    <string name="menu_new_channel">Nieuw kanaal</string>
+    <string name="menu_favorites">Favorieten</string>
+    <string name="menu_read_all">Alles als gelezen markeren</string>
+    <string name="menu_settings">Instellingen</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Nog geen chats</string>
+    <string name="chats_empty_subtitle">Tik op \"+\" om te beginnen</string>
+    <string name="chats_nothing_found">Niets gevonden</string>
+    <string name="chat_mark_read">Markeren als gelezen</string>
+    <string name="chat_delete">Chat verwijderen</string>
+    <string name="chat_block">Blokkeren</string>
+    <string name="chat_info">Informatie</string>
+    <string name="chat_delete_confirm">Chat verwijderen?</string>
+    <string name="chat_delete_desc">De chat wordt verwijderd van dit apparaat en van de server.</string>
+    <string name="chat_block_confirm">Blokkeren?</string>
+    <string name="chat_block_desc">Het contact kan je niet meer schrijven, bellen of je online status zien.</string>
+    <string name="chat_media_voice">🎤 Spraakbericht</string>
+    <string name="chat_media_image">🖼 Afbeelding</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Document</string>
+    <string name="chat_media_location">📍 Locatie</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">typt...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">verbinden...</string>
+    <string name="chat_profile">Profiel</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Dempen</string>
+    <string name="chat_unmute">Dempen opheffen</string>
+    <string name="chat_more">Meer</string>
+    <string name="chat_export">Chat exporteren</string>
+    <string name="chat_report">Rapporteren</string>
+    <string name="chat_block_btn">Blokkeren</string>
+    <string name="chat_unblock_btn">Deblokkeren</string>
+    <string name="chat_clear">Chat wissen</string>
+    <string name="chat_add_list">Toevoegen aan lijst</string>
+    <string name="chat_loading">Laden...</string>
+    <string name="chat_no_messages">Geen berichten</string>
+    <string name="chat_cancel_recording">← Annuleren</string>
+    <string name="chat_sending">Verzenden...</string>
+    <string name="chat_message_hint">Bericht...</string>
+    <string name="chat_uploading_files">Bestanden uploaden...</string>
+    <string name="chat_blocked_msg">Je hebt dit contact geblokkeerd</string>
+    <string name="msg_deleted">Bericht verwijderd</string>
+    <string name="msg_edited">bewerkt</string>
+    <string name="msg_forwarded">Doorgestuurd van %1$s</string>
+    <string name="msg_play">Afspelen</string>
+    <string name="msg_pause">Pauze</string>
+    <string name="msg_file">Bestand</string>
+    <string name="msg_location">Mijn locatie</string>
+    <string name="msg_saved_to">Opgeslagen: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Kan bestand niet opslaan</string>
+    <string name="msg_forwarded_to">Doorgestuurd naar %1$d chats</string>
+    <string name="chat_select_all">Alles selecteren</string>
+    <string name="chat_edit_msg">Bericht bewerken</string>
+    <string name="chat_delete_msg">Berichten verwijderen?</string>
+    <string name="chat_delete_msg_desc">Wordt verwijderd: %1$d. Deze actie kan niet ongedaan worden gemaakt.</string>
+    <string name="chat_forward">Doorsturen</string>
+    <string name="chat_forward_to">Doorsturen naar... (%1$d)</string>
+    <string name="chat_forward_btn">Doorsturen</string>
+    <string name="chat_export_title">Chat exporteren</string>
+    <string name="chat_export_desc">%1$d berichten worden geëxporteerd.</string>
+    <string name="chat_export_path">Bestand wordt opgeslagen in Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Exporteren</string>
+    <string name="chat_export_success">Geëxporteerd: %1$s</string>
+    <string name="chat_export_error">Exporteren mislukt</string>
+    <string name="chat_mute_title">Meldingen dempen</string>
+    <string name="chat_mute_1h">1 uur</string>
+    <string name="chat_mute_8h">8 uur</string>
+    <string name="chat_mute_1d">1 dag</string>
+    <string name="chat_mute_1w">1 week</string>
+    <string name="chat_mute_1m">1 maand</string>
+    <string name="chat_mute_always">Altijd</string>
+    <string name="chat_clear_title">Chat wissen?</string>
+    <string name="chat_clear_desc">Alle berichten worden lokaal verwijderd.</string>
+    <string name="chat_clear_btn">Wissen</string>
+    <string name="chat_block_title">Blokkeren?</string>
+    <string name="chat_block_title_unblock">Deblokkeren?</string>
+    <string name="chat_block_desc_short">Je kunt weer berichten ontvangen.</string>
+    <string name="chat_block_desc_long">Het contact kan je niet meer schrijven.</string>
+    <string name="chat_block_confirm_btn">Blokkeren</string>
+    <string name="chat_unblock_confirm_btn">Deblokkeren</string>
+    <string name="chat_report_title">Rapporteren</string>
+    <string name="chat_report_desc">De melding wordt naar MESA-support gestuurd.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Misbruik</string>
+    <string name="chat_report_reason_scam">Oplichting</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Anders</string>
+    <string name="chat_report_comment_hint">Opmerking (optioneel)</string>
+    <string name="chat_report_send">Verzenden</string>
+    <string name="chat_report_success">Melding verzonden</string>
+    <string name="chat_report_error">Melding verzenden mislukt</string>
+    <string name="chat_search_hint">Zoeken</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Nog geen oproepen</string>
+    <string name="calls_nothing_found">Niets gevonden</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Gemist</string>
+    <string name="call_failed">Mislukt</string>
+    <string name="call_declined">Geweigerd</string>
+    <string name="call_answered">Beantwoord</string>
+    <string name="call_back">Bellen</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Bellen...</string>
+    <string name="call_status_incoming">Inkomende oproep</string>
+    <string name="call_status_connecting">Verbinden...</string>
+    <string name="call_status_declined">Geweigerd</string>
+    <string name="call_status_canceled">Geannuleerd</string>
+    <string name="call_status_missed">Gemist</string>
+    <string name="call_status_ended">Beëindigd · %1$s</string>
+    <string name="call_decline_btn">Weigeren</string>
+    <string name="call_answer_btn">Beantwoorden</string>
+    <string name="call_cancel_btn">Annuleren</string>
+    <string name="call_end_btn">Beëindigen</string>
+    <string name="call_unknown_user">Gebruiker</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profiel</string>
+    <string name="profile_more">Meer</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">recent gezien</string>
+    <string name="profile_last_seen_just_now">zojuist gezien</string>
+    <string name="profile_last_seen_mins">%1$d min geleden gezien</string>
+    <string name="profile_last_seen_at">gezien om %1$s</string>
+    <string name="profile_call">Bellen</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Zoeken</string>
+    <string name="profile_media">Media, links en documenten</string>
+    <string name="profile_notifications">Meldingen</string>
+    <string name="profile_no_common_groups">Geen gemeenschappelijke groepen</string>
+    <string name="profile_create_group">Groep maken met contact</string>
+    <string name="profile_add_to_groups">Toevoegen aan groepen</string>
+    <string name="profile_add_favorites">Toevoegen aan Favorieten</string>
+    <string name="profile_add_list">Toevoegen aan lijst</string>
+    <string name="profile_clear_chat">Chat wissen</string>
+    <string name="profile_block_user">Blokkeren: %1$s</string>
+    <string name="profile_unblock_user">Deblokkeren: %1$s</string>
+    <string name="profile_report_user">%1$s rapporteren</string>
+    <string name="profile_clear_chat_confirm">Chat wissen?</string>
+    <string name="profile_clear_chat_desc">Alle berichten in deze chat worden verwijderd.</string>
+    <string name="profile_clear_btn">Wissen</string>
+    <string name="profile_unblock_confirm">Contact deblokkeren?</string>
+    <string name="profile_block_confirm">Contact blokkeren?</string>
+    <string name="profile_unblock_desc">Je kunt weer berichten ontvangen.</string>
+    <string name="profile_block_desc">Het contact kan je geen berichten sturen of bellen.</string>
+    <string name="profile_unblock_btn">Deblokkeren</string>
+    <string name="profile_block_btn">Blokkeren</string>
+    <string name="profile_report_title">Rapporteren</string>
+    <string name="profile_report_desc">De melding wordt naar MESA-support gestuurd.</string>
+    <string name="profile_report_send">Verzenden</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galerij</string>
+    <string name="attach_camera">Camera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Bestand</string>
+    <string name="attach_location">Locatie</string>
+    <string name="attach_contact">Contact</string>
+    <string name="attach_camera_toast">Camera is beschikbaar via de galerij</string>
+    <string name="attach_sheet_gallery">Galerij</string>
+    <string name="attach_sheet_camera">Camera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Bestand</string>
+    <string name="attach_sheet_location">Locatie</string>
+    <string name="attach_sheet_contact">Contact</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Nog geen communities</string>
+    <string name="comm_empty_subtitle">Maak een groep of kanaal via het menu</string>
+    <string name="comm_nothing_found">Niets gevonden</string>
+    <string name="comm_members_count">%1$d leden</string>
+    <string name="comm_subscribers_count">%1$d abonnees</string>
+    <string name="comm_info">Info</string>
+    <string name="comm_admin_only">Alleen beheerders kunnen posten</string>
+    <string name="comm_selected_only">Alleen geselecteerde leden kunnen schrijven</string>
+    <string name="newchat_title">Selecteren</string>
+    <string name="newchat_contacts_count">%1$d contacten</string>
+    <string name="newchat_new_contact">Nieuw contact</string>
+    <string name="newchat_new_community">Nieuwe community</string>
+    <string name="newchat_invite">Nodig een vriend uit</string>
+    <string name="newchat_mesa_contacts">Contacten op MESA</string>
+    <string name="newchat_no_mesa_contacts">Nog geen MESA-contacten</string>
+    <string name="newchat_all_contacts">Alle contacten</string>
+    <string name="newchat_all_in_mesa">Alle contacten staan al op MESA</string>
+    <string name="newchat_invite_btn">Uitnodigen</string>
+    <string name="newchat_qr_invalid">Dit is geen MESA QR-code</string>
+    <string name="newchat_qr_added">Contact toegevoegd</string>
+    <string name="newchat_qr_exists">Contact bestaat al</string>
+    <string name="newchat_share_error">Delen mislukt</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Weergave</string>
+    <string name="appearance_wallpaper">Chat-achtergrond</string>
+    <string name="appearance_wallpaper_desc">Achtergrond in het berichtengebied</string>
+    <string name="appearance_theme">App-thema</string>
+    <string name="appearance_selected_theme">Geselecteerd thema: %1$s</string>
+    <string name="appearance_preview">Voorbeeld</string>
+    <string name="appearance_settings">Instellingen</string>
+    <string name="appearance_use_bg">Achtergrond gebruiken</string>
+    <string name="appearance_pick_gallery">Kies uit galerij</string>
+    <string name="appearance_reset_bg">Achtergrond resetten</string>
+    <string name="appearance_reset_bg_desc">Terug naar themakleur</string>
+    <string name="appearance_use_bg_desc">Toon in het berichtengebied</string>
+    <string name="appearance_pick_first">Kies eerst een achtergrond</string>
+    <string name="appearance_custom_img">Aangepaste afbeelding</string>
+    <string name="appearance_wallpaper_set">Achtergrond ingesteld</string>
+    <string name="appearance_preview_msg">Zo ziet de chat eruit</string>
+    <string name="appearance_sent_msg">Geweldig!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Opslag</string>
+    <string name="data_mgmt">Opslag beheren</string>
+    <string name="data_clear_cache">Cache wissen</string>
+    <string name="data_app_settings">App-instellingen</string>
+    <string name="data_app_settings_desc">Machtigingen, batterij, geheugen</string>
+    <string name="data_auto_download">Automatisch downloaden</string>
+    <string name="data_auto_desc">Alles wat is aangevinkt, wordt automatisch gedownload. Spraakberichten worden altijd gedownload.</string>
+    <string name="data_mobile">Mobiele data</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Geen</string>
+    <string name="data_clear_cache_confirm">Cache wissen?</string>
+    <string name="data_clear_cache_desc">Maakt %1$s vrij. Berichten of mediabestanden worden niet verwijderd.</string>
+    <string name="data_clear_btn">Wissen</string>
+    <string name="data_occupied">gebruikt door app</string>
+    <string name="data_by_category">Op categorie</string>
+    <string name="data_clear_all">Cache en tijdelijke gegevens wissen</string>
+    <string name="data_clear_category_confirm">Wissen?</string>
+    <string name="data_clear_category_desc">De inhoud van \"%1$s\" (%2$s) wordt verwijderd.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Help en feedback</string>
+    <string name="help_center">Helpcentrum</string>
+    <string name="help_center_desc">Help, feedback, neem contact op</string>
+    <string name="help_terms">Voorwaarden en Privacy</string>
+    <string name="help_report">Kanalen rapporteren</string>
+    <string name="help_about">Over de app</string>
+    <string name="help_faq">Veelgestelde vragen</string>
+    <string name="help_feedback">Feedback sturen</string>
+    <string name="help_feedback_desc">Vertel ons wat je leuk vindt of wat er verbeterd kan worden.</string>
+    <string name="help_contact_hint">Contact (e-mail of telefoon)</string>
+    <string name="help_message_hint">Bericht</string>
+    <string name="help_message_placeholder">Beschrijf het probleem...</string>
+    <string name="help_send_btn">Verzenden</string>
+    <string name="help_thanks">✓ Bedankt! Je feedback is verzonden.</string>
+    <string name="help_contact_direct">Direct contact</string>
+    <string name="help_support_email">Support e-mail</string>
+    <string name="help_version">Versie %1$s</string>
+    <string name="help_developed">Ontwikkeld door SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Voer een bericht in</string>
+    <string name="help_session_err">Sessie verlopen. Log opnieuw in.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Meldingen</string>
+    <string name="notif_enable">Meldingen</string>
+    <string name="notif_enable_desc">Toon meldingen voor nieuwe berichten</string>
+    <string name="notif_sound">Geluid</string>
+    <string name="notif_sound_desc">Speel geluid af bij nieuwe berichten</string>
+    <string name="notif_sound_pick">Meldingsgeluid</string>
+    <string name="notif_vibe">Trillen</string>
+    <string name="notif_vibe_desc">Tril bij nieuwe berichten</string>
+    <string name="notif_preview">Toon tekst</string>
+    <string name="notif_preview_desc">Toon berichttekst in de melding</string>
+    <string name="notif_calls">Oproepen</string>
+    <string name="notif_ringtone">Beltoon</string>
+    <string name="notif_vibe_on">Aan</string>
+    <string name="notif_vibe_off">Uit</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_who_sees">Wie kan mijn gegevens zien</string>
+    <string name="privacy_last_seen">Laatst gezien &amp; online</string>
+    <string name="privacy_profile_photo">Profielfoto</string>
+    <string name="privacy_info">Info</string>
+    <string name="privacy_links">Links</string>
+    <string name="privacy_read_receipts">Leesbevestigingen</string>
+    <string name="privacy_read_receipts_desc">Als je ze uitzet, kun je ze niet verzenden of ontvangen.</string>
+    <string name="privacy_calls">Oproepen</string>
+    <string name="privacy_calls_desc">Onbekende nummers dempen</string>
+    <string name="privacy_contacts">Contacten</string>
+    <string name="privacy_contacts_desc">Geblokkeerde accounts</string>
+    <string name="privacy_everyone">Iedereen</string>
+    <string name="privacy_my_contacts">Mijn contacten</string>
+    <string name="privacy_nobody">Niemand</string>
+    <string name="privacy_mute_unknown">Onbekende nummers dempen</string>
+    <string name="privacy_mute_unknown_desc">Het geluid van oproepen van onbekende nummers wordt gedempt.</string>
+    <string name="privacy_blocked_title">Geblokkeerde contacten</string>
+    <string name="privacy_blocked_empty">Geen geblokkeerde contacten</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Frequente contacten</string>
+    <string name="updates_active_comms">Actieve communities</string>
+    <string name="updates_msg_count">%1$d berichten</string>
+    <string name="updates_empty">Huidige contacten verschijnen hier</string>
+    <string name="updates_no_found">Niets gevonden</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Doorsturen naar...</string>
+    <string name="forward_title_count">Doorsturen naar... (%1$d)</string>
+    <string name="forward_btn">Doorsturen</string>
+    <string name="forward_not_found">Niets gevonden</string>
+    <string name="forward_community">Community</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Afbeelding</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Bestand</string>
+    <string name="media_error">Kan bestand niet laden</string>
+    <string name="media_retry">Opnieuw proberen</string>
+    <string name="media_open">Openen</string>
+    <string name="media_open_error">Kan bestand niet openen</string>
+    <string name="media_no_media">Nog geen media</string>
+    <string name="media_no_media_desc">Foto\'s, video\'s en documenten verschijnen hier</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Verzenden naar MESA</string>
+    <string name="share_sent">Verzonden</string>
+    <string name="share_error">Fout: %1$s</string>
+    <string name="share_no_chats">Geen chats om naar te verzenden</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Nieuwe groep</string>
+    <string name="create_new_channel">Nieuw kanaal</string>
+    <string name="create_type">Type</string>
+    <string name="create_group">Groep</string>
+    <string name="create_channel">Kanaal</string>
+    <string name="create_title">Titel *</string>
+    <string name="create_desc">Beschrijving (optioneel)</string>
+    <string name="create_visibility">Zichtbaarheid leden</string>
+    <string name="create_visibility_list">Ledenlijst</string>
+    <string name="create_open">Open</string>
+    <string name="create_closed">Gesloten</string>
+    <string name="create_write">Wie mag schrijven</string>
+    <string name="create_write_perm">Toestemming</string>
+    <string name="create_all">Alle leden</string>
+    <string name="create_admins">Alleen beheerders</string>
+    <string name="create_selected">Geselecteerde leden</string>
+    <string name="create_members">Leden (%1$d)</string>
+    <string name="create_subscribers">Abonnees (%1$d)</string>
+    <string name="create_no_contacts">Geen contacten gevonden</string>
+    <string name="create_btn">Maken</string>
+    <string name="create_error">Fout bij maken</string>
+    <string name="create_choose_photo">Foto kiezen</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanaal</string>
+    <string name="comm_detail_group">Groep</string>
+    <string name="comm_detail_edit">Bewerken</string>
+    <string name="comm_detail_open_chat">Chat openen</string>
+    <string name="comm_detail_open_channel">Kanaal openen</string>
+    <string name="comm_detail_can_write">Je kunt schrijven</string>
+    <string name="comm_detail_admins_only">Alleen beheerders kunnen schrijven</string>
+    <string name="comm_detail_write_perm">Wie mag schrijven</string>
+    <string name="comm_detail_visibility">Zichtbaarheid</string>
+    <string name="comm_detail_members">Leden</string>
+    <string name="comm_detail_members_hidden">Ledenlijst is verborgen</string>
+    <string name="comm_detail_add_members">Leden toevoegen</string>
+    <string name="comm_detail_add_subscribers">Abonnees toevoegen</string>
+    <string name="comm_detail_remove">Verwijderen</string>
+    <string name="comm_detail_delete">Community verwijderen</string>
+    <string name="comm_detail_leave">Community verlaten</string>
+    <string name="comm_detail_delete_confirm">Community verwijderen?</string>
+    <string name="comm_detail_delete_desc">Alle berichten en leden worden verwijderd.</string>
+    <string name="comm_detail_leave_confirm">Community verlaten?</string>
+    <string name="comm_detail_leave_desc">Je kunt geen berichten van deze community meer zien.</string>
+    <string name="comm_detail_leave_btn">Verlaten</string>
+    <string name="comm_detail_role_owner">Eigenaar</string>
+    <string name="comm_detail_role_admin">Beheerder</string>
+    <string name="comm_detail_role_member">Lid</string>
+    <string name="comm_detail_role_subscriber">Abonnee</string>
+    <string name="comm_detail_verification">Verificatie</string>
+    <string name="comm_detail_verified">Officieel kanaal</string>
+    <string name="comm_detail_req_ver">Officiële status aanvragen</string>
+    <string name="comm_detail_ver_pending">Wordt beoordeeld</string>
+    <string name="comm_detail_ver_rejected">Afgewezen — klik om opnieuw in te dienen</string>
+    <string name="comm_detail_ver_confirmed">Bevestigd</string>
+    <string name="comm_detail_edit_title">Bewerken</string>
+    <string name="comm_detail_edit_name">Naam</string>
+    <string name="comm_detail_edit_desc_hint">Beschrijving</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorieten</string>
+    <string name="favorites_empty">Nog niets in favorieten</string>
+    <string name="favorites_person">Persoon</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Lijsten</string>
+    <string name="lists_empty">De lijst is leeg</string>
+    <string name="lists_empty_desc">Voeg chats toe aan deze lijst</string>
+    <string name="lists_items_count">%1$d items</string>
+    <string name="lists_add_to">Toevoegen aan lijst</string>
+    <string name="lists_no_custom">Je hebt nog geen aangepaste lijsten. Maak er een in Instellingen → Lijsten.</string>
+    <string name="lists_select_lists">Lijsten selecteren</string>
+    <string name="lists_edit">Bewerken</string>
+    <string name="lists_list_filter_desc">Elke lijst die je maakt, wordt een filter bovenaan het tabblad \"Chats\".</string>
+    <string name="lists_create_custom">Aangepaste lijst maken</string>
+    <string name="lists_your_lists">Jouw lijsten</string>
+    <string name="lists_available_presets">Beschikbare presets</string>
+    <string name="lists_preset_desc">Als je een preset verwijdert, is deze hier beschikbaar.</string>
+    <string name="lists_click_to_restore">Tik om te herstellen</string>
+    <string name="lists_new_list">Nieuwe lijst</string>
+    <string name="lists_enter_name_desc">Voer een naam in. Bijv.: \"Werk\", \"Familie\".</string>
+    <string name="lists_name">Naam</string>
+    <string name="lists_too_short">Naam is te kort</string>
+    <string name="lists_create_btn">Maken</string>
+    <string name="lists_preset">Preset</string>
+    <string name="lists_empty_subtitle">Lijst is leeg</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Mijn QR-code</string>
+    <string name="qr_show_to_add">Toon deze QR-code om toegevoegd te worden aan MESA</string>
+    <string name="qr_failed">Kan QR-code niet maken</string>
+    <string name="qr_name">Naam</string>
+    <string name="qr_phone">Telefoon</string>
+    <string name="qr_email">E-mail</string>
+    <string name="qr_not_specified">Niet opgegeven</string>
+    <string name="qr_code_desc">QR-code</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Serveradres</string>
+    <string name="login_username">Gebruikersnaam</string>
+    <string name="login_password">Wachtwoord</string>
+    <string name="login_btn">Inloggen</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verificatie</string>
+    <string name="verify_req_title">Verificatieverzoek</string>
+    <string name="verify_req_desc">Vul het formulier in voor \"%1$s\".</string>
+    <string name="verify_contact">Contact</string>
+    <string name="verify_contact_hint">Telefoon of e-mail</string>
+    <string name="verify_reason">Reden</string>
+    <string name="verify_reason_hint">Waarom moet het kanaal geverifieerd worden?</string>
+    <string name="verify_docs">Documenten (max. %1$d, max. %2$s)</string>
+    <string name="verify_attach">Document bijvoegen</string>
+    <string name="verify_submit">Verzoek verzenden</string>
+    <string name="verify_pending_title">Wordt beoordeeld</string>
+    <string name="verify_pending_desc">We nemen binnenkort contact met je op.</string>
+    <string name="verify_docs_attached">Bijgevoegde documenten: %1$d</string>
+    <string name="verify_approved_title">Community geverifieerd</string>
+    <string name="verify_approved_desc">Gefeliciteerd!</string>
+    <string name="verify_rejected_title">Verzoek afgewezen</string>
+    <string name="verify_rejected_desc">Controleer de documenten en probeer het opnieuw.</string>
+    <string name="verify_resubmit">Opnieuw indienen</string>
+    <string name="verify_contact_err">Geef contact op</string>
+    <string name="verify_reason_err">Beschrijf de reden</string>
+    <string name="verify_submit_err">Verzenden mislukt</string>
+    <string name="verify_docs_err">Verzonden, %1$d document(en) mislukt</string>
+    <string name="verify_submit_ok">Verzoek verzonden</string>
+    <string name="verify_file_too_large">%1$s: groter dan %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Annuleren</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Verwijderen</string>
+    <string name="qr_scan_title">QR-code scannen</string>
+    <string name="qr_scan_hint">Richt op MESA QR-code</string>
+    <string name="qr_scan_frame">Plaats QR-code in het cameravenster</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Gebruiksvoorwaarden</string>
+    <string name="about_pd">Beleid voor persoonsgegevens</string>
+    <string name="about_privacy">Privacybeleid</string>
+    
+    <string name="update_dialog_title">Er is een update beschikbaar</string>
+<string name="update_dialog_message">Een nieuwe versie van de app is beschikbaar: %1$s\n\nWij adviseren het bijwerken voor stabiele verrichting.</string>
+<string name="update_dialog_downloading">Laden: %1$d%%</string>
+<string name="update_dialog_btn_update">Скачать и установить</string>
+<string name="update_dialog_btn_later">Позже</string>
+<string name="crash_dialog_title">Downloaden en installeren</string>
+<string name="settings_language">Taal</string>
+<string name="settings_language_desc">De toepassingstaal wijzigen</string>
+</resources>

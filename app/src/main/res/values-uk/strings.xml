@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Скасувати</string>
+    <string name="common_delete">Видалити</string>
+    <string name="common_close">Закрити</string>
+    <string name="common_search">Пошук</string>
+    <string name="common_yesterday">Вчора</string>
+    <string name="common_today">Сьогодні</string>
+    <string name="common_no_messages">Немає повідомлень</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Зберегти</string>
+    <string name="common_error">Помилка</string>
+    <string name="common_loading">Завантаження...</string>
+    <string name="common_back">Назад</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Увійти в акаунт</string>
+    <string name="auth_register_subtitle">Створити акаунт</string>
+    <string name="auth_forgot_subtitle">Відновлення пароля</string>
+    <string name="auth_tab_phone">Телефон</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Ім\'я</string>
+    <string name="auth_last_name">Прізвище</string>
+    <string name="auth_password">Пароль (мін. %1$d символів)</string>
+    <string name="auth_new_password">Новий пароль (мін. %1$d символів)</string>
+    <string name="auth_phone_number">Номер телефону</string>
+    <string name="auth_reset_phone">Номер для скидання</string>
+    <string name="auth_login_btn">Увійти</string>
+    <string name="auth_register_btn">Зареєструватися</string>
+    <string name="auth_get_code_btn">Отримати код</string>
+    <string name="auth_change_pass_btn">Змінити пароль</string>
+    <string name="auth_or">або</string>
+    <string name="auth_google_login">Увійти через Google</string>
+    <string name="auth_google_register">Зареєструватися через Google</string>
+    <string name="auth_forgot_pass">Забули пароль?</string>
+    <string name="auth_no_account">Немає акаунту? Зареєструватися</string>
+    <string name="auth_have_account">Вже є акаунт? Увійти</string>
+    <string name="auth_back_to_login">Повернутися до входу</string>
+    <string name="auth_terms_text">Я згоден з </string>
+    <string name="auth_terms_link">умовами використання</string>
+    <string name="auth_privacy_link">політикою конфіденційності</string>
+    <string name="auth_and">та </string>
+    <string name="auth_pd_link">політикою ПД</string>
+    <string name="auth_legal_info">Правова інформація</string>
+    <string name="auth_terms_short">Умови</string>
+    <string name="auth_pd_short">Перс. дані</string>
+    <string name="auth_privacy_short">Конфіденційність</string>
+    <string name="select_country">Вибір країни</string>
+    <string name="search">Пошук...</string>
+    <string name="close">Закрити</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_account">Акаунт</string>
+    <string name="settings_account_desc">Повідомлення безпеки, зміна номера</string>
+    <string name="settings_privacy">Конфіденційність</string>
+    <string name="settings_privacy_desc">Заблоковані акаунти, зникаючі повідомлення</string>
+    <string name="settings_lists">Списки</string>
+    <string name="settings_lists_desc">Управління контактами та групами</string>
+    <string name="settings_appearance">Зовнішній вигляд</string>
+    <string name="settings_appearance_desc">Тема чату, значок додатка</string>
+    <string name="settings_notifications">Сповіщення</string>
+    <string name="settings_notifications_desc">Звуки повідомлень, груп і дзвінків</string>
+    <string name="settings_data">Дані та сховище</string>
+    <string name="settings_data_desc">Використання мережі, автозавантаження</string>
+    <string name="settings_help">Довідка та відгуки</string>
+    <string name="settings_help_desc">Центр довідки, зв\'яжіться з нами</string>
+    <string name="settings_version">Версія %1$s</string>
+    <string name="settings_user_fallback">Користувач MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Поділитися акаунтом</string>
+    <string name="acc_email">Електронна пошта</string>
+    <string name="acc_name">Ім\'я та прізвище</string>
+    <string name="acc_phone">Змінити номер телефону</string>
+    <string name="acc_delete">Видалити акаунт</string>
+    <string name="acc_logout">Вийти з акаунта</string>
+    <string name="acc_logout_confirm">Ви впевнені, що хочете вийти? Для входу потрібно буде знову ввести номер телефону та пароль.</string>
+    <string name="acc_logout_btn">Вийти</string>
+    <string name="btn_save">Зберегти</string>
+    <string name="session_expired">Сесія закінчилася</string>
+    <string name="error_occurred">Помилка</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Чати</string>
+    <string name="tab_updates">Актуальне</string>
+    <string name="tab_communities">Спільноти</string>
+    <string name="tab_calls">Дзвінки</string>
+    <string name="menu_new_group">Нова група</string>
+    <string name="menu_new_channel">Новий канал</string>
+    <string name="menu_favorites">Обране</string>
+    <string name="menu_read_all">Прочитати все</string>
+    <string name="menu_settings">Налаштування</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Поки що чатів немає</string>
+    <string name="chats_empty_subtitle">Натисніть «+», щоб почати</string>
+    <string name="chats_nothing_found">Нічого не знайдено</string>
+    <string name="chat_mark_read">Позначити як прочитане</string>
+    <string name="chat_delete">Видалити чат</string>
+    <string name="chat_block">Заблокувати</string>
+    <string name="chat_info">Інформація</string>
+    <string name="chat_delete_confirm">Видалити чат?</string>
+    <string name="chat_delete_desc">Чат буде видалено на цьому пристрої та на сервері.</string>
+    <string name="chat_block_confirm">Заблокувати?</string>
+    <string name="chat_block_desc">Контакт не зможе писати вам, дзвонити та бачити ваш статус «в мережі».</string>
+    <string name="chat_media_voice">🎤 Голосове повідомлення</string>
+    <string name="chat_media_image">🖼 Зображення</string>
+    <string name="chat_media_video">🎥 Відео</string>
+    <string name="chat_media_doc">📎 Документ</string>
+    <string name="chat_media_location">📍 Геолокація</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">друкує...</string>
+    <string name="chat_online">в мережі</string>
+    <string name="chat_connecting">підключення...</string>
+    <string name="chat_profile">Профіль</string>
+    <string name="chat_media_menu">Медіа</string>
+    <string name="chat_mute">Без звуку</string>
+    <string name="chat_unmute">Увімкнути звук</string>
+    <string name="chat_more">Ще</string>
+    <string name="chat_export">Експорт чату</string>
+    <string name="chat_report">Поскаржитися</string>
+    <string name="chat_block_btn">Заблокувати</string>
+    <string name="chat_unblock_btn">Розблокувати</string>
+    <string name="chat_clear">Очистити чат</string>
+    <string name="chat_add_list">У список</string>
+    <string name="chat_loading">Завантаження...</string>
+    <string name="chat_no_messages">Повідомлень немає</string>
+    <string name="chat_cancel_recording">← Скасувати</string>
+    <string name="chat_sending">Відправлення...</string>
+    <string name="chat_message_hint">Повідомлення...</string>
+    <string name="chat_uploading_files">Завантаження файлів...</string>
+    <string name="chat_blocked_msg">Ви заблокували цей контакт</string>
+    <string name="msg_deleted">Повідомлення видалено</string>
+    <string name="msg_edited">зм.</string>
+    <string name="msg_forwarded">Переслано від %1$s</string>
+    <string name="msg_play">Грати</string>
+    <string name="msg_pause">Пауза</string>
+    <string name="msg_file">Файл</string>
+    <string name="msg_location">Моє місцезнаходження</string>
+    <string name="msg_saved_to">Збережено: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Не вдалося зберегти файл</string>
+    <string name="msg_forwarded_to">Переслано в %1$d чат(ів)</string>
+    <string name="chat_select_all">Вибрати все</string>
+    <string name="chat_edit_msg">Змінити повідомлення</string>
+    <string name="chat_delete_msg">Видалити повідомлення?</string>
+    <string name="chat_delete_msg_desc">Буде видалено: %1$d. Цю дію не можна скасувати.</string>
+    <string name="chat_forward">Переслати</string>
+    <string name="chat_forward_to">Переслати в... (%1$d)</string>
+    <string name="chat_forward_btn">Переслати</string>
+    <string name="chat_export_title">Експорт чату</string>
+    <string name="chat_export_desc">Буде експортовано %1$d повідомлень.</string>
+    <string name="chat_export_path">Файл збережеться в Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Експортувати</string>
+    <string name="chat_export_success">Експортовано: %1$s</string>
+    <string name="chat_export_error">Не вдалося експортувати</string>
+    <string name="chat_mute_title">Вимкнути сповіщення</string>
+    <string name="chat_mute_1h">1 година</string>
+    <string name="chat_mute_8h">8 годин</string>
+    <string name="chat_mute_1d">1 день</string>
+    <string name="chat_mute_1w">1 тиждень</string>
+    <string name="chat_mute_1m">1 місяць</string>
+    <string name="chat_mute_always">Завжди</string>
+    <string name="chat_clear_title">Очистити чат?</string>
+    <string name="chat_clear_desc">Усі повідомлення будуть видалені локально.</string>
+    <string name="chat_clear_btn">Очистити</string>
+    <string name="chat_block_title">Заблокувати?</string>
+    <string name="chat_block_title_unblock">Розблокувати?</string>
+    <string name="chat_block_desc_short">Ви знову зможете отримувати повідомлення.</string>
+    <string name="chat_block_desc_long">Контакт не зможе писати вам.</string>
+    <string name="chat_block_confirm_btn">Заблокувати</string>
+    <string name="chat_unblock_confirm_btn">Розблокувати</string>
+    <string name="chat_report_title">Поскаржитися</string>
+    <string name="chat_report_desc">Скарга буде надіслана до підтримки MESA.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">Образи</string>
+    <string name="chat_report_reason_scam">Шахрайство</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Інше</string>
+    <string name="chat_report_comment_hint">Коментар (необов\'язково)</string>
+    <string name="chat_report_send">Надіслати</string>
+    <string name="chat_report_success">Скаргу надіслано</string>
+    <string name="chat_report_error">Не вдалося надіслати скаргу</string>
+    <string name="chat_search_hint">Пошук</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Поки що дзвінків не було</string>
+    <string name="calls_nothing_found">Нічого не знайдено</string>
+    <string name="call_video_prefix">Відео</string>
+    <string name="call_audio_prefix">Аудіо</string>
+    <string name="call_missed">Пропущений</string>
+    <string name="call_failed">Не вдався</string>
+    <string name="call_declined">Відхилено</string>
+    <string name="call_answered">Відбувся</string>
+    <string name="call_back">Подзвонити</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Виклик...</string>
+    <string name="call_status_incoming">Вхідний дзвінок</string>
+    <string name="call_status_connecting">З\'єднання...</string>
+    <string name="call_status_declined">Відхилено</string>
+    <string name="call_status_canceled">Скасовано</string>
+    <string name="call_status_missed">Пропущено</string>
+    <string name="call_status_ended">Завершено · %1$s</string>
+    <string name="call_decline_btn">Відхилити</string>
+    <string name="call_answer_btn">Відповісти</string>
+    <string name="call_cancel_btn">Скасувати</string>
+    <string name="call_end_btn">Завершити</string>
+    <string name="call_unknown_user">Користувач</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Профіль</string>
+    <string name="profile_more">Ще</string>
+    <string name="profile_online">в мережі</string>
+    <string name="profile_last_seen_recently">був(ла) нещодавно</string>
+    <string name="profile_last_seen_just_now">був(ла) щойно</string>
+    <string name="profile_last_seen_mins">був(ла) %1$d хв тому</string>
+    <string name="profile_last_seen_at">був(ла) о %1$s</string>
+    <string name="profile_call">Дзвінок</string>
+    <string name="profile_video">Відео</string>
+    <string name="profile_search">Пошук</string>
+    <string name="profile_media">Медіа, посилання та докум.</string>
+    <string name="profile_notifications">Сповіщення</string>
+    <string name="profile_no_common_groups">Спільних груп немає</string>
+    <string name="profile_create_group">Створити групу з контактом</string>
+    <string name="profile_add_to_groups">Додавання в групи</string>
+    <string name="profile_add_favorites">Додати до Обраного</string>
+    <string name="profile_add_list">Додати до списку</string>
+    <string name="profile_clear_chat">Очистити чат</string>
+    <string name="profile_block_user">Заблокувати: %1$s</string>
+    <string name="profile_unblock_user">Розблокувати: %1$s</string>
+    <string name="profile_report_user">Поскаржитися на %1$s</string>
+    <string name="profile_clear_chat_confirm">Очистити чат?</string>
+    <string name="profile_clear_chat_desc">Усі повідомлення в цьому чаті будуть видалені.</string>
+    <string name="profile_clear_btn">Очистити</string>
+    <string name="profile_unblock_confirm">Розблокувати контакт?</string>
+    <string name="profile_block_confirm">Заблокувати контакт?</string>
+    <string name="profile_unblock_desc">Ви знову зможете отримувати повідомлення.</string>
+    <string name="profile_block_desc">Контакт не зможе надсилати вам повідомлення та дзвонити.</string>
+    <string name="profile_unblock_btn">Розблокувати</string>
+    <string name="profile_block_btn">Заблокувати</string>
+    <string name="profile_report_title">Поскаржитися</string>
+    <string name="profile_report_desc">Скарга буде надіслана до підтримки MESA.</string>
+    <string name="profile_report_send">Надіслати</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Галерея</string>
+    <string name="attach_camera">Камера</string>
+    <string name="attach_video">Відео</string>
+    <string name="attach_file">Файл</string>
+    <string name="attach_location">Місцезнаходження</string>
+    <string name="attach_contact">Контакт</string>
+    <string name="attach_camera_toast">Камера доступна через галерею</string>
+    <string name="attach_sheet_gallery">Галерея</string>
+    <string name="attach_sheet_camera">Камера</string>
+    <string name="attach_sheet_video">Відео</string>
+    <string name="attach_sheet_file">Файл</string>
+    <string name="attach_sheet_location">Місцезнаходження</string>
+    <string name="attach_sheet_contact">Контакт</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Спільнот поки немає</string>
+    <string name="comm_empty_subtitle">Створіть групу або канал через меню вгорі</string>
+    <string name="comm_nothing_found">Нічого не знайдено</string>
+    <string name="comm_members_count">%1$d учасників</string>
+    <string name="comm_subscribers_count">%1$d підписників</string>
+    <string name="comm_info">Інформація</string>
+    <string name="comm_admin_only">Тільки адміністратори можуть публікувати</string>
+    <string name="comm_selected_only">Тільки обрані можуть писати</string>
+    <string name="newchat_title">Вибрати</string>
+    <string name="newchat_contacts_count">%1$d контактів</string>
+    <string name="newchat_new_contact">Новий контакт</string>
+    <string name="newchat_new_community">Нова спільнота</string>
+    <string name="newchat_invite">Запросити друга</string>
+    <string name="newchat_mesa_contacts">Контакти в MESA</string>
+    <string name="newchat_no_mesa_contacts">Контактів MESA поки немає</string>
+    <string name="newchat_all_contacts">Усі контакти</string>
+    <string name="newchat_all_in_mesa">Усі контакти вже в MESA</string>
+    <string name="newchat_invite_btn">Запросити</string>
+    <string name="newchat_qr_invalid">Це не QR-код MESA</string>
+    <string name="newchat_qr_added">Контакт додано</string>
+    <string name="newchat_qr_exists">Контакт вже існує</string>
+    <string name="newchat_share_error">Не вдалося поділитися</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Зовнішній вигляд</string>
+    <string name="appearance_wallpaper">Фон чату</string>
+    <string name="appearance_wallpaper_desc">Фон в області повідомлень</string>
+    <string name="appearance_theme">Тема додатка</string>
+    <string name="appearance_selected_theme">Обрана тема: %1$s</string>
+    <string name="appearance_preview">Попередній перегляд</string>
+    <string name="appearance_settings">Налаштування</string>
+    <string name="appearance_use_bg">Використовувати фон</string>
+    <string name="appearance_pick_gallery">Вибрати з галереї</string>
+    <string name="appearance_reset_bg">Скинути фон</string>
+    <string name="appearance_reset_bg_desc">Повернути колір теми</string>
+    <string name="appearance_use_bg_desc">Показувати в області повідомлень</string>
+    <string name="appearance_pick_first">Спочатку виберіть фон</string>
+    <string name="appearance_custom_img">Своя картинка</string>
+    <string name="appearance_wallpaper_set">Фон встановлено</string>
+    <string name="appearance_preview_msg">Як буде виглядати чат</string>
+    <string name="appearance_sent_msg">Чудово!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Сховище</string>
+    <string name="data_mgmt">Управління сховищем</string>
+    <string name="data_clear_cache">Очистити кеш</string>
+    <string name="data_app_settings">Налаштування додатка</string>
+    <string name="data_app_settings_desc">Дозволи, батарея, пам\'ять</string>
+    <string name="data_auto_download">Автозавантаження медіа</string>
+    <string name="data_auto_desc">Усе, що відмічено, буде автоматично завантажуватися в кеш. Голосові повідомлення завантажуються завжди.</string>
+    <string name="data_mobile">Мобільний трафік</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">У роумінгу</string>
+    <string name="data_none">Немає</string>
+    <string name="data_clear_cache_confirm">Очистити кеш?</string>
+    <string name="data_clear_cache_desc">Буде звільнено %1$s. Це не видалить повідомлення або медіафайли.</string>
+    <string name="data_clear_btn">Очистити</string>
+    <string name="data_occupied">зайнято додатком</string>
+    <string name="data_by_category">За категоріями</string>
+    <string name="data_clear_all">Очистити кеш і тимчасові дані</string>
+    <string name="data_clear_category_confirm">Очистити?</string>
+    <string name="data_clear_category_desc">Буде видалено вміст «%1$s» (%2$s).</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Довідка та відгуки</string>
+    <string name="help_center">Довідковий центр</string>
+    <string name="help_center_desc">Довідка, відгуки, зв\'язок з нами</string>
+    <string name="help_terms">Умови та Політика конфіденційності</string>
+    <string name="help_report">Скарги на канали</string>
+    <string name="help_about">Про додаток</string>
+    <string name="help_faq">Часті питання</string>
+    <string name="help_feedback">Надіслати відгук</string>
+    <string name="help_feedback_desc">Розкажіть, що подобається або що варто покращити.</string>
+    <string name="help_contact_hint">Контакт (email або телефон)</string>
+    <string name="help_message_hint">Повідомлення</string>
+    <string name="help_message_placeholder">Опишіть проблему...</string>
+    <string name="help_send_btn">Надіслати</string>
+    <string name="help_thanks">✓ Дякуємо! Ваш відгук надіслано.</string>
+    <string name="help_contact_direct">Зв\'язатися напряму</string>
+    <string name="help_support_email">Пошта підтримки</string>
+    <string name="help_version">Версія %1$s</string>
+    <string name="help_developed">Розроблено в SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Введіть повідомлення</string>
+    <string name="help_session_err">Сесія закінчилася. Увійдіть знову.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Сповіщення</string>
+    <string name="notif_enable">Сповіщення</string>
+    <string name="notif_enable_desc">Показувати сповіщення про нові повідомлення</string>
+    <string name="notif_sound">Звук</string>
+    <string name="notif_sound_desc">Відтворювати звук</string>
+    <string name="notif_sound_pick">Звук сповіщення</string>
+    <string name="notif_vibe">Вібрація</string>
+    <string name="notif_vibe_desc">Вібрація при новому повідомленні</string>
+    <string name="notif_preview">Показувати текст</string>
+    <string name="notif_preview_desc">Показувати текст повідомлення в сповіщенні</string>
+    <string name="notif_calls">Дзвінки</string>
+    <string name="notif_ringtone">Рингтон</string>
+    <string name="notif_vibe_on">Увімкнено</string>
+    <string name="notif_vibe_off">Вимкнено</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Конфіденційність</string>
+    <string name="privacy_who_sees">Хто бачить мою особисту інформацію</string>
+    <string name="privacy_last_seen">Ост. відвідування &amp; в мережі</string>
+    <string name="privacy_profile_photo">Фото профілю</string>
+    <string name="privacy_info">Інформація</string>
+    <string name="privacy_links">Посилання</string>
+    <string name="privacy_read_receipts">Звіти про прочитання</string>
+    <string name="privacy_read_receipts_desc">Якщо ви вимкнете звіти, то не зможете їх надсилати та отримувати.</string>
+    <string name="privacy_calls">Дзвінки</string>
+    <string name="privacy_calls_desc">Вимкнути звук для невідомих номерів</string>
+    <string name="privacy_contacts">Контакти</string>
+    <string name="privacy_contacts_desc">Заблоковані акаунти</string>
+    <string name="privacy_everyone">Усі</string>
+    <string name="privacy_my_contacts">Мої контакти</string>
+    <string name="privacy_nobody">Ніхто</string>
+    <string name="privacy_mute_unknown">Вимкнути звук для невідомих</string>
+    <string name="privacy_mute_unknown_desc">Звук дзвінків з невідомих номерів буде вимкнено.</string>
+    <string name="privacy_blocked_title">Заблоковані контакти</string>
+    <string name="privacy_blocked_empty">У чорному списку контактів немає</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Часті контакти</string>
+    <string name="updates_active_comms">Активні спільноти</string>
+    <string name="updates_msg_count">%1$d повідомлень</string>
+    <string name="updates_empty">Тут з\'являться актуальні контакти</string>
+    <string name="updates_no_found">Нічого не знайдено</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Переслати в...</string>
+    <string name="forward_title_count">Переслати в... (%1$d)</string>
+    <string name="forward_btn">Переслати</string>
+    <string name="forward_not_found">Нічого не знайдено</string>
+    <string name="forward_community">Спільнота</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Медіа</string>
+    <string name="media_image">Зображення</string>
+    <string name="media_video">Відео</string>
+    <string name="media_file">Файл</string>
+    <string name="media_error">Не вдалося завантажити файл</string>
+    <string name="media_retry">Повторити</string>
+    <string name="media_open">Відкрити</string>
+    <string name="media_open_error">Не вдалося відкрити файл</string>
+    <string name="media_no_media">Медіа поки немає</string>
+    <string name="media_no_media_desc">Тут з\'являться фото, відео та документи</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Надіслати в MESA</string>
+    <string name="share_sent">Надіслано</string>
+    <string name="share_error">Помилка: %1$s</string>
+    <string name="share_no_chats">Немає чатів для відправки</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Нова група</string>
+    <string name="create_new_channel">Новий канал</string>
+    <string name="create_type">Тип</string>
+    <string name="create_group">Група</string>
+    <string name="create_channel">Канал</string>
+    <string name="create_title">Назва *</string>
+    <string name="create_desc">Опис (необов\'язково)</string>
+    <string name="create_visibility">Видимість учасників</string>
+    <string name="create_visibility_list">Список учасників</string>
+    <string name="create_open">Відкритий</string>
+    <string name="create_closed">Закритий</string>
+    <string name="create_write">Хто може писати</string>
+    <string name="create_write_perm">Дозвіл</string>
+    <string name="create_all">Усі учасники</string>
+    <string name="create_admins">Тільки адміни</string>
+    <string name="create_selected">Обрані учасники</string>
+    <string name="create_members">Учасники (%1$d)</string>
+    <string name="create_subscribers">Підписники (%1$d)</string>
+    <string name="create_no_contacts">Контакти не знайдені</string>
+    <string name="create_btn">Створити</string>
+    <string name="create_error">Помилка створення</string>
+    <string name="create_choose_photo">Вибрати фото</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Канал</string>
+    <string name="comm_detail_group">Група</string>
+    <string name="comm_detail_edit">Змінити</string>
+    <string name="comm_detail_open_chat">Відкрити чат</string>
+    <string name="comm_detail_open_channel">Відкрити канал</string>
+    <string name="comm_detail_can_write">Ви можете писати</string>
+    <string name="comm_detail_admins_only">Тільки адміністратори можуть писати</string>
+    <string name="comm_detail_write_perm">Хто може писати</string>
+    <string name="comm_detail_visibility">Видимість учасників</string>
+    <string name="comm_detail_members">Учасники</string>
+    <string name="comm_detail_members_hidden">Список учасників прихований</string>
+    <string name="comm_detail_add_members">Додати учасників</string>
+    <string name="comm_detail_add_subscribers">Додати підписників</string>
+    <string name="comm_detail_remove">Видалити</string>
+    <string name="comm_detail_delete">Видалити спільноту</string>
+    <string name="comm_detail_leave">Покинути спільноту</string>
+    <string name="comm_detail_delete_confirm">Видалити спільноту?</string>
+    <string name="comm_detail_delete_desc">Усі повідомлення та учасники будуть видалені.</string>
+    <string name="comm_detail_leave_confirm">Покинути спільноту?</string>
+    <string name="comm_detail_leave_desc">Ви більше не зможете бачити повідомлення.</string>
+    <string name="comm_detail_leave_btn">Покинути</string>
+    <string name="comm_detail_role_owner">Власник</string>
+    <string name="comm_detail_role_admin">Адміністратор</string>
+    <string name="comm_detail_role_member">Учасник</string>
+    <string name="comm_detail_role_subscriber">Підписник</string>
+    <string name="comm_detail_verification">Верифікація</string>
+    <string name="comm_detail_verified">Офіційний канал</string>
+    <string name="comm_detail_req_ver">Запросити офіційний статус</string>
+    <string name="comm_detail_ver_pending">На розгляді</string>
+    <string name="comm_detail_ver_rejected">Відхилена — натисніть, щоб подати знову</string>
+    <string name="comm_detail_ver_confirmed">Підтверджено</string>
+    <string name="comm_detail_edit_title">Змінити</string>
+    <string name="comm_detail_edit_name">Назва</string>
+    <string name="comm_detail_edit_desc_hint">Опис</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Обране</string>
+    <string name="favorites_empty">В обраному поки нічого немає</string>
+    <string name="favorites_person">Контакт</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Списки</string>
+    <string name="lists_empty">Список порожній</string>
+    <string name="lists_empty_desc">Додайте чати та спільноти в цей список</string>
+    <string name="lists_items_count">%1$d елементів</string>
+    <string name="lists_add_to">Додати до списку</string>
+    <string name="lists_no_custom">У вас поки немає власних списків.\nСтворіть список у Налаштуваннях → Списки.</string>
+    <string name="lists_select_lists">Вибрати списки</string>
+    <string name="lists_edit">Редагувати</string>
+    <string name="lists_list_filter_desc">Будь-який створений вами список стає фільтром у верхній частині вкладки \"Чати\".</string>
+    <string name="lists_create_custom">Створення власного списку</string>
+    <string name="lists_your_lists">Ваші списки</string>
+    <string name="lists_available_presets">Доступні попередні налаштування</string>
+    <string name="lists_preset_desc">Якщо ви видалите один із попередньо встановлених списків, він буде доступний тут.</string>
+    <string name="lists_click_to_restore">Натисніть, щоб відновити список</string>
+    <string name="lists_new_list">Новий список</string>
+    <string name="lists_enter_name_desc">Введіть назву списку. Наприклад: «Робота», «Сім\'я».</string>
+    <string name="lists_name">Назва</string>
+    <string name="lists_too_short">Занадто коротка назва</string>
+    <string name="lists_create_btn">Створити</string>
+    <string name="lists_preset">Попереднє налаштування</string>
+    <string name="lists_empty_subtitle">Список порожній</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Мій QR-код</string>
+    <string name="qr_show_to_add">Покажіть цей QR-код, щоб вас додали до MESA</string>
+    <string name="qr_failed">Не вдалося створити QR</string>
+    <string name="qr_name">Ім\'я</string>
+    <string name="qr_phone">Телефон</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Не вказано</string>
+    <string name="qr_code_desc">QR-код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Адреса сервера</string>
+    <string name="login_username">Ім\'я користувача</string>
+    <string name="login_password">Пароль</string>
+    <string name="login_btn">Увійти</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Верифікація</string>
+    <string name="verify_req_title">Запит на верифікацію</string>
+    <string name="verify_req_desc">Заповніть форму та додайте документи для «%1$s».</string>
+    <string name="verify_contact">Контакт для зв\'язку</string>
+    <string name="verify_contact_hint">Телефон або email</string>
+    <string name="verify_reason">Причина верифікації</string>
+    <string name="verify_reason_hint">Опишіть, чому канал/спільнота має бути верифікований</string>
+    <string name="verify_docs">Документи (до %1$d, до %2$s кожен)</string>
+    <string name="verify_attach">Прикріпити документ</string>
+    <string name="verify_submit">Надіслати запит</string>
+    <string name="verify_pending_title">Запит на розгляді</string>
+    <string name="verify_pending_desc">Ми перевіримо документи і повернемося з відповіддю найближчим часом.</string>
+    <string name="verify_docs_attached">Документів додано: %1$d</string>
+    <string name="verify_approved_title">Спільноту верифіковано</string>
+    <string name="verify_approved_desc">Вітаємо! Ваш канал/спільнота отримав офіційний статус.</string>
+    <string name="verify_rejected_title">Запит відхилено</string>
+    <string name="verify_rejected_desc">Запит було відхилено. Перевірте документи і спробуйте знову.</string>
+    <string name="verify_resubmit">Подати знову</string>
+    <string name="verify_contact_err">Вкажіть контакт</string>
+    <string name="verify_reason_err">Опишіть причину верифікації</string>
+    <string name="verify_submit_err">Не вдалося надіслати запит</string>
+    <string name="verify_docs_err">Запит надіслано, але %1$d документ(ів) не завантажено</string>
+    <string name="verify_submit_ok">Запит надіслано</string>
+    <string name="verify_file_too_large">%1$s: більше %2$s</string>
+    <string name="btn_cancel">Скасувати</string>
+<string name="btn_ok">OK</string>
+<string name="btn_delete">Видалити</string>
+<string name="qr_scan_title">Сканувати QR-код</string>
+<string name="qr_scan_hint">Наведіть на QR-код MESA</string>
+<string name="qr_scan_frame">Помістіть QR-код у віконце камери</string>
+    <string name="about_terms">Умови використання</string>
+<string name="about_pd">Політика ПД</string>
+<string name="about_privacy">Політика конфіденційності</string>
+    <string name="update_dialog_title">Доступне оновлення</string>
+<string name="update_dialog_message">Доступна нова версія програми:%1$s\n\nРекомендуємо оновитись для стабільної роботи</string>
+<string name="update_dialog_downloading">Завантаження: %1$d%%</string>
+<string name="update_dialog_btn_update">Завантажити та встановити</string>
+<string name="update_dialog_btn_later">Пізніше</string>
+<string name="crash_dialog_title">Помилка програми</string>
+    <string name="settings_language">Мова</string>
+<string name="settings_language_desc">Змінити мову додатки</string>
+</resources>

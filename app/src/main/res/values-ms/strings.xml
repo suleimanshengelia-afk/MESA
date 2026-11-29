@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Batal</string>
+    <string name="common_delete">Padam</string>
+    <string name="common_close">Tutup</string>
+    <string name="common_search">Cari</string>
+    <string name="common_yesterday">Semalam</string>
+    <string name="common_today">Hari ini</string>
+    <string name="common_no_messages">Tiada mesej</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Simpan</string>
+    <string name="common_error">Ralat</string>
+    <string name="common_loading">Memuatkan...</string>
+    <string name="common_back">Kembali</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Log masuk ke akaun</string>
+    <string name="auth_register_subtitle">Buat akaun</string>
+    <string name="auth_forgot_subtitle">Pemulihan kata laluan</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">E-mel</string>
+    <string name="auth_first_name">Nama pertama</string>
+    <string name="auth_last_name">Nama akhir</string>
+    <string name="auth_password">Kata laluan (min. %1$d aksara)</string>
+    <string name="auth_new_password">Kata laluan baharu (min. %1$d aksara)</string>
+    <string name="auth_phone_number">Nombor telefon</string>
+    <string name="auth_reset_phone">Nombor untuk set semula</string>
+    <string name="auth_login_btn">Log masuk</string>
+    <string name="auth_register_btn">Daftar</string>
+    <string name="auth_get_code_btn">Dapatkan kod</string>
+    <string name="auth_change_pass_btn">Tukar kata laluan</string>
+    <string name="auth_or">atau</string>
+    <string name="auth_google_login">Log masuk dengan Google</string>
+    <string name="auth_google_register">Daftar dengan Google</string>
+    <string name="auth_forgot_pass">Lupa kata laluan?</string>
+    <string name="auth_no_account">Tiada akaun? Daftar</string>
+    <string name="auth_have_account">Sudah ada akaun? Log masuk</string>
+    <string name="auth_back_to_login">Kembali ke log masuk</string>
+    <string name="auth_terms_text">Saya bersetuju dengan </string>
+    <string name="auth_terms_link">terma penggunaan</string>
+    <string name="auth_privacy_link">dasar privasi</string>
+    <string name="auth_and">dan</string>
+    <string name="auth_pd_link">dasar data peribadi</string>
+    <string name="auth_legal_info">Maklumat perundangan</string>
+    <string name="auth_terms_short">Terma</string>
+    <string name="auth_pd_short">Data peribadi</string>
+    <string name="auth_privacy_short">Privasi</string>
+    <string name="select_country">Pilih negara</string>
+    <string name="search">Cari...</string>
+    <string name="close">Tutup</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_account">Akaun</string>
+    <string name="settings_account_desc">Pemberitahuan keselamatan, tukar nombor</string>
+    <string name="settings_privacy">Privasi</string>
+    <string name="settings_privacy_desc">Akaun disekat, mesej hilang</string>
+    <string name="settings_lists">Senarai</string>
+    <string name="settings_lists_desc">Urus kenalan dan kumpulan</string>
+    <string name="settings_appearance">Penampilan</string>
+    <string name="settings_appearance_desc">Tema sembang, ikon aplikasi</string>
+    <string name="settings_notifications">Pemberitahuan</string>
+    <string name="settings_notifications_desc">Bunyi mesej, kumpulan dan panggilan</string>
+    <string name="settings_data">Data dan storan</string>
+    <string name="settings_data_desc">Penggunaan rangkaian, muat turun automatik</string>
+    <string name="settings_help">Bantuan dan maklum balas</string>
+    <string name="settings_help_desc">Pusat bantuan, hubungi kami</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_user_fallback">Pengguna MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Kongsi akaun</string>
+    <string name="acc_email">E-mel</string>
+    <string name="acc_name">Nama dan nama akhir</string>
+    <string name="acc_phone">Tukar nombor telefon</string>
+    <string name="acc_delete">Padam akaun</string>
+    <string name="acc_logout">Log keluar</string>
+    <string name="acc_logout_confirm">Adakah anda pasti mahu log keluar? Untuk log masuk semula, anda perlu memasukkan nombor telefon dan kata laluan sekali lagi.</string>
+    <string name="acc_logout_btn">Log keluar</string>
+    <string name="btn_save">Simpan</string>
+    <string name="session_expired">Sesi tamat</string>
+    <string name="error_occurred">Ralat</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Sembang</string>
+    <string name="tab_updates">Kemas kini</string>
+    <string name="tab_communities">Komuniti</string>
+    <string name="tab_calls">Panggilan</string>
+    <string name="menu_new_group">Kumpulan baharu</string>
+    <string name="menu_new_channel">Saluran baharu</string>
+    <string name="menu_favorites">Kegemaran</string>
+    <string name="menu_read_all">Tanda semua sebagai dibaca</string>
+    <string name="menu_settings">Tetapan</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Tiada sembang lagi</string>
+    <string name="chats_empty_subtitle">Ketik “+” untuk mula</string>
+    <string name="chats_nothing_found">Tiada apa ditemui</string>
+    <string name="chat_mark_read">Tanda sebagai dibaca</string>
+    <string name="chat_delete">Padam sembang</string>
+    <string name="chat_block">Sekat</string>
+    <string name="chat_info">Maklumat</string>
+    <string name="chat_delete_confirm">Padam sembang?</string>
+    <string name="chat_delete_desc">Sembang akan dipadam pada peranti ini dan pada pelayan.</string>
+    <string name="chat_block_confirm">Sekat?</string>
+    <string name="chat_block_desc">Kenalan tidak akan dapat menghantar mesej, menghubungi anda atau melihat status dalam talian anda.</string>
+    <string name="chat_media_voice">🎤 Mesej suara</string>
+    <string name="chat_media_image">🖼 Imej</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokumen</string>
+    <string name="chat_media_location">📍 Lokasi</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">sedang menaip...</string>
+    <string name="chat_online">dalam talian</string>
+    <string name="chat_connecting">menyambung...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Senyap</string>
+    <string name="chat_unmute">Nyahsenyap</string>
+    <string name="chat_more">Lagi</string>
+    <string name="chat_export">Eksport sembang</string>
+    <string name="chat_report">Laporkan</string>
+    <string name="chat_block_btn">Sekat</string>
+    <string name="chat_unblock_btn">Nyahsekat</string>
+    <string name="chat_clear">Kosongkan sembang</string>
+    <string name="chat_add_list">Tambah ke senarai</string>
+    <string name="chat_loading">Memuatkan...</string>
+    <string name="chat_no_messages">Tiada mesej</string>
+    <string name="chat_cancel_recording">← Batal</string>
+    <string name="chat_sending">Menghantar...</string>
+    <string name="chat_message_hint">Mesej...</string>
+    <string name="chat_uploading_files">Memuat naik fail...</string>
+    <string name="chat_blocked_msg">Anda telah menyekat kenalan ini</string>
+    <string name="msg_deleted">Mesej dipadam</string>
+    <string name="msg_edited">disunting</string>
+    <string name="msg_forwarded">Dihantar daripada %1$s</string>
+    <string name="msg_play">Main</string>
+    <string name="msg_pause">Jeda</string>
+    <string name="msg_file">Fail</string>
+    <string name="msg_location">Lokasi saya</string>
+    <string name="msg_saved_to">Disimpan: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Gagal menyimpan fail</string>
+    <string name="msg_forwarded_to">Dihantar ke %1$d sembang</string>
+    <string name="chat_select_all">Pilih semua</string>
+    <string name="chat_edit_msg">Sunting mesej</string>
+    <string name="chat_delete_msg">Padam mesej?</string>
+    <string name="chat_delete_msg_desc">Akan dipadam: %1$d. Tindakan ini tidak boleh dibatalkan.</string>
+    <string name="chat_forward">Hantar</string>
+    <string name="chat_forward_to">Hantar ke... (%1$d)</string>
+    <string name="chat_forward_btn">Hantar</string>
+    <string name="chat_export_title">Eksport sembang</string>
+    <string name="chat_export_desc">Akan mengeksport %1$d mesej.</string>
+    <string name="chat_export_path">Fail akan disimpan ke Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Eksport</string>
+    <string name="chat_export_success">Dieksport: %1$s</string>
+    <string name="chat_export_error">Gagal mengeksport</string>
+    <string name="chat_mute_title">Matikan pemberitahuan</string>
+    <string name="chat_mute_1h">1 jam</string>
+    <string name="chat_mute_8h">8 jam</string>
+    <string name="chat_mute_1d">1 hari</string>
+    <string name="chat_mute_1w">1 minggu</string>
+    <string name="chat_mute_1m">1 bulan</string>
+    <string name="chat_mute_always">Sentiasa</string>
+    <string name="chat_clear_title">Kosongkan sembang?</string>
+    <string name="chat_clear_desc">Semua mesej akan dipadam secara setempat.</string>
+    <string name="chat_clear_btn">Kosongkan</string>
+    <string name="chat_block_title">Sekat?</string>
+    <string name="chat_block_title_unblock">Nyahsekat?</string>
+    <string name="chat_block_desc_short">Anda akan dapat menerima mesej semula.</string>
+    <string name="chat_block_desc_long">Kenalan tidak akan dapat menghantar mesej kepada anda.</string>
+    <string name="chat_block_confirm_btn">Sekat</string>
+    <string name="chat_unblock_confirm_btn">Nyahsekat</string>
+    <string name="chat_report_title">Laporkan</string>
+    <string name="chat_report_desc">Laporan akan dihantar kepada sokongan MESA. Kami akan menyemak akaun tersebut.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Penghinaan</string>
+    <string name="chat_report_reason_scam">Penipuan</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Lain-lain</string>
+    <string name="chat_report_comment_hint">Komen (pilihan)</string>
+    <string name="chat_report_send">Hantar</string>
+    <string name="chat_report_success">Laporan dihantar</string>
+    <string name="chat_report_error">Gagal menghantar laporan</string>
+    <string name="chat_search_hint">Cari</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Tiada panggilan lagi</string>
+    <string name="calls_nothing_found">Tiada apa ditemui</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Terlepas</string>
+    <string name="call_failed">Gagal</string>
+    <string name="call_declined">Ditolak</string>
+    <string name="call_answered">Dijawab</string>
+    <string name="call_back">Panggil balik</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Memanggil...</string>
+    <string name="call_status_incoming">Panggilan masuk</string>
+    <string name="call_status_connecting">Menyambung...</string>
+    <string name="call_status_declined">Ditolak</string>
+    <string name="call_status_canceled">Dibatalkan</string>
+    <string name="call_status_missed">Terlepas</string>
+    <string name="call_status_ended">Tamat · %1$s</string>
+    <string name="call_decline_btn">Tolak</string>
+    <string name="call_answer_btn">Jawab</string>
+    <string name="call_cancel_btn">Batal</string>
+    <string name="call_end_btn">Tamatkan</string>
+    <string name="call_unknown_user">Pengguna</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Lagi</string>
+    <string name="profile_online">dalam talian</string>
+    <string name="profile_last_seen_recently">terakhir dilihat baru-baru ini</string>
+    <string name="profile_last_seen_just_now">terakhir dilihat sebentar tadi</string>
+    <string name="profile_last_seen_mins">terakhir dilihat %1$d min lalu</string>
+    <string name="profile_last_seen_at">terakhir dilihat pada %1$s</string>
+    <string name="profile_call">Panggilan</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Cari</string>
+    <string name="profile_media">Media, pautan dan dokumen</string>
+    <string name="profile_notifications">Pemberitahuan</string>
+    <string name="profile_no_common_groups">Tiada kumpulan sama</string>
+    <string name="profile_create_group">Buat kumpulan dengan kenalan</string>
+    <string name="profile_add_to_groups">Tambah ke kumpulan</string>
+    <string name="profile_add_favorites">Tambah ke Kegemaran</string>
+    <string name="profile_add_list">Tambah ke senarai</string>
+    <string name="profile_clear_chat">Kosongkan sembang</string>
+    <string name="profile_block_user">Sekat: %1$s</string>
+    <string name="profile_unblock_user">Nyahsekat: %1$s</string>
+    <string name="profile_report_user">Laporkan %1$s</string>
+    <string name="profile_clear_chat_confirm">Kosongkan sembang?</string>
+    <string name="profile_clear_chat_desc">Semua mesej dalam sembang ini akan dipadam.</string>
+    <string name="profile_clear_btn">Kosongkan</string>
+    <string name="profile_unblock_confirm">Nyahsekat kenalan?</string>
+    <string name="profile_block_confirm">Sekat kenalan?</string>
+    <string name="profile_unblock_desc">Anda akan dapat menerima mesej semula.</string>
+    <string name="profile_block_desc">Kenalan tidak akan dapat menghantar mesej atau menghubungi anda.</string>
+    <string name="profile_unblock_btn">Nyahsekat</string>
+    <string name="profile_block_btn">Sekat</string>
+    <string name="profile_report_title">Laporkan</string>
+    <string name="profile_report_desc">Laporan akan dihantar kepada sokongan MESA. Kami akan menyemak akaun untuk pelanggaran peraturan.</string>
+    <string name="profile_report_send">Hantar</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galeri</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fail</string>
+    <string name="attach_location">Lokasi</string>
+    <string name="attach_contact">Kenalan</string>
+    <string name="attach_camera_toast">Kamera tersedia melalui galeri</string>
+    <string name="attach_sheet_gallery">Galeri</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fail</string>
+    <string name="attach_sheet_location">Lokasi</string>
+    <string name="attach_sheet_contact">Kenalan</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Tiada komuniti lagi</string>
+    <string name="comm_empty_subtitle">Buat kumpulan atau saluran dari menu atas</string>
+    <string name="comm_nothing_found">Tiada apa ditemui</string>
+    <string name="comm_members_count">%1$d ahli</string>
+    <string name="comm_subscribers_count">%1$d pelanggan</string>
+    <string name="comm_info">Maklumat</string>
+    <string name="comm_admin_only">Hanya pentadbir boleh menyiarkan</string>
+    <string name="comm_selected_only">Hanya yang dipilih boleh menulis</string>
+    <string name="newchat_title">Pilih</string>
+    <string name="newchat_contacts_count">%1$d kenalan</string>
+    <string name="newchat_new_contact">Kenalan baharu</string>
+    <string name="newchat_new_community">Komuniti baharu</string>
+    <string name="newchat_invite">Jemput rakan</string>
+    <string name="newchat_mesa_contacts">Kenalan dalam MESA</string>
+    <string name="newchat_no_mesa_contacts">Tiada kenalan MESA lagi</string>
+    <string name="newchat_all_contacts">Semua kenalan</string>
+    <string name="newchat_all_in_mesa">Semua kenalan sudah berada dalam MESA</string>
+    <string name="newchat_invite_btn">Jemput</string>
+    <string name="newchat_qr_invalid">Ini bukan kod QR MESA</string>
+    <string name="newchat_qr_added">Kenalan ditambah</string>
+    <string name="newchat_qr_exists">Kenalan sudah wujud</string>
+    <string name="newchat_share_error">Gagal berkongsi</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Penampilan</string>
+    <string name="appearance_wallpaper">Latar belakang sembang</string>
+    <string name="appearance_wallpaper_desc">Latar belakang dalam kawasan mesej</string>
+    <string name="appearance_theme">Tema aplikasi</string>
+    <string name="appearance_selected_theme">Tema dipilih: %1$s</string>
+    <string name="appearance_preview">Pratonton</string>
+    <string name="appearance_settings">Tetapan</string>
+    <string name="appearance_use_bg">Guna latar belakang</string>
+    <string name="appearance_pick_gallery">Pilih dari galeri</string>
+    <string name="appearance_reset_bg">Set semula latar belakang</string>
+    <string name="appearance_reset_bg_desc">Kembali ke warna tema</string>
+    <string name="appearance_use_bg_desc">Tunjuk dalam kawasan mesej</string>
+    <string name="appearance_pick_first">Pilih latar belakang dahulu</string>
+    <string name="appearance_custom_img">Imej tersuai</string>
+    <string name="appearance_wallpaper_set">Latar belakang ditetapkan</string>
+    <string name="appearance_preview_msg">Rupa sembang</string>
+    <string name="appearance_sent_msg">Bagus!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Storan</string>
+    <string name="data_mgmt">Urus storan</string>
+    <string name="data_clear_cache">Kosongkan cache</string>
+    <string name="data_app_settings">Tetapan aplikasi</string>
+    <string name="data_app_settings_desc">Kebenaran, bateri, memori (menu sistem)</string>
+    <string name="data_auto_download">Muat turun media automatik</string>
+    <string name="data_auto_desc">Semua yang ditanda akan dimuat turun secara automatik ke cache aplikasi. Mesej suara sentiasa dimuat turun.</string>
+    <string name="data_mobile">Data mudah alih</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Perayauan</string>
+    <string name="data_none">Tiada</string>
+    <string name="data_clear_cache_confirm">Kosongkan cache?</string>
+    <string name="data_clear_cache_desc">Akan membebaskan %1$s. Ini tidak akan memadam mesej atau fail media.</string>
+    <string name="data_clear_btn">Kosongkan</string>
+    <string name="data_occupied">digunakan oleh aplikasi</string>
+    <string name="data_by_category">Mengikut kategori</string>
+    <string name="data_clear_all">Kosongkan cache dan data sementara</string>
+    <string name="data_clear_category_confirm">Kosongkan?</string>
+    <string name="data_clear_category_desc">Kandungan “%1$s” (%2$s) akan dipadam. Tindakan ini tidak boleh dibatalkan.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Bantuan dan maklum balas</string>
+    <string name="help_center">Pusat bantuan</string>
+    <string name="help_center_desc">Bantuan, maklum balas, hubungi kami</string>
+    <string name="help_terms">Terma dan Dasar Privasi</string>
+    <string name="help_report">Laporkan saluran</string>
+    <string name="help_about">Tentang aplikasi</string>
+    <string name="help_faq">Soalan lazim</string>
+    <string name="help_feedback">Hantar maklum balas</string>
+    <string name="help_feedback_desc">Beritahu kami apa yang anda suka atau apa yang perlu diperbaiki. Kami membaca setiap mesej.</string>
+    <string name="help_contact_hint">Kenalan (e-mel atau telefon, pilihan)</string>
+    <string name="help_message_hint">Mesej</string>
+    <string name="help_message_placeholder">Terangkan masalah atau cadangan...</string>
+    <string name="help_send_btn">Hantar</string>
+    <string name="help_thanks">✓ Terima kasih! Maklum balas anda telah dihantar.</string>
+    <string name="help_contact_direct">Hubungi terus</string>
+    <string name="help_support_email">E-mel sokongan</string>
+    <string name="help_version">Versi %1$s</string>
+    <string name="help_developed">Dibangunkan di SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Masukkan mesej</string>
+    <string name="help_session_err">Sesi tamat. Sila log masuk semula.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Pemberitahuan</string>
+    <string name="notif_enable">Pemberitahuan</string>
+    <string name="notif_enable_desc">Tunjuk pemberitahuan untuk mesej baharu</string>
+    <string name="notif_sound">Bunyi</string>
+    <string name="notif_sound_desc">Mainkan bunyi pada mesej baharu</string>
+    <string name="notif_sound_pick">Bunyi pemberitahuan</string>
+    <string name="notif_vibe">Getaran</string>
+    <string name="notif_vibe_desc">Bergetar pada mesej baharu</string>
+    <string name="notif_preview">Tunjuk teks</string>
+    <string name="notif_preview_desc">Tunjuk teks mesej dalam pemberitahuan</string>
+    <string name="notif_calls">Panggilan</string>
+    <string name="notif_ringtone">Nada dering</string>
+    <string name="notif_vibe_on">Hidup</string>
+    <string name="notif_vibe_off">Mati</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privasi</string>
+    <string name="privacy_who_sees">Siapa boleh melihat maklumat peribadi saya</string>
+    <string name="privacy_last_seen">Terakhir dilihat dan status dalam talian</string>
+    <string name="privacy_profile_photo">Foto profil</string>
+    <string name="privacy_info">Maklumat</string>
+    <string name="privacy_links">Pautan</string>
+    <string name="privacy_read_receipts">Resit bacaan</string>
+    <string name="privacy_read_receipts_desc">Jika anda mematikan resit bacaan, anda tidak akan dapat menghantar dan menerima resit ini. Pemberitahuan ini tidak boleh dimatikan untuk sembang kumpulan.</string>
+    <string name="privacy_calls">Panggilan</string>
+    <string name="privacy_calls_desc">Senyapkan nombor tidak dikenali</string>
+    <string name="privacy_contacts">Kenalan</string>
+    <string name="privacy_contacts_desc">Akaun disekat, kenalan MESA</string>
+    <string name="privacy_everyone">Semua orang</string>
+    <string name="privacy_my_contacts">Kenalan saya</string>
+    <string name="privacy_nobody">Tiada sesiapa</string>
+    <string name="privacy_mute_unknown">Senyapkan nombor tidak dikenali</string>
+    <string name="privacy_mute_unknown_desc">Bunyi untuk panggilan daripada nombor tidak dikenali akan disenyapkan. Ia masih akan muncul dalam tab Panggilan dan pemberitahuan.</string>
+    <string name="privacy_blocked_title">Kenalan disekat</string>
+    <string name="privacy_blocked_empty">Tiada kenalan dalam senarai sekat</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Kenalan kerap</string>
+    <string name="updates_active_comms">Komuniti aktif</string>
+    <string name="updates_msg_count">%1$d mesej</string>
+    <string name="updates_empty">Kenalan terkini akan muncul di sini</string>
+    <string name="updates_no_found">Tiada apa ditemui</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Hantar ke...</string>
+    <string name="forward_title_count">Hantar ke... (%1$d)</string>
+    <string name="forward_btn">Hantar</string>
+    <string name="forward_not_found">Tiada apa ditemui</string>
+    <string name="forward_community">Komuniti</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Imej</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fail</string>
+    <string name="media_error">Gagal memuatkan fail</string>
+    <string name="media_retry">Cuba lagi</string>
+    <string name="media_open">Buka</string>
+    <string name="media_open_error">Gagal membuka fail</string>
+    <string name="media_no_media">Tiada media lagi</string>
+    <string name="media_no_media_desc">Foto, video, pautan dan dokumen akan muncul di sini</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Hantar ke MESA</string>
+    <string name="share_sent">Dihantar</string>
+    <string name="share_error">Ralat: %1$s</string>
+    <string name="share_no_chats">Tiada sembang untuk dihantar</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Kumpulan baharu</string>
+    <string name="create_new_channel">Saluran baharu</string>
+    <string name="create_type">Jenis</string>
+    <string name="create_group">Kumpulan</string>
+    <string name="create_channel">Saluran</string>
+    <string name="create_title">Nama *</string>
+    <string name="create_desc">Penerangan (pilihan)</string>
+    <string name="create_visibility">Keterlihatan ahli</string>
+    <string name="create_visibility_list">Senarai ahli</string>
+    <string name="create_open">Terbuka</string>
+    <string name="create_closed">Tertutup</string>
+    <string name="create_write">Siapa boleh menulis</string>
+    <string name="create_write_perm">Kebenaran</string>
+    <string name="create_all">Semua ahli</string>
+    <string name="create_admins">Pentadbir sahaja</string>
+    <string name="create_selected">Ahli dipilih</string>
+    <string name="create_members">Ahli (%1$d)</string>
+    <string name="create_subscribers">Pelanggan (%1$d)</string>
+    <string name="create_no_contacts">Tiada kenalan ditemui</string>
+    <string name="create_btn">Buat</string>
+    <string name="create_error">Ralat penciptaan</string>
+    <string name="create_choose_photo">Pilih foto</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Saluran</string>
+    <string name="comm_detail_group">Kumpulan</string>
+    <string name="comm_detail_edit">Sunting</string>
+    <string name="comm_detail_open_chat">Buka sembang</string>
+    <string name="comm_detail_open_channel">Buka saluran</string>
+    <string name="comm_detail_can_write">Anda boleh menulis</string>
+    <string name="comm_detail_admins_only">Hanya pentadbir boleh menulis</string>
+    <string name="comm_detail_write_perm">Siapa boleh menulis</string>
+    <string name="comm_detail_visibility">Keterlihatan ahli</string>
+    <string name="comm_detail_members">Ahli</string>
+    <string name="comm_detail_members_hidden">Senarai ahli disembunyikan</string>
+    <string name="comm_detail_add_members">Tambah ahli</string>
+    <string name="comm_detail_add_subscribers">Tambah pelanggan</string>
+    <string name="comm_detail_remove">Alih keluar</string>
+    <string name="comm_detail_delete">Padam komuniti</string>
+    <string name="comm_detail_leave">Tinggalkan komuniti</string>
+    <string name="comm_detail_delete_confirm">Padam komuniti?</string>
+    <string name="comm_detail_delete_desc">Semua mesej dan ahli akan dipadam. Tindakan ini tidak boleh dibatalkan.</string>
+    <string name="comm_detail_leave_confirm">Tinggalkan komuniti?</string>
+    <string name="comm_detail_leave_desc">Anda tidak akan dapat melihat mesej komuniti ini lagi.</string>
+    <string name="comm_detail_leave_btn">Tinggalkan</string>
+    <string name="comm_detail_role_owner">Pemilik</string>
+    <string name="comm_detail_role_admin">Pentadbir</string>
+    <string name="comm_detail_role_member">Ahli</string>
+    <string name="comm_detail_role_subscriber">Pelanggan</string>
+    <string name="comm_detail_verification">Pengesahan</string>
+    <string name="comm_detail_verified">Saluran rasmi</string>
+    <string name="comm_detail_req_ver">Minta status rasmi</string>
+    <string name="comm_detail_ver_pending">Dalam semakan</string>
+    <string name="comm_detail_ver_rejected">Ditolak — ketik untuk hantar semula</string>
+    <string name="comm_detail_ver_confirmed">Disahkan</string>
+    <string name="comm_detail_edit_title">Sunting</string>
+    <string name="comm_detail_edit_name">Nama</string>
+    <string name="comm_detail_edit_desc_hint">Penerangan</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Kegemaran</string>
+    <string name="favorites_empty">Tiada kegemaran lagi</string>
+    <string name="favorites_person">Kenalan</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Senarai</string>
+    <string name="lists_empty">Senarai kosong</string>
+    <string name="lists_empty_desc">Tambah sembang dan komuniti ke senarai ini</string>
+    <string name="lists_items_count">%1$d item</string>
+    <string name="lists_add_to">Tambah ke senarai</string>
+    <string name="lists_no_custom">Anda belum mempunyai senarai tersuai.\nBuat senarai dalam Tetapan → Senarai.</string>
+    <string name="lists_select_lists">Pilih senarai</string>
+    <string name="lists_edit">Sunting</string>
+    <string name="lists_list_filter_desc">Mana-mana senarai yang anda buat akan menjadi penapis di bahagian atas tab “Sembang”.</string>
+    <string name="lists_create_custom">Buat senarai tersuai</string>
+    <string name="lists_your_lists">Senarai anda</string>
+    <string name="lists_available_presets">Pratetap tersedia</string>
+    <string name="lists_preset_desc">Jika anda memadam salah satu senarai pratetap, seperti “Belum dibaca” atau “Kumpulan”, ia akan tersedia di sini.</string>
+    <string name="lists_click_to_restore">Ketik untuk memulihkan senarai</string>
+    <string name="lists_new_list">Senarai baharu</string>
+    <string name="lists_enter_name_desc">Masukkan nama senarai. Contohnya: “Kerja”, “Keluarga”, “Rakan”.</string>
+    <string name="lists_name">Nama</string>
+    <string name="lists_too_short">Nama terlalu pendek</string>
+    <string name="lists_create_btn">Buat</string>
+    <string name="lists_preset">Pratetap</string>
+    <string name="lists_empty_subtitle">Senarai kosong</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Kod QR saya</string>
+    <string name="qr_show_to_add">Tunjukkan kod QR ini supaya anda boleh ditambah ke MESA</string>
+    <string name="qr_failed">Gagal membuat QR</string>
+    <string name="qr_name">Nama</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">E-mel</string>
+    <string name="qr_not_specified">Tidak dinyatakan</string>
+    <string name="qr_code_desc">Kod QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Alamat pelayan</string>
+    <string name="login_username">Nama pengguna</string>
+    <string name="login_password">Kata laluan</string>
+    <string name="login_btn">Log masuk</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Pengesahan</string>
+    <string name="verify_req_title">Permintaan pengesahan</string>
+    <string name="verify_req_desc">Isi borang dan lampirkan dokumen yang mengesahkan hak untuk status rasmi “%1$s”.</string>
+    <string name="verify_contact">Kenalan untuk komunikasi</string>
+    <string name="verify_contact_hint">Telefon atau e-mel</string>
+    <string name="verify_reason">Sebab pengesahan</string>
+    <string name="verify_reason_hint">Terangkan mengapa saluran/komuniti anda perlu disahkan</string>
+    <string name="verify_docs">Dokumen (sehingga %1$d, sehingga %2$s setiap satu)</string>
+    <string name="verify_attach">Lampirkan dokumen</string>
+    <string name="verify_submit">Hantar permintaan</string>
+    <string name="verify_pending_title">Permintaan dalam semakan</string>
+    <string name="verify_pending_desc">Kami akan menyemak dokumen dan membalas secepat mungkin.</string>
+    <string name="verify_docs_attached">Dokumen dilampirkan: %1$d</string>
+    <string name="verify_approved_title">Komuniti disahkan</string>
+    <string name="verify_approved_desc">Tahniah! Saluran/komuniti anda telah menerima status rasmi.</string>
+    <string name="verify_rejected_title">Permintaan ditolak</string>
+    <string name="verify_rejected_desc">Permintaan telah ditolak. Semak dokumen dan cuba lagi.</string>
+    <string name="verify_resubmit">Hantar semula</string>
+    <string name="verify_contact_err">Masukkan kenalan</string>
+    <string name="verify_reason_err">Terangkan sebab pengesahan</string>
+    <string name="verify_submit_err">Gagal menghantar permintaan</string>
+    <string name="verify_docs_err">Permintaan dihantar, tetapi %1$d dokumen tidak dimuat naik</string>
+    <string name="verify_submit_ok">Permintaan dihantar</string>
+    <string name="verify_file_too_large">%1$s: lebih besar daripada %2$s</string>
+
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Padam</string>
+    <string name="qr_scan_title">Imbas kod QR</string>
+    <string name="qr_scan_hint">Halakan ke kod QR MESA</string>
+    <string name="qr_scan_frame">Letakkan kod QR dalam bingkai kamera</string>
+    <string name="about_terms">Terma penggunaan</string>
+    <string name="about_pd">Dasar data peribadi</string>
+    <string name="about_privacy">Dasar privasi</string>
+
+    <!-- Kemas kini dan ralat -->
+    <string name="update_dialog_title">Kemas kini tersedia</string>
+    <string name="update_dialog_message">Versi baharu aplikasi tersedia: %1$s\n\nKami mengesyorkan kemas kini untuk operasi yang stabil.</string>
+    <string name="update_dialog_downloading">Memuat turun: %1$d%%</string>
+    <string name="update_dialog_btn_update">Muat turun dan pasang</string>
+    <string name="update_dialog_btn_later">Kemudian</string>
+    <string name="crash_dialog_title">Ralat aplikasi</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_desc">Tukar bahasa aplikasi</string>
+</resources>

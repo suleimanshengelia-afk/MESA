@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Ýatyrmak</string>
+    <string name="common_delete">Pozmak</string>
+    <string name="common_close">Ýapmak</string>
+    <string name="common_search">Gözleg</string>
+    <string name="common_yesterday">Düýen</string>
+    <string name="common_today">Şu gün</string>
+    <string name="common_no_messages">Habar ýok</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Saklamak</string>
+    <string name="common_error">Ýalňyşlyk</string>
+    <string name="common_loading">Ýüklenýär...</string>
+    <string name="common_back">Yza</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Hasaba giriň</string>
+    <string name="auth_register_subtitle">Hasap dörediň</string>
+    <string name="auth_forgot_subtitle">Açar sözüni dikeltmek</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">At</string>
+    <string name="auth_last_name">Familiýa</string>
+    <string name="auth_password">Açar söz (iň az %1$d harp)</string>
+    <string name="auth_new_password">Täze açar söz (iň az %1$d harp)</string>
+    <string name="auth_phone_number">Telefon belgisi</string>
+    <string name="auth_reset_phone">Dikeltmek üçin belgi</string>
+    <string name="auth_login_btn">Gir</string>
+    <string name="auth_register_btn">Agza bol</string>
+    <string name="auth_get_code_btn">Kody al</string>
+    <string name="auth_change_pass_btn">Açar sözüni üýtget</string>
+    <string name="auth_or">ýa-da</string>
+    <string name="auth_google_login">Google arkaly gir</string>
+    <string name="auth_google_register">Google arkaly agza bol</string>
+    <string name="auth_forgot_pass">Açar sözüni ýatirdyňyzmy?</string>
+    <string name="auth_no_account">Hasabyňyz ýokmy? Agza boluň</string>
+    <string name="auth_have_account">Hasabyňyz barmy? Giriň</string>
+    <string name="auth_back_to_login">Girişe gaýd</string>
+    <string name="auth_terms_text">Men </string>
+    <string name="auth_terms_link">ulanyş şertlerini</string>
+    <string name="auth_privacy_link">gizlinlik syýasatyny</string>
+    <string name="auth_and">we</string>
+    <string name="auth_pd_link">personal maglumatlar syýasatyny</string>
+    <string name="auth_legal_info">Hukuk maglumaty</string>
+    <string name="auth_terms_short">Şertler</string>
+    <string name="auth_pd_short">Personal magl.</string>
+    <string name="auth_privacy_short">Gizlinlik</string>
+    <string name="select_country">Ýurt saýlaň</string>
+    <string name="search">Gözleg...</string>
+    <string name="close">Ýap</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Sazlamalar</string>
+    <string name="settings_account">Hasap</string>
+    <string name="settings_account_desc">Howpsuzlyk bildirişleri, belgi üýtgetmek</string>
+    <string name="settings_privacy">Gizlinlik</string>
+    <string name="settings_privacy_desc">Blokirlenen hasaplar, ýok bolýan habarlar</string>
+    <string name="settings_lists">Sanawlar</string>
+    <string name="settings_lists_desc">Kontaktlar we toparlar bilen işmek</string>
+    <string name="settings_appearance">Görnüş</string>
+    <string name="settings_appearance_desc">Söhbet fonu, programmanyň nyşany</string>
+    <string name="settings_notifications">Bildirişler</string>
+    <string name="settings_notifications_desc">Habar, topar we jaň sesleri</string>
+    <string name="settings_data">Maglumatlar we ýat</string>
+    <string name="settings_data_desc">Ulanylan trafik, awtoýükleme</string>
+    <string name="settings_help">Kömek we pikirler</string>
+    <string name="settings_help_desc">Kömek merkezi, habarlaşyň</string>
+    <string name="settings_version">Wersiýa %1$s</string>
+    <string name="settings_user_fallback">MESA ulanyjysy</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Hasaby paýlaşmak</string>
+    <string name="acc_email">Elektron poçta</string>
+    <string name="acc_name">At we familiýa</string>
+    <string name="acc_phone">Telefon belgisini üýtget</string>
+    <string name="acc_delete">Hasaby pozmak</string>
+    <string name="acc_logout">Hasapdan çykmak</string>
+    <string name="acc_logout_confirm">Çykmaga ynanýarsyňyzmy? Giriş üçin telefon belgini we açar sözüni täzeden girmeli bolar.</string>
+    <string name="acc_logout_btn">Çyk</string>
+    <string name="btn_save">Sakla</string>
+    <string name="session_expired">Sessiýanyň möhleti gutardy</string>
+    <string name="error_occurred">Ýalňyşlyk</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Söhbetler</string>
+    <string name="tab_updates">Tazelikler</string>
+    <string name="tab_communities">Jemgyýetler</string>
+    <string name="tab_calls">Jaňlar</string>
+    <string name="menu_new_group">Täze topar</string>
+    <string name="menu_new_channel">Täze kanal</string>
+    <string name="menu_favorites">Saýlananlar</string>
+    <string name="menu_read_all">Ählisini okamak</string>
+    <string name="menu_settings">Sazlamalar</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Söhbetler heniz ýok</string>
+    <string name="chats_empty_subtitle">Başlamak üçin «+» basyň</string>
+    <string name="chats_nothing_found">Hiç zat tapylmady</string>
+    <string name="chat_mark_read">Okalan diýip belläň</string>
+    <string name="chat_delete">Söhbeti poz</string>
+    <string name="chat_block">Blokirle</string>
+    <string name="chat_info">Maglumat</string>
+    <string name="chat_delete_confirm">Söhbet pozulsynmy?</string>
+    <string name="chat_delete_desc">Söhbet şu enjamda we serwere ýok ediljek.</string>
+    <string name="chat_block_confirm">Blokirlenilsinmi?</string>
+    <string name="chat_block_desc">Kontakt size ýazyp, jaň edip we «onlaýn» ýagdaýyňyzy görüp bilmez.</string>
+    <string name="chat_media_voice">🎤 Sesli habar</string>
+    <string name="chat_media_image">🖼 Surat</string>
+    <string name="chat_media_video">🎥 Wideo</string>
+    <string name="chat_media_doc">📄 Dokument</string>
+    <string name="chat_media_location">📍 Geolokasiýa</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">ýazýar...</string>
+    <string name="chat_online">onlaýn</string>
+    <string name="chat_connecting">birleşdirilýär...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Sesiz</string>
+    <string name="chat_unmute">Sesi aç</string>
+    <string name="chat_more">Goşmaça</string>
+    <string name="chat_export">Söhbeti eksport et</string>
+    <string name="chat_report">Şikaýat et</string>
+    <string name="chat_block_btn">Blokirle</string>
+    <string name="chat_unblock_btn">Blokdan çykar</string>
+    <string name="chat_clear">Söhbeti arassala</string>
+    <string name="chat_add_list">Sanawa goş</string>
+    <string name="chat_loading">Ýüklenýär...</string>
+    <string name="chat_no_messages">Habar ýok</string>
+    <string name="chat_cancel_recording">← Ýatyr</string>
+    <string name="chat_sending">Ýollanýar...</string>
+    <string name="chat_message_hint">Habar...</string>
+    <string name="chat_uploading_files">Faýllar ýüklenýär...</string>
+    <string name="chat_blocked_msg">Siz bu kontakti blokirläňiňiz</string>
+    <string name="msg_deleted">Habar pozuldy</string>
+    <string name="msg_edited">üýtg.</string>
+    <string name="msg_forwarded">Geçirilmiş: %1$s</string>
+    <string name="msg_play">Oýnat</string>
+    <string name="msg_pause">Bes et</string>
+    <string name="msg_file">Faýl</string>
+    <string name="msg_location">Meniň ýerleşen ýerim</string>
+    <string name="msg_saved_to">Saklandy: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Faýly saklap bolmady</string>
+    <string name="msg_forwarded_to">%1$d söhbete geçirildi</string>
+    <string name="chat_select_all">Ählisini saýla</string>
+    <string name="chat_edit_msg">Habary üýtget</string>
+    <string name="chat_delete_msg">Habarlar pozulsynmy?</string>
+    <string name="chat_delete_msg_desc">Pozuljak: %1$d. Bu amaly ýatyrmak mümkin däl.</string>
+    <string name="chat_forward">Geçir</string>
+    <string name="chat_forward_to">Geçir... (%1$d)</string>
+    <string name="chat_forward_btn">Geçir</string>
+    <string name="chat_export_title">Söhbeti eksport et</string>
+    <string name="chat_export_desc">%1$d habar eksport ediljek.</string>
+    <string name="chat_export_path">Faýl Download/MESA/Exports/ papkasyna saklanar.</string>
+    <string name="chat_export_btn">Eksport et</string>
+    <string name="chat_export_success">Eksport edildi: %1$s</string>
+    <string name="chat_export_error">Eksport edip bolmady</string>
+    <string name="chat_mute_title">Bildirişleri öçür</string>
+    <string name="chat_mute_1h">1 sagat</string>
+    <string name="chat_mute_8h">8 sagat</string>
+    <string name="chat_mute_1d">1 gün</string>
+    <string name="chat_mute_1w">1 hepde</string>
+    <string name="chat_mute_1m">1 aý</string>
+    <string name="chat_mute_always">Hemişelik</string>
+    <string name="chat_clear_title">Söhbeti arassalamakmy?</string>
+    <string name="chat_clear_desc">Ähli habarlar enjamlardan pozular.</string>
+    <string name="chat_clear_btn">Arassala</string>
+    <string name="chat_block_title">Blokirlenilsinmi?</string>
+    <string name="chat_block_title_unblock">Blokdan çykarylsynmy?</string>
+    <string name="chat_block_desc_short">Ýene habar kabul edip bilersiňiz.</string>
+    <string name="chat_block_desc_long">Kontakt size ýazyp bilmez.</string>
+    <string name="chat_block_confirm_btn">Blokirle</string>
+    <string name="chat_unblock_confirm_btn">Blokdan çykar</string>
+    <string name="chat_report_title">Şikaýat</string>
+    <string name="chat_report_desc">Şikaýat MESA goldawyna iberiler. Hasaby barlaýarys.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Haýbat atmak</string>
+    <string name="chat_report_reason_scam">Aldawçylyk</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Başga</string>
+    <string name="chat_report_comment_hint">Şerh (islegçe)</string>
+    <string name="chat_report_send">Iber</string>
+    <string name="chat_report_success">Şikaýat iberildi</string>
+    <string name="chat_report_error">Şikaýaty iberip bolmady</string>
+    <string name="chat_search_hint">Gözleg</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Jaňlar heniz bolmady</string>
+    <string name="calls_nothing_found">Hiç zat tapylmady</string>
+    <string name="call_video_prefix">Wideo</string>
+    <string name="call_audio_prefix">Ses</string>
+    <string name="call_missed">Gelmegen</string>
+    <string name="call_failed">Şowsuz</string>
+    <string name="call_declined">Ret edilmiş</string>
+    <string name="call_answered">Bolup geçmiş</string>
+    <string name="call_back">Jaň et</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Jaň edilýär...</string>
+    <string name="call_status_incoming">Gelýän jaň</string>
+    <string name="call_status_connecting">Birleşdirilýär...</string>
+    <string name="call_status_declined">Ret edildi</string>
+    <string name="call_status_canceled">Ýatyrylan</string>
+    <string name="call_status_missed">Gelmegen</string>
+    <string name="call_status_ended">Tamamlanan · %1$s</string>
+    <string name="call_decline_btn">Ret et</string>
+    <string name="call_answer_btn">Jawap ber</string>
+    <string name="call_cancel_btn">Ýatyr</string>
+    <string name="call_end_btn">Tamamla</string>
+    <string name="call_unknown_user">Ulanyjy</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Goşmaça</string>
+    <string name="profile_online">onlaýn</string>
+    <string name="profile_last_seen_recently">ýakynda görlen</string>
+    <string name="profile_last_seen_just_now">az öň görlen</string>
+    <string name="profile_last_seen_mins">%1$d minut öň görlen</string>
+    <string name="profile_last_seen_at">%1$s-da görlen</string>
+    <string name="profile_call">Jaň</string>
+    <string name="profile_video">Wideo</string>
+    <string name="profile_search">Gözleg</string>
+    <string name="profile_media">Media, baglanyşyklar we dokumentler</string>
+    <string name="profile_notifications">Bildirişler</string>
+    <string name="profile_no_common_groups">Umumy toparlar ýok</string>
+    <string name="profile_create_group">Kontaktiň bilen topar döret</string>
+    <string name="profile_add_to_groups">Toparlara goşmak</string>
+    <string name="profile_add_favorites">Saýlananlara goş</string>
+    <string name="profile_add_list">Sanawa goş</string>
+    <string name="profile_clear_chat">Söhbeti arassala</string>
+    <string name="profile_block_user">Blokirle: %1$s</string>
+    <string name="profile_unblock_user">Blokdan çykar: %1$s</string>
+    <string name="profile_report_user">Şikaýat et: %1$s</string>
+    <string name="profile_clear_chat_confirm">Söhbeti arassalamakmy?</string>
+    <string name="profile_clear_chat_desc">Bu söhbetteki ähli habarlar pozular.</string>
+    <string name="profile_clear_btn">Arassala</string>
+    <string name="profile_unblock_confirm">Kontakti blokdan çykarmakmy?</string>
+    <string name="profile_block_confirm">Kontakti blokirlenilsinmi?</string>
+    <string name="profile_unblock_desc">Ýene habar kabul edip bilersiňiz.</string>
+    <string name="profile_block_desc">Kontakt size habar ýollap we jaň edip bilmez.</string>
+    <string name="profile_unblock_btn">Blokdan çykar</string>
+    <string name="profile_block_btn">Blokirle</string>
+    <string name="profile_report_title">Şikaýat</string>
+    <string name="profile_report_desc">Şikaýat MESA goldawyna iberiler. Hasaby düzgünleri bozmaklyk boýunça barlaýarys.</string>
+    <string name="profile_report_send">Iber</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galereýa</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Wideo</string>
+    <string name="attach_file">Faýl</string>
+    <string name="attach_location">Ýerleşen ýer</string>
+    <string name="attach_contact">Kontaktiň</string>
+    <string name="attach_camera_toast">Kamera galereýa arkaly elýeterli</string>
+    <string name="attach_sheet_gallery">Galereýa</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Wideo</string>
+    <string name="attach_sheet_file">Faýl</string>
+    <string name="attach_sheet_location">Ýerleşen ýer</string>
+    <string name="attach_sheet_contact">Kontaktiň</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Jemgyýetler heniz ýok</string>
+    <string name="comm_empty_subtitle">Ýokardaky menýu arkaly topar ýa-da kanal dörediň</string>
+    <string name="comm_nothing_found">Hiç zat tapylmady</string>
+    <string name="comm_members_count">%1$d agza</string>
+    <string name="comm_subscribers_count">%1$d abonent</string>
+    <string name="comm_info">Maglumat</string>
+    <string name="comm_admin_only">Diňe administratonlar ýazyp biler</string>
+    <string name="comm_selected_only">Diňe saýlananlar ýazyp biler</string>
+    <string name="newchat_title">Saýlaň</string>
+    <string name="newchat_contacts_count">%1$d kontakt</string>
+    <string name="newchat_new_contact">Täze kontakt</string>
+    <string name="newchat_new_community">Täze jemgyýet</string>
+    <string name="newchat_invite">Dostu çagyr</string>
+    <string name="newchat_mesa_contacts">MESA-daky kontaktlar</string>
+    <string name="newchat_no_mesa_contacts">MESA kontaktlary heniz ýok</string>
+    <string name="newchat_all_contacts">Ähli kontaktlar</string>
+    <string name="newchat_all_in_mesa">Ähli kontaktlar eýýäm MESA-da</string>
+    <string name="newchat_invite_btn">Çagyr</string>
+    <string name="newchat_qr_invalid">Bu MESA QR-kody däl</string>
+    <string name="newchat_qr_added">Kontakt goşuldy</string>
+    <string name="newchat_qr_exists">Kontakt eýýäm bar</string>
+    <string name="newchat_share_error">Paýlaşyp bolmady</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Görnüş</string>
+    <string name="appearance_wallpaper">Söhbet fonu</string>
+    <string name="appearance_wallpaper_desc">Habarlar böllegindäki fon</string>
+    <string name="appearance_theme">Programmanyň temasy</string>
+    <string name="appearance_selected_theme">Saýlanan tema: %1$s</string>
+    <string name="appearance_preview">Öňünden görmek</string>
+    <string name="appearance_settings">Sazlamalar</string>
+    <string name="appearance_use_bg">Fony ulanmak</string>
+    <string name="appearance_pick_gallery">Galereýadan saýlaň</string>
+    <string name="appearance_reset_bg">Fony ýatyr</string>
+    <string name="appearance_reset_bg_desc">Temanyň reňkine dolan</string>
+    <string name="appearance_use_bg_desc">Habarlar bölleginde görkezmek</string>
+    <string name="appearance_pick_first">Ilki fony saýlaň</string>
+    <string name="appearance_custom_img">Öz suratyňyz</string>
+    <string name="appearance_wallpaper_set">Fon ornadaşdyryldy</string>
+    <string name="appearance_preview_msg">Söhbetiň nätakyk görünjekdigini</string>
+    <string name="appearance_sent_msg">Örän gowy!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Ambar</string>
+    <string name="data_mgmt">Ambara gözegçilik</string>
+    <string name="data_clear_cache">Keski bronu arassala</string>
+    <string name="data_app_settings">Programmanyň sazlamalary</string>
+    <string name="data_app_settings_desc">Rugsatlar, bateriýa, ýat (ulgam menýusy)</string>
+    <string name="data_auto_download">Mediýany awtoýükleme</string>
+    <string name="data_auto_desc">Bellennen zatlar programmanyň keski bronuna awtomat ýüklenip biler. Sesli habarlar hemişe ýüklenýär.</string>
+    <string name="data_mobile">Mobil trafik</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Romaningde</string>
+    <string name="data_none">Ýok</string>
+    <string name="data_clear_cache_confirm">Keski bronu arassalamakmy?</string>
+    <string name="data_clear_cache_desc">%1$s boşadylar. Bu habarlary ýa-da mediýa faýllaryny pozmaz.</string>
+    <string name="data_clear_btn">Arassala</string>
+    <string name="data_occupied">programma tarapyndan eýelenen</string>
+    <string name="data_by_category">Kategoriýalar boýunça</string>
+    <string name="data_clear_all">Keski bronu we wagtlaýyn maglumatlary arassala</string>
+    <string name="data_clear_category_confirm">Arassalamakmy?</string>
+    <string name="data_clear_category_desc">«%1$s» mazmuny pozular (%2$s). Bu amaly ýatyrmak mümkin däl.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Kömek we pikirler</string>
+    <string name="help_center">Kömek merkezi</string>
+    <string name="help_center_desc">Kömek, pikirler, habarlaşmak</string>
+    <string name="help_terms">Ulanyş şertleri we Gizlinlik syýasaty</string>
+    <string name="help_report">Kanallara şikaýatlar</string>
+    <string name="help_about">Programma barada</string>
+    <string name="help_faq">Köp berilýän sowallar</string>
+    <string name="help_feedback">Pikir iber</string>
+    <string name="help_feedback_desc">Näme ýakýanynyzy ýa-da nätakyk gowulanmalydygyny aýdyň. Biz her habary okap bileri.</string>
+    <string name="help_contact_hint">Kontaktiň (email ýa-da telefon, islegçe)</string>
+    <string name="help_message_hint">Habar</string>
+    <string name="help_message_placeholder">Messimany ýa-da islegiňizi beýan ediň...</string>
+    <string name="help_send_btn">Iber</string>
+    <string name="help_thanks">✓ Sag boluň! Pikiriňiz iberildi.</string>
+    <string name="help_contact_direct">Göni habarlaşmak</string>
+    <string name="help_support_email">Goldaw poçtasy</string>
+    <string name="help_version">Wersiýa %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO tarapyndan döredildi</string>
+    <string name="help_empty_msg">Habary giriziň</string>
+    <string name="help_session_err">Sessiýanyň möhleti gutardy. Täzeden giriň.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Bildirişler</string>
+    <string name="notif_enable">Bildirişler</string>
+    <string name="notif_enable_desc">Täze habarlar barada bildirişleri görkezmek</string>
+    <string name="notif_sound">Ses</string>
+    <string name="notif_sound_desc">Täze habar gelende ses çalmak</string>
+    <string name="notif_sound_pick">Bildiriş sesi</string>
+    <string name="notif_vibe">Wibrasiýa</string>
+    <string name="notif_vibe_desc">Täze habarda wibrasiýa</string>
+    <string name="notif_preview">Teksti görkezmek</string>
+    <string name="notif_preview_desc">Habaryň tekstini bildirişte görkezmek</string>
+    <string name="notif_calls">Jaňlar</string>
+    <string name="notif_ringtone">Jaň sesi</string>
+    <string name="notif_vibe_on">Açyk</string>
+    <string name="notif_vibe_off">Öçük</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Gizlinlik</string>
+    <string name="privacy_who_sees">Meniň şahsy maglumatlarymy kim görüp biler</string>
+    <string name="privacy_last_seen">Soňky giriş we «onlaýn» ýagdaýy</string>
+    <string name="privacy_profile_photo">Profil suraty</string>
+    <string name="privacy_info">Maglumat</string>
+    <string name="privacy_links">Baglanyşyklar</string>
+    <string name="privacy_read_receipts">Okalan barada habarlar</string>
+    <string name="privacy_read_receipts_desc">Okalan barada habarlary öçürseňiź, bu habarlary iberip hem, kabul edip hem bilersiňiz. Bu bildirişleri topar söhbetleri üçin öçürip bolmaýar.</string>
+    <string name="privacy_calls">Jaňlar</string>
+    <string name="privacy_calls_desc">Nämä bellik bolmadyk belgiler üçin sesi öçürmek</string>
+    <string name="privacy_contacts">Kontaktlaryň</string>
+    <string name="privacy_contacts_desc">Blokirlenen hasaplar, MESA kontaktlary</string>
+    <string name="privacy_everyone">Ähli</string>
+    <string name="privacy_my_contacts">Meniň kontaktlarym</string>
+    <string name="privacy_nobody">Hiç kim</string>
+    <string name="privacy_mute_unknown">Nämä bellik bolmadyk belgiler üçin sesi öçür</string>
+    <string name="privacy_mute_unknown_desc">Nämä bellik bolmadyk belgilerden gelýän jaň sesleri öçüriler. Olar ýene Jaňlar böleginde we bildirişlerde görinip biler.</string>
+    <string name="privacy_blocked_title">Blokirlenen kontaktlaryň</string>
+    <string name="privacy_blocked_empty">Gara sanawda kontakt ýok</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Köp habarlaşylan kontaktlaryň</string>
+    <string name="updates_active_comms">Işjeň jemgyýetler</string>
+    <string name="updates_msg_count">%1$d habar</string>
+    <string name="updates_empty">Bu ýerde işjeň kontaktlar görinjek</string>
+    <string name="updates_no_found">Hiç zat tapylmady</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Geçir...</string>
+    <string name="forward_title_count">Geçir... (%1$d)</string>
+    <string name="forward_btn">Geçir</string>
+    <string name="forward_not_found">Hiç zat tapylmady</string>
+    <string name="forward_community">Jemgyýet</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Surat</string>
+    <string name="media_video">Wideo</string>
+    <string name="media_file">Faýl</string>
+    <string name="media_error">Faýly ýüklemek bolmady</string>
+    <string name="media_retry">Täzeden synanyş</string>
+    <string name="media_open">Aç</string>
+    <string name="media_open_error">Faýly açyp bolmady</string>
+    <string name="media_no_media">Media heniz ýok</string>
+    <string name="media_no_media_desc">Bu ýerde suratlar, wideolar, baglanyşyklar we dokumentler görinjek</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA-a ibermek</string>
+    <string name="share_sent">Iberildi</string>
+    <string name="share_error">Ýalňyşlyk: %1$s</string>
+    <string name="share_no_chats">Ibermek üçin söhbet ýok</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Täze topar</string>
+    <string name="create_new_channel">Täze kanal</string>
+    <string name="create_type">Görnüşi</string>
+    <string name="create_group">Topar</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Ady *</string>
+    <string name="create_desc">Düşündiriş (islegçe)</string>
+    <string name="create_visibility">Agzalarynyň görünüşi</string>
+    <string name="create_visibility_list">Agzalar sanawy</string>
+    <string name="create_open">Açyk</string>
+    <string name="create_closed">Ýapyk</string>
+    <string name="create_write">Kim ýazyp biler</string>
+    <string name="create_write_perm">Rugsat</string>
+    <string name="create_all">Ähli agzalar</string>
+    <string name="create_admins">Diňe administratonlar</string>
+    <string name="create_selected">Saýlanan agzalar</string>
+    <string name="create_members">Agzalar (%1$d)</string>
+    <string name="create_subscribers">Abonentler (%1$d)</string>
+    <string name="create_no_contacts">Kontaktlaryň tapylmady</string>
+    <string name="create_btn">Döret</string>
+    <string name="create_error">Döretmekde ýalňyşlyk</string>
+    <string name="create_choose_photo">Surat saýla</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Topar</string>
+    <string name="comm_detail_edit">Üýtget</string>
+    <string name="comm_detail_open_chat">Söhbeti aç</string>
+    <string name="comm_detail_open_channel">Kanaly aç</string>
+    <string name="comm_detail_can_write">Siz ýazyp bilersiňiz</string>
+    <string name="comm_detail_admins_only">Diňe administratonlar ýazyp biler</string>
+    <string name="comm_detail_write_perm">Kim ýazyp biler</string>
+    <string name="comm_detail_visibility">Agzalarynyň görünüşi</string>
+    <string name="comm_detail_members">Agzalar</string>
+    <string name="comm_detail_members_hidden">Agzalar sanawy gizlen</string>
+    <string name="comm_detail_add_members">Agza goşmak</string>
+    <string name="comm_detail_add_subscribers">Abonent goşmak</string>
+    <string name="comm_detail_remove">Aýyr</string>
+    <string name="comm_detail_delete">Jemgyýeti poz</string>
+    <string name="comm_detail_leave">Jemgyýetden gitmek</string>
+    <string name="comm_detail_delete_confirm">Jemgyýet pozulsynmy?</string>
+    <string name="comm_detail_delete_desc">Ähli habarlar we agzalar pozular. Bu amaly ýatyrmak mümkin däl.</string>
+    <string name="comm_detail_leave_confirm">Jemgyýetden gitmekmi?</string>
+    <string name="comm_detail_leave_desc">Bu jemgyýetdäki habarlary endik görüp bilersiňiz.</string>
+    <string name="comm_detail_leave_btn">Git</string>
+    <string name="comm_detail_role_owner">Eýesi</string>
+    <string name="comm_detail_role_admin">Administratoр</string>
+    <string name="comm_detail_role_member">Agza</string>
+    <string name="comm_detail_role_subscriber">Abonent</string>
+    <string name="comm_detail_verification">Weriifikasiýa</string>
+    <string name="comm_detail_verified">Resmi kanal</string>
+    <string name="comm_detail_req_ver">Resmi ýagdaýy sora</string>
+    <string name="comm_detail_ver_pending">Garaýyşda</string>
+    <string name="comm_detail_ver_rejected">Ret edildi — täzeden bermek üçin basyň</string>
+    <string name="comm_detail_ver_confirmed">Tassyklanan</string>
+    <string name="comm_detail_edit_title">Üýtget</string>
+    <string name="comm_detail_edit_name">Ady</string>
+    <string name="comm_detail_edit_desc_hint">Düşündiriş</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Saýlananlar</string>
+    <string name="favorites_empty">Saýlananlarda heniz hiç zat ýok</string>
+    <string name="favorites_person">Kontaktiň</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Sanawlar</string>
+    <string name="lists_empty">Sanaw boş</string>
+    <string name="lists_empty_desc">Söhbetleri we jemgyýetleri bu sanawa goşuň</string>
+    <string name="lists_items_count">%1$d element</string>
+    <string name="lists_add_to">Sanawa goşmak</string>
+    <string name="lists_no_custom">Öz sanawlaryňyz heniz ýok.\nSazlamalar → Sanawlar bölleginde dörediň.</string>
+    <string name="lists_select_lists">Sanawları saýlaň</string>
+    <string name="lists_edit">Redaktirle</string>
+    <string name="lists_list_filter_desc">Döreden sanawyňyz «Söhbetler» belligentiň ýokarsynda süzgüç bolup biler.</string>
+    <string name="lists_create_custom">Öz sanawyňyzy döretmek</string>
+    <string name="lists_your_lists">Sanawlaryňyz</string>
+    <string name="lists_available_presets">Elýeterli desgalamalar</string>
+    <string name="lists_preset_desc">«Okalanmadyk» ýa-da «Toparlar» ýaly desgalanan sanawy pozsaňyz, ol bu ýerde gaýdyp bilýär.</string>
+    <string name="lists_click_to_restore">Sanawy gaýtar mak üçin basyň</string>
+    <string name="lists_new_list">Täze sanaw</string>
+    <string name="lists_enter_name_desc">Sanawyň adyny giriziň. Meselem: «Iş», «Maşgala», «Dostlar».</string>
+    <string name="lists_name">Ady</string>
+    <string name="lists_too_short">Ady gysga boldy</string>
+    <string name="lists_create_btn">Döret</string>
+    <string name="lists_preset">Desgalama</string>
+    <string name="lists_empty_subtitle">Sanaw boş</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Meniň QR-kodym</string>
+    <string name="qr_show_to_add">MESA-a goşulmagyňyz üçin şu QR-kody görkeziň</string>
+    <string name="qr_failed">QR döretmek bolmady</string>
+    <string name="qr_name">Ady</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Belkitlenmedik</string>
+    <string name="qr_code_desc">QR-kod</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Serwer salgysy</string>
+    <string name="login_username">Ulanyjy ady</string>
+    <string name="login_password">Açar söz</string>
+    <string name="login_btn">Gir</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Weriifikasiýa</string>
+    <string name="verify_req_title">Weriifikasiýa talapy</string>
+    <string name="verify_req_desc">Formany dolduruň we «%1$s» resmi ýagdaýyna hukugyňyzy tassyklaýan dokumentleri goşuň.</string>
+    <string name="verify_contact">Habarlaşmak üçin kontakt</string>
+    <string name="verify_contact_hint">Telefon ýa-da email</string>
+    <string name="verify_reason">Weriifikasiýanyň sebäbi</string>
+    <string name="verify_reason_hint">Kanalyňyzyň/jemgyýetiňiziň näme üçin weriifikasiýa almalydygyny beýan ediň</string>
+    <string name="verify_docs">Dokumentler (%1$d-e çenli, her biry %2$s-e çenli)</string>
+    <string name="verify_attach">Dokument goş</string>
+    <string name="verify_submit">Talap iber</string>
+    <string name="verify_pending_title">Talap garaýyşda</string>
+    <string name="verify_pending_desc">Dokumentleri barlaýarys we ýakynda jawap berjegimiz.</string>
+    <string name="verify_docs_attached">Goşulan dokumentler: %1$d</string>
+    <string name="verify_approved_title">Jemgyýet werifikirlendi</string>
+    <string name="verify_approved_desc">Gutlaýarys! Kanalyňyza/jemgyýetiňize resmi ýagdaý berildi.</string>
+    <string name="verify_rejected_title">Talap ret edildi</string>
+    <string name="verify_rejected_desc">Talap ret edildi. Dokumentleri barlaň we täzeden synanyşyň.</string>
+    <string name="verify_resubmit">Gaýta ber</string>
+    <string name="verify_contact_err">Kontakti görkeziň</string>
+    <string name="verify_reason_err">Weriifikasiýanyň sebäbini beýan ediň</string>
+    <string name="verify_submit_err">Talaby iberip bolmady</string>
+    <string name="verify_docs_err">Talap iberildi, ýöne %1$d dokument ýüklenmedi</string>
+    <string name="verify_submit_ok">Talap iberildi</string>
+    <string name="verify_file_too_large">%1$s: %2$s-dan artyk</string>
+
+    <string name="btn_cancel">Ýatyrmak</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Poz</string>
+    <string name="qr_scan_title">QR-kody skanirle</string>
+    <string name="qr_scan_hint">MESA QR-koduna döwüň</string>
+    <string name="qr_scan_frame">QR-kody kamera penyjiresine goýuň</string>
+    <string name="about_terms">Ulanyş şertleri</string>
+    <string name="about_pd">Personal maglumatlar syýasaty</string>
+    <string name="about_privacy">Gizlinlik syýasaty</string>
+    <!-- Täzelenmeler we ýalňyşlyklar -->
+    <string name="update_dialog_title">Täzeleme elýeter</string>
+    <string name="update_dialog_message">Programmanyň täze wersiýasy elýeter: %1$s\n\nPesnide işlemek üçin täzelenmegi maslahat berýäris.</string>
+    <string name="update_dialog_downloading">Ýüklenýär: %1$d%%</string>
+    <string name="update_dialog_btn_update">Ýükläp, ornadaşdyr</string>
+    <string name="update_dialog_btn_later">Soňra</string>
+    <string name="crash_dialog_title">Programmanyň ýalňyşlygy</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_desc">Programmanyň dilini üýtget</string>
+</resources>

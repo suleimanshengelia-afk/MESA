@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Бекор кардан</string>
+    <string name="common_delete">Нест кардан</string>
+    <string name="common_close">Пӯшидан</string>
+    <string name="common_search">Ҷустуҷӯ</string>
+    <string name="common_yesterday">Дирӯз</string>
+    <string name="common_today">Имрӯз</string>
+    <string name="common_no_messages">Паёмҳо нест</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Захира кардан</string>
+    <string name="common_error">Хатогӣ</string>
+    <string name="common_loading">Боргирӣ...</string>
+    <string name="common_back">Бозгашт</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Ворид шудан ба ҳисоб</string>
+    <string name="auth_register_subtitle">Сохтани ҳисоб</string>
+    <string name="auth_forgot_subtitle">Барқарорсозии парол</string>
+    <string name="auth_tab_phone">Телефон</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Ном</string>
+    <string name="auth_last_name">Насаб</string>
+    <string name="auth_password">Парол (ҳадди аққал %1$d аломат)</string>
+    <string name="auth_new_password">Пароли нав (ҳадди аққал %1$d аломат)</string>
+    <string name="auth_phone_number">Рақами телефон</string>
+    <string name="auth_reset_phone">Рақам барои барқароркунӣ</string>
+    <string name="auth_login_btn">Ворид шудан</string>
+    <string name="auth_register_btn">Бақайдгирӣ</string>
+    <string name="auth_get_code_btn">Гирифтани код</string>
+    <string name="auth_change_pass_btn">Иваз кардани парол</string>
+    <string name="auth_or">ё</string>
+    <string name="auth_google_login">Воридшавӣ бо Google</string>
+    <string name="auth_google_register">Бақайдгирӣ бо Google</string>
+    <string name="auth_forgot_pass">Паролро фаромӯш кардед?</string>
+    <string name="auth_no_account">Ҳисоб надоред? Бақайдгирӣ</string>
+    <string name="auth_have_account">Аллакай ҳисоб доред? Ворид шавед</string>
+    <string name="auth_back_to_login">Бозгашт ба воридшавӣ</string>
+    <string name="auth_terms_text">Ман бо </string>
+    <string name="auth_terms_link">шартҳои истифода</string>
+    <string name="auth_privacy_link">сиёсати махфият</string>
+    <string name="auth_and">ва </string>
+    <string name="auth_pd_link">сиёсати маълумоти шахсӣ розӣ ҳастам</string>
+    <string name="auth_legal_info">Маълумоти ҳуқуқӣ</string>
+    <string name="auth_terms_short">Шартҳо</string>
+    <string name="auth_pd_short">Маълумоти шахсӣ</string>
+    <string name="auth_privacy_short">Махфият</string>
+    <string name="select_country">Кишварро интихоб кунед</string>
+    <string name="search">Ҷустуҷӯ...</string>
+    <string name="close">Пӯшидан</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Танзимотҳо</string>
+    <string name="settings_account">Ҳисоб</string>
+    <string name="settings_account_desc">Амният, иваз кардани рақам</string>
+    <string name="settings_privacy">Махфият</string>
+    <string name="settings_privacy_desc">Ҳисобҳои басташуда</string>
+    <string name="settings_lists">Рӯйхатҳо</string>
+    <string name="settings_lists_desc">Идоракунии тамосҳо ва гурӯҳҳо</string>
+    <string name="settings_appearance">Намуди зоҳирӣ</string>
+    <string name="settings_appearance_desc">Мавзӯи чат, нишонаи барнома</string>
+    <string name="settings_notifications">Огоҳиномаҳо</string>
+    <string name="settings_notifications_desc">Овозҳои паём, гурӯҳ ва занг</string>
+    <string name="settings_data">Маълумот ва нигоҳдорӣ</string>
+    <string name="settings_data_desc">Истифодаи шабака, боргирии худкор</string>
+    <string name="settings_help">Кӯмак ва фикру мулоҳиза</string>
+    <string name="settings_help_desc">Маркази кӯмак, бо мо тамос гиред</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_user_fallback">Корбари MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Мубодилаи ҳисоб</string>
+    <string name="acc_email">Почтаи электронӣ</string>
+    <string name="acc_name">Ном ва насаб</string>
+    <string name="acc_phone">Иваз кардани рақами телефон</string>
+    <string name="acc_delete">Нест кардани ҳисоб</string>
+    <string name="acc_logout">Баромад аз ҳисоб</string>
+    <string name="acc_logout_confirm">Мутмаин ҳастед, ки мехоҳед бароед? Барои воридшавӣ бояд рақами телефон ва паролро аз нав ворид кунед.</string>
+    <string name="acc_logout_btn">Баромад</string>
+    <string name="btn_save">Захира кардан</string>
+    <string name="session_expired">Сессия анҷом ёфт</string>
+    <string name="error_occurred">Хатогӣ</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Чатҳо</string>
+    <string name="tab_updates">Навигариҳо</string>
+    <string name="tab_communities">Ҷамоатҳо</string>
+    <string name="tab_calls">Зангҳо</string>
+    <string name="menu_new_group">Гурӯҳи нав</string>
+    <string name="menu_new_channel">Канали нав</string>
+    <string name="menu_favorites">Дӯстдоштаҳо</string>
+    <string name="menu_read_all">Ҳамаро хондашуда қайд кардан</string>
+    <string name="menu_settings">Танзимотҳо</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Ҳоло чатҳо нест</string>
+    <string name="chats_empty_subtitle">Барои оғоз \"+\"-ро пахш кунед</string>
+    <string name="chats_nothing_found">Ҳеҷ чиз ёфт нашуд</string>
+    <string name="chat_mark_read">Хондашуда қайд кардан</string>
+    <string name="chat_delete">Нест кардани чат</string>
+    <string name="chat_block">Бастан</string>
+    <string name="chat_info">Маълумот</string>
+    <string name="chat_delete_confirm">Чат нест карда шавад?</string>
+    <string name="chat_delete_desc">Чат аз ин дастгоҳ ва сервер нест карда мешавад.</string>
+    <string name="chat_block_confirm">Баста шавад?</string>
+    <string name="chat_block_desc">Тамос наметавонад ба шумо нависад, занг занад ё ҳолати онлайнро бинад.</string>
+    <string name="chat_media_voice">🎤 Паёми овозӣ</string>
+    <string name="chat_media_image">🖼 Тасвир</string>
+    <string name="chat_media_video">🎥 Видео</string>
+    <string name="chat_media_doc">📎 Ҳуҷҷат</string>
+    <string name="chat_media_location">📍 Ҷойгиршавӣ</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">менависад...</string>
+    <string name="chat_online">онлайн</string>
+    <string name="chat_connecting">пайвастшавӣ...</string>
+    <string name="chat_profile">Профил</string>
+    <string name="chat_media_menu">Медиа</string>
+    <string name="chat_mute">Хомӯш кардан</string>
+    <string name="chat_unmute">Овозро фароҳам кардан</string>
+    <string name="chat_more">Бештар</string>
+    <string name="chat_export">Содироти чат</string>
+    <string name="chat_report">Шикоят кардан</string>
+    <string name="chat_block_btn">Бастан</string>
+    <string name="chat_unblock_btn">Кушодан</string>
+    <string name="chat_clear">Тоза кардани чат</string>
+    <string name="chat_add_list">Илова ба рӯйхат</string>
+    <string name="chat_loading">Боргирӣ...</string>
+    <string name="chat_no_messages">Паёмҳо нест</string>
+    <string name="chat_cancel_recording">← Бекор кардан</string>
+    <string name="chat_sending">Ирсол...</string>
+    <string name="chat_message_hint">Паём...</string>
+    <string name="chat_uploading_files">Боркунии файлҳо...</string>
+    <string name="chat_blocked_msg">Шумо ин тамосро бастед</string>
+    <string name="msg_deleted">Паём нест карда шуд</string>
+    <string name="msg_edited">таҳриршуда</string>
+    <string name="msg_forwarded">Аз %1$s фиристода шуд</string>
+    <string name="msg_play">Пахш кардан</string>
+    <string name="msg_pause">Таваққуф</string>
+    <string name="msg_file">Файл</string>
+    <string name="msg_location">Ҷойгиршавии ман</string>
+    <string name="msg_saved_to">Захира шуд: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Файлро захира карда нашуд</string>
+    <string name="msg_forwarded_to">Ба %1$d чат фиристода шуд</string>
+    <string name="chat_select_all">Ҳамаро интихоб кардан</string>
+    <string name="chat_edit_msg">Таҳрири паём</string>
+    <string name="chat_delete_msg">Паёмҳо нест карда шаванд?</string>
+    <string name="chat_delete_msg_desc">Нест карда мешавад: %1$d. Ин амалро бекор кардан мумкин нест.</string>
+    <string name="chat_forward">Фиристодан</string>
+    <string name="chat_forward_to">Фиристодан... (%1$d)</string>
+    <string name="chat_forward_btn">Фиристодан</string>
+    <string name="chat_export_title">Содироти чат</string>
+    <string name="chat_export_desc">%1$d паём содир карда мешавад.</string>
+    <string name="chat_export_path">Файл дар Download/MESA/Exports/ захира мешавад</string>
+    <string name="chat_export_btn">Содир кардан</string>
+    <string name="chat_export_success">Содир шуд: %1$s</string>
+    <string name="chat_export_error">Содир карда нашуд</string>
+    <string name="chat_mute_title">Хомӯш кардани огоҳиномаҳо</string>
+    <string name="chat_mute_1h">1 соат</string>
+    <string name="chat_mute_8h">8 соат</string>
+    <string name="chat_mute_1d">1 рӯз</string>
+    <string name="chat_mute_1w">1 ҳафта</string>
+    <string name="chat_mute_1m">1 моҳ</string>
+    <string name="chat_mute_always">Ҳамеша</string>
+    <string name="chat_clear_title">Чат тоза карда шавад?</string>
+    <string name="chat_clear_desc">Ҳамаи паёмҳо дар дастгоҳ нест карда мешаванд.</string>
+    <string name="chat_clear_btn">Тоза кардан</string>
+    <string name="chat_block_title">Баста шавад?</string>
+    <string name="chat_block_title_unblock">Кушода шавад?</string>
+    <string name="chat_block_desc_short">Шумо метавонед боз паёмҳоро қабул кунед.</string>
+    <string name="chat_block_desc_long">Тамос наметавонад ба шумо нависад.</string>
+    <string name="chat_block_confirm_btn">Бастан</string>
+    <string name="chat_unblock_confirm_btn">Кушодан</string>
+    <string name="chat_report_title">Шикоят кардан</string>
+    <string name="chat_report_desc">Шикоят ба дастгирии MESA фиристода мешавад.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">Таҳқир</string>
+    <string name="chat_report_reason_scam">Қаллобӣ</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Дигар</string>
+    <string name="chat_report_comment_hint">Шарҳ (ихтиёрӣ)</string>
+    <string name="chat_report_send">Ирсол</string>
+    <string name="chat_report_success">Шикоят ирсол шуд</string>
+    <string name="chat_report_error">Шикоят ирсол нашуд</string>
+    <string name="chat_search_hint">Ҷустуҷӯ</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Ҳоло зангҳо нест</string>
+    <string name="calls_nothing_found">Ҳеҷ чиз ёфт нашуд</string>
+    <string name="call_video_prefix">Видео</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Аздастрафта</string>
+    <string name="call_failed">Ноком</string>
+    <string name="call_declined">Радшуда</string>
+    <string name="call_answered">Ҷавоб дода шуд</string>
+    <string name="call_back">Занг задан</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Занг...</string>
+    <string name="call_status_incoming">Занги воридотӣ</string>
+    <string name="call_status_connecting">Пайвастшавӣ...</string>
+    <string name="call_status_declined">Рад шуд</string>
+    <string name="call_status_canceled">Бекор шуд</string>
+    <string name="call_status_missed">Аз даст рафт</string>
+    <string name="call_status_ended">Анҷом ёфт · %1$s</string>
+    <string name="call_decline_btn">Рад кардан</string>
+    <string name="call_answer_btn">Ҷавоб додан</string>
+    <string name="call_cancel_btn">Бекор кардан</string>
+    <string name="call_end_btn">Анҷом додан</string>
+    <string name="call_unknown_user">Корбар</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Профил</string>
+    <string name="profile_more">Бештар</string>
+    <string name="profile_online">онлайн</string>
+    <string name="profile_last_seen_recently">ба наздикӣ дида шуд</string>
+    <string name="profile_last_seen_just_now">ҳозир дида шуд</string>
+    <string name="profile_last_seen_mins">%1$d дақиқа пеш дида шуд</string>
+    <string name="profile_last_seen_at">дар %1$s дида шуд</string>
+    <string name="profile_call">Занг</string>
+    <string name="profile_video">Видео</string>
+    <string name="profile_search">Ҷустуҷӯ</string>
+    <string name="profile_media">Медиа, пайвандҳо ва ҳуҷҷатҳо</string>
+    <string name="profile_notifications">Огоҳиномаҳо</string>
+    <string name="profile_no_common_groups">Гурӯҳҳои умумӣ нест</string>
+    <string name="profile_create_group">Сохтани гурӯҳ бо тамос</string>
+    <string name="profile_add_to_groups">Илова ба гурӯҳҳо</string>
+    <string name="profile_add_favorites">Илова ба Дӯстдоштаҳо</string>
+    <string name="profile_add_list">Илова ба рӯйхат</string>
+    <string name="profile_clear_chat">Тоза кардани чат</string>
+    <string name="profile_block_user">Бастан: %1$s</string>
+    <string name="profile_unblock_user">Кушодан: %1$s</string>
+    <string name="profile_report_user">Шикоят аз %1$s</string>
+    <string name="profile_clear_chat_confirm">Чат тоза карда шавад?</string>
+    <string name="profile_clear_chat_desc">Ҳамаи паёмҳо дар ин чат нест карда мешаванд.</string>
+    <string name="profile_clear_btn">Тоза кардан</string>
+    <string name="profile_unblock_confirm">Тамос кушода шавад?</string>
+    <string name="profile_block_confirm">Тамос баста шавад?</string>
+    <string name="profile_unblock_desc">Шумо метавонед боз паёмҳоро қабул кунед.</string>
+    <string name="profile_block_desc">Тамос наметавонад ба шумо паём фиристад ё занг занад.</string>
+    <string name="profile_unblock_btn">Кушодан</string>
+    <string name="profile_block_btn">Бастан</string>
+    <string name="profile_report_title">Шикоят кардан</string>
+    <string name="profile_report_desc">Шикоят ба дастгирии MESA фиристода мешавад.</string>
+    <string name="profile_report_send">Ирсол</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Галерея</string>
+    <string name="attach_camera">Камера</string>
+    <string name="attach_video">Видео</string>
+    <string name="attach_file">Файл</string>
+    <string name="attach_location">Ҷойгиршавӣ</string>
+    <string name="attach_contact">Тамос</string>
+    <string name="attach_camera_toast">Камера тавассути галерея дастрас аст</string>
+    <string name="attach_sheet_gallery">Галерея</string>
+    <string name="attach_sheet_camera">Камера</string>
+    <string name="attach_sheet_video">Видео</string>
+    <string name="attach_sheet_file">Файл</string>
+    <string name="attach_sheet_location">Ҷойгиршавӣ</string>
+    <string name="attach_sheet_contact">Тамос</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Ҳоло ҷамоатҳо нест</string>
+    <string name="comm_empty_subtitle">Гурӯҳ ё каналро тавассути менюи болоӣ созед</string>
+    <string name="comm_nothing_found">Ҳеҷ чиз ёфт нашуд</string>
+    <string name="comm_members_count">%1$d аъзо</string>
+    <string name="comm_subscribers_count">%1$d обуначӣ</string>
+    <string name="comm_info">Маълумот</string>
+    <string name="comm_admin_only">Танҳо админҳо метавонанд нашр кунанд</string>
+    <string name="comm_selected_only">Танҳо аъзоёни интихобшуда метавонанд нависанд</string>
+    <string name="newchat_title">Интихоб</string>
+    <string name="newchat_contacts_count">%1$d тамос</string>
+    <string name="newchat_new_contact">Тамоси нав</string>
+    <string name="newchat_new_community">Ҷамоати нав</string>
+    <string name="newchat_invite">Дӯстро даъват кардан</string>
+    <string name="newchat_mesa_contacts">Тамосҳо дар MESA</string>
+    <string name="newchat_no_mesa_contacts">Тамосҳои MESA ҳоло нест</string>
+    <string name="newchat_all_contacts">Ҳамаи тамосҳо</string>
+    <string name="newchat_all_in_mesa">Ҳамаи тамосҳо аллакай дар MESA ҳастанд</string>
+    <string name="newchat_invite_btn">Даъват</string>
+    <string name="newchat_qr_invalid">Ин QR-коди MESA нест</string>
+    <string name="newchat_qr_added">Тамос илова шуд</string>
+    <string name="newchat_qr_exists">Тамос аллакай мавҷуд аст</string>
+    <string name="newchat_share_error">Мубодила карда нашуд</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Намуди зоҳирӣ</string>
+    <string name="appearance_wallpaper">Фони чат</string>
+    <string name="appearance_wallpaper_desc">Фон дар минтақаи паёмҳо</string>
+    <string name="appearance_theme">Мавзӯи барнома</string>
+    <string name="appearance_selected_theme">Мавзӯи интихобшуда: %1$s</string>
+    <string name="appearance_preview">Пешнамоиш</string>
+    <string name="appearance_settings">Танзимотҳо</string>
+    <string name="appearance_use_bg">Истифодаи фон</string>
+    <string name="appearance_pick_gallery">Интихоб аз галерея</string>
+    <string name="appearance_reset_bg">Барқарор кардани фон</string>
+    <string name="appearance_reset_bg_desc">Бозгашт ба ранги мавзӯъ</string>
+    <string name="appearance_use_bg_desc">Нишон додан дар минтақаи паёмҳо</string>
+    <string name="appearance_pick_first">Аввал фонро интихоб кунед</string>
+    <string name="appearance_custom_img">Тасвири фардӣ</string>
+    <string name="appearance_wallpaper_set">Фон насб шуд</string>
+    <string name="appearance_preview_msg">Чат чӣ гуна хоҳад буд</string>
+    <string name="appearance_sent_msg">Олӣ!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Нигоҳдорӣ</string>
+    <string name="data_mgmt">Идоракунии нигоҳдорӣ</string>
+    <string name="data_clear_cache">Тоза кардани кэш</string>
+    <string name="data_app_settings">Танзимоти барнома</string>
+    <string name="data_app_settings_desc">Иҷозатҳо, батарея, хотира</string>
+    <string name="data_auto_download">Боргирии худкори медиа</string>
+    <string name="data_auto_desc">Ҳама чизҳои қайдшуда ба таври худкор боргирӣ мешаванд. Паёмҳои овозӣ ҳамеша боргирӣ мешаванд.</string>
+    <string name="data_mobile">Трафики мобилӣ</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Дар роуминг</string>
+    <string name="data_none">Нест</string>
+    <string name="data_clear_cache_confirm">Кэш тоза карда шавад?</string>
+    <string name="data_clear_cache_desc">%1$s озод карда мешавад. Ин паёмҳо ё файлҳои медиаро нест намекунад.</string>
+    <string name="data_clear_btn">Тоза кардан</string>
+    <string name="data_occupied">аз ҷониби барнома ишғол шудааст</string>
+    <string name="data_by_category">Аз рӯи категория</string>
+    <string name="data_clear_all">Тоза кардани кэш ва маълумоти муваққатӣ</string>
+    <string name="data_clear_category_confirm">Тоза карда шавад?</string>
+    <string name="data_clear_category_desc">Мундариҷаи \"%1$s\" (%2$s) нест карда мешавад.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Кӯмак ва фикру мулоҳиза</string>
+    <string name="help_center">Маркази кӯмак</string>
+    <string name="help_center_desc">Кӯмак, фикру мулоҳиза, тамос бо мо</string>
+    <string name="help_terms">Шартҳо ва Сиёсати махфият</string>
+    <string name="help_report">Шикоят аз каналҳо</string>
+    <string name="help_about">Дар бораи барнома</string>
+    <string name="help_faq">Саволҳои маъмул</string>
+    <string name="help_feedback">Ирсоли фикру мулоҳиза</string>
+    <string name="help_feedback_desc">Ба мо нақл кунед, ки чӣ маъқул аст ё чӣ беҳтар кардан лозим аст.</string>
+    <string name="help_contact_hint">Тамос (email ё телефон)</string>
+    <string name="help_message_hint">Паём</string>
+    <string name="help_message_placeholder">Мушкилотро тавсиф кунед...</string>
+    <string name="help_send_btn">Ирсол</string>
+    <string name="help_thanks">✓ Ташаккур! Фикри шумо ирсол шуд.</string>
+    <string name="help_contact_direct">Тамоси мустақим</string>
+    <string name="help_support_email">Почтаи дастгирӣ</string>
+    <string name="help_version">Версия %1$s</string>
+    <string name="help_developed">Дар SHENSEL STUDIO таҳия шудааст</string>
+    <string name="help_empty_msg">Паём ворид кунед</string>
+    <string name="help_session_err">Сессия анҷом ёфт. Аз нав ворид шавед.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Огоҳиномаҳо</string>
+    <string name="notif_enable">Огоҳиномаҳо</string>
+    <string name="notif_enable_desc">Нишон додани огоҳиномаҳо дар бораи паёмҳои нав</string>
+    <string name="notif_sound">Овоз</string>
+    <string name="notif_sound_desc">Пахш кардани овоз ҳангоми паёми нав</string>
+    <string name="notif_sound_pick">Овози огоҳинома</string>
+    <string name="notif_vibe">Ларзиш</string>
+    <string name="notif_vibe_desc">Ларзиш ҳангоми паёми нав</string>
+    <string name="notif_preview">Нишон додани матн</string>
+    <string name="notif_preview_desc">Нишон додани матни паём дар огоҳинома</string>
+    <string name="notif_calls">Зангҳо</string>
+    <string name="notif_ringtone">Овози занг</string>
+    <string name="notif_vibe_on">Фаъол</string>
+    <string name="notif_vibe_off">Ғайрифаъол</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Махфият</string>
+    <string name="privacy_who_sees">Кӣ маълумоти шахсии маро мебинад</string>
+    <string name="privacy_last_seen">Охирин боздид &amp; онлайн</string>
+    <string name="privacy_profile_photo">Сурати профил</string>
+    <string name="privacy_info">Маълумот</string>
+    <string name="privacy_links">Пайвандҳо</string>
+    <string name="privacy_read_receipts">Ҳисоботи хондан</string>
+    <string name="privacy_read_receipts_desc">Агар хомӯш кунед, шумо наметавонед онҳоро фиристед ё қабул кунед.</string>
+    <string name="privacy_calls">Зангҳо</string>
+    <string name="privacy_calls_desc">Хомӯш кардани рақамҳои номаълум</string>
+    <string name="privacy_contacts">Тамосҳо</string>
+    <string name="privacy_contacts_desc">Ҳисобҳои басташуда</string>
+    <string name="privacy_everyone">Ҳама</string>
+    <string name="privacy_my_contacts">Тамосҳои ман</string>
+    <string name="privacy_nobody">Ҳеҷ кас</string>
+    <string name="privacy_mute_unknown">Хомӯш кардани номаълумҳо</string>
+    <string name="privacy_mute_unknown_desc">Овози зангҳо аз рақамҳои номаълум хомӯш карда мешавад.</string>
+    <string name="privacy_blocked_title">Тамосҳои басташуда</string>
+    <string name="privacy_blocked_empty">Тамосҳои басташуда нест</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Тамосҳои зуд-зуд</string>
+    <string name="updates_active_comms">Ҷамоатҳои фаъол</string>
+    <string name="updates_msg_count">%1$d паём</string>
+    <string name="updates_empty">Дар ин ҷо тамосҳои мубрам пайдо мешаванд</string>
+    <string name="updates_no_found">Ҳеҷ чиз ёфт нашуд</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Фиристодан...</string>
+    <string name="forward_title_count">Фиристодан... (%1$d)</string>
+    <string name="forward_btn">Фиристодан</string>
+    <string name="forward_not_found">Ҳеҷ чиз ёфт нашуд</string>
+    <string name="forward_community">Ҷамоат</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Медиа</string>
+    <string name="media_image">Тасвир</string>
+    <string name="media_video">Видео</string>
+    <string name="media_file">Файл</string>
+    <string name="media_error">Файл боргирӣ нашуд</string>
+    <string name="media_retry">Такрор кардан</string>
+    <string name="media_open">Кушодан</string>
+    <string name="media_open_error">Файл кушода нашуд</string>
+    <string name="media_no_media">Медиа ҳоло нест</string>
+    <string name="media_no_media_desc">Дар ин ҷо аксҳо, видеоҳо ва ҳуҷҷатҳо пайдо мешаванд</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Ирсол ба MESA</string>
+    <string name="share_sent">Ирсол шуд</string>
+    <string name="share_error">Хатогӣ: %1$s</string>
+    <string name="share_no_chats">Барои ирсол чатҳо нест</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Гурӯҳи нав</string>
+    <string name="create_new_channel">Канали нав</string>
+    <string name="create_type">Навъ</string>
+    <string name="create_group">Гурӯҳ</string>
+    <string name="create_channel">Канал</string>
+    <string name="create_title">Сарлавҳа *</string>
+    <string name="create_desc">Тавсиф (ихтиёрӣ)</string>
+    <string name="create_visibility">Намоиши аъзоён</string>
+    <string name="create_visibility_list">Рӯйхати аъзоён</string>
+    <string name="create_open">Кушод</string>
+    <string name="create_closed">Баста</string>
+    <string name="create_write">Кӣ метавонад нависад</string>
+    <string name="create_write_perm">Иҷозат</string>
+    <string name="create_all">Ҳамаи аъзоён</string>
+    <string name="create_admins">Танҳо админҳо</string>
+    <string name="create_selected">Аъзоёни интихобшуда</string>
+    <string name="create_members">Аъзоён (%1$d)</string>
+    <string name="create_subscribers">Обуначиён (%1$d)</string>
+    <string name="create_no_contacts">Тамосҳо ёфт нашуданд</string>
+    <string name="create_btn">Сохтан</string>
+    <string name="create_error">Хатогии сохтан</string>
+    <string name="create_choose_photo">Интихоби акс</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Канал</string>
+    <string name="comm_detail_group">Гурӯҳ</string>
+    <string name="comm_detail_edit">Таҳрир</string>
+    <string name="comm_detail_open_chat">Кушодани чат</string>
+    <string name="comm_detail_open_channel">Кушодани канал</string>
+    <string name="comm_detail_can_write">Шумо метавонед нависед</string>
+    <string name="comm_detail_admins_only">Танҳо админҳо метавонанд нависанд</string>
+    <string name="comm_detail_write_perm">Кӣ метавонад нависад</string>
+    <string name="comm_detail_visibility">Намоиш</string>
+    <string name="comm_detail_members">Аъзоён</string>
+    <string name="comm_detail_members_hidden">Рӯйхати аъзоён пинҳон аст</string>
+    <string name="comm_detail_add_members">Илова кардани аъзоён</string>
+    <string name="comm_detail_add_subscribers">Илова кардани обуначиён</string>
+    <string name="comm_detail_remove">Хориҷ кардан</string>
+    <string name="comm_detail_delete">Нест кардани ҷамоат</string>
+    <string name="comm_detail_leave">Тарк кардани ҷамоат</string>
+    <string name="comm_detail_delete_confirm">Ҷамоат нест карда шавад?</string>
+    <string name="comm_detail_delete_desc">Ҳамаи паёмҳо ва аъзоён нест карда мешаванд.</string>
+    <string name="comm_detail_leave_confirm">Ҷамоатро тарк кунед?</string>
+    <string name="comm_detail_leave_desc">Шумо дигар паёмҳои ин ҷамоатро дида наметавонед.</string>
+    <string name="comm_detail_leave_btn">Тарк кардан</string>
+    <string name="comm_detail_role_owner">Соҳиб</string>
+    <string name="comm_detail_role_admin">Администратор</string>
+    <string name="comm_detail_role_member">Аъзо</string>
+    <string name="comm_detail_role_subscriber">Обуначӣ</string>
+    <string name="comm_detail_verification">Тасдиқ</string>
+    <string name="comm_detail_verified">Канали расмӣ</string>
+    <string name="comm_detail_req_ver">Дархости мақоми расмӣ</string>
+    <string name="comm_detail_ver_pending">Дар баррасӣ</string>
+    <string name="comm_detail_ver_rejected">Рад шуд — барои аз нав фиристодан зер кунед</string>
+    <string name="comm_detail_ver_confirmed">Тасдиқ шуд</string>
+    <string name="comm_detail_edit_title">Таҳрир</string>
+    <string name="comm_detail_edit_name">Ном</string>
+    <string name="comm_detail_edit_desc_hint">Тавсиф</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Дӯстдоштаҳо</string>
+    <string name="favorites_empty">Дар дӯстдоштаҳо ҳоло чизе нест</string>
+    <string name="favorites_person">Шахс</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Рӯйхатҳо</string>
+    <string name="lists_empty">Рӯйхат холӣ аст</string>
+    <string name="lists_empty_desc">Ба ин рӯйхат чатҳоро илова кунед</string>
+    <string name="lists_items_count">%1$d элемент</string>
+    <string name="lists_add_to">Илова ба рӯйхат</string>
+    <string name="lists_no_custom">Шумо ҳоло рӯйхатҳои шахсӣ надоред. Рӯйхатро дар Танзимот → Рӯйхатҳо созед.</string>
+    <string name="lists_select_lists">Интихоби рӯйхатҳо</string>
+    <string name="lists_edit">Таҳрир</string>
+    <string name="lists_list_filter_desc">Ҳар рӯйхати сохтаи шумо дар болои варақаи \"Чатҳо\" филтр мешавад.</string>
+    <string name="lists_create_custom">Сохтани рӯйхати фардӣ</string>
+    <string name="lists_your_lists">Рӯйхатҳои шумо</string>
+    <string name="lists_available_presets">Танзимоти пешфарз</string>
+    <string name="lists_preset_desc">Агар яке аз рӯйхатҳои пешфарзро нест кунед, он дар ин ҷо дастрас хоҳад буд.</string>
+    <string name="lists_click_to_restore">Барои барқарор кардан зер кунед</string>
+    <string name="lists_new_list">Рӯйхати нав</string>
+    <string name="lists_enter_name_desc">Номи рӯйхатро ворид кунед. Масалан: \"Кор\", \"Оила\".</string>
+    <string name="lists_name">Ном</string>
+    <string name="lists_too_short">Ном хеле кӯтоҳ аст</string>
+    <string name="lists_create_btn">Сохтан</string>
+    <string name="lists_preset">Пешфарз</string>
+    <string name="lists_empty_subtitle">Рӯйхат холӣ аст</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">QR-коди ман</string>
+    <string name="qr_show_to_add">Барои илова шудан ба MESA ин QR-кодро нишон диҳед</string>
+    <string name="qr_failed">QR-код сохта нашуд</string>
+    <string name="qr_name">Ном</string>
+    <string name="qr_phone">Телефон</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Нишон дода нашудааст</string>
+    <string name="qr_code_desc">QR-код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Суроғаи сервер</string>
+    <string name="login_username">Номи корбар</string>
+    <string name="login_password">Парол</string>
+    <string name="login_btn">Ворид шудан</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Тасдиқ</string>
+    <string name="verify_req_title">Дархости тасдиқ</string>
+    <string name="verify_req_desc">Формаро пур кунед ва барои \"%1$s\" ҳуҷҷатҳоро замима кунед.</string>
+    <string name="verify_contact">Тамос</string>
+    <string name="verify_contact_hint">Телефон ё email</string>
+    <string name="verify_reason">Сабаб</string>
+    <string name="verify_reason_hint">Чаро канал/ҷамоат бояд тасдиқ шавад</string>
+    <string name="verify_docs">Ҳуҷҷатҳо (то %1$d, ҳар кадоме то %2$s)</string>
+    <string name="verify_attach">Замима кардани ҳуҷҷат</string>
+    <string name="verify_submit">Ирсоли дархост</string>
+    <string name="verify_pending_title">Дархост дар баррасӣ аст</string>
+    <string name="verify_pending_desc">Мо ҳуҷҷатҳоро баррасӣ мекунем ва ба зудӣ ҷавоб медиҳем.</string>
+    <string name="verify_docs_attached">Ҳуҷҷатҳои замимашуда: %1$d</string>
+    <string name="verify_approved_title">Ҷамоат тасдиқ шуд</string>
+    <string name="verify_approved_desc">Табрик мекунем!</string>
+    <string name="verify_rejected_title">Дархост рад шуд</string>
+    <string name="verify_rejected_desc">Дархост рад шуд. Ҳуҷҷатҳоро тафтиш кунед ва аз нав кӯшиш кунед.</string>
+    <string name="verify_resubmit">Аз нав фиристодан</string>
+    <string name="verify_contact_err">Тамосро нишон диҳед</string>
+    <string name="verify_reason_err">Сабабро тавсиф кунед</string>
+    <string name="verify_submit_err">Дархост ирсол нашуд</string>
+    <string name="verify_docs_err">Дархост ирсол шуд, аммо %1$d ҳуҷҷат боргирӣ нашуд</string>
+    <string name="verify_submit_ok">Дархост ирсол шуд</string>
+    <string name="verify_file_too_large">%1$s: аз %2$s калонтар аст</string>
+    <string name="btn_cancel">Бекор кардан</string>
+<string name="btn_ok">OK</string>
+<string name="btn_delete">Нест кардан</string>
+<string name="qr_scan_title">Сканери QR-код</string>
+<string name="qr_scan_hint">Ба QR-коди MESA нигаҳ доред</string>
+<string name="qr_scan_frame">QR-кодро дар тирезаи камера ҷойгир кунед</string>
+    <string name="about_terms">Шартҳои истифода</string>
+<string name="about_pd">Сиёсати маълумоти шахсӣ</string>
+<string name="about_privacy">Сиёсати махфият</string>
+    <string name="update_dialog_title">Навсозӣ дастрас аст</string>
+<string name="update_dialog_message">Версияи нави барнома дастрас аст:%1$s\n\nМо тавсия медиҳем, ки барои кори устувор навсозӣ кунед</string>
+<string name="update_dialog_downloading">Боргирӣ: %1$d%%</string>
+<string name="update_dialog_btn_update">Боргирӣ ва насб</string>
+<string name="update_dialog_btn_later">Баъдтар</string>
+<string name="crash_dialog_title">Хатои барнома</string>
+    <string name="settings_language">Забон</string>
+<string name="settings_language_desc">Забони барномаро тағир диҳед</string>
+</resources>

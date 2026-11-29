@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">မလုပ်တော့ပါ</string>
+    <string name="common_delete">ဖျက်မည်</string>
+    <string name="common_close">ပိတ်မည်</string>
+    <string name="common_search">ရှာဖွေမည်</string>
+    <string name="common_yesterday">မနေ့က</string>
+    <string name="common_today">ယနေ့</string>
+    <string name="common_no_messages">မက်ဆေ့ချ်မရှိပါ</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">သိမ်းမည်</string>
+    <string name="common_error">အမှား</string>
+    <string name="common_loading">ဖွင့်နေသည်...</string>
+    <string name="common_back">နောက်သို့</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">အကောင့်သို့ ဝင်ရောက်ရန်</string>
+    <string name="auth_register_subtitle">အကောင့်ဖန်တီးရန်</string>
+    <string name="auth_forgot_subtitle">စကားဝှက် ပြန်လည်ရယူရန်</string>
+    <string name="auth_tab_phone">ဖုန်း</string>
+    <string name="auth_tab_email">အီးမေးလ်</string>
+    <string name="auth_first_name">နာမည်</string>
+    <string name="auth_last_name">မျိုးနွယ်အမည်</string>
+    <string name="auth_password">စကားဝှက် (အနည်းဆုံး %1$d လုံး)</string>
+    <string name="auth_new_password">စကားဝှက်အသစ် (အနည်းဆုံး %1$d လုံး)</string>
+    <string name="auth_phone_number">ဖုန်းနံပါတ်</string>
+    <string name="auth_reset_phone">ပြန်လည်သတ်မှတ်ရန် နံပါတ်</string>
+    <string name="auth_login_btn">ဝင်ရောက်မည်</string>
+    <string name="auth_register_btn">မှတ်ပုံတင်မည်</string>
+    <string name="auth_get_code_btn">ကုဒ်ရယူမည်</string>
+    <string name="auth_change_pass_btn">စကားဝှက်ပြောင်းမည်</string>
+    <string name="auth_or">သို့မဟုတ်</string>
+    <string name="auth_google_login">Google ဖြင့် ဝင်ရောက်မည်</string>
+    <string name="auth_google_register">Google ဖြင့် မှတ်ပုံတင်မည်</string>
+    <string name="auth_forgot_pass">စကားဝှက် မေ့နေပါသလား？</string>
+    <string name="auth_no_account">အကောင့်မရှိဘူးလား？ မှတ်ပုံတင်မည်</string>
+    <string name="auth_have_account">အကောင့်ရှိပြီးသားလား？ ဝင်ရောက်မည်</string>
+    <string name="auth_back_to_login">ဝင်ရောက်ရန်သို့ ပြန်သွားမည်</string>
+    <string name="auth_terms_text">ကျွန်ုပ် သဘောတူပါသည် </string>
+    <string name="auth_terms_link">အသုံးပြုခြင်းဆိုင်ရာ စည်းကမ်းချက်များ</string>
+    <string name="auth_privacy_link">ကိုယ်ရေးကိုယ်တာ မူဝါဒ</string>
+    <string name="auth_and">နှင့်</string>
+    <string name="auth_pd_link">ကိုယ်ရေးအချက်အလက် မူဝါဒ</string>
+    <string name="auth_legal_info">ဥပဒေရေးရာ အချက်အလက်</string>
+    <string name="auth_terms_short">စည်းကမ်း</string>
+    <string name="auth_pd_short">ကိုယ်ရေးအချက်အလက်</string>
+    <string name="auth_privacy_short">ကိုယ်ရေးကိုယ်တာ</string>
+    <string name="select_country">နိုင်ငံ ရွေးချယ်ပါ</string>
+    <string name="search">ရှာဖွေမည်...</string>
+    <string name="close">ပိတ်မည်</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ဆက်တင်များ</string>
+    <string name="settings_account">အကောင့်</string>
+    <string name="settings_account_desc">လုံခြုံရေး အသိပေးချက်များ၊ နံပါတ်ပြောင်းရန်</string>
+    <string name="settings_privacy">ကိုယ်ရေးကိုယ်တာ</string>
+    <string name="settings_privacy_desc">ပိတ်ထားသော အကောင့်များ၊ ပျောက်ကွယ်သော မက်ဆေ့ချ်များ</string>
+    <string name="settings_lists">စာရင်းများ</string>
+    <string name="settings_lists_desc">ဆက်သွယ်ရန်စာရင်းနှင့် အဖွဲ့များ စီမံရန်</string>
+    <string name="settings_appearance">အသွင်အပြင်</string>
+    <string name="settings_appearance_desc">ချတ်အပြင်အဆင်၊ အက်ပ်အိုင်ကွန်</string>
+    <string name="settings_notifications">အသိပေးချက်များ</string>
+    <string name="settings_notifications_desc">မက်ဆေ့ချ်၊ အဖွဲ့နှင့် ခေါ်ဆိုမှု အသံများ</string>
+    <string name="settings_data">ဒေတာနှင့် သိုလှောင်မှု</string>
+    <string name="settings_data_desc">ကွန်ရက်အသုံးပြုမှု၊ အလိုအလျောက် ဒေါင်းလုဒ်</string>
+    <string name="settings_help">အကူအညီနှင့် တုံ့ပြန်ချက်</string>
+    <string name="settings_help_desc">အကူအညီစင်တာ၊ ဆက်သွယ်ရန်</string>
+    <string name="settings_version">ဗားရှင်း %1$s</string>
+    <string name="settings_user_fallback">MESA အသုံးပြုသူ</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">အကောင့်မျှဝေမည်</string>
+    <string name="acc_email">အီးမေးလ်</string>
+    <string name="acc_name">နာမည်နှင့် မျိုးနွယ်အမည်</string>
+    <string name="acc_phone">ဖုန်းနံပါတ်ပြောင်းမည်</string>
+    <string name="acc_delete">အကောင့်ဖျက်မည်</string>
+    <string name="acc_logout">ထွက်မည်</string>
+    <string name="acc_logout_confirm">ထွက်ရန် သေချာပါသလား？ ပြန်လည်ဝင်ရောက်ရန် ဖုန်းနံပါတ်နှင့် စကားဝှက်ကို ထပ်မံထည့်သွင်းရပါမည်။</string>
+    <string name="acc_logout_btn">ထွက်မည်</string>
+    <string name="btn_save">သိမ်းမည်</string>
+    <string name="session_expired">ဆက်ရှင် သက်တမ်းကုန်သွားပါပြီ</string>
+    <string name="error_occurred">အမှား</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">ချတ်များ</string>
+    <string name="tab_updates">အပ်ဒိတ်များ</string>
+    <string name="tab_communities">ကွန်မြူနီတီများ</string>
+    <string name="tab_calls">ခေါ်ဆိုမှုများ</string>
+    <string name="menu_new_group">အဖွဲ့အသစ်</string>
+    <string name="menu_new_channel">ချန်နယ်အသစ်</string>
+    <string name="menu_favorites">အကြိုက်ဆုံးများ</string>
+    <string name="menu_read_all">အားလုံးကို ဖတ်ပြီးဟု မှတ်သားမည်</string>
+    <string name="menu_settings">ဆက်တင်များ</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">ချတ် မရှိသေးပါ</string>
+    <string name="chats_empty_subtitle">စတင်ရန် «+» ကို နှိပ်ပါ</string>
+    <string name="chats_nothing_found">မတွေ့ပါ</string>
+    <string name="chat_mark_read">ဖတ်ပြီးဟု မှတ်သားမည်</string>
+    <string name="chat_delete">ချတ်ဖျက်မည်</string>
+    <string name="chat_block">ပိတ်မည်</string>
+    <string name="chat_info">အချက်အလက်</string>
+    <string name="chat_delete_confirm">ချတ်ကို ဖျက်မည်လား？</string>
+    <string name="chat_delete_desc">ဤစက်ပစ္စည်းနှင့် ဆာဗာပေါ်ရှိ ချတ်ကို ဖျက်ပါမည်။</string>
+    <string name="chat_block_confirm">ပိတ်မည်လား？</string>
+    <string name="chat_block_desc">ဆက်သွယ်ရန်စာရင်းမှ သင့်ထံ မက်ဆေ့ချ်ပို့ခြင်း၊ ခေါ်ဆိုခြင်းနှင့် သင့် «အွန်လိုင်း» အခြေအနေကို ကြည့်ခြင်း မပြုနိုင်တော့ပါ။</string>
+    <string name="chat_media_voice">🎤 အသံမက်ဆေ့ချ်</string>
+    <string name="chat_media_image">🖼 ပုံ</string>
+    <string name="chat_media_video">🎥 ဗီဒီယို</string>
+    <string name="chat_media_doc">📎 စာရွက်စာတမ်း</string>
+    <string name="chat_media_location">📍 တည်နေရာ</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">ရိုက်နေသည်...</string>
+    <string name="chat_online">အွန်လိုင်း</string>
+    <string name="chat_connecting">ချိတ်ဆက်နေသည်...</string>
+    <string name="chat_profile">ပရိုဖိုင်</string>
+    <string name="chat_media_menu">မီဒီယာ</string>
+    <string name="chat_mute">အသံပိတ်မည်</string>
+    <string name="chat_unmute">အသံပြန်ဖွင့်မည်</string>
+    <string name="chat_more">နောက်ထပ်</string>
+    <string name="chat_export">ချတ် ထုတ်ယူမည်</string>
+    <string name="chat_report">သတင်းပို့မည်</string>
+    <string name="chat_block_btn">ပိတ်မည်</string>
+    <string name="chat_unblock_btn">ပိတ်ခြင်းမှ ပြန်ဖွင့်မည်</string>
+    <string name="chat_clear">ချတ် ရှင်းမည်</string>
+    <string name="chat_add_list">စာရင်းထဲ ထည့်မည်</string>
+    <string name="chat_loading">ဖွင့်နေသည်...</string>
+    <string name="chat_no_messages">မက်ဆေ့ချ် မရှိပါ</string>
+    <string name="chat_cancel_recording">← မလုပ်တော့ပါ</string>
+    <string name="chat_sending">ပို့နေသည်...</string>
+    <string name="chat_message_hint">မက်ဆေ့ချ်...</string>
+    <string name="chat_uploading_files">ဖိုင်များ တင်နေသည်...</string>
+    <string name="chat_blocked_msg">ဤဆက်သွယ်ရန်စာရင်းကို သင်ပိတ်ထားသည်</string>
+    <string name="msg_deleted">မက်ဆေ့ချ် ဖျက်လိုက်ပါပြီ</string>
+    <string name="msg_edited">ပြင်ဆင်ပြီး</string>
+    <string name="msg_forwarded">%1$s ထံမှ ပေးပို့သည်</string>
+    <string name="msg_play">ဖွင့်မည်</string>
+    <string name="msg_pause">ခေတ္တရပ်မည်</string>
+    <string name="msg_file">ဖိုင်</string>
+    <string name="msg_location">ကျွန်ုပ်၏ တည်နေရာ</string>
+    <string name="msg_saved_to">သိမ်းဆည်းပြီး: Download/MESA/%1$s</string>
+    <string name="msg_save_error">ဖိုင်ကို သိမ်း၍ မရပါ</string>
+    <string name="msg_forwarded_to">ချတ် %1$d ခုသို့ ပေးပို့ပြီး</string>
+    <string name="chat_select_all">အားလုံး ရွေးမည်</string>
+    <string name="chat_edit_msg">မက်ဆေ့ချ် ပြင်မည်</string>
+    <string name="chat_delete_msg">မက်ဆေ့ချ်များ ဖျက်မည်လား？</string>
+    <string name="chat_delete_msg_desc">ဖျက်မည့်အရာ: %1$d။ ဤလုပ်ဆောင်ချက်ကို ပြန်လည်ပြင်ဆင်၍ မရပါ။</string>
+    <string name="chat_forward">ပေးပို့မည်</string>
+    <string name="chat_forward_to">ပေးပို့မည့်သူ... (%1$d)</string>
+    <string name="chat_forward_btn">ပေးပို့မည်</string>
+    <string name="chat_export_title">ချတ် ထုတ်ယူမည်</string>
+    <string name="chat_export_desc">မက်ဆေ့ချ် %1$d ခုကို ထုတ်ယူပါမည်။</string>
+    <string name="chat_export_path">ဖိုင်ကို Download/MESA/Exports/ တွင် သိမ်းပါမည်</string>
+    <string name="chat_export_btn">ထုတ်ယူမည်</string>
+    <string name="chat_export_success">ထုတ်ယူပြီး: %1$s</string>
+    <string name="chat_export_error">ထုတ်ယူ၍ မရပါ</string>
+    <string name="chat_mute_title">အသိပေးချက်များ ပိတ်မည်</string>
+    <string name="chat_mute_1h">၁ နာရီ</string>
+    <string name="chat_mute_8h">၈ နာရီ</string>
+    <string name="chat_mute_1d">၁ ရက်</string>
+    <string name="chat_mute_1w">၁ ပတ်</string>
+    <string name="chat_mute_1m">၁ လ</string>
+    <string name="chat_mute_always">အမြဲ</string>
+    <string name="chat_clear_title">ချတ်ကို ရှင်းမည်လား？</string>
+    <string name="chat_clear_desc">မက်ဆေ့ချ်အားလုံးကို စက်တွင်း၌ ဖျက်ပါမည်။</string>
+    <string name="chat_clear_btn">ရှင်းမည်</string>
+    <string name="chat_block_title">ပိတ်မည်လား？</string>
+    <string name="chat_block_title_unblock">ပိတ်ခြင်းမှ ပြန်ဖွင့်မည်လား？</string>
+    <string name="chat_block_desc_short">သင် မက်ဆေ့ချ်များ ပြန်လည်လက်ခံနိုင်ပါမည်။</string>
+    <string name="chat_block_desc_long">ဆက်သွယ်ရန်စာရင်းမှ သင့်ထံ မက်ဆေ့ချ် ပို့နိုင်မည် မဟုတ်ပါ။</string>
+    <string name="chat_block_confirm_btn">ပိတ်မည်</string>
+    <string name="chat_unblock_confirm_btn">ပြန်ဖွင့်မည်</string>
+    <string name="chat_report_title">သတင်းပို့မည်</string>
+    <string name="chat_report_desc">သတင်းပို့ချက်ကို MESA ပံ့ပိုးကူညီရေးသို့ ပို့ပါမည်။ ကျွန်ုပ်တို့ အကောင့်ကို စစ်ဆေးပါမည်။</string>
+    <string name="chat_report_reason_spam">စပామ်</string>
+    <string name="chat_report_reason_abuse">စော်ကားခြင်း</string>
+    <string name="chat_report_reason_scam">လိမ်လည်ခြင်း</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">အခြား</string>
+    <string name="chat_report_comment_hint">မှတ်ချက် (ရွေးချယ်နိုင်)</string>
+    <string name="chat_report_send">ပို့မည်</string>
+    <string name="chat_report_success">သတင်းပို့ချက် ပို့ပြီးပါပြီ</string>
+    <string name="chat_report_error">သတင်းပို့ချက် ပို့၍ မရပါ</string>
+    <string name="chat_search_hint">ရှာဖွေမည်</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">ခေါ်ဆိုမှု မရှိသေးပါ</string>
+    <string name="calls_nothing_found">မတွေ့ပါ</string>
+    <string name="call_video_prefix">ဗီဒီယို</string>
+    <string name="call_audio_prefix">အသံ</string>
+    <string name="call_missed">မဖြေဆိုခဲ့</string>
+    <string name="call_failed">မအောင်မြင်ပါ</string>
+    <string name="call_declined">ငြင်းပယ်ခဲ့သည်</string>
+    <string name="call_answered">ဖြေဆိုခဲ့သည်</string>
+    <string name="call_back">ပြန်ခေါ်မည်</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">ခေါ်ဆိုနေသည်...</string>
+    <string name="call_status_incoming">ခေါ်ဆိုမှု ဝင်လာသည်</string>
+    <string name="call_status_connecting">ချိတ်ဆက်နေသည်...</string>
+    <string name="call_status_declined">ငြင်းပယ်ခဲ့သည်</string>
+    <string name="call_status_canceled">ပယ်ဖျက်ခဲ့သည်</string>
+    <string name="call_status_missed">မဖြေဆိုခဲ့</string>
+    <string name="call_status_ended">ပြီးဆုံး · %1$s</string>
+    <string name="call_decline_btn">ငြင်းပယ်မည်</string>
+    <string name="call_answer_btn">ဖြေဆိုမည်</string>
+    <string name="call_cancel_btn">မလုပ်တော့ပါ</string>
+    <string name="call_end_btn">အဆုံးသတ်မည်</string>
+    <string name="call_unknown_user">အသုံးပြုသူ</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">ပရိုဖိုင်</string>
+    <string name="profile_more">နောက်ထပ်</string>
+    <string name="profile_online">အွန်လိုင်း</string>
+    <string name="profile_last_seen_recently">မကြာသေးမီက မြင်ခဲ့ရသည်</string>
+    <string name="profile_last_seen_just_now">ယခုလေးတင် မြင်ခဲ့ရသည်</string>
+    <string name="profile_last_seen_mins">လွန်ခဲ့သော %1$d မိနစ်က မြင်ခဲ့ရသည်</string>
+    <string name="profile_last_seen_at">%1$s တွင် မြင်ခဲ့ရသည်</string>
+    <string name="profile_call">ခေါ်ဆိုမည်</string>
+    <string name="profile_video">ဗီဒီယို</string>
+    <string name="profile_search">ရှာဖွေမည်</string>
+    <string name="profile_media">မီဒီယာ၊ လင့်ခ်များနှင့် စာရွက်စာတမ်းများ</string>
+    <string name="profile_notifications">အသိပေးချက်များ</string>
+    <string name="profile_no_common_groups">တူညီသော အဖွဲ့များ မရှိပါ</string>
+    <string name="profile_create_group">ဆက်သွယ်ရန်စာရင်းနှင့် အဖွဲ့ဖန်တီးမည်</string>
+    <string name="profile_add_to_groups">အဖွဲ့များသို့ ထည့်မည်</string>
+    <string name="profile_add_favorites">အကြိုက်ဆုံးသို့ ထည့်မည်</string>
+    <string name="profile_add_list">စာရင်းထဲ ထည့်မည်</string>
+    <string name="profile_clear_chat">ချတ် ရှင်းမည်</string>
+    <string name="profile_block_user">ပိတ်မည်: %1$s</string>
+    <string name="profile_unblock_user">ပြန်ဖွင့်မည်: %1$s</string>
+    <string name="profile_report_user">%1$s ကို သတင်းပို့မည်</string>
+    <string name="profile_clear_chat_confirm">ချတ်ကို ရှင်းမည်လား？</string>
+    <string name="profile_clear_chat_desc">ဤချတ်ရှိ မက်ဆေ့ချ်အားလုံး ဖျက်ပါမည်။</string>
+    <string name="profile_clear_btn">ရှင်းမည်</string>
+    <string name="profile_unblock_confirm">ဆက်သွယ်ရန်စာရင်းကို ပြန်ဖွင့်မည်လား？</string>
+    <string name="profile_block_confirm">ဆက်သွယ်ရန်စာရင်းကို ပိတ်မည်လား？</string>
+    <string name="profile_unblock_desc">သင် မက်ဆေ့ချ်များ ပြန်လည်လက်ခံနိုင်ပါမည်။</string>
+    <string name="profile_block_desc">ဆက်သွယ်ရန်စာရင်းမှ သင့်ထံ မက်ဆေ့ချ်ပို့ခြင်းနှင့် ခေါ်ဆိုခြင်း မပြုနိုင်ပါ။</string>
+    <string name="profile_unblock_btn">ပြန်ဖွင့်မည်</string>
+    <string name="profile_block_btn">ပိတ်မည်</string>
+    <string name="profile_report_title">သတင်းပို့မည်</string>
+    <string name="profile_report_desc">သတင်းပို့ချက်ကို MESA ပံ့ပိုးကူညီရေးသို့ ပို့ပါမည်။ စည်းကမ်းချက်များ ချိုးဖောက်မှုအတွက် အကောင့်ကို စစ်ဆေးပါမည်။</string>
+    <string name="profile_report_send">ပို့မည်</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">ဓာတ်ပုံပြခန်း</string>
+    <string name="attach_camera">ကင်မရာ</string>
+    <string name="attach_video">ဗီဒီယို</string>
+    <string name="attach_file">ဖိုင်</string>
+    <string name="attach_location">တည်နေရာ</string>
+    <string name="attach_contact">ဆက်သွယ်ရန်စာရင်း</string>
+    <string name="attach_camera_toast">ကင်မရာကို ဓာတ်ပုံပြခန်းမှတဆင့် အသုံးပြုနိုင်ပါသည်</string>
+    <string name="attach_sheet_gallery">ဓာတ်ပုံပြခန်း</string>
+    <string name="attach_sheet_camera">ကင်မရာ</string>
+    <string name="attach_sheet_video">ဗီဒီယို</string>
+    <string name="attach_sheet_file">ဖိုင်</string>
+    <string name="attach_sheet_location">တည်နေရာ</string>
+    <string name="attach_sheet_contact">ဆက်သွယ်ရန်စာရင်း</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">ကွန်မြူနီတီ မရှိသေးပါ</string>
+    <string name="comm_empty_subtitle">အပေါ်ရှိ မီနူးမှ အဖွဲ့ သို့မဟုတ် ချန်နယ် ဖန်တီးပါ</string>
+    <string name="comm_nothing_found">မတွေ့ပါ</string>
+    <string name="comm_members_count">အဖွဲ့ဝင် %1$d ဦး</string>
+    <string name="comm_subscribers_count">စာရင်းသွင်း %1$d ဦး</string>
+    <string name="comm_info">အချက်အလက်</string>
+    <string name="comm_admin_only">စီမံခန့်ခွဲသူများသာ ပို့စ်တင်နိုင်သည်</string>
+    <string name="comm_selected_only">ရွေးချယ်ထားသူများသာ စာရေးနိုင်သည်</string>
+    <string name="newchat_title">ရွေးချယ်မည်</string>
+    <string name="newchat_contacts_count">ဆက်သွယ်ရန်စာရင်း %1$d ခု</string>
+    <string name="newchat_new_contact">ဆက်သွယ်ရန်စာရင်းအသစ်</string>
+    <string name="newchat_new_community">ကွန်မြူနီတီအသစ်</string>
+    <string name="newchat_invite">သူငယ်ချင်းကို ဖိတ်ခေါ်မည်</string>
+    <string name="newchat_mesa_contacts">MESA ရှိ ဆက်သွယ်ရန်စာရင်းများ</string>
+    <string name="newchat_no_mesa_contacts">MESA တွင် ဆက်သွယ်ရန်စာရင်း မရှိသေးပါ</string>
+    <string name="newchat_all_contacts">ဆက်သွယ်ရန်စာရင်းအားလုံး</string>
+    <string name="newchat_all_in_mesa">ဆက်သွယ်ရန်စာရင်းအားလုံး MESA တွင် ရှိပြီးဖြစ်သည်</string>
+    <string name="newchat_invite_btn">ဖိတ်ခေါ်မည်</string>
+    <string name="newchat_qr_invalid">ဤသည် MESA QR ကုဒ် မဟုတ်ပါ</string>
+    <string name="newchat_qr_added">ဆက်သွယ်ရန်စာရင်း ထည့်ပြီးပါပြီ</string>
+    <string name="newchat_qr_exists">ဆက်သွယ်ရန်စာရင်း ရှိပြီးဖြစ်သည်</string>
+    <string name="newchat_share_error">မျှဝေ၍ မရပါ</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">အသွင်အပြင်</string>
+    <string name="appearance_wallpaper">ချတ် နောက်ခံ</string>
+    <string name="appearance_wallpaper_desc">မက်ဆေ့ချ်ဧရိယာရှိ နောက်ခံ</string>
+    <string name="appearance_theme">အက်ပ် အပြင်အဆင်</string>
+    <string name="appearance_selected_theme">ရွေးချယ်ထားသော အပြင်အဆင်: %1$s</string>
+    <string name="appearance_preview">ကြိုတင်ကြည့်ရှုမည်</string>
+    <string name="appearance_settings">ဆက်တင်များ</string>
+    <string name="appearance_use_bg">နောက်ခံကို အသုံးပြုမည်</string>
+    <string name="appearance_pick_gallery">ဓာတ်ပုံပြခန်းမှ ရွေးမည်</string>
+    <string name="appearance_reset_bg">နောက်ခံကို ပြန်လည်သတ်မှတ်မည်</string>
+    <string name="appearance_reset_bg_desc">အပြင်အဆင် အရောင်သို့ ပြန်သွားမည်</string>
+    <string name="appearance_use_bg_desc">မက်ဆေ့ချ်ဧရိယာတွင် ပြသမည်</string>
+    <string name="appearance_pick_first">နောက်ခံကို အရင်ရွေးပါ</string>
+    <string name="appearance_custom_img">စိတ်ကြိုက်ပုံ</string>
+    <string name="appearance_wallpaper_set">နောက်ခံ သတ်မှတ်ပြီးပါပြီ</string>
+    <string name="appearance_preview_msg">ချတ် မည်သို့ပေါ်မည်</string>
+    <string name="appearance_sent_msg">အလွန်ကောင်း!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">သိုလှောင်မှု</string>
+    <string name="data_mgmt">သိုလှောင်မှု စီမံမည်</string>
+    <string name="data_clear_cache">ကက်ရှ် ရှင်းမည်</string>
+    <string name="data_app_settings">အက်ပ် ဆက်တင်များ</string>
+    <string name="data_app_settings_desc">ခွင့်ပြုချက်များ၊ ဘက်ထရီ၊ မမ်မိုရီ (စနစ်မီနူး)</string>
+    <string name="data_auto_download">မီဒီယာ အလိုအလျောက် ဒေါင်းလုဒ်</string>
+    <string name="data_auto_desc">အမှတ်ခြစ်ထားသမျှကို အက်ပ်ကက်ရှ်သို့ အလိုအလျောက် ဒေါင်းလုဒ်လုပ်ပါမည်။ အသံမက်ဆေ့ချ်များကို အမြဲ ဒေါင်းလုဒ်လုပ်ပါသည်။</string>
+    <string name="data_mobile">မိုဘိုင်းဒေတာ</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">ရိုမင်း</string>
+    <string name="data_none">မရှိ</string>
+    <string name="data_clear_cache_confirm">ကက်ရှ် ရှင်းမည်လား？</string>
+    <string name="data_clear_cache_desc">%1$s လွတ်မည်။ မက်ဆေ့ချ်များ သို့မဟုတ် မီဒီယာဖိုင်များကို ဖျက်မည် မဟုတ်ပါ။</string>
+    <string name="data_clear_btn">ရှင်းမည်</string>
+    <string name="data_occupied">အက်ပ်က အသုံးပြုနေသည်</string>
+    <string name="data_by_category">အမျိုးအစားအလိုက်</string>
+    <string name="data_clear_all">ကက်ရှ်နှင့် ယာယီဒေတာများ ရှင်းမည်</string>
+    <string name="data_clear_category_confirm">ရှင်းမည်လား？</string>
+    <string name="data_clear_category_desc">«%1$s» (%2$s) ၏ အကြောင်းအရာများ ဖျက်ပါမည်။ ဤလုပ်ဆောင်ချက်ကို ပြန်လည်ပြင်ဆင်၍ မရပါ။</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">အကူအညီနှင့် တုံ့ပြန်ချက်</string>
+    <string name="help_center">အကူအညီစင်တာ</string>
+    <string name="help_center_desc">အကူအညီ၊ တုံ့ပြန်ချက်၊ ဆက်သွယ်ရန်</string>
+    <string name="help_terms">စည်းကမ်းချက်များနှင့် ကိုယ်ရေးကိုယ်တာ မူဝါဒ</string>
+    <string name="help_report">ချန်နယ်များကို သတင်းပို့မည်</string>
+    <string name="help_about">အက်ပ်အကြောင်း</string>
+    <string name="help_faq">အမေးများသော မေးခွန်းများ</string>
+    <string name="help_feedback">တုံ့ပြန်ချက် ပို့မည်</string>
+    <string name="help_feedback_desc">သင်နှစ်သက်သည်များ သို့မဟုတ် မြှင့်တင်သင့်သည်များကို ပြောပြပါ။ မက်ဆေ့ချ်တိုင်းကို ကျွန်ုပ်တို့ ဖတ်ပါသည်။</string>
+    <string name="help_contact_hint">ဆက်သွယ်ရန် (အီးမေးလ် သို့မဟုတ် ဖုန်း၊ ရွေးချယ်နိုင်)</string>
+    <string name="help_message_hint">မက်ဆေ့ချ်</string>
+    <string name="help_message_placeholder">ပြဿနာ သို့မဟုတ် အကြံပြုချက်ကို ဖော်ပြပါ...</string>
+    <string name="help_send_btn">ပို့မည်</string>
+    <string name="help_thanks">✓ ကျေးဇူးတင်ပါသည်! သင့်တုံ့ပြန်ချက် ပို့ပြီးပါပြီ။</string>
+    <string name="help_contact_direct">တိုက်ရိုက် ဆက်သွယ်မည်</string>
+    <string name="help_support_email">ပံ့ပိုးကူညီရေး အီးမေးလ်</string>
+    <string name="help_version">ဗားရှင်း %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO တွင် ဖန်တီးထားသည်</string>
+    <string name="help_empty_msg">မက်ဆေ့ချ် ထည့်ပါ</string>
+    <string name="help_session_err">ဆက်ရှင် သက်တမ်းကုန်သွားပါပြီ။ ပြန်လည်ဝင်ရောက်ပါ။</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">အသိပေးချက်များ</string>
+    <string name="notif_enable">အသိပေးချက်များ</string>
+    <string name="notif_enable_desc">မက်ဆေ့ချ်အသစ်များအတွက် အသိပေးချက် ပြသမည်</string>
+    <string name="notif_sound">အသံ</string>
+    <string name="notif_sound_desc">မက်ဆေ့ချ်အသစ်တွင် အသံဖွင့်မည်</string>
+    <string name="notif_sound_pick">အသိပေးချက် အသံ</string>
+    <string name="notif_vibe">တုန်ခါမှု</string>
+    <string name="notif_vibe_desc">မက်ဆေ့ချ်အသစ်တွင် တုန်ခါမည်</string>
+    <string name="notif_preview">စာသား ပြသမည်</string>
+    <string name="notif_preview_desc">အသိပေးချက်တွင် မက်ဆေ့ချ်စာသား ပြသမည်</string>
+    <string name="notif_calls">ခေါ်ဆိုမှုများ</string>
+    <string name="notif_ringtone">ဖုန်းမြည်သံ</string>
+    <string name="notif_vibe_on">ဖွင့်ထားသည်</string>
+    <string name="notif_vibe_off">ပိတ်ထားသည်</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">ကိုယ်ရေးကိုယ်တာ</string>
+    <string name="privacy_who_sees">ကျွန်ုပ်၏ ကိုယ်ရေးအချက်အလက်ကို မည်သူ မြင်နိုင်သည်</string>
+    <string name="privacy_last_seen">နောက်ဆုံးတွေ့ရှိချိန်နှင့် အွန်လိုင်းအခြေအနေ</string>
+    <string name="privacy_profile_photo">ပရိုဖိုင်ဓာတ်ပုံ</string>
+    <string name="privacy_info">အချက်အလက်</string>
+    <string name="privacy_links">လင့်ခ်များ</string>
+    <string name="privacy_read_receipts">ဖတ်ရှုမှု အသိပေးချက်များ</string>
+    <string name="privacy_read_receipts_desc">ဖတ်ရှုမှု အသိပေးချက်များကို ပိတ်ထားပါက ဤအသိပေးချက်များကို ပို့ခြင်းနှင့် လက်ခံခြင်း မပြုနိုင်ပါ။ အဖွဲ့ချတ်များအတွက် ဤအသိပေးချက်ကို ပိတ်၍ မရပါ။</string>
+    <string name="privacy_calls">ခေါ်ဆိုမှုများ</string>
+    <string name="privacy_calls_desc">မသိသော နံပါတ်များအတွက် အသံပိတ်မည်</string>
+    <string name="privacy_contacts">ဆက်သွယ်ရန်စာရင်းများ</string>
+    <string name="privacy_contacts_desc">ပိတ်ထားသော အကောင့်များ၊ MESA ဆက်သွယ်ရန်စာရင်းများ</string>
+    <string name="privacy_everyone">အားလုံး</string>
+    <string name="privacy_my_contacts">ကျွန်ုပ်၏ ဆက်သွယ်ရန်စာရင်းများ</string>
+    <string name="privacy_nobody">မည်သူမျှ</string>
+    <string name="privacy_mute_unknown">မသိသော နံပါတ်များအတွက် အသံပိတ်မည်</string>
+    <string name="privacy_mute_unknown_desc">မသိသော နံပါတ်များမှ ခေါ်ဆိုမှုအသံကို ပိတ်ပါမည်။ ၎င်းတို့ကို ခေါ်ဆိုမှုများ တဘ်နှင့် အသိပေးချက်များတွင် ဆက်လက်ပြသပါမည်။</string>
+    <string name="privacy_blocked_title">ပိတ်ထားသော ဆက်သွယ်ရန်စာရင်းများ</string>
+    <string name="privacy_blocked_empty">ပိတ်ထားသော စာရင်းတွင် ဆက်သွယ်ရန်စာရင်း မရှိပါ</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">မကြာခဏ ဆက်သွယ်သူများ</string>
+    <string name="updates_active_comms">တက်ကြွသော ကွန်မြူနီတီများ</string>
+    <string name="updates_msg_count">မက်ဆေ့ချ် %1$d ခု</string>
+    <string name="updates_empty">မကြာသေးမီက ဆက်သွယ်သူများ ဤနေရာတွင် ပေါ်လာပါမည်</string>
+    <string name="updates_no_found">မတွေ့ပါ</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">ပေးပို့မည့်သူ...</string>
+    <string name="forward_title_count">ပေးပို့မည့်သူ... (%1$d)</string>
+    <string name="forward_btn">ပေးပို့မည်</string>
+    <string name="forward_not_found">မတွေ့ပါ</string>
+    <string name="forward_community">ကွန်မြူနီတီ</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">မီဒီယာ</string>
+    <string name="media_image">ပုံ</string>
+    <string name="media_video">ဗီဒီယို</string>
+    <string name="media_file">ဖိုင်</string>
+    <string name="media_error">ဖိုင်ကို ဖွင့်၍ မရပါ</string>
+    <string name="media_retry">ထပ်စမ်းမည်</string>
+    <string name="media_open">ဖွင့်မည်</string>
+    <string name="media_open_error">ဖိုင်ကို ဖွင့်၍ မရပါ</string>
+    <string name="media_no_media">မီဒီယာ မရှိသေးပါ</string>
+    <string name="media_no_media_desc">ဓာတ်ပုံများ၊ ဗီဒီယိုများ၊ လင့်ခ်များနှင့် စာရွက်စာတမ်းများ ဤနေရာတွင် ပေါ်လာပါမည်</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA သို့ ပို့မည်</string>
+    <string name="share_sent">ပို့ပြီးပါပြီ</string>
+    <string name="share_error">အမှား: %1$s</string>
+    <string name="share_no_chats">ပို့ရန် ချတ် မရှိပါ</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">အဖွဲ့အသစ်</string>
+    <string name="create_new_channel">ချန်နယ်အသစ်</string>
+    <string name="create_type">အမျိုးအစား</string>
+    <string name="create_group">အဖွဲ့</string>
+    <string name="create_channel">ချန်နယ်</string>
+    <string name="create_title">အမည် *</string>
+    <string name="create_desc">ဖော်ပြချက် (ရွေးချယ်နိုင်)</string>
+    <string name="create_visibility">အဖွဲ့ဝင် မြင်နိုင်မှု</string>
+    <string name="create_visibility_list">အဖွဲ့ဝင် စာရင်း</string>
+    <string name="create_open">ပွင့်လင်း</string>
+    <string name="create_closed">ပိတ်</string>
+    <string name="create_write">မည်သူ စာရေးနိုင်သည်</string>
+    <string name="create_write_perm">ခွင့်ပြုချက်</string>
+    <string name="create_all">အဖွဲ့ဝင်အားလုံး</string>
+    <string name="create_admins">စီမံခန့်ခွဲသူများသာ</string>
+    <string name="create_selected">ရွေးချယ်ထားသော အဖွဲ့ဝင်များ</string>
+    <string name="create_members">အဖွဲ့ဝင်များ (%1$d)</string>
+    <string name="create_subscribers">စာရင်းသွင်းသူများ (%1$d)</string>
+    <string name="create_no_contacts">ဆက်သွယ်ရန်စာရင်း မတွေ့ပါ</string>
+    <string name="create_btn">ဖန်တီးမည်</string>
+    <string name="create_error">ဖန်တီးမှု အမှား</string>
+    <string name="create_choose_photo">ဓာတ်ပုံ ရွေးမည်</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">ချန်နယ်</string>
+    <string name="comm_detail_group">အဖွဲ့</string>
+    <string name="comm_detail_edit">ပြင်မည်</string>
+    <string name="comm_detail_open_chat">ချတ်ဖွင့်မည်</string>
+    <string name="comm_detail_open_channel">ချန်နယ်ဖွင့်မည်</string>
+    <string name="comm_detail_can_write">သင်စာရေးနိုင်သည်</string>
+    <string name="comm_detail_admins_only">စီမံခန့်ခွဲသူများသာ စာရေးနိုင်သည်</string>
+    <string name="comm_detail_write_perm">မည်သူ စာရေးနိုင်သည်</string>
+    <string name="comm_detail_visibility">အဖွဲ့ဝင် မြင်နိုင်မှု</string>
+    <string name="comm_detail_members">အဖွဲ့ဝင်များ</string>
+    <string name="comm_detail_members_hidden">အဖွဲ့ဝင်စာရင်းကို ဖျောက်ထားသည်</string>
+    <string name="comm_detail_add_members">အဖွဲ့ဝင်များ ထည့်မည်</string>
+    <string name="comm_detail_add_subscribers">စာရင်းသွင်းသူများ ထည့်မည်</string>
+    <string name="comm_detail_remove">ဖယ်ရှားမည်</string>
+    <string name="comm_detail_delete">ကွန်မြူနီတီ ဖျက်မည်</string>
+    <string name="comm_detail_leave">ကွန်မြူနီတီမှ ထွက်မည်</string>
+    <string name="comm_detail_delete_confirm">ကွန်မြူနီတီကို ဖျက်မည်လား？</string>
+    <string name="comm_detail_delete_desc">မက်ဆေ့ချ်များနှင့် အဖွဲ့ဝင်များအားလုံး ဖျက်ပါမည်။ ဤလုပ်ဆောင်ချက်ကို ပြန်လည်ပြင်ဆင်၍ မရပါ။</string>
+    <string name="comm_detail_leave_confirm">ကွန်မြူနီတီမှ ထွက်မည်လား？</string>
+    <string name="comm_detail_leave_desc">ဤကွန်မြူနီတီ၏ မက်ဆေ့ချ်များကို သင် ထပ်မံကြည့်ရှုနိုင်တော့မည် မဟုတ်ပါ။</string>
+    <string name="comm_detail_leave_btn">ထွက်မည်</string>
+    <string name="comm_detail_role_owner">ပိုင်ရှင်</string>
+    <string name="comm_detail_role_admin">စီမံခန့်ခွဲသူ</string>
+    <string name="comm_detail_role_member">အဖွဲ့ဝင်</string>
+    <string name="comm_detail_role_subscriber">စာရင်းသွင်းသူ</string>
+    <string name="comm_detail_verification">အတည်ပြုခြင်း</string>
+    <string name="comm_detail_verified">တရားဝင် ချန်နယ်</string>
+    <string name="comm_detail_req_ver">တရားဝင် အခြေအနေ တောင်းခံမည်</string>
+    <string name="comm_detail_ver_pending">စစ်ဆေးနေသည်</string>
+    <string name="comm_detail_ver_rejected">ငြင်းပယ်ခဲ့သည် — ပြန်လည်တင်သွင်းရန် နှိပ်ပါ</string>
+    <string name="comm_detail_ver_confirmed">အတည်ပြုပြီး</string>
+    <string name="comm_detail_edit_title">ပြင်မည်</string>
+    <string name="comm_detail_edit_name">အမည်</string>
+    <string name="comm_detail_edit_desc_hint">ဖော်ပြချက်</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">အကြိုက်ဆုံးများ</string>
+    <string name="favorites_empty">အကြိုက်ဆုံးများ မရှိသေးပါ</string>
+    <string name="favorites_person">ဆက်သွယ်ရန်စာရင်း</string>
+
+    <!-- Lists -->
+    <string name="lists_title">စာရင်းများ</string>
+    <string name="lists_empty">စာရင်း ဗလာဖြစ်နေသည်</string>
+    <string name="lists_empty_desc">ဤစာရင်းထဲသို့ ချတ်များနှင့် ကွန်မြူနီတီများ ထည့်ပါ</string>
+    <string name="lists_items_count">အရာ %1$d ခု</string>
+    <string name="lists_add_to">စာရင်းထဲ ထည့်မည်</string>
+    <string name="lists_no_custom">သင့်တွင် စိတ်ကြိုက်စာရင်း မရှိသေးပါ။\nဆက်တင်များ → စာရင်းများ တွင် စာရင်းဖန်တီးပါ။</string>
+    <string name="lists_select_lists">စာရင်းများ ရွေးမည်</string>
+    <string name="lists_edit">ပြင်မည်</string>
+    <string name="lists_list_filter_desc">သင်ဖန်တီးသော မည်သည့်စာရင်းမဆို «ချတ်များ» တဘ်၏ အပေါ်ပိုင်းတွင် စစ်ထုတ်ကိရိယာ ဖြစ်လာပါမည်။</string>
+    <string name="lists_create_custom">စိတ်ကြိုက်စာရင်း ဖန်တီးမည်</string>
+    <string name="lists_your_lists">သင့်စာရင်းများ</string>
+    <string name="lists_available_presets">ရရှိနိုင်သော ကြိုတင်သတ်မှတ်ချက်များ</string>
+    <string name="lists_preset_desc">ကြိုတင်သတ်မှတ်ထားသော စာရင်းတစ်ခုကို ဖျက်လိုက်ပါက ဥပမာ «မဖတ်ရသေး» သို့မဟုတ် «အဖွဲ့များ» ကဲ့သို့သော စာရင်းများကို ဤနေရာတွင် ရရှိနိုင်ပါမည်။</string>
+    <string name="lists_click_to_restore">စာရင်းကို ပြန်လည်ရယူရန် နှိပ်ပါ</string>
+    <string name="lists_new_list">စာရင်းအသစ်</string>
+    <string name="lists_enter_name_desc">စာရင်းအမည် ထည့်ပါ။ ဥပမာ: «အလုပ်»၊ «မိသားစု»၊ «သူငယ်ချင်းများ»။</string>
+    <string name="lists_name">အမည်</string>
+    <string name="lists_too_short">အမည် တိုလွန်းသည်</string>
+    <string name="lists_create_btn">ဖန်တီးမည်</string>
+    <string name="lists_preset">ကြိုတင်သတ်မှတ်</string>
+    <string name="lists_empty_subtitle">စာရင်း ဗလာဖြစ်နေသည်</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">ကျွန်ုပ်၏ QR ကုဒ်</string>
+    <string name="qr_show_to_add">သင့်ကို MESA သို့ ထည့်နိုင်ရန် ဤ QR ကုဒ်ကို ပြပါ</string>
+    <string name="qr_failed">QR ဖန်တီး၍ မရပါ</string>
+    <string name="qr_name">အမည်</string>
+    <string name="qr_phone">ဖုန်း</string>
+    <string name="qr_email">အီးမေးလ်</string>
+    <string name="qr_not_specified">မသတ်မှတ်ထားပါ</string>
+    <string name="qr_code_desc">QR ကုဒ်</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">ဆာဗာ လိပ်စာ</string>
+    <string name="login_username">အသုံးပြုသူအမည်</string>
+    <string name="login_password">စကားဝှက်</string>
+    <string name="login_btn">ဝင်ရောက်မည်</string>
+
+    <!-- Verification -->
+    <string name="verify_title">အတည်ပြုခြင်း</string>
+    <string name="verify_req_title">အတည်ပြုရန် တောင်းခံချက်</string>
+    <string name="verify_req_desc">ဖောင်ဖြည့်ပြီး တရားဝင် အခြေအနေ «%1$s» အတွက် သင့်အခွင့်အရေးကို အတည်ပြုသော စာရွက်စာတမ်းများ ပူးတွဲပါ။</string>
+    <string name="verify_contact">ဆက်သွယ်ရန်</string>
+    <string name="verify_contact_hint">ဖုန်း သို့မဟုတ် အီးမေးလ်</string>
+    <string name="verify_reason">အတည်ပြုရသည့် အကြောင်းရင်း</string>
+    <string name="verify_reason_hint">သင့်ချန်နယ်/ကွန်မြူနီတီကို အဘယ်ကြောင့် အတည်ပြုသင့်သည်ကို ရှင်းပြပါ</string>
+    <string name="verify_docs">စာရွက်စာတမ်းများ (အများဆုံး %1$d ခု၊ တစ်ခုလျှင် %2$s အထိ)</string>
+    <string name="verify_attach">စာရွက်စာတမ်း ပူးတွဲမည်</string>
+    <string name="verify_submit">တောင်းခံချက် ပို့မည်</string>
+    <string name="verify_pending_title">တောင်းခံချက်ကို စစ်ဆေးနေသည်</string>
+    <string name="verify_pending_desc">စာရွက်စာတမ်းများကို စစ်ဆေးပြီး အမြန်ဆုံး ပြန်လည်အကြောင်းကြားပါမည်။</string>
+    <string name="verify_docs_attached">ပူးတွဲထားသော စာရွက်စာတမ်းများ: %1$d</string>
+    <string name="verify_approved_title">ကွန်မြူနီတီ အတည်ပြုပြီးပါပြီ</string>
+    <string name="verify_approved_desc">ဂုဏ်ယူပါသည်! သင့်ချန်နယ်/ကွန်မြူနီတီသည် တရားဝင် အခြေအနေ ရရှိပါပြီ။</string>
+    <string name="verify_rejected_title">တောင်းခံချက် ငြင်းပယ်ခံရသည်</string>
+    <string name="verify_rejected_desc">တောင်းခံချက်ကို ငြင်းပယ်ခဲ့သည်။ စာရွက်စာတမ်းများကို စစ်ဆေးပြီး ထပ်စမ်းပါ။</string>
+    <string name="verify_resubmit">ပြန်လည်တင်သွင်းမည်</string>
+    <string name="verify_contact_err">ဆက်သွယ်ရန် ထည့်ပါ</string>
+    <string name="verify_reason_err">အတည်ပြုရသည့် အကြောင်းရင်းကို ရှင်းပြပါ</string>
+    <string name="verify_submit_err">တောင်းခံချက် ပို့၍ မရပါ</string>
+    <string name="verify_docs_err">တောင်းခံချက် ပို့ပြီးပါပြီ၊ သို့သော် စာရွက်စာတမ်း %1$d ခု တင်၍ မရပါ</string>
+    <string name="verify_submit_ok">တောင်းခံချက် ပို့ပြီးပါပြီ</string>
+    <string name="verify_file_too_large">%1$s: %2$s ထက် ကြီးသည်</string>
+
+    <string name="btn_cancel">မလုပ်တော့ပါ</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">ဖျက်မည်</string>
+    <string name="qr_scan_title">QR ကုဒ် စကင်ဖတ်မည်</string>
+    <string name="qr_scan_hint">MESA QR ကုဒ်ကို ချိန်ရွယ်ပါ</string>
+    <string name="qr_scan_frame">QR ကုဒ်ကို ကင်မရာဘောင်အတွင်း ထားပါ</string>
+    <string name="about_terms">အသုံးပြုခြင်းဆိုင်ရာ စည်းကမ်းချက်များ</string>
+    <string name="about_pd">ကိုယ်ရေးအချက်အလက် မူဝါဒ</string>
+    <string name="about_privacy">ကိုယ်ရေးကိုယ်တာ မူဝါဒ</string>
+
+    <!-- အပ်ဒိတ်များနှင့် အမှားများ -->
+    <string name="update_dialog_title">အပ်ဒိတ် ရရှိနိုင်ပါသည်</string>
+    <string name="update_dialog_message">အက်ပ်၏ ဗားရှင်းအသစ် ရရှိနိုင်ပါသည်: %1$s\n\nတည်ငြိမ်စွာ အသုံးပြုနိုင်ရန် အပ်ဒိတ်လုပ်ရန် အကြံပြုပါသည်။</string>
+    <string name="update_dialog_downloading">ဒေါင်းလုဒ်လုပ်နေသည်: %1$d%%</string>
+    <string name="update_dialog_btn_update">ဒေါင်းလုဒ်လုပ်ပြီး ထည့်သွင်းမည်</string>
+    <string name="update_dialog_btn_later">နောက်မှ</string>
+    <string name="crash_dialog_title">အက်ပ် အမှား</string>
+    <string name="settings_language">ဘာသာစကား</string>
+    <string name="settings_language_desc">အက်ပ် ဘာသာစကား ပြောင်းမည်</string>
+</resources>

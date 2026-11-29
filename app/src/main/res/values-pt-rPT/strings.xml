@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_delete">Eliminar</string>
+    <string name="common_close">Fechar</string>
+    <string name="common_search">Pesquisar</string>
+    <string name="common_yesterday">Ontem</string>
+    <string name="common_today">Hoje</string>
+    <string name="common_no_messages">Sem mensagens</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_error">Erro</string>
+    <string name="common_loading">A carregar...</string>
+    <string name="common_back">Voltar</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Iniciar sessão na conta</string>
+    <string name="auth_register_subtitle">Criar conta</string>
+    <string name="auth_forgot_subtitle">Recuperação de palavra-passe</string>
+    <string name="auth_tab_phone">Telemóvel</string>
+    <string name="auth_tab_email">E-mail</string>
+    <string name="auth_first_name">Nome</string>
+    <string name="auth_last_name">Apelido</string>
+    <string name="auth_password">Palavra-passe (mín. %1$d caracteres)</string>
+    <string name="auth_new_password">Nova palavra-passe (mín. %1$d caracteres)</string>
+    <string name="auth_phone_number">Número de telefone</string>
+    <string name="auth_reset_phone">Número para redefinição</string>
+    <string name="auth_login_btn">Iniciar sessão</string>
+    <string name="auth_register_btn">Registar</string>
+    <string name="auth_get_code_btn">Obter código</string>
+    <string name="auth_change_pass_btn">Alterar palavra-passe</string>
+    <string name="auth_or">ou</string>
+    <string name="auth_google_login">Iniciar sessão com Google</string>
+    <string name="auth_google_register">Registar com Google</string>
+    <string name="auth_forgot_pass">Esqueceu-se da palavra-passe?</string>
+    <string name="auth_no_account">Não tem conta? Registe-se</string>
+    <string name="auth_have_account">Já tem conta? Inicie sessão</string>
+    <string name="auth_back_to_login">Voltar ao login</string>
+    <string name="auth_terms_text">Aceito os </string>
+    <string name="auth_terms_link">termos de utilização</string>
+    <string name="auth_privacy_link">política de privacidade</string>
+    <string name="auth_and">e a </string>
+    <string name="auth_pd_link">política de dados pessoais</string>
+    <string name="auth_legal_info">Informação legal</string>
+    <string name="auth_terms_short">Termos</string>
+    <string name="auth_pd_short">Dados pess.</string>
+    <string name="auth_privacy_short">Privacidade</string>
+    <string name="select_country">Selecionar país</string>
+    <string name="search">Pesquisar...</string>
+    <string name="close">Fechar</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Definições</string>
+    <string name="settings_account">Conta</string>
+    <string name="settings_account_desc">Segurança, alterar número</string>
+    <string name="settings_privacy">Privacidade</string>
+    <string name="settings_privacy_desc">Contas bloqueadas, mensagens temporárias</string>
+    <string name="settings_lists">Listas</string>
+    <string name="settings_lists_desc">Gerir contactos e grupos</string>
+    <string name="settings_appearance">Aparência</string>
+    <string name="settings_appearance_desc">Tema do chat, ícone da app</string>
+    <string name="settings_notifications">Notificações</string>
+    <string name="settings_notifications_desc">Sons de mensagens, grupos e chamadas</string>
+    <string name="settings_data">Dados e armazenamento</string>
+    <string name="settings_data_desc">Utilização de rede, transferência automática</string>
+    <string name="settings_help">Ajuda e feedback</string>
+    <string name="settings_help_desc">Centro de ajuda, contacte-nos</string>
+    <string name="settings_version">Versão %1$s</string>
+    <string name="settings_user_fallback">Utilizador MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Partilhar conta</string>
+    <string name="acc_email">E-mail</string>
+    <string name="acc_name">Nome e apelido</string>
+    <string name="acc_phone">Alterar número de telefone</string>
+    <string name="acc_delete">Eliminar conta</string>
+    <string name="acc_logout">Terminar sessão</string>
+    <string name="acc_logout_confirm">Tem a certeza de que quer sair? Terá de introduzir o seu número de telefone e palavra-passe novamente para iniciar sessão.</string>
+    <string name="acc_logout_btn">Sair</string>
+    <string name="btn_save">Guardar</string>
+    <string name="session_expired">Sessão expirada</string>
+    <string name="error_occurred">Erro</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Conversas</string>
+    <string name="tab_updates">Atualizações</string>
+    <string name="tab_communities">Comunidades</string>
+    <string name="tab_calls">Chamadas</string>
+    <string name="menu_new_group">Novo grupo</string>
+    <string name="menu_new_channel">Novo canal</string>
+    <string name="menu_favorites">Favoritos</string>
+    <string name="menu_read_all">Marcar tudo como lido</string>
+    <string name="menu_settings">Definições</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Ainda não há conversas</string>
+    <string name="chats_empty_subtitle">Toque em \"+\" para começar</string>
+    <string name="chats_nothing_found">Nada encontrado</string>
+    <string name="chat_mark_read">Marcar como lido</string>
+    <string name="chat_delete">Eliminar conversa</string>
+    <string name="chat_block">Bloquear</string>
+    <string name="chat_info">Informações</string>
+    <string name="chat_delete_confirm">Eliminar conversa?</string>
+    <string name="chat_delete_desc">A conversa será eliminada deste dispositivo e do servidor.</string>
+    <string name="chat_block_confirm">Bloquear?</string>
+    <string name="chat_block_desc">O contacto não poderá enviar mensagens, ligar ou ver o seu estado online.</string>
+    <string name="chat_media_voice">🎤 Mensagem de voz</string>
+    <string name="chat_media_image">🖼 Imagem</string>
+    <string name="chat_media_video">🎥 Vídeo</string>
+    <string name="chat_media_doc">📎 Documento</string>
+    <string name="chat_media_location">📍 Localização</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">a escrever...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">a ligar...</string>
+    <string name="chat_profile">Perfil</string>
+    <string name="chat_media_menu">Multimédia</string>
+    <string name="chat_mute">Silenciar</string>
+    <string name="chat_unmute">Ativar som</string>
+    <string name="chat_more">Mais</string>
+    <string name="chat_export">Exportar conversa</string>
+    <string name="chat_report">Denunciar</string>
+    <string name="chat_block_btn">Bloquear</string>
+    <string name="chat_unblock_btn">Desbloquear</string>
+    <string name="chat_clear">Limpar conversa</string>
+    <string name="chat_add_list">Adicionar à lista</string>
+    <string name="chat_loading">A carregar...</string>
+    <string name="chat_no_messages">Sem mensagens</string>
+    <string name="chat_cancel_recording">← Cancelar</string>
+    <string name="chat_sending">A enviar...</string>
+    <string name="chat_message_hint">Mensagem...</string>
+    <string name="chat_uploading_files">A carregar ficheiros...</string>
+    <string name="chat_blocked_msg">Bloqueou este contacto</string>
+    <string name="msg_deleted">Mensagem eliminada</string>
+    <string name="msg_edited">editada</string>
+    <string name="msg_forwarded">Reencaminhada de %1$s</string>
+    <string name="msg_play">Reproduzir</string>
+    <string name="msg_pause">Pausa</string>
+    <string name="msg_file">Ficheiro</string>
+    <string name="msg_location">A minha localização</string>
+    <string name="msg_saved_to">Guardado: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Falha ao guardar o ficheiro</string>
+    <string name="msg_forwarded_to">Reencaminhada para %1$d conversas</string>
+    <string name="chat_select_all">Selecionar tudo</string>
+    <string name="chat_edit_msg">Editar mensagem</string>
+    <string name="chat_delete_msg">Eliminar mensagens?</string>
+    <string name="chat_delete_msg_desc">Serão eliminadas: %1$d. Ação irreversível.</string>
+    <string name="chat_forward">Reencaminhar</string>
+    <string name="chat_forward_to">Reencaminhar para... (%1$d)</string>
+    <string name="chat_forward_btn">Reencaminhar</string>
+    <string name="chat_export_title">Exportar conversa</string>
+    <string name="chat_export_desc">Serão exportadas %1$d mensagens.</string>
+    <string name="chat_export_path">O ficheiro será guardado em Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Exportar</string>
+    <string name="chat_export_success">Exportado: %1$s</string>
+    <string name="chat_export_error">Falha na exportação</string>
+    <string name="chat_mute_title">Silenciar notificações</string>
+    <string name="chat_mute_1h">1 hora</string>
+    <string name="chat_mute_8h">8 horas</string>
+    <string name="chat_mute_1d">1 dia</string>
+    <string name="chat_mute_1w">1 semana</string>
+    <string name="chat_mute_1m">1 mês</string>
+    <string name="chat_mute_always">Sempre</string>
+    <string name="chat_clear_title">Limpar conversa?</string>
+    <string name="chat_clear_desc">Todas as mensagens serão eliminadas localmente.</string>
+    <string name="chat_clear_btn">Limpar</string>
+    <string name="chat_block_title">Bloquear?</string>
+    <string name="chat_block_title_unblock">Desbloquear?</string>
+    <string name="chat_block_desc_short">Poderá receber mensagens novamente.</string>
+    <string name="chat_block_desc_long">O contacto não poderá enviar mensagens.</string>
+    <string name="chat_block_confirm_btn">Bloquear</string>
+    <string name="chat_unblock_confirm_btn">Desbloquear</string>
+    <string name="chat_report_title">Denunciar</string>
+    <string name="chat_report_desc">A denúncia será enviada ao suporte MESA.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Abuso</string>
+    <string name="chat_report_reason_scam">Burla</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Outro</string>
+    <string name="chat_report_comment_hint">Comentário (opcional)</string>
+    <string name="chat_report_send">Enviar</string>
+    <string name="chat_report_success">Denúncia enviada</string>
+    <string name="chat_report_error">Falha ao enviar denúncia</string>
+    <string name="chat_search_hint">Pesquisar</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Ainda não há chamadas</string>
+    <string name="calls_nothing_found">Nada encontrado</string>
+    <string name="call_video_prefix">Vídeo</string>
+    <string name="call_audio_prefix">Áudio</string>
+    <string name="call_missed">Perdida</string>
+    <string name="call_failed">Falhou</string>
+    <string name="call_declined">Recusada</string>
+    <string name="call_answered">Atendida</string>
+    <string name="call_back">Ligar</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">A chamar...</string>
+    <string name="call_status_incoming">Chamada recebida</string>
+    <string name="call_status_connecting">A ligar...</string>
+    <string name="call_status_declined">Recusada</string>
+    <string name="call_status_canceled">Cancelada</string>
+    <string name="call_status_missed">Perdida</string>
+    <string name="call_status_ended">Terminada · %1$s</string>
+    <string name="call_decline_btn">Recusar</string>
+    <string name="call_answer_btn">Atender</string>
+    <string name="call_cancel_btn">Cancelar</string>
+    <string name="call_end_btn">Terminar</string>
+    <string name="call_unknown_user">Utilizador</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_more">Mais</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">visto recentemente</string>
+    <string name="profile_last_seen_just_now">visto agora</string>
+    <string name="profile_last_seen_mins">visto %1$d min atrás</string>
+    <string name="profile_last_seen_at">visto às %1$s</string>
+    <string name="profile_call">Ligar</string>
+    <string name="profile_video">Vídeo</string>
+    <string name="profile_search">Pesquisar</string>
+    <string name="profile_media">Multimédia, links e docs</string>
+    <string name="profile_notifications">Notificações</string>
+    <string name="profile_no_common_groups">Nenhum grupo em comum</string>
+    <string name="profile_create_group">Criar grupo com contacto</string>
+    <string name="profile_add_to_groups">Adicionar a grupos</string>
+    <string name="profile_add_favorites">Adicionar aos Favoritos</string>
+    <string name="profile_add_list">Adicionar à lista</string>
+    <string name="profile_clear_chat">Limpar conversa</string>
+    <string name="profile_block_user">Bloquear: %1$s</string>
+    <string name="profile_unblock_user">Desbloquear: %1$s</string>
+    <string name="profile_report_user">Denunciar %1$s</string>
+    <string name="profile_clear_chat_confirm">Limpar conversa?</string>
+    <string name="profile_clear_chat_desc">Todas as mensagens serão eliminadas.</string>
+    <string name="profile_clear_btn">Limpar</string>
+    <string name="profile_unblock_confirm">Desbloquear contacto?</string>
+    <string name="profile_block_confirm">Bloquear contacto?</string>
+    <string name="profile_unblock_desc">Poderá receber mensagens novamente.</string>
+    <string name="profile_block_desc">O contacto não poderá enviar mensagens ou ligar.</string>
+    <string name="profile_unblock_btn">Desbloquear</string>
+    <string name="profile_block_btn">Bloquear</string>
+    <string name="profile_report_title">Denunciar</string>
+    <string name="profile_report_desc">A denúncia será enviada ao suporte MESA.</string>
+    <string name="profile_report_send">Enviar</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galeria</string>
+    <string name="attach_camera">Câmara</string>
+    <string name="attach_video">Vídeo</string>
+    <string name="attach_file">Ficheiro</string>
+    <string name="attach_location">Localização</string>
+    <string name="attach_contact">Contacto</string>
+    <string name="attach_camera_toast">A câmara está disponível através da galeria</string>
+    <string name="attach_sheet_gallery">Galeria</string>
+    <string name="attach_sheet_camera">Câmara</string>
+    <string name="attach_sheet_video">Vídeo</string>
+    <string name="attach_sheet_file">Ficheiro</string>
+    <string name="attach_sheet_location">Localização</string>
+    <string name="attach_sheet_contact">Contacto</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Ainda não há comunidades</string>
+    <string name="comm_empty_subtitle">Crie um grupo ou canal no menu</string>
+    <string name="comm_nothing_found">Nada encontrado</string>
+    <string name="comm_members_count">%1$d membros</string>
+    <string name="comm_subscribers_count">%1$d subscritores</string>
+    <string name="comm_info">Info</string>
+    <string name="comm_admin_only">Apenas admins podem publicar</string>
+    <string name="comm_selected_only">Apenas membros selecionados podem escrever</string>
+    <string name="newchat_title">Selecionar</string>
+    <string name="newchat_contacts_count">%1$d contactos</string>
+    <string name="newchat_new_contact">Novo contacto</string>
+    <string name="newchat_new_community">Nova comunidade</string>
+    <string name="newchat_invite">Convidar um amigo</string>
+    <string name="newchat_mesa_contacts">Contactos no MESA</string>
+    <string name="newchat_no_mesa_contacts">Ainda não há contactos MESA</string>
+    <string name="newchat_all_contacts">Todos os contactos</string>
+    <string name="newchat_all_in_mesa">Todos os contactos já estão no MESA</string>
+    <string name="newchat_invite_btn">Convidar</string>
+    <string name="newchat_qr_invalid">Este não é um QR code MESA</string>
+    <string name="newchat_qr_added">Contacto adicionado</string>
+    <string name="newchat_qr_exists">O contacto já existe</string>
+    <string name="newchat_share_error">Falha ao partilhar</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Aparência</string>
+    <string name="appearance_wallpaper">Papel de parede do chat</string>
+    <string name="appearance_wallpaper_desc">Fundo na área de mensagens</string>
+    <string name="appearance_theme">Tema da app</string>
+    <string name="appearance_selected_theme">Tema selecionado: %1$s</string>
+    <string name="appearance_preview">Pré-visualização</string>
+    <string name="appearance_settings">Definições</string>
+    <string name="appearance_use_bg">Usar papel de parede</string>
+    <string name="appearance_pick_gallery">Escolher da galeria</string>
+    <string name="appearance_reset_bg">Redefinir papel de parede</string>
+    <string name="appearance_reset_bg_desc">Voltar à cor do tema</string>
+    <string name="appearance_use_bg_desc">Mostrar na área de mensagens</string>
+    <string name="appearance_pick_first">Escolha primeiro um papel de parede</string>
+    <string name="appearance_custom_img">Imagem personalizada</string>
+    <string name="appearance_wallpaper_set">Papel de parede definido</string>
+    <string name="appearance_preview_msg">Como ficará o chat</string>
+    <string name="appearance_sent_msg">Excelente!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Armazenamento</string>
+    <string name="data_mgmt">Gerir armazenamento</string>
+    <string name="data_clear_cache">Limpar cache</string>
+    <string name="data_app_settings">Definições da app</string>
+    <string name="data_app_settings_desc">Permissões, bateria, memória</string>
+    <string name="data_auto_download">Transferência automática</string>
+    <string name="data_auto_desc">Tudo o que estiver marcado será transferido automaticamente. As mensagens de voz são sempre transferidas.</string>
+    <string name="data_mobile">Dados móveis</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Nenhum</string>
+    <string name="data_clear_cache_confirm">Limpar cache?</string>
+    <string name="data_clear_cache_desc">Irá libertar %1$s. As mensagens ou multimédia não serão eliminados.</string>
+    <string name="data_clear_btn">Limpar</string>
+    <string name="data_occupied">utilizado pela app</string>
+    <string name="data_by_category">Por categoria</string>
+    <string name="data_clear_all">Limpar cache e dados temporários</string>
+    <string name="data_clear_category_confirm">Limpar?</string>
+    <string name="data_clear_category_desc">O conteúdo de \"%1$s\" (%2$s) será eliminado.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Ajuda e feedback</string>
+    <string name="help_center">Centro de ajuda</string>
+    <string name="help_center_desc">Ajuda, feedback, contacte-nos</string>
+    <string name="help_terms">Termos e Privacidade</string>
+    <string name="help_report">Denunciar canais</string>
+    <string name="help_about">Sobre a app</string>
+    <string name="help_faq">Perguntas frequentes</string>
+    <string name="help_feedback">Enviar feedback</string>
+    <string name="help_feedback_desc">Diga-nos o que gosta ou o que pode ser melhorado.</string>
+    <string name="help_contact_hint">Contacto (e-mail ou telefone)</string>
+    <string name="help_message_hint">Mensagem</string>
+    <string name="help_message_placeholder">Descreva o problema...</string>
+    <string name="help_send_btn">Enviar</string>
+    <string name="help_thanks">✓ Obrigado! O seu feedback foi enviado.</string>
+    <string name="help_contact_direct">Contacto direto</string>
+    <string name="help_support_email">E-mail de suporte</string>
+    <string name="help_version">Versão %1$s</string>
+    <string name="help_developed">Desenvolvido por SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Introduza uma mensagem</string>
+    <string name="help_session_err">Sessão expirada. Inicie sessão novamente.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Notificações</string>
+    <string name="notif_enable">Notificações</string>
+    <string name="notif_enable_desc">Mostrar notificações de novas mensagens</string>
+    <string name="notif_sound">Som</string>
+    <string name="notif_sound_desc">Reproduzir som para novas mensagens</string>
+    <string name="notif_sound_pick">Som de notificação</string>
+    <string name="notif_vibe">Vibração</string>
+    <string name="notif_vibe_desc">Vibrar para novas mensagens</string>
+    <string name="notif_preview">Mostrar texto</string>
+    <string name="notif_preview_desc">Mostrar texto da mensagem na notificação</string>
+    <string name="notif_calls">Chamadas</string>
+    <string name="notif_ringtone">Toque</string>
+    <string name="notif_vibe_on">Ativada</string>
+    <string name="notif_vibe_off">Desativada</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacidade</string>
+    <string name="privacy_who_sees">Quem pode ver as minhas informações</string>
+    <string name="privacy_last_seen">Visto por último &amp; online</string>
+    <string name="privacy_profile_photo">Foto de perfil</string>
+    <string name="privacy_info">Info</string>
+    <string name="privacy_links">Links</string>
+    <string name="privacy_read_receipts">Confirmações de leitura</string>
+    <string name="privacy_read_receipts_desc">Se desativar, não poderá enviar ou receber confirmações.</string>
+    <string name="privacy_calls">Chamadas</string>
+    <string name="privacy_calls_desc">Silenciar números desconhecidos</string>
+    <string name="privacy_contacts">Contactos</string>
+    <string name="privacy_contacts_desc">Contas bloqueadas</string>
+    <string name="privacy_everyone">Todos</string>
+    <string name="privacy_my_contacts">Os meus contactos</string>
+    <string name="privacy_nobody">Ninguém</string>
+    <string name="privacy_mute_unknown">Silenciar desconhecidos</string>
+    <string name="privacy_mute_unknown_desc">O som de chamadas de números desconhecidos será silenciado.</string>
+    <string name="privacy_blocked_title">Contactos bloqueados</string>
+    <string name="privacy_blocked_empty">Nenhum contacto bloqueado</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Contactos frequentes</string>
+    <string name="updates_active_comms">Comunidades ativas</string>
+    <string name="updates_msg_count">%1$d mensagens</string>
+    <string name="updates_empty">Os contactos atuais aparecerão aqui</string>
+    <string name="updates_no_found">Nada encontrado</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Reencaminhar para...</string>
+    <string name="forward_title_count">Reencaminhar para... (%1$d)</string>
+    <string name="forward_btn">Reencaminhar</string>
+    <string name="forward_not_found">Nada encontrado</string>
+    <string name="forward_community">Comunidade</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Multimédia</string>
+    <string name="media_image">Imagem</string>
+    <string name="media_video">Vídeo</string>
+    <string name="media_file">Ficheiro</string>
+    <string name="media_error">Falha ao carregar o ficheiro</string>
+    <string name="media_retry">Tentar novamente</string>
+    <string name="media_open">Abrir</string>
+    <string name="media_open_error">Não foi possível abrir o ficheiro</string>
+    <string name="media_no_media">Ainda não há multimédia</string>
+    <string name="media_no_media_desc">Fotos, vídeos e documentos aparecerão aqui</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Enviar para MESA</string>
+    <string name="share_sent">Enviado</string>
+    <string name="share_error">Erro: %1$s</string>
+    <string name="share_no_chats">Nenhuma conversa para enviar</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Novo grupo</string>
+    <string name="create_new_channel">Novo canal</string>
+    <string name="create_type">Tipo</string>
+    <string name="create_group">Grupo</string>
+    <string name="create_channel">Canal</string>
+    <string name="create_title">Título *</string>
+    <string name="create_desc">Descrição (opcional)</string>
+    <string name="create_visibility">Visibilidade dos membros</string>
+    <string name="create_visibility_list">Lista de membros</string>
+    <string name="create_open">Aberto</string>
+    <string name="create_closed">Fechado</string>
+    <string name="create_write">Quem pode escrever</string>
+    <string name="create_write_perm">Permissão</string>
+    <string name="create_all">Todos os membros</string>
+    <string name="create_admins">Apenas admins</string>
+    <string name="create_selected">Membros selecionados</string>
+    <string name="create_members">Membros (%1$d)</string>
+    <string name="create_subscribers">Subscritores (%1$d)</string>
+    <string name="create_no_contacts">Nenhum contacto encontrado</string>
+    <string name="create_btn">Criar</string>
+    <string name="create_error">Erro ao criar</string>
+    <string name="create_choose_photo">Escolher foto</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Canal</string>
+    <string name="comm_detail_group">Grupo</string>
+    <string name="comm_detail_edit">Editar</string>
+    <string name="comm_detail_open_chat">Abrir conversa</string>
+    <string name="comm_detail_open_channel">Abrir canal</string>
+    <string name="comm_detail_can_write">Pode escrever</string>
+    <string name="comm_detail_admins_only">Apenas admins podem escrever</string>
+    <string name="comm_detail_write_perm">Quem pode escrever</string>
+    <string name="comm_detail_visibility">Visibilidade</string>
+    <string name="comm_detail_members">Membros</string>
+    <string name="comm_detail_members_hidden">Lista de membros oculta</string>
+    <string name="comm_detail_add_members">Adicionar membros</string>
+    <string name="comm_detail_add_subscribers">Adicionar subscritores</string>
+    <string name="comm_detail_remove">Remover</string>
+    <string name="comm_detail_delete">Eliminar comunidade</string>
+    <string name="comm_detail_leave">Sair da comunidade</string>
+    <string name="comm_detail_delete_confirm">Eliminar comunidade?</string>
+    <string name="comm_detail_delete_desc">Todas as mensagens e membros serão eliminados.</string>
+    <string name="comm_detail_leave_confirm">Sair da comunidade?</string>
+    <string name="comm_detail_leave_desc">Deixará de ver mensagens desta comunidade.</string>
+    <string name="comm_detail_leave_btn">Sair</string>
+    <string name="comm_detail_role_owner">Proprietário</string>
+    <string name="comm_detail_role_admin">Administrador</string>
+    <string name="comm_detail_role_member">Membro</string>
+    <string name="comm_detail_role_subscriber">Subscritor</string>
+    <string name="comm_detail_verification">Verificação</string>
+    <string name="comm_detail_verified">Canal oficial</string>
+    <string name="comm_detail_req_ver">Solicitar estado oficial</string>
+    <string name="comm_detail_ver_pending">Em análise</string>
+    <string name="comm_detail_ver_rejected">Rejeitado — clique para reenviar</string>
+    <string name="comm_detail_ver_confirmed">Confirmado</string>
+    <string name="comm_detail_edit_title">Editar</string>
+    <string name="comm_detail_edit_name">Nome</string>
+    <string name="comm_detail_edit_desc_hint">Descrição</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favoritos</string>
+    <string name="favorites_empty">Ainda não há favoritos</string>
+    <string name="favorites_person">Pessoa</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Listas</string>
+    <string name="lists_empty">A lista está vazia</string>
+    <string name="lists_empty_desc">Adicione conversas a esta lista</string>
+    <string name="lists_items_count">%1$d itens</string>
+    <string name="lists_add_to">Adicionar à lista</string>
+    <string name="lists_no_custom">Ainda não tem listas personalizadas. Crie uma em Definições → Listas.</string>
+    <string name="lists_select_lists">Selecionar listas</string>
+    <string name="lists_edit">Editar</string>
+    <string name="lists_list_filter_desc">Qualquer lista que criar torna-se um filtro no topo do separador \"Conversas\".</string>
+    <string name="lists_create_custom">Criar lista personalizada</string>
+    <string name="lists_your_lists">As suas listas</string>
+    <string name="lists_available_presets">Predefinições disponíveis</string>
+    <string name="lists_preset_desc">Se eliminar uma predefinição, ela ficará disponível aqui.</string>
+    <string name="lists_click_to_restore">Toque para restaurar</string>
+    <string name="lists_new_list">Nova lista</string>
+    <string name="lists_enter_name_desc">Introduza um nome. Ex: \"Trabalho\", \"Família\".</string>
+    <string name="lists_name">Nome</string>
+    <string name="lists_too_short">Nome demasiado curto</string>
+    <string name="lists_create_btn">Criar</string>
+    <string name="lists_preset">Predefinição</string>
+    <string name="lists_empty_subtitle">Lista vazia</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">O meu QR code</string>
+    <string name="qr_show_to_add">Mostre este QR code para ser adicionado ao MESA</string>
+    <string name="qr_failed">Falha ao criar QR</string>
+    <string name="qr_name">Nome</string>
+    <string name="qr_phone">Telefone</string>
+    <string name="qr_email">E-mail</string>
+    <string name="qr_not_specified">Não especificado</string>
+    <string name="qr_code_desc">QR code</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Endereço do servidor</string>
+    <string name="login_username">Nome de utilizador</string>
+    <string name="login_password">Palavra-passe</string>
+    <string name="login_btn">Iniciar sessão</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verificação</string>
+    <string name="verify_req_title">Pedido de verificação</string>
+    <string name="verify_req_desc">Preencha o formulário para \"%1$s\".</string>
+    <string name="verify_contact">Contacto</string>
+    <string name="verify_contact_hint">Telefone ou e-mail</string>
+    <string name="verify_reason">Motivo</string>
+    <string name="verify_reason_hint">Por que motivo deve ser verificado?</string>
+    <string name="verify_docs">Documentos (máx. %1$d, máx. %2$s)</string>
+    <string name="verify_attach">Anexar documento</string>
+    <string name="verify_submit">Enviar pedido</string>
+    <string name="verify_pending_title">Em análise</string>
+    <string name="verify_pending_desc">Entraremos em contacto em breve.</string>
+    <string name="verify_docs_attached">Documentos anexados: %1$d</string>
+    <string name="verify_approved_title">Comunidade verificada</string>
+    <string name="verify_approved_desc">Parabéns!</string>
+    <string name="verify_rejected_title">Pedido rejeitado</string>
+    <string name="verify_rejected_desc">Verifique os documentos e tente novamente.</string>
+    <string name="verify_resubmit">Enviar novamente</string>
+    <string name="verify_contact_err">Especifique contacto</string>
+    <string name="verify_reason_err">Descreva o motivo</string>
+    <string name="verify_submit_err">Falha ao enviar</string>
+    <string name="verify_docs_err">Enviado, %1$d documentos falharam</string>
+    <string name="verify_submit_ok">Pedido enviado</string>
+    <string name="verify_file_too_large">%1$s: maior que %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="qr_scan_title">Digitalizar código QR</string>
+    <string name="qr_scan_hint">Aponte para o código QR MESA</string>
+    <string name="qr_scan_frame">Coloque o código QR na janela da câmara</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Termos de Utilização</string>
+    <string name="about_pd">Política de Dados Pessoais</string>
+    <string name="about_privacy">Política de Privacidade</string>
+    
+    <string name="update_dialog_title">Uma atualização está disponível</string>
+<string name="update_dialog_message">Uma nova versão do aplicativo está disponível: %1$s\n\nRecomendamos a atualização para operação estável do aplicativo.</string>
+<string name="update_dialog_downloading">Carregando: %1$d%%</string>
+<string name="update_dialog_btn_update">Baixar e instalar</string>
+<string name="update_dialog_btn_later">Mais tarde</string>
+<string name="crash_dialog_title">Erro de Aplicação</string>
+    <string name="settings_language">Língua</string>
+<string name="settings_language_desc">Alterar o idioma do aplicativo</string>
+</resources>

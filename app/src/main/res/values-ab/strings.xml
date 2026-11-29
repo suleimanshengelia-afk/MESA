@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Аԥыхра</string>
+    <string name="common_delete">Аныхра</string>
+    <string name="common_close">Аркра</string>
+    <string name="common_search">Аԥшаара</string>
+    <string name="common_yesterday">Иацы</string>
+    <string name="common_today">Иахьа</string>
+    <string name="common_no_messages">Ацҳарақәа ыҟаӡам</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Ахьчара</string>
+    <string name="common_error">Агха</string>
+    <string name="common_loading">Аҭагалара...</string>
+    <string name="common_back">Шьҭахьҟа аара</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Ухыԥхьаӡара аҭала</string>
+    <string name="auth_register_subtitle">Ахыԥхьаӡара аԥҵара</string>
+    <string name="auth_forgot_subtitle">Амаӡажәа аиҭашьақәыргылара</string>
+    <string name="auth_tab_phone">Аҭелтә</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Ахьӡ</string>
+    <string name="auth_last_name">Ажәла</string>
+    <string name="auth_password">Апароль (аминимум %1$d асимволқәа)</string>
+    <string name="auth_new_password">Амаӡажәа ҿыц (аминимум %1$d асимволқәа)</string>
+    <string name="auth_phone_number">Аҭел аномер</string>
+    <string name="auth_reset_phone">Аномер аиҭашьақәыргылара</string>
+    <string name="auth_login_btn">Аҭалара</string>
+    <string name="auth_register_btn">Ашәҟәы аҭагалара</string>
+    <string name="auth_get_code_btn">Акод ааҳгап</string>
+    <string name="auth_change_pass_btn">Амаӡажәа ԥсахтәуп</string>
+    <string name="auth_or">мамзаргьы</string>
+    <string name="auth_google_login">Google ала аҭалара</string>
+    <string name="auth_google_register">Google ала аҽҭаҩра</string>
+    <string name="auth_forgot_pass">Ирхашҭма ажәамаӡа?</string>
+    <string name="auth_no_account">Аккаунт ыҟаӡами? Аҽҭаҩра</string>
+    <string name="auth_have_account">Аккаунт ҟалахьоума? Аҭалара</string>
+    <string name="auth_back_to_login">Аҩналарҭахь ахынҳәра</string>
+    <string name="auth_terms_text">Сара сақәшаҳаҭуп </string>
+    <string name="auth_terms_link">ахархәаратә ҭагылазаашьақәа рыла</string>
+    <string name="auth_privacy_link">амаӡара аполитика ала</string>
+    <string name="auth_and">и</string>
+    <string name="auth_pd_link">ахаҭаратә дыррақәа рполитикала</string>
+    <string name="auth_legal_info">Азинтә информациа</string>
+    <string name="auth_terms_short">Аҭагылазаашьақәа</string>
+    <string name="auth_pd_short">Ахаҭаратә дыррақәа</string>
+    <string name="auth_privacy_short">Амаӡара</string>
+    <string name="select_country">Атәыла алхра</string>
+    <string name="search">Аԥшаара...</string>
+    <string name="close">Аркра</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Архиарақәа</string>
+    <string name="settings_account">Аккаунт</string>
+    <string name="settings_account_desc">Ашәарҭадара адырра, аномер аԥсахра</string>
+    <string name="settings_privacy">Амаӡара</string>
+    <string name="settings_privacy_desc">Иаанкылоу аккаунтқәа, иӡуа адырраҭарақәа</string>
+    <string name="settings_lists">Асиақәа</string>
+    <string name="settings_lists_desc">Аимадарақәеи агәыԥқәеи рнапхгара</string>
+    <string name="settings_appearance">Аҭеиҭыԥш</string>
+    <string name="settings_appearance_desc">Ачат атема, аԥшьы адыргаҷа</string>
+    <string name="settings_notifications">Адырраҭарақәа</string>
+    <string name="settings_notifications_desc">Адырраҭарақәеи, агәыԥқәеи, аҭелқәеи рышьҭыбжьқәа</string>
+    <string name="settings_data">Адыррақәеи аҵәахырҭеи</string>
+    <string name="settings_data_desc">Аҳа ахархәара, автозагрузка</string>
+    <string name="settings_help">Ацхыраареи ахҳәаақәеи</string>
+    <string name="settings_help_desc">Ацхыраара ацентр, шәҳадҵаал</string>
+    <string name="settings_version">Аверсиа %1$s</string>
+    <string name="settings_user_fallback">Ахархәаҩ MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Аккаунт аимдара</string>
+    <string name="acc_email">Аелектронтә ԥошьҭа</string>
+    <string name="acc_name">Ахьӡи ажәлеи</string>
+    <string name="acc_phone">Иԥсахтәуп аҭел аномер</string>
+    <string name="acc_delete">Аккаунт аԥыхтәуп</string>
+    <string name="acc_logout">Аккаунт алҵра</string>
+    <string name="acc_logout_confirm">Шәдәылҵырц шышәҭаху агәра ганы шәыҟоума? Аҭаларазы ҩаԥхьа ателефон аномери ажәамаӡеи ҭагалатәхоит.</string>
+    <string name="acc_logout_btn">Адәылҵра</string>
+    <string name="btn_save">Аиқәырхара</string>
+    <string name="session_expired">Асессиа нҵәеит</string>
+    <string name="error_occurred">Агха</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Ачатқәа</string>
+    <string name="tab_updates">Актуалтә</string>
+    <string name="tab_communities">Аилазаарақәа</string>
+    <string name="tab_calls">Аҵәҵәақәа</string>
+    <string name="menu_new_group">Агәыԥ ҿыц</string>
+    <string name="menu_new_channel">Аканал ҿыц</string>
+    <string name="menu_favorites">Иалкаау</string>
+    <string name="menu_read_all">Зегьы рыԥхьара</string>
+    <string name="menu_settings">Архиарақәа</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Макьана ачатқәа ыҟаӡам</string>
+    <string name="chats_empty_subtitle">Шәақәыӷәӷәа «+» алагаразы </string>
+    <string name="chats_nothing_found">Акгьы ԥшаам</string>
+    <string name="chat_mark_read">Изыԥхьаз ҳәа азгәаҭара</string>
+    <string name="chat_delete">Ачат аԥыхтәуп</string>
+    <string name="chat_block">Аанкылара</string>
+    <string name="chat_info">Аинформациа</string>
+    <string name="chat_delete_confirm">Ачат аԥыхтәума?</string>
+    <string name="chat_delete_desc">Ачат ари ахархәагеи асервери рҿы ианыххоит</string>
+    <string name="chat_block_confirm">Иаанкылатәума?</string>
+    <string name="chat_block_desc">Аимадара «аҳаҿы» шәыстатус аҩра, аҭел асра, абара алшом </string>
+    <string name="chat_media_voice">🎤 Абжьытә еимадара</string>
+    <string name="chat_media_image">🖼 Асахьа</string>
+    <string name="chat_media_video">🎥 Авидео</string>
+    <string name="chat_media_doc">📎 Адокумент</string>
+    <string name="chat_media_location">📍 Агеолокациа</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">икьыԥхьуеит...</string>
+    <string name="chat_online">аҳаҿы</string>
+    <string name="chat_connecting">аҿакра...</string>
+    <string name="chat_profile">Апрофиль</string>
+    <string name="chat_media_menu">Амедиа</string>
+    <string name="chat_mute">Бжьыда</string>
+    <string name="chat_unmute">Абжьы аҿакра</string>
+    <string name="chat_more">Уаҳа</string>
+    <string name="chat_export">Ачат аекспорт</string>
+    <string name="chat_report">Азашшра</string>
+    <string name="chat_block_btn">Аанкылара</string>
+    <string name="chat_unblock_btn">Аужьра</string>
+    <string name="chat_clear">Ачат арыцқьара</string>
+    <string name="chat_add_list">Ахьӡынҵа ахь</string>
+    <string name="chat_loading">Аҭагалара...</string>
+    <string name="chat_no_messages">Адырраҭарақәа ыҟаӡам</string>
+    <string name="chat_cancel_recording">← Аԥыхра</string>
+    <string name="chat_sending">Адәықәҵара...</string>
+    <string name="chat_message_hint">Адырраҭара...</string>
+    <string name="chat_uploading_files">Афаилқәа рҭагалара...</string>
+    <string name="chat_blocked_msg">Шәара ари ахархәаҩ дышәкит</string>
+    <string name="msg_deleted">Адырраҭара аныхуп</string>
+    <string name="msg_edited">иԥсахуп</string>
+    <string name="msg_forwarded">Аҟынтәи ииагоуп %1$s</string>
+    <string name="msg_play">Аиҭаҳәара</string>
+    <string name="msg_pause">Ааҭгылара</string>
+    <string name="msg_file">Афаил</string>
+    <string name="msg_location">Сара сахьыҟоу</string>
+    <string name="msg_saved_to">Еиқәырхоуп: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Афаил аиқәырхара залмыршахеит</string>
+    <string name="msg_forwarded_to">Ахь ииагоуп %1$d ачат(қәа)</string>
+    <string name="chat_select_all">Зегьы алхтәуп</string>
+    <string name="chat_edit_msg">Иԥсахтәуп адырраҭара</string>
+    <string name="chat_delete_msg">Адырраҭарақәа аԥыхтәума?</string>
+    <string name="chat_delete_msg_desc">Ианыххоит: %1$d. Ари аус аԥыхра ҟалом.</string>
+    <string name="chat_forward">Ашьҭра</string>
+    <string name="chat_forward_to">Ашьҭра... (%1$d)</string>
+    <string name="chat_forward_btn">Ашьҭра</string>
+    <string name="chat_export_title">Ачат аекспорт</string>
+    <string name="chat_export_desc">Аҳәаа иахыгахоит %1$d адырраҭарақәа.</string>
+    <string name="chat_export_path">Афаил еиқәхоит аҟны Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Экспортировать</string>
+    <string name="chat_export_success">Аҳәаа иахыгоуп: %1$s</string>
+    <string name="chat_export_error">Аҳәаа ахыгара залмыршахеит</string>
+    <string name="chat_mute_title">Адырраҭарақәа аҿыхтәуп</string>
+    <string name="chat_mute_1h">1 сааҭк</string>
+    <string name="chat_mute_8h">8 сааҭк</string>
+    <string name="chat_mute_1d">1 мшы</string>
+    <string name="chat_mute_1w">1 амчыбжь</string>
+    <string name="chat_mute_1m">1 мзы</string>
+    <string name="chat_mute_always">Еснагь</string>
+    <string name="chat_clear_title">Ачат рыцқьатәума?</string>
+    <string name="chat_clear_desc">Адырраҭарақәа зегьы ҭыԥла ианыххоит</string>
+    <string name="chat_clear_btn">Арыцқьара</string>
+    <string name="chat_block_title">Иаанкылатәума?</string>
+    <string name="chat_block_title_unblock">Аужьра?</string>
+    <string name="chat_block_desc_short">Шәара еиҭа ишәоур шәылшоит адырраҭарақәа</string>
+    <string name="chat_block_desc_long">Аимадара шәзыҩуам</string>
+    <string name="chat_block_confirm_btn">Аанкылара</string>
+    <string name="chat_unblock_confirm_btn">Аужьра</string>
+    <string name="chat_report_title">Азашшра</string>
+    <string name="chat_report_desc">Ашшыԥхьыӡ дәықәҵахоит MESA адгыларазы. Аккаунт гәаҳҭоит</string>
+    <string name="chat_report_reason_spam">Аспам</string>
+    <string name="chat_report_reason_abuse">Ахьымӡӷ аргара</string>
+    <string name="chat_report_reason_scam">Амцҳәара</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Даҽакы</string>
+    <string name="chat_report_comment_hint">Акомментари (ихымԥадатәиӡам)</string>
+    <string name="chat_report_send">Адәықәҵара</string>
+    <string name="chat_report_success">Ашшыԥхьыӡ дәықәҵоуп</string>
+    <string name="chat_report_error">Ашшыԥхьыӡ ашьҭра залмыршахеит</string>
+    <string name="chat_search_hint">Аԥшаара</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Макьана аҭелқәа ыҟамызт</string>
+    <string name="calls_nothing_found">Акгьы ԥшаам</string>
+    <string name="call_video_prefix">Авидео</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Ибжьажьу</string>
+    <string name="call_failed">Иамуит</string>
+    <string name="call_declined">Мап ацәкуп</string>
+    <string name="call_answered">Мҩаԥысит</string>
+    <string name="call_back">Аҭел асра</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Ааԥхьара...</string>
+    <string name="call_status_incoming">Иалало ааԥхьара</string>
+    <string name="call_status_connecting">Аиԥшьра...</string>
+    <string name="call_status_declined">Мап ацәкуп</string>
+    <string name="call_status_canceled">Иаԥыхуп</string>
+    <string name="call_status_missed">Ибжьажьуп</string>
+    <string name="call_status_ended">Ихыркәшоуп · %1$s</string>
+    <string name="call_decline_btn">Мап ацәкра</string>
+    <string name="call_answer_btn">Аҭак аҟаҵара</string>
+    <string name="call_cancel_btn">Аԥыхра</string>
+    <string name="call_end_btn">Ахыркәшара</string>
+    <string name="call_unknown_user">Ахархәаҩ</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Апрофиль</string>
+    <string name="profile_more">Уаҳа</string>
+    <string name="profile_online">Аҳаҿы</string>
+    <string name="profile_last_seen_recently">ааигәа дыҟан</string>
+    <string name="profile_last_seen_just_now">абыржәы дыҟан</string>
+    <string name="profile_last_seen_mins">дыҟан %1$d минуҭқәак раԥхьа</string>
+    <string name="profile_last_seen_at">аҟны дыҟан %1$s</string>
+    <string name="profile_call">Аҵәҵәа</string>
+    <string name="profile_video">Авидео</string>
+    <string name="profile_search">Аԥшаара</string>
+    <string name="profile_media">Амедиа, азхьарԥшқәа, адокументқәа</string>
+    <string name="profile_notifications">Адырраҭарақәа</string>
+    <string name="profile_no_common_groups">Азеиԥш гәыԥқәа ыҟаӡам</string>
+    <string name="profile_create_group">Создать группу с контактом</string>
+    <string name="profile_add_to_groups">Агәыԥқәа рыцҵара</string>
+    <string name="profile_add_favorites">Иалкаау иацҵатәуп</string>
+    <string name="profile_add_list">Ахьӡынҵа иацҵатәуп</string>
+    <string name="profile_clear_chat">Ачат арыцқьара</string>
+    <string name="profile_block_user">Аанкылара: %1$s</string>
+    <string name="profile_unblock_user">Аужьра: %1$s</string>
+    <string name="profile_report_user">Азашшра %1$s</string>
+    <string name="profile_clear_chat_confirm">Ачат рыцқьатәума?</string>
+    <string name="profile_clear_chat_desc">Ари ачат аҿы иҟоу адырраҭарақәа зегьы аныххоит.</string>
+    <string name="profile_clear_btn">Арыцқьара</string>
+    <string name="profile_unblock_confirm">Аимадара аужьра?</string>
+    <string name="profile_block_confirm">Аимадара аанкылатәума?</string>
+    <string name="profile_unblock_desc">Шәара еиҭа адырраҭарақәа шәоуеит.</string>
+    <string name="profile_block_desc">Аимадара адырраҭарақәа шәзаанашьҭуам, аҭел изасуам.</string>
+    <string name="profile_unblock_btn">Аужьра</string>
+    <string name="profile_block_btn">Аанкылара</string>
+    <string name="profile_report_title">Азашшра</string>
+    <string name="profile_report_desc">Ашшыԥхьыӡ дәықәҵахоит MESA адгыларазы. Ҳара аккаунт аԥҟарақәа реилагаразы игәаҳҭоит.</string>
+    <string name="profile_report_send">Адәықәҵара</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Абжьындахыб</string>
+    <string name="attach_camera">Акамера</string>
+    <string name="attach_video">Авидео</string>
+    <string name="attach_file">Афаил</string>
+    <string name="attach_location">Аҭыԥ</string>
+    <string name="attach_contact">Аимадара</string>
+    <string name="attach_camera_toast">Акамера агалереиа ала иҟоуп</string>
+    <string name="attach_sheet_gallery">Абжьындахыб</string>
+    <string name="attach_sheet_camera">Акамера</string>
+    <string name="attach_sheet_video">Авидео</string>
+    <string name="attach_sheet_file">Афаил</string>
+    <string name="attach_sheet_location">Аҭыԥ</string>
+    <string name="attach_sheet_contact">Аимадара</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Аилазаарақәа макьана иҟаӡам</string>
+    <string name="comm_empty_subtitle">Иаԥышәҵа агәыԥ ма аканал амениу ала хыхьынтә</string>
+    <string name="comm_nothing_found">Акгьы ԥшаам</string>
+    <string name="comm_members_count">%1$d Алахәылацәа</string>
+    <string name="comm_subscribers_count">%1$d анапаҵаҩцәа</string>
+    <string name="comm_info">Аинформациа</string>
+    <string name="comm_admin_only">Администраторцәа роуп акьыԥхьра зылшо</string>
+    <string name="comm_selected_only">Иалырхыз роуп аҩра зылшо</string>
+    <string name="newchat_title">Алхра</string>
+    <string name="newchat_contacts_count">%1$d аимадарақәа</string>
+    <string name="newchat_new_contact">Аимадара ҿыц</string>
+    <string name="newchat_new_community">Аилазаара ҿыц</string>
+    <string name="newchat_invite">Аҩыза иааԥхьара</string>
+    <string name="newchat_mesa_contacts">MESA аимадарақәа</string>
+    <string name="newchat_no_mesa_contacts">MESA аимадарақәа макьана иҟаӡам</string>
+    <string name="newchat_all_contacts">Аимадарақәа зегьы</string>
+    <string name="newchat_all_in_mesa">Аимадарақәа ЗЕГЬЫ MESA аҿы инеихьеит</string>
+    <string name="newchat_invite_btn">Ааԥхьара</string>
+    <string name="newchat_qr_invalid">АРИ QR-код MESA акәӡам</string>
+    <string name="newchat_qr_added">Аимадара ацҵоуп</string>
+    <string name="newchat_qr_exists">Аимадара ыҟоуп</string>
+    <string name="newchat_share_error">Изеиҭамҳәеит</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Аҭеиҭыԥш</string>
+    <string name="appearance_wallpaper">Афон чата</string>
+    <string name="appearance_wallpaper_desc">Адырраҭарақәа рганахьала афон</string>
+    <string name="appearance_theme">Аԥшьы атема</string>
+    <string name="appearance_selected_theme">Иалху атема: %1$s</string>
+    <string name="appearance_preview">Азԥхьагәаҭара</string>
+    <string name="appearance_settings">Архиарақәа</string>
+    <string name="appearance_use_bg">Афон ахархәара</string>
+    <string name="appearance_pick_gallery">Агалереиа аҟынтәи иалхтәуп</string>
+    <string name="appearance_reset_bg">Афон акажьра</string>
+    <string name="appearance_reset_bg_desc">Атема аԥштәы архынҳәра</string>
+    <string name="appearance_use_bg_desc">Адырраҭарақәа рганахьала арбара</string>
+    <string name="appearance_pick_first">Раԥхьа иалышәх афон</string>
+    <string name="appearance_custom_img">Исахьа</string>
+    <string name="appearance_wallpaper_set">Афон шьақәыргылоуп</string>
+    <string name="appearance_preview_msg">Ишԥаҟало ачат</string>
+    <string name="appearance_sent_msg">Ишьахәуп!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Аҵәахырҭа</string>
+    <string name="data_mgmt">Аҵәахырҭа анапхгара</string>
+    <string name="data_clear_cache">Акеш рыцқьатәуп</string>
+    <string name="data_app_settings">Аԥшьы архиарақәа</string>
+    <string name="data_app_settings_desc">Азинқәа, абатареиа, агәынкылара (асистематә мениу)</string>
+    <string name="data_auto_download">Амедиа автоҭарчра</string>
+    <string name="data_auto_desc">Иазгәаҭоу зегьы автоматикала аԥшьы акеш ахь иҭагалахоит. Абжьытә дырраҭарақәа еснагь иҭаргалоит</string>
+    <string name="data_mobile">Амобилтә трафик</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Ароуминг аҿы</string>
+    <string name="data_none">Мап</string>
+    <string name="data_clear_cache_confirm">Акеш рыцқьатәума?</string>
+    <string name="data_clear_cache_desc">Ахы иақәиҭтәхоит %1$s. Уи ианнахӡом адырраҭарақәа, ма амедиафаилқәа.</string>
+    <string name="data_clear_btn">Арыцқьара</string>
+    <string name="data_occupied">ацҵа аус ауеит</string>
+    <string name="data_by_category">Акатегориақәа рыла</string>
+    <string name="data_clear_all">Акеши аамҭатә дыррақәеи рыцқьатәуп</string>
+    <string name="data_clear_category_confirm">Ирыцқьатәума?</string>
+    <string name="data_clear_category_desc">Ианыххоит аҭаҵа «%1$s» (%2$s). Ари аус аԥыхра ҟалом.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Ацхыраареи ахҳәаақәеи</string>
+    <string name="help_center">Аилыркаагатә центр</string>
+    <string name="help_center_desc">Ацхыраара, ахҳәаақәа, ҳаимадара</string>
+    <string name="help_terms">Амаӡара аҭагылазаашьақәеи Аполитикеи</string>
+    <string name="help_report">Аканалқәа рзы ашшыԥхьыӡқәа</string>
+    <string name="help_about">Ацҵа иазкны</string>
+    <string name="help_faq">Лассы-лассы иуԥыло азҵаарақәа</string>
+    <string name="help_feedback">Азхьарԥш ашьҭра</string>
+    <string name="help_feedback_desc">Иаҳзеиҭашәҳәа иаҳгәаԥхо, ма еиӷьтәтәу. Ҳара дырраҭарацыԥхьаӡа ҳаԥхьоит</string>
+    <string name="help_contact_hint">Аимадара (email ма аҭел, ихымԥадатәиӡам)</string>
+    <string name="help_message_hint">Адырраҭара</string>
+    <string name="help_message_placeholder">Апроблема ма азеиӷьашьара шәахцәажәа...</string>
+    <string name="help_send_btn">Адәықәҵара</string>
+    <string name="help_thanks">✓ Иҭабуп! Шәыхҳәаа дәықәҵоуп.</string>
+    <string name="help_contact_direct">Ишиашоу аҽамадара</string>
+    <string name="help_support_email">Адгыларатә електронтә ԥошьҭа</string>
+    <string name="help_version">Аверсиа %1$s</string>
+    <string name="help_developed">Аус адулоуп аҟны SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Иҭажәгал адырраҭара</string>
+    <string name="help_session_err">Асессиа нҵәеит. Ҿыц шәҭал.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Адырраҭарақәа</string>
+    <string name="notif_enable">Адырраҭарақәа</string>
+    <string name="notif_enable_desc">Адырраҭара ҿыцқәа рзы адырраҭарақәа арбалатәуп</string>
+    <string name="notif_sound">Абжьы</string>
+    <string name="notif_sound_desc">Адырраҭара ҿыц аан абжьы арҳәара</string>
+    <string name="notif_sound_pick">Ардырра абжьы</string>
+    <string name="notif_vibe">Адырдырра</string>
+    <string name="notif_vibe_desc">Адырраҭара ҿыц аан адырдырра</string>
+    <string name="notif_preview">Атекст арбалатәуп</string>
+    <string name="notif_preview_desc">Адырраҭара атекст арбалатәуп адырраҭарақәа рҿы</string>
+    <string name="notif_calls">Аҵәҵәақәа</string>
+    <string name="notif_ringtone">Арингтон</string>
+    <string name="notif_vibe_on">Аҿакуп</string>
+    <string name="notif_vibe_off">Ирцәоуп</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Амаӡара</string>
+    <string name="privacy_who_sees">Избода схатә информациа</string>
+    <string name="privacy_last_seen">Аҵыхәтәантәи аҭаареи "аҳаҿы" астатуси</string>
+    <string name="privacy_profile_photo">Апрофиль афото</string>
+    <string name="privacy_info">Аинформациа</string>
+    <string name="privacy_links">Азхьарԥшқәа</string>
+    <string name="privacy_read_receipts">Аԥхьаразы аҳасабырбақәа</string>
+    <string name="privacy_read_receipts_desc">Аԥхьаразы аҳасабырбақәа аҿышәхыр, урҭ аҳасабырбақәа роуреи рышьҭреи шәылшом. Иарбоу адырраҭарақәа агәыԥтә чатқәа рзы аҿыхра ҟалом.</string>
+    <string name="privacy_calls">Аҵәҵәақәа</string>
+    <string name="privacy_calls_desc">Идырым аномерқәа рзы абжьы аҿыхтәуп</string>
+    <string name="privacy_contacts">Аимадарақәа</string>
+    <string name="privacy_contacts_desc">Иаанкылоу аккаунтқәа, MESA аконтактқәа</string>
+    <string name="privacy_everyone">Зегьы</string>
+    <string name="privacy_my_contacts">Сара сеимадарақәа</string>
+    <string name="privacy_nobody">Аӡәгьы</string>
+    <string name="privacy_mute_unknown">Идырым аномерқәа рзы абжьы аҿыхтәуп</string>
+    <string name="privacy_mute_unknown_desc">Идырым аномерқәа рҟынтәи аҭелқәа рыбжьы аҿыххоит. Урҭ аҭелқәа рлагалеи адырраҭарақәеи рҿы ишаарԥшыц иаарԥшхоит.</string>
+    <string name="privacy_blocked_title">Иаанкылоу аимадарақәа</string>
+    <string name="privacy_blocked_empty">Аимадарақәа рсиа еиқәаҵәаҿы иҟаӡам</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Ахатәы еимадарақәа</string>
+    <string name="updates_active_comms">Активтә еилазаарақәа</string>
+    <string name="updates_msg_count">%1$d адырраҭарақәа</string>
+    <string name="updates_empty">Ара актуалтә еимадарақәа цәырҵуеит</string>
+    <string name="updates_no_found">Акгьы ԥшаам</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Ашьҭра</string>
+    <string name="forward_title_count">Ашьҭра... (%1$d)</string>
+    <string name="forward_btn">Ашьҭра</string>
+    <string name="forward_not_found">Акгьы ԥшаам</string>
+    <string name="forward_community">Аилазаара</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Амедиа</string>
+    <string name="media_image">Асахьа</string>
+    <string name="media_video">Авидео</string>
+    <string name="media_file">Афаил</string>
+    <string name="media_error">Афаил аҭагалара амуит</string>
+    <string name="media_retry">Аиҭаҳәара</string>
+    <string name="media_open">Аартра</string>
+    <string name="media_open_error">Афаил аартра амуит</string>
+    <string name="media_no_media">Амедиа макьана иҟаӡам</string>
+    <string name="media_no_media_desc">Араҟа ицәырҵуеит афотосахьақәа, авидеоқәа, азхьарԥшқәа, адокументқәа</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA ахь ишьҭтәуп</string>
+    <string name="share_sent">Идәықәҵоуп</string>
+    <string name="share_error">Агха: %1$s</string>
+    <string name="share_no_chats">Адәықәҵаразы ачатқәа ыҟаӡам</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Агәыԥ ҿыц</string>
+    <string name="create_new_channel">Аканал ҿыц</string>
+    <string name="create_type">Ахкы</string>
+    <string name="create_group">Агәыԥ</string>
+    <string name="create_channel">Аканал</string>
+    <string name="create_title">Ахьӡ *</string>
+    <string name="create_desc">Азлаҟанҵа (ихымԥадатәиӡам)</string>
+    <string name="create_visibility">Алахәылацәа рбара</string>
+    <string name="create_visibility_list">Алахәылацәа рыхьӡынҵа</string>
+    <string name="create_open">Иаарту</string>
+    <string name="create_closed">Иарку</string>
+    <string name="create_write">Изыҩуада</string>
+    <string name="create_write_perm">Азин</string>
+    <string name="create_all">Алахәылацәа зегьы</string>
+    <string name="create_admins">Администраторцәа рымацара</string>
+    <string name="create_selected">Иалху алахәылацәа</string>
+    <string name="create_members">Алахәылацәа (%1$d)</string>
+    <string name="create_subscribers">Анапаҵаҩцәа (%1$d)</string>
+    <string name="create_no_contacts">Аимадарақәа ԥшаам</string>
+    <string name="create_btn">Аԥҵара</string>
+    <string name="create_error">Аԥҵара агха</string>
+    <string name="create_choose_photo">Афотосахьа алхтәуп</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Аканал</string>
+    <string name="comm_detail_group">Агәыԥ</string>
+    <string name="comm_detail_edit">Иԥсахтәуп</string>
+    <string name="comm_detail_open_chat">Ачат аартра</string>
+    <string name="comm_detail_open_channel">Аканал аарттәуп</string>
+    <string name="comm_detail_can_write">Шәара ишәҩыр шәылшоит</string>
+    <string name="comm_detail_admins_only">Администраторцәа роуп изыҩуа</string>
+    <string name="comm_detail_write_perm">Изыҩуада</string>
+    <string name="comm_detail_visibility">Алахәылацәа рбара</string>
+    <string name="comm_detail_members">Алахәылацәа</string>
+    <string name="comm_detail_members_hidden">Алахәылацәа рсиа ҵәахуп</string>
+    <string name="comm_detail_add_members">Алахәылацәа ацҵатәуп</string>
+    <string name="comm_detail_add_subscribers">Анапаҵаҩцәа ацҵатәуп</string>
+    <string name="comm_detail_remove">Аԥыхра</string>
+    <string name="comm_detail_delete">Аилазаара аԥыхтәуп</string>
+    <string name="comm_detail_leave">Аилазаара ааныжьра</string>
+    <string name="comm_detail_delete_confirm">Аилазаара аԥыхтәума?</string>
+    <string name="comm_detail_delete_desc">Адырраҭарақәеи алахәылацәеи зегьы аԥыххоит. Ари аус аԥыхра ҟалом.</string>
+    <string name="comm_detail_leave_confirm">Аилазаара ааныжьра?</string>
+    <string name="comm_detail_leave_desc">Шәара ари аилазаара адырраҭарақәа уаҳа ижәбар ҟалаӡом</string>
+    <string name="comm_detail_leave_btn">Ааныжьра</string>
+    <string name="comm_detail_role_owner">Аԥшәма</string>
+    <string name="comm_detail_role_admin">Администратор</string>
+    <string name="comm_detail_role_member">Алахәыла</string>
+    <string name="comm_detail_role_subscriber">Анапаҵаҩҩы</string>
+    <string name="comm_detail_verification">Аверификациа</string>
+    <string name="comm_detail_verified">Аофициалтә канал</string>
+    <string name="comm_detail_req_ver">Аофициалтә статус аҳәара</string>
+    <string name="comm_detail_ver_pending">Ахәаԥшраҿы</string>
+    <string name="comm_detail_ver_rejected">Азыҳәа мап ацәкуп. Шәақәыӷәӷәа еиҭа азыҳәа ҟашәҵарц азы</string>
+    <string name="comm_detail_ver_confirmed">Ишьақәырӷәӷәоуп</string>
+    <string name="comm_detail_edit_title">Иԥсахтәуп</string>
+    <string name="comm_detail_edit_name">Ахьӡ</string>
+    <string name="comm_detail_edit_desc_hint">Азлаҟанҵа</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Иалкаау</string>
+    <string name="favorites_empty">Иалкаау аҿы макьана акгьы ыҟаӡам</string>
+    <string name="favorites_person">Аимадара</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Асиақәа</string>
+    <string name="lists_empty">Ахьӡынҵа ҭацәуп</string>
+    <string name="lists_empty_desc">Ари асиа ачатқәеи аилазаарақәеи ацышәҵа</string>
+    <string name="lists_items_count">%1$d аелементқәа</string>
+    <string name="lists_add_to">Ахьӡынҵа иацҵатәуп</string>
+    <string name="lists_no_custom">Шәара макьана шәхатәы сиақәа шәымаӡам.\Иаԥышәҵа ахьӡынҵа Архиарақәа рҿы → Асиақәа.</string>
+    <string name="lists_select_lists">Асиақәа алхтәуп</string>
+    <string name="lists_edit">Аредакциа азура</string>
+    <string name="lists_list_filter_desc">Иаԥышәҵаз иарбан сиазаалак агәылаҵа хыхьтәи ахәҭаҿы фильтрны иҟалоит "Ачатқәа".</string>
+    <string name="lists_create_custom">Ахатәы сиа аԥҵара</string>
+    <string name="lists_your_lists">Шәсиақәа</string>
+    <string name="lists_available_presets">Иҟоу заа ашьақәыргыларақәа</string>
+    <string name="lists_preset_desc">Заа ишьақәыргылоу асиақәа руак ықәыжәгар, уи ара ахархәара аиуеит</string>
+    <string name="lists_click_to_restore">Шәақәыӷәӷәа асиа архынҳәразы</string>
+    <string name="lists_new_list">Асиа ҿыц</string>
+    <string name="lists_enter_name_desc">Иҭажәгал асиа ахьӡ</string>
+    <string name="lists_name">Ахьӡ</string>
+    <string name="lists_too_short">Ахьӡ кьаҿцәоуп</string>
+    <string name="lists_create_btn">Аԥҵара</string>
+    <string name="lists_preset">Заа ашьақәыргылара</string>
+    <string name="lists_empty_subtitle">Ахьӡынҵа ҭацәуп</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">САРА QR-код</string>
+    <string name="qr_show_to_add">Ишәырба АРИ QR-код MESA шәацырҵарц азы</string>
+    <string name="qr_failed">QR аԥҵара залмыршахеит</string>
+    <string name="qr_name">Ахьӡ</string>
+    <string name="qr_phone">Аҭел</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Иарбам</string>
+    <string name="qr_code_desc">QR-код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Асервер адрес</string>
+    <string name="login_username">Ахархәаҩ ихьӡ</string>
+    <string name="login_password">Ажәамаӡа</string>
+    <string name="login_btn">Аҭалара</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Аверификациа</string>
+    <string name="verify_req_title">Аверификациазы азыҳәа</string>
+    <string name="verify_req_desc">Аформа харҭәааны аофициалтә статус азы азин шьақәзырӷәӷәо адокументқәа ацышәҵа «%1$s».</string>
+    <string name="verify_contact">Аимадаразы аимадара</string>
+    <string name="verify_contact_hint">Аҭел ма email</string>
+    <string name="verify_reason">Аверификациа зыхҟьаз</string>
+    <string name="verify_reason_hint">Шәахцәажәа шәканал / шәуаажәларра аверефикациа рзутәуп ҳәа</string>
+    <string name="verify_docs">Адокументқәа (аҟынӡа %1$d, аҟынӡа %2$s досу)</string>
+    <string name="verify_attach">Адокумент адҵара</string>
+    <string name="verify_submit">Азыҳәа ашьҭра</string>
+    <string name="verify_pending_title">Ахәаԥшразы азыҳәа</string>
+    <string name="verify_pending_desc">Ҳара адокументқәа гәаҳҭоит, насгьы хара имгакәа аҭак ҟаҳҵоит.</string>
+    <string name="verify_docs_attached">Адокументқәа ацуп: %1$d</string>
+    <string name="verify_approved_title">Аилазаара аверификациа азууп</string>
+    <string name="verify_approved_desc">Иудаҳныҳәалоит! Шәканал/аилазаара аофициалтә статус аиуит.</string>
+    <string name="verify_rejected_title">Азыҳәа мап ацәкуп</string>
+    <string name="verify_rejected_desc">Азыҳәа мап ацәкын. Адокументқәа гәаҭаны аверификациазы азыҳәа ҿыц анашьҭра шәҽазышәшәа.</string>
+    <string name="verify_resubmit">Ҿыц анашьҭра</string>
+    <string name="verify_contact_err">Ишәырба аимадара</string>
+    <string name="verify_reason_err">Аверификациа зыхҟьаз шәахцәажәа</string>
+    <string name="verify_submit_err">Азыҳәа ашьҭра залмыршахеит</string>
+    <string name="verify_docs_err">Азыҳәа дәықәҵоуп, аха %1$d адокументқәа ҭагалаӡам</string>
+    <string name="verify_submit_ok">Азыҳәа дәықәҵоуп</string>
+    <string name="verify_file_too_large">%1$s: еиҳауп %2$s</string>
+    
+    <string name="btn_cancel">Аԥыхра</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Аԥыхра</string>
+    <string name="qr_scan_title">Qr-код асканерҵхра</string>
+    <string name="qr_scan_hint">QR-код MESA иақәышәк</string>
+    <string name="qr_scan_frame">QR-код акамера аԥенџьыр иҭашәҵа</string>
+    <string name="about_terms">Ахархәаратә ҭагылазаашьақәа</string>
+<string name="about_pd">Ахаҭаратә дыррақәа аус рыдулара аполитика</string>
+<string name="about_privacy">Амаӡара аполитика</string>
+    <!-- Обновления и ошибки -->
+<string name="update_dialog_title">Арҿыцра ҟалоит</string>
+<string name="update_dialog_message">Аԥшьы аверсиа ҿыц ҟалоит: %1$s\n\nАԥшьы иҭышәынтәаланы аусуразы аҽырҿыцра азы абжьгара ҟаҳҵоит.</string>
+<string name="update_dialog_downloading">Аҭагалара: %1$d%%</string>
+<string name="update_dialog_btn_update">Иҭагалатәуп, иқәыргылатәуп</string>
+<string name="update_dialog_btn_later">Ашьҭахь</string>
+<string name="crash_dialog_title">Аԥшьы агха</string>
+    <string name="settings_language">Абызшәа</string>
+<string name="settings_language_desc">Иԥсахтәуп аԥшьы абызшәа</string>
+</resources>

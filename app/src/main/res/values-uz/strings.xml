@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Bekor qilish</string>
+    <string name="common_delete">O\'chirish</string>
+    <string name="common_close">Yopish</string>
+    <string name="common_search">Qidirish</string>
+    <string name="common_yesterday">Kecha</string>
+    <string name="common_today">Bugun</string>
+    <string name="common_no_messages">Xabarlar yo\'q</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Saqlash</string>
+    <string name="common_error">Xato</string>
+    <string name="common_loading">Yuklanmoqda...</string>
+    <string name="common_back">Orqaga</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Hisobga kirish</string>
+    <string name="auth_register_subtitle">Hisob yaratish</string>
+    <string name="auth_forgot_subtitle">Parolni tiklash</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Ism</string>
+    <string name="auth_last_name">Familiya</string>
+    <string name="auth_password">Parol (min. %1$d belgi)</string>
+    <string name="auth_new_password">Yangi parol (min. %1$d belgi)</string>
+    <string name="auth_phone_number">Telefon raqami</string>
+    <string name="auth_reset_phone">Tiklash uchun raqam</string>
+    <string name="auth_login_btn">Kirish</string>
+    <string name="auth_register_btn">Ro\'yxatdan o\'tish</string>
+    <string name="auth_get_code_btn">Kod olish</string>
+    <string name="auth_change_pass_btn">Parolni o\'zgartirish</string>
+    <string name="auth_or">yoki</string>
+    <string name="auth_google_login">Google orqali kirish</string>
+    <string name="auth_google_register">Google orqali ro\'yxatdan o\'tish</string>
+    <string name="auth_forgot_pass">Parolni unutdingizmi?</string>
+    <string name="auth_no_account">Hisobingiz yo\'qmi? Ro\'yxatdan o\'ting</string>
+    <string name="auth_have_account">Hisobingiz bormi? Kirish</string>
+    <string name="auth_back_to_login">Kirishga qaytish</string>
+    <string name="auth_terms_text">Men quyidagilarga </string>
+    <string name="auth_terms_link">roziman: foydalanish shartlari</string>
+    <string name="auth_privacy_link">maxfiylik siyosati</string>
+    <string name="auth_and">va </string>
+    <string name="auth_pd_link">shaxsiy ma\'lumotlar siyosati</string>
+    <string name="auth_legal_info">Huquqiy ma\'lumot</string>
+    <string name="auth_terms_short">Shartlar</string>
+    <string name="auth_pd_short">Shaxsiy ma\'lumot</string>
+    <string name="auth_privacy_short">Maxfiylik</string>
+    <string name="select_country">Mamlakatni tanlang</string>
+    <string name="search">Qidirish...</string>
+    <string name="close">Yopish</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_account">Hisob</string>
+    <string name="settings_account_desc">Xavfsizlik, raqamni o\'zgartirish</string>
+    <string name="settings_privacy">Maxfiylik</string>
+    <string name="settings_privacy_desc">Bloklangan hisoblar</string>
+    <string name="settings_lists">Ro\'yxatlar</string>
+    <string name="settings_lists_desc">Kontakt va guruhlarni boshqarish</string>
+    <string name="settings_appearance">Tashqi ko\'rinish</string>
+    <string name="settings_appearance_desc">Chat mavzusi, ilova belgisi</string>
+    <string name="settings_notifications">Bildirishnomalar</string>
+    <string name="settings_notifications_desc">Xabar, guruh va qo\'ng\'iroq tovushlari</string>
+    <string name="settings_data">Ma\'lumotlar va xotira</string>
+    <string name="settings_data_desc">Tarmoqdan foydalanish, avto yuklash</string>
+    <string name="settings_help">Yordam va fikrlar</string>
+    <string name="settings_help_desc">Yordam markazi, biz bilan bog\'laning</string>
+    <string name="settings_version">Versiya %1$s</string>
+    <string name="settings_user_fallback">MESA foydalanuvchisi</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Hisobni ulashish</string>
+    <string name="acc_email">Elektron pochta</string>
+    <string name="acc_name">Ism va familiya</string>
+    <string name="acc_phone">Telefon raqamini o\'zgartirish</string>
+    <string name="acc_delete">Hisobni o\'chirish</string>
+    <string name="acc_logout">Hisobdan chiqish</string>
+    <string name="acc_logout_confirm">Haqiqatan ham chiqmoqchimisiz? Kirish uchun telefon raqamingiz va parolingizni qayta kiritishingiz kerak bo\'ladi.</string>
+    <string name="acc_logout_btn">Chiqish</string>
+    <string name="btn_save">Saqlash</string>
+    <string name="session_expired">Sessiya muddati tugadi</string>
+    <string name="error_occurred">Xato</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Chatlar</string>
+    <string name="tab_updates">Yangiliklar</string>
+    <string name="tab_communities">Jamiyatlar</string>
+    <string name="tab_calls">Qo\'ng\'iroqlar</string>
+    <string name="menu_new_group">Yangi guruh</string>
+    <string name="menu_new_channel">Yangi kanal</string>
+    <string name="menu_favorites">Sevimlilar</string>
+    <string name="menu_read_all">Barchasini o\'qilgan deb belgilash</string>
+    <string name="menu_settings">Sozlamalar</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Hozircha chatlar yo\'q</string>
+    <string name="chats_empty_subtitle">Boshlash uchun \"+\" tugmasini bosing</string>
+    <string name="chats_nothing_found">Hech narsa topilmadi</string>
+    <string name="chat_mark_read">O\'qilgan deb belgilash</string>
+    <string name="chat_delete">Chatni o\'chirish</string>
+    <string name="chat_block">Bloklash</string>
+    <string name="chat_info">Ma\'lumot</string>
+    <string name="chat_delete_confirm">Chat o\'chirilsinmi?</string>
+    <string name="chat_delete_desc">Chat ushbu qurilmadan va serverdan o\'chiriladi.</string>
+    <string name="chat_block_confirm">Bloklansinmi?</string>
+    <string name="chat_block_desc">Kontakt sizga yoza olmaydi, qo\'ng\'iroq qila olmaydi yoki onlayn holatingizni ko\'ra olmaydi.</string>
+    <string name="chat_media_voice">🎤 Ovozli xabar</string>
+    <string name="chat_media_image">🖼 Rasm</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Hujjat</string>
+    <string name="chat_media_location">📍 Joylashuv</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">yozmoqda...</string>
+    <string name="chat_online">onlayn</string>
+    <string name="chat_connecting">ulanmoqda...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Ovozsiz qilish</string>
+    <string name="chat_unmute">Ovozni yoqish</string>
+    <string name="chat_more">Batafsil</string>
+    <string name="chat_export">Chatni eksport qilish</string>
+    <string name="chat_report">Shikoyat qilish</string>
+    <string name="chat_block_btn">Bloklash</string>
+    <string name="chat_unblock_btn">Blokdan chiqarish</string>
+    <string name="chat_clear">Chatni tozalash</string>
+    <string name="chat_add_list">Ro\'yxatga qo\'shish</string>
+    <string name="chat_loading">Yuklanmoqda...</string>
+    <string name="chat_no_messages">Xabarlar yo\'q</string>
+    <string name="chat_cancel_recording">← Bekor qilish</string>
+    <string name="chat_sending">Yuborilmoqda...</string>
+    <string name="chat_message_hint">Xabar...</string>
+    <string name="chat_uploading_files">Fayllar yuklanmoqda...</string>
+    <string name="chat_blocked_msg">Siz bu kontaktni blokladingiz</string>
+    <string name="msg_deleted">Xabar o\'chirildi</string>
+    <string name="msg_edited">tahrirlandi</string>
+    <string name="msg_forwarded">%1$s dan yo\'naltirildi</string>
+    <string name="msg_play">Ijro etish</string>
+    <string name="msg_pause">Pauza</string>
+    <string name="msg_file">Fayl</string>
+    <string name="msg_location">Mening joylashuvim</string>
+    <string name="msg_saved_to">Saqlandi: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Faylni saqlab bo\'lmadi</string>
+    <string name="msg_forwarded_to">%1$d chatga yo\'naltirildi</string>
+    <string name="chat_select_all">Barchasini tanlash</string>
+    <string name="chat_edit_msg">Xabarni tahrirlash</string>
+    <string name="chat_delete_msg">Xabarlar o\'chirilsinmi?</string>
+    <string name="chat_delete_msg_desc">O\'chiriladi: %1$d. Bu amalni ortga qaytarib bo\'lmaydi.</string>
+    <string name="chat_forward">Yo\'naltirish</string>
+    <string name="chat_forward_to">Yo\'naltirish... (%1$d)</string>
+    <string name="chat_forward_btn">Yo\'naltirish</string>
+    <string name="chat_export_title">Chatni eksport qilish</string>
+    <string name="chat_export_desc">%1$d xabar eksport qilinadi.</string>
+    <string name="chat_export_path">Fayl Download/MESA/Exports/ ichida saqlanadi</string>
+    <string name="chat_export_btn">Eksport qilish</string>
+    <string name="chat_export_success">Eksport qilindi: %1$s</string>
+    <string name="chat_export_error">Eksport qilib bo\'lmadi</string>
+    <string name="chat_mute_title">Bildirishnomalarni o\'chirish</string>
+    <string name="chat_mute_1h">1 soat</string>
+    <string name="chat_mute_8h">8 soat</string>
+    <string name="chat_mute_1d">1 kun</string>
+    <string name="chat_mute_1w">1 hafta</string>
+    <string name="chat_mute_1m">1 oy</string>
+    <string name="chat_mute_always">Doim</string>
+    <string name="chat_clear_title">Chat tozalansinmi?</string>
+    <string name="chat_clear_desc">Barcha xabarlar mahalliy ravishda o\'chiriladi.</string>
+    <string name="chat_clear_btn">Tozalash</string>
+    <string name="chat_block_title">Bloklansinmi?</string>
+    <string name="chat_block_title_unblock">Blokdan chiqarilsinmi?</string>
+    <string name="chat_block_desc_short">Siz yana xabarlarni qabul qila olasiz.</string>
+    <string name="chat_block_desc_long">Kontakt sizga yoza olmaydi.</string>
+    <string name="chat_block_confirm_btn">Bloklash</string>
+    <string name="chat_unblock_confirm_btn">Blokdan chiqarish</string>
+    <string name="chat_report_title">Shikoyat qilish</string>
+    <string name="chat_report_desc">Shikoyat MESA qo\'llab-quvvatlash xizmatiga yuboriladi.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Haqorat</string>
+    <string name="chat_report_reason_scam">Firibgarlik</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Boshqa</string>
+    <string name="chat_report_comment_hint">Izoh (ixtiyoriy)</string>
+    <string name="chat_report_send">Yuborish</string>
+    <string name="chat_report_success">Shikoyat yuborildi</string>
+    <string name="chat_report_error">Shikoyatni yuborib bo\'lmadi</string>
+    <string name="chat_search_hint">Qidirish</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Hozircha qo\'ng\'iroqlar yo\'q</string>
+    <string name="calls_nothing_found">Hech narsa topilmadi</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">O\'tkazib yuborilgan</string>
+    <string name="call_failed">Muvaffaqiyatsiz</string>
+    <string name="call_declined">Rad etilgan</string>
+    <string name="call_answered">Javob berilgan</string>
+    <string name="call_back">Qo\'ng\'iroq qilish</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Qo\'ng\'iroq qilinmoqda...</string>
+    <string name="call_status_incoming">Kiruvchi qo\'ng\'iroq</string>
+    <string name="call_status_connecting">Ulanmoqda...</string>
+    <string name="call_status_declined">Rad etildi</string>
+    <string name="call_status_canceled">Bekor qilindi</string>
+    <string name="call_status_missed">O\'tkazib yuborildi</string>
+    <string name="call_status_ended">Tugadi · %1$s</string>
+    <string name="call_decline_btn">Rad etish</string>
+    <string name="call_answer_btn">Javob berish</string>
+    <string name="call_cancel_btn">Bekor qilish</string>
+    <string name="call_end_btn">Tugatish</string>
+    <string name="call_unknown_user">Foydalanuvchi</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Batafsil</string>
+    <string name="profile_online">onlayn</string>
+    <string name="profile_last_seen_recently">yaqinda ko\'rilgan</string>
+    <string name="profile_last_seen_just_now">hozirgina ko\'rilgan</string>
+    <string name="profile_last_seen_mins">%1$d daqiqa oldin ko\'rilgan</string>
+    <string name="profile_last_seen_at">%1$s da ko\'rilgan</string>
+    <string name="profile_call">Qo\'ng\'iroq</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Qidirish</string>
+    <string name="profile_media">Media, havolalar va hujjatlar</string>
+    <string name="profile_notifications">Bildirishnomalar</string>
+    <string name="profile_no_common_groups">Umumiy guruhlar yo\'q</string>
+    <string name="profile_create_group">Kontakt bilan guruh yaratish</string>
+    <string name="profile_add_to_groups">Guruhlarga qo\'shish</string>
+    <string name="profile_add_favorites">Sevimlilarga qo\'shish</string>
+    <string name="profile_add_list">Ro\'yxatga qo\'shish</string>
+    <string name="profile_clear_chat">Chatni tozalash</string>
+    <string name="profile_block_user">Bloklash: %1$s</string>
+    <string name="profile_unblock_user">Blokdan chiqarish: %1$s</string>
+    <string name="profile_report_user">%1$s dan shikoyat qilish</string>
+    <string name="profile_clear_chat_confirm">Chat tozalansinmi?</string>
+    <string name="profile_clear_chat_desc">Ushbu chatdagi barcha xabarlar o\'chiriladi.</string>
+    <string name="profile_clear_btn">Tozalash</string>
+    <string name="profile_unblock_confirm">Kontakt blokdan chiqarilsinmi?</string>
+    <string name="profile_block_confirm">Kontakt bloklansinmi?</string>
+    <string name="profile_unblock_desc">Siz yana xabarlarni qabul qila olasiz.</string>
+    <string name="profile_block_desc">Kontakt sizga xabar yubora olmaydi yoki qo\'ng\'iroq qila olmaydi.</string>
+    <string name="profile_unblock_btn">Blokdan chiqarish</string>
+    <string name="profile_block_btn">Bloklash</string>
+    <string name="profile_report_title">Shikoyat qilish</string>
+    <string name="profile_report_desc">Shikoyat MESA qo\'llab-quvvatlash xizmatiga yuboriladi.</string>
+    <string name="profile_report_send">Yuborish</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galereya</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fayl</string>
+    <string name="attach_location">Joylashuv</string>
+    <string name="attach_contact">Kontakt</string>
+    <string name="attach_camera_toast">Kamera galereya orqali mavjud</string>
+    <string name="attach_sheet_gallery">Galereya</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fayl</string>
+    <string name="attach_sheet_location">Joylashuv</string>
+    <string name="attach_sheet_contact">Kontakt</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Hozircha jamiyatlar yo\'q</string>
+    <string name="comm_empty_subtitle">Yuqori menyu orqali guruh yoki kanal yarating</string>
+    <string name="comm_nothing_found">Hech narsa topilmadi</string>
+    <string name="comm_members_count">%1$d a\'zo</string>
+    <string name="comm_subscribers_count">%1$d obunachi</string>
+    <string name="comm_info">Ma\'lumot</string>
+    <string name="comm_admin_only">Faqat adminlar joylashi mumkin</string>
+    <string name="comm_selected_only">Faqat tanlangan a\'zolar yoza oladi</string>
+    <string name="newchat_title">Tanlash</string>
+    <string name="newchat_contacts_count">%1$d kontakt</string>
+    <string name="newchat_new_contact">Yangi kontakt</string>
+    <string name="newchat_new_community">Yangi jamiyat</string>
+    <string name="newchat_invite">Do\'stni taklif qilish</string>
+    <string name="newchat_mesa_contacts">MESA-dagi kontaktlar</string>
+    <string name="newchat_no_mesa_contacts">MESA kontaktlari hozircha yo\'q</string>
+    <string name="newchat_all_contacts">Barcha kontaktlar</string>
+    <string name="newchat_all_in_mesa">Barcha kontaktlar allaqachon MESA-da</string>
+    <string name="newchat_invite_btn">Taklif qilish</string>
+    <string name="newchat_qr_invalid">Bu MESA QR kodi emas</string>
+    <string name="newchat_qr_added">Kontakt qo\'shildi</string>
+    <string name="newchat_qr_exists">Kontakt allaqachon mavjud</string>
+    <string name="newchat_share_error">Ulashib bo\'lmadi</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Tashqi ko\'rinish</string>
+    <string name="appearance_wallpaper">Chat fon rasmi</string>
+    <string name="appearance_wallpaper_desc">Xabarlar maydonidagi fon</string>
+    <string name="appearance_theme">Ilova mavzusi</string>
+    <string name="appearance_selected_theme">Tanlangan mavzu: %1$s</string>
+    <string name="appearance_preview">Ko\'rish</string>
+    <string name="appearance_settings">Sozlamalar</string>
+    <string name="appearance_use_bg">Fon rasmidan foydalanish</string>
+    <string name="appearance_pick_gallery">Galereyadan tanlash</string>
+    <string name="appearance_reset_bg">Fon rasmini tiklash</string>
+    <string name="appearance_reset_bg_desc">Mavzu rangiga qaytish</string>
+    <string name="appearance_use_bg_desc">Xabarlar maydonida ko\'rsatish</string>
+    <string name="appearance_pick_first">Avval fon rasmini tanlang</string>
+    <string name="appearance_custom_img">Maxsus rasm</string>
+    <string name="appearance_wallpaper_set">Fon rasmi o\'rnatildi</string>
+    <string name="appearance_preview_msg">Chat qanday ko\'rinadi</string>
+    <string name="appearance_sent_msg">Ajoyib!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Xotira</string>
+    <string name="data_mgmt">Xotirani boshqarish</string>
+    <string name="data_clear_cache">Keshni tozalash</string>
+    <string name="data_app_settings">Ilova sozlamalari</string>
+    <string name="data_app_settings_desc">Ruxsatlar, batareya, xotira</string>
+    <string name="data_auto_download">Medianing avto yuklanishi</string>
+    <string name="data_auto_desc">Belgilangan hamma narsa avtomatik yuklanadi. Ovozli xabarlar doim yuklanadi.</string>
+    <string name="data_mobile">Mobil internet</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roumingda</string>
+    <string name="data_none">Yo\'q</string>
+    <string name="data_clear_cache_confirm">Kesh tozalansinmi?</string>
+    <string name="data_clear_cache_desc">%1$s bo\'shatiladi. Xabarlar yoki media fayllar o\'chirilmaydi.</string>
+    <string name="data_clear_btn">Tozalash</string>
+    <string name="data_occupied">ilova tomonidan band</string>
+    <string name="data_by_category">Toifa bo\'yicha</string>
+    <string name="data_clear_all">Kesh va vaqtinchalik ma\'lumotlarni tozalash</string>
+    <string name="data_clear_category_confirm">Tozalansinmi?</string>
+    <string name="data_clear_category_desc">\"%1$s\" (%2$s) tarkibi o\'chiriladi.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Yordam va fikrlar</string>
+    <string name="help_center">Yordam markazi</string>
+    <string name="help_center_desc">Yordam, fikrlar, biz bilan bog\'laning</string>
+    <string name="help_terms">Shartlar va Maxfiylik siyosati</string>
+    <string name="help_report">Kanallardan shikoyat qilish</string>
+    <string name="help_about">Ilova haqida</string>
+    <string name="help_faq">Ko\'p beriladigan savollar</string>
+    <string name="help_feedback">Fikr yuborish</string>
+    <string name="help_feedback_desc">Sizga nima yoqadi yoki nimani yaxshilash kerakligini ayting.</string>
+    <string name="help_contact_hint">Kontakt (email yoki telefon)</string>
+    <string name="help_message_hint">Xabar</string>
+    <string name="help_message_placeholder">Muammoni ta\'riflang...</string>
+    <string name="help_send_btn">Yuborish</string>
+    <string name="help_thanks">✓ Rahmat! Fikringiz yuborildi.</string>
+    <string name="help_contact_direct">To\'g\'ridan-to\'g\'ri bog\'lanish</string>
+    <string name="help_support_email">Qo\'llab-quvvatlash pochtasi</string>
+    <string name="help_version">Versiya %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO tomonidan ishlab chiqilgan</string>
+    <string name="help_empty_msg">Xabar kiriting</string>
+    <string name="help_session_err">Sessiya muddati tugadi. Qaytadan kiring.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Bildirishnomalar</string>
+    <string name="notif_enable">Bildirishnomalar</string>
+    <string name="notif_enable_desc">Yangi xabarlar haqida bildirishnomalarni ko\'rsatish</string>
+    <string name="notif_sound">Ovoz</string>
+    <string name="notif_sound_desc">Yangi xabarda ovoz chiqarish</string>
+    <string name="notif_sound_pick">Bildirishnoma ovozi</string>
+    <string name="notif_vibe">Tebranish</string>
+    <string name="notif_vibe_desc">Yangi xabarda tebranish</string>
+    <string name="notif_preview">Matnni ko\'rsatish</string>
+    <string name="notif_preview_desc">Bildirishnomada xabar matnini ko\'rsatish</string>
+    <string name="notif_calls">Qo\'ng\'iroqlar</string>
+    <string name="notif_ringtone">Qo\'ng\'iroq ovozi</string>
+    <string name="notif_vibe_on">Yoqilgan</string>
+    <string name="notif_vibe_off">O\'chirilgan</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Maxfiylik</string>
+    <string name="privacy_who_sees">Shaxsiy ma\'lumotlarimni kim ko\'radi</string>
+    <string name="privacy_last_seen">Oxirgi marta &amp; onlayn</string>
+    <string name="privacy_profile_photo">Profil rasmi</string>
+    <string name="privacy_info">Ma\'lumot</string>
+    <string name="privacy_links">Havolalar</string>
+    <string name="privacy_read_receipts">O\'qilganlik hisobotlari</string>
+    <string name="privacy_read_receipts_desc">Agar o\'chirsangiz, ularni yubora yoki qabul qila olmaysiz.</string>
+    <string name="privacy_calls">Qo\'ng\'iroqlar</string>
+    <string name="privacy_calls_desc">Noma\'lum raqamlar ovozini o\'chirish</string>
+    <string name="privacy_contacts">Kontaktlar</string>
+    <string name="privacy_contacts_desc">Bloklangan hisoblar</string>
+    <string name="privacy_everyone">Hamma</string>
+    <string name="privacy_my_contacts">Mening kontaktlarim</string>
+    <string name="privacy_nobody">Hech kim</string>
+    <string name="privacy_mute_unknown">Noma\'lum raqamlarni o\'chirish</string>
+    <string name="privacy_mute_unknown_desc">Noma\'lum raqamlardan qo\'ng\'iroq ovozi o\'chiriladi.</string>
+    <string name="privacy_blocked_title">Bloklangan kontaktlar</string>
+    <string name="privacy_blocked_empty">Bloklangan kontaktlar yo\'q</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Tez-tez aloqada bo\'lganlar</string>
+    <string name="updates_active_comms">Faol jamiyatlar</string>
+    <string name="updates_msg_count">%1$d xabar</string>
+    <string name="updates_empty">Bu yerda dolzarb kontaktlar paydo bo\'ladi</string>
+    <string name="updates_no_found">Hech narsa topilmadi</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Yo\'naltirish...</string>
+    <string name="forward_title_count">Yo\'naltirish... (%1$d)</string>
+    <string name="forward_btn">Yo\'naltirish</string>
+    <string name="forward_not_found">Hech narsa topilmadi</string>
+    <string name="forward_community">Jamiyat</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Rasm</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fayl</string>
+    <string name="media_error">Faylni yuklab bo\'lmadi</string>
+    <string name="media_retry">Qayta urinish</string>
+    <string name="media_open">Ochish</string>
+    <string name="media_open_error">Faylni ochib bo\'lmadi</string>
+    <string name="media_no_media">Media hozircha yo\'q</string>
+    <string name="media_no_media_desc">Bu yerda rasmlar, videolar va hujjatlar paydo bo\'ladi</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA-ga yuborish</string>
+    <string name="share_sent">Yuborildi</string>
+    <string name="share_error">Xato: %1$s</string>
+    <string name="share_no_chats">Yuborish uchun chatlar yo\'q</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Yangi guruh</string>
+    <string name="create_new_channel">Yangi kanal</string>
+    <string name="create_type">Turi</string>
+    <string name="create_group">Guruh</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Sarlavha *</string>
+    <string name="create_desc">Tavsif (ixtiyoriy)</string>
+    <string name="create_visibility">A\'zolar ko\'rinishi</string>
+    <string name="create_visibility_list">A\'zolar ro\'yxati</string>
+    <string name="create_open">Ochiq</string>
+    <string name="create_closed">Yopiq</string>
+    <string name="create_write">Kim yoza oladi</string>
+    <string name="create_write_perm">Ruxsat</string>
+    <string name="create_all">Barcha a\'zolar</string>
+    <string name="create_admins">Faqat adminlar</string>
+    <string name="create_selected">Tanlangan a\'zolar</string>
+    <string name="create_members">A\'zolar (%1$d)</string>
+    <string name="create_subscribers">Obunachilar (%1$d)</string>
+    <string name="create_no_contacts">Kontaktlar topilmadi</string>
+    <string name="create_btn">Yaratish</string>
+    <string name="create_error">Yaratishda xato</string>
+    <string name="create_choose_photo">Rasm tanlash</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Guruh</string>
+    <string name="comm_detail_edit">Tahrirlash</string>
+    <string name="comm_detail_open_chat">Chatni ochish</string>
+    <string name="comm_detail_open_channel">Kanalni ochish</string>
+    <string name="comm_detail_can_write">Siz yoza olasiz</string>
+    <string name="comm_detail_admins_only">Faqat adminlar yoza oladi</string>
+    <string name="comm_detail_write_perm">Kim yoza oladi</string>
+    <string name="comm_detail_visibility">A\'zolar ko\'rinishi</string>
+    <string name="comm_detail_members">A\'zolar</string>
+    <string name="comm_detail_members_hidden">A\'zolar ro\'yxati yashirilgan</string>
+    <string name="comm_detail_add_members">A\'zolarni qo\'shish</string>
+    <string name="comm_detail_add_subscribers">Obunachilarni qo\'shish</string>
+    <string name="comm_detail_remove">O\'chirish</string>
+    <string name="comm_detail_delete">Jamiyatni o\'chirish</string>
+    <string name="comm_detail_leave">Jamiyatdan chiqish</string>
+    <string name="comm_detail_delete_confirm">Jamiyat o\'chirilsinmi?</string>
+    <string name="comm_detail_delete_desc">Barcha xabarlar va a\'zolar o\'chiriladi.</string>
+    <string name="comm_detail_leave_confirm">Jamiyatdan chiqilsinmi?</string>
+    <string name="comm_detail_leave_desc">Siz bu jamiyatning xabarlarini ko\'ra olmaysiz.</string>
+    <string name="comm_detail_leave_btn">Chiqish</string>
+    <string name="comm_detail_role_owner">Egasi</string>
+    <string name="comm_detail_role_admin">Administrator</string>
+    <string name="comm_detail_role_member">A\'zo</string>
+    <string name="comm_detail_role_subscriber">Obunachi</string>
+    <string name="comm_detail_verification">Verifikatsiya</string>
+    <string name="comm_detail_verified">Rasmiy kanal</string>
+    <string name="comm_detail_req_ver">Rasmiy maqom so\'rash</string>
+    <string name="comm_detail_ver_pending">Ko\'rib chiqilmoqda</string>
+    <string name="comm_detail_ver_rejected">Rad etildi — qayta yuborish uchun bosing</string>
+    <string name="comm_detail_ver_confirmed">Tasdiqlangan</string>
+    <string name="comm_detail_edit_title">Tahrirlash</string>
+    <string name="comm_detail_edit_name">Nom</string>
+    <string name="comm_detail_edit_desc_hint">Tavsif</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Sevimlilar</string>
+    <string name="favorites_empty">Sevimlilarda hozircha hech narsa yo\'q</string>
+    <string name="favorites_person">Shaxs</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Ro\'yxatlar</string>
+    <string name="lists_empty">Ro\'yxat bo\'sh</string>
+    <string name="lists_empty_desc">Ushbu ro\'yxatga chatlarni qo\'shing</string>
+    <string name="lists_items_count">%1$d element</string>
+    <string name="lists_add_to">Ro\'yxatga qo\'shish</string>
+    <string name="lists_no_custom">Sizda hali shaxsiy ro\'yxatlar yo\'q. Sozlamalar → Ro\'yxatlar bo\'limida ro\'yxat yarating.</string>
+    <string name="lists_select_lists">Ro\'yxatlarni tanlash</string>
+    <string name="lists_edit">Tahrirlash</string>
+    <string name="lists_list_filter_desc">Siz yaratgan har qanday ro\'yxat \"Chatlar\" yorlig\'ining yuqori qismida filtrga aylanadi.</string>
+    <string name="lists_create_custom">Maxsus ro\'yxat yaratish</string>
+    <string name="lists_your_lists">Sizning ro\'yxatlaringiz</string>
+    <string name="lists_available_presets">Mavjud oldindan sozlamalar</string>
+    <string name="lists_preset_desc">Agar oldindan o\'rnatilgan ro\'yxatlardan birini o\'chirsangiz, u shu yerda mavjud bo\'ladi.</string>
+    <string name="lists_click_to_restore">Ro\'yxatni tiklash uchun bosing</string>
+    <string name="lists_new_list">Yangi ro\'yxat</string>
+    <string name="lists_enter_name_desc">Ro\'yxat nomini kiriting. Masalan: \"Ish\", \"Oila\".</string>
+    <string name="lists_name">Nom</string>
+    <string name="lists_too_short">Nom juda qisqa</string>
+    <string name="lists_create_btn">Yaratish</string>
+    <string name="lists_preset">Oldindan sozlama</string>
+    <string name="lists_empty_subtitle">Ro\'yxat bo\'sh</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Mening QR kodim</string>
+    <string name="qr_show_to_add">MESA-ga qo\'shilish uchun ushbu QR kodni ko\'rsating</string>
+    <string name="qr_failed">QR kodni yaratib bo\'lmadi</string>
+    <string name="qr_name">Ism</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Ko\'rsatilmagan</string>
+    <string name="qr_code_desc">QR kod</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Server manzili</string>
+    <string name="login_username">Foydalanuvchi nomi</string>
+    <string name="login_password">Parol</string>
+    <string name="login_btn">Kirish</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifikatsiya</string>
+    <string name="verify_req_title">Verifikatsiya so\'rovi</string>
+    <string name="verify_req_desc">\"%1$s\" uchun shaklni to\'ldiring va hujjatlarni ilova qiling.</string>
+    <string name="verify_contact">Aloqa uchun kontakt</string>
+    <string name="verify_contact_hint">Telefon yoki email</string>
+    <string name="verify_reason">Sabab</string>
+    <string name="verify_reason_hint">Nima uchun kanal/jamiyat verifikatsiya qilinishi kerakligini ta\'riflang</string>
+    <string name="verify_docs">Hujjatlar (maks. %1$d, har biri maks. %2$s)</string>
+    <string name="verify_attach">Hujjat ilova qilish</string>
+    <string name="verify_submit">So\'rov yuborish</string>
+    <string name="verify_pending_title">So\'rov ko\'rib chiqilmoqda</string>
+    <string name="verify_pending_desc">Biz hujjatlarni ko\'rib chiqamiz va tez orada javob beramiz.</string>
+    <string name="verify_docs_attached">Ilova qilingan hujjatlar: %1$d</string>
+    <string name="verify_approved_title">Jamiyat verifikatsiya qilindi</string>
+    <string name="verify_approved_desc">Tabriklaymiz!</string>
+    <string name="verify_rejected_title">So\'rov rad etildi</string>
+    <string name="verify_rejected_desc">So\'rov rad etildi. Hujjatlarni tekshirib, qayta urinib ko\'ring.</string>
+    <string name="verify_resubmit">Qayta yuborish</string>
+    <string name="verify_contact_err">Kontaktni ko\'rsating</string>
+    <string name="verify_reason_err">Sababni ta\'riflang</string>
+    <string name="verify_submit_err">So\'rovni yuborib bo\'lmadi</string>
+    <string name="verify_docs_err">So\'rov yuborildi, ammo %1$d hujjat yuklanmadi</string>
+    <string name="verify_submit_ok">So\'rov yuborildi</string>
+    <string name="verify_file_too_large">%1$s: %2$s dan katta</string>
+    <string name="btn_cancel">Bekor qilish</string>
+<string name="btn_ok">OK</string>
+<string name="btn_delete">O\'chirish</string>
+<string name="qr_scan_title">QR kodni skanerlash</string>
+<string name="qr_scan_hint">MESA QR kodiga qarating</string>
+<string name="qr_scan_frame">QR kodni kamera oynasiga joylashtiring</string>
+    <string name="about_terms">Foydalanish shartlari</string>
+<string name="about_pd">Shaxsiy ma\'lumotlar siyosati</string>
+<string name="about_privacy">Maxfiylik siyosati</string>
+    <string name="update_dialog_title">Yangilanish mavjud</string>
+<string name="update_dialog_message">Ilovaning yangi versiyasi mavjud:%1$s\n\nBarqaror ishlashi uchun yangilashni tavsiya qilamiz</string>
+<string name="update_dialog_downloading">Yuklanmoqda: %1$d%%</string>
+<string name="update_dialog_btn_update">Yuklab oling va ornating</string>
+<string name="update_dialog_btn_later">Keyinroq</string>
+<string name="crash_dialog_title">Ilova xatosi</string>
+    <string name="settings_language">Til</string>
+<string name="settings_language_desc">Ilova tilini ozgartiring</string>
+</resources>

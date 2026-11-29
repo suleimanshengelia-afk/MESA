@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Peruuta</string>
+    <string name="common_delete">Poista</string>
+    <string name="common_close">Sulje</string>
+    <string name="common_search">Haku</string>
+    <string name="common_yesterday">Eilen</string>
+    <string name="common_today">Tänään</string>
+    <string name="common_no_messages">Ei viestejä</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Tallenna</string>
+    <string name="common_error">Virhe</string>
+    <string name="common_loading">Ladataan...</string>
+    <string name="common_back">Takaisin</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Kirjaudu tilille</string>
+    <string name="auth_register_subtitle">Luo tili</string>
+    <string name="auth_forgot_subtitle">Salasanan palautus</string>
+    <string name="auth_tab_phone">Puhelin</string>
+    <string name="auth_tab_email">Sähköposti</string>
+    <string name="auth_first_name">Etunimi</string>
+    <string name="auth_last_name">Sukunimi</string>
+    <string name="auth_password">Salasana (väh. %1$d merkkiä)</string>
+    <string name="auth_new_password">Uusi salasana (väh. %1$d merkkiä)</string>
+    <string name="auth_phone_number">Puhelinnumero</string>
+    <string name="auth_reset_phone">Nollauksen numero</string>
+    <string name="auth_login_btn">Kirjaudu sisään</string>
+    <string name="auth_register_btn">Rekisteröidy</string>
+    <string name="auth_get_code_btn">Hanki koodi</string>
+    <string name="auth_change_pass_btn">Vaihda salasana</string>
+    <string name="auth_or">tai</string>
+    <string name="auth_google_login">Kirjaudu Googlella</string>
+    <string name="auth_google_register">Rekisteröidy Googlella</string>
+    <string name="auth_forgot_pass">Unohditko salasanan?</string>
+    <string name="auth_no_account">Ei tiliä? Rekisteröidy</string>
+    <string name="auth_have_account">Onko sinulla jo tili? Kirjaudu</string>
+    <string name="auth_back_to_login">Takaisin kirjautumiseen</string>
+    <string name="auth_terms_text">Hyväksyn </string>
+    <string name="auth_terms_link">käyttöehdot</string>
+    <string name="auth_privacy_link">tietosuojakäytännön</string>
+    <string name="auth_and">ja </string>
+    <string name="auth_pd_link">henkilötietokäytännön</string>
+    <string name="auth_legal_info">Oikeudelliset tiedot</string>
+    <string name="auth_terms_short">Ehdot</string>
+    <string name="auth_pd_short">Henkilötiedot</string>
+    <string name="auth_privacy_short">Tietosuoja</string>
+    <string name="select_country">Valitse maa</string>
+    <string name="search">Haku...</string>
+    <string name="close">Sulje</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_account">Tili</string>
+    <string name="settings_account_desc">Turvallisuus, vaihda numero</string>
+    <string name="settings_privacy">Tietosuoja</string>
+    <string name="settings_privacy_desc">Estetyt tilit, katoavat viestit</string>
+    <string name="settings_lists">Listat</string>
+    <string name="settings_lists_desc">Hallinnoi yhteystietoja ja ryhmiä</string>
+    <string name="settings_appearance">Ulkoasu</string>
+    <string name="settings_appearance_desc">Keskustelun teema, sovelluskuvake</string>
+    <string name="settings_notifications">Ilmoitukset</string>
+    <string name="settings_notifications_desc">Viestien, ryhmien ja puheluiden äänet</string>
+    <string name="settings_data">Tiedot ja tallennustila</string>
+    <string name="settings_data_desc">Verkon käyttö, automaattinen lataus</string>
+    <string name="settings_help">Ohje ja palaute</string>
+    <string name="settings_help_desc">Ohjekeskus, ota meihin yhteyttä</string>
+    <string name="settings_version">Versio %1$s</string>
+    <string name="settings_user_fallback">MESA-käyttäjä</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Jaa tili</string>
+    <string name="acc_email">Sähköposti</string>
+    <string name="acc_name">Nimi ja sukunimi</string>
+    <string name="acc_phone">Vaihda puhelinnumero</string>
+    <string name="acc_delete">Poista tili</string>
+    <string name="acc_logout">Kirjaudu ulos</string>
+    <string name="acc_logout_confirm">Haluatko varmasti kirjautua ulos? Sinun on syötettävä puhelinnumerosi ja salasanasi uudelleen kirjautuaksesi sisään.</string>
+    <string name="acc_logout_btn">Kirjaudu ulos</string>
+    <string name="btn_save">Tallenna</string>
+    <string name="session_expired">Istunto vanhentunut</string>
+    <string name="error_occurred">Virhe</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Keskustelut</string>
+    <string name="tab_updates">Päivitykset</string>
+    <string name="tab_communities">Yhteisöt</string>
+    <string name="tab_calls">Puhelut</string>
+    <string name="menu_new_group">Uusi ryhmä</string>
+    <string name="menu_new_channel">Uusi kanava</string>
+    <string name="menu_favorites">Suosikit</string>
+    <string name="menu_read_all">Merkitse kaikki luetuiksi</string>
+    <string name="menu_settings">Asetukset</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Ei vielä keskusteluja</string>
+    <string name="chats_empty_subtitle">Aloita napauttamalla \"+\"</string>
+    <string name="chats_nothing_found">Ei tuloksia</string>
+    <string name="chat_mark_read">Merkitse luetuksi</string>
+    <string name="chat_delete">Poista keskustelu</string>
+    <string name="chat_block">Estä</string>
+    <string name="chat_info">Tiedot</string>
+    <string name="chat_delete_confirm">Poistetaanko keskustelu?</string>
+    <string name="chat_delete_desc">Keskustelu poistetaan tästä laitteesta ja palvelimelta.</string>
+    <string name="chat_block_confirm">Estetäänkö?</string>
+    <string name="chat_block_desc">Yhteyshenkilö ei voi kirjoittaa, soittaa tai nähdä verkkotilaasi.</string>
+    <string name="chat_media_voice">🎤 Ääniviesti</string>
+    <string name="chat_media_image">🖼 Kuva</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Asiakirja</string>
+    <string name="chat_media_location">📍 Sijainti</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">kirjoittaa...</string>
+    <string name="chat_online">paikalla</string>
+    <string name="chat_connecting">yhdistetään...</string>
+    <string name="chat_profile">Profiili</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Mykistä</string>
+    <string name="chat_unmute">Poista mykistys</string>
+    <string name="chat_more">Lisää</string>
+    <string name="chat_export">Vie keskustelu</string>
+    <string name="chat_report">Ilmoita</string>
+    <string name="chat_block_btn">Estä</string>
+    <string name="chat_unblock_btn">Poista esto</string>
+    <string name="chat_clear">Tyhjennä keskustelu</string>
+    <string name="chat_add_list">Lisää listaan</string>
+    <string name="chat_loading">Ladataan...</string>
+    <string name="chat_no_messages">Ei viestejä</string>
+    <string name="chat_cancel_recording">← Peruuta</string>
+    <string name="chat_sending">Lähetetään...</string>
+    <string name="chat_message_hint">Viesti...</string>
+    <string name="chat_uploading_files">Ladataan tiedostoja...</string>
+    <string name="chat_blocked_msg">Olet estänyt tämän yhteyshenkilön</string>
+    <string name="msg_deleted">Viesti poistettu</string>
+    <string name="msg_edited">muokattu</string>
+    <string name="msg_forwarded">Välitetty käyttäjältä %1$s</string>
+    <string name="msg_play">Toista</string>
+    <string name="msg_pause">Keskeytä</string>
+    <string name="msg_file">Tiedosto</string>
+    <string name="msg_location">Oma sijaintini</string>
+    <string name="msg_saved_to">Tallennettu: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Tiedoston tallennus epäonnistui</string>
+    <string name="msg_forwarded_to">Välitetty %1$d keskusteluun</string>
+    <string name="chat_select_all">Valitse kaikki</string>
+    <string name="chat_edit_msg">Muokkaa viestiä</string>
+    <string name="chat_delete_msg">Poistetaanko viestit?</string>
+    <string name="chat_delete_msg_desc">Poistetaan: %1$d. Toimintoa ei voi kumota.</string>
+    <string name="chat_forward">Välitä</string>
+    <string name="chat_forward_to">Välitä... (%1$d)</string>
+    <string name="chat_forward_btn">Välitä</string>
+    <string name="chat_export_title">Vie keskustelu</string>
+    <string name="chat_export_desc">Viedään %1$d viestiä.</string>
+    <string name="chat_export_path">Tiedosto tallennetaan kansioon Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Vie</string>
+    <string name="chat_export_success">Viety: %1$s</string>
+    <string name="chat_export_error">Vienti epäonnistui</string>
+    <string name="chat_mute_title">Mykistä ilmoitukset</string>
+    <string name="chat_mute_1h">1 tunti</string>
+    <string name="chat_mute_8h">8 tuntia</string>
+    <string name="chat_mute_1d">1 päivä</string>
+    <string name="chat_mute_1w">1 viikko</string>
+    <string name="chat_mute_1m">1 kuukausi</string>
+    <string name="chat_mute_always">Aina</string>
+    <string name="chat_clear_title">Tyhjennetäänkö keskustelu?</string>
+    <string name="chat_clear_desc">Kaikki viestit poistetaan paikallisesti.</string>
+    <string name="chat_clear_btn">Tyhjennä</string>
+    <string name="chat_block_title">Estä?</string>
+    <string name="chat_block_title_unblock">Poista esto?</string>
+    <string name="chat_block_desc_short">Voit taas vastaanottaa viestejä.</string>
+    <string name="chat_block_desc_long">Yhteyshenkilö ei voi kirjoittaa sinulle.</string>
+    <string name="chat_block_confirm_btn">Estä</string>
+    <string name="chat_unblock_confirm_btn">Poista esto</string>
+    <string name="chat_report_title">Ilmoita</string>
+    <string name="chat_report_desc">Ilmoitus lähetetään MESA-tukeen.</string>
+    <string name="chat_report_reason_spam">Roskaposti</string>
+    <string name="chat_report_reason_abuse">Väärinkäyttö</string>
+    <string name="chat_report_reason_scam">Huijaus</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Muu</string>
+    <string name="chat_report_comment_hint">Kommentti (valinnainen)</string>
+    <string name="chat_report_send">Lähetä</string>
+    <string name="chat_report_success">Ilmoitus lähetetty</string>
+    <string name="chat_report_error">Lähetys epäonnistui</string>
+    <string name="chat_search_hint">Haku</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Ei vielä puheluita</string>
+    <string name="calls_nothing_found">Ei tuloksia</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Ääni</string>
+    <string name="call_missed">Vastaamaton</string>
+    <string name="call_failed">Epäonnistui</string>
+    <string name="call_declined">Hylätty</string>
+    <string name="call_answered">Vastattu</string>
+    <string name="call_back">Soita</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Soitetaan...</string>
+    <string name="call_status_incoming">Saapuva puhelu</string>
+    <string name="call_status_connecting">Yhdistetään...</string>
+    <string name="call_status_declined">Hylätty</string>
+    <string name="call_status_canceled">Peruutettu</string>
+    <string name="call_status_missed">Vastaamaton</string>
+    <string name="call_status_ended">Päättynyt · %1$s</string>
+    <string name="call_decline_btn">Hylkää</string>
+    <string name="call_answer_btn">Vastaa</string>
+    <string name="call_cancel_btn">Peruuta</string>
+    <string name="call_end_btn">Lopeta</string>
+    <string name="call_unknown_user">Käyttäjä</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profiili</string>
+    <string name="profile_more">Lisää</string>
+    <string name="profile_online">paikalla</string>
+    <string name="profile_last_seen_recently">nähty äskettäin</string>
+    <string name="profile_last_seen_just_now">nähty juuri nyt</string>
+    <string name="profile_last_seen_mins">nähty %1$d min sitten</string>
+    <string name="profile_last_seen_at">nähty klo %1$s</string>
+    <string name="profile_call">Soita</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Haku</string>
+    <string name="profile_media">Media, linkit ja asiakirjat</string>
+    <string name="profile_notifications">Ilmoitukset</string>
+    <string name="profile_no_common_groups">Ei yhteisiä ryhmiä</string>
+    <string name="profile_create_group">Luo ryhmä yhteyshenkilön kanssa</string>
+    <string name="profile_add_to_groups">Lisää ryhmiin</string>
+    <string name="profile_add_favorites">Lisää suosikkeihin</string>
+    <string name="profile_add_list">Lisää listaan</string>
+    <string name="profile_clear_chat">Tyhjennä keskustelu</string>
+    <string name="profile_block_user">Estä: %1$s</string>
+    <string name="profile_unblock_user">Poista esto: %1$s</string>
+    <string name="profile_report_user">Ilmoita käyttäjästä %1$s</string>
+    <string name="profile_clear_chat_confirm">Tyhjennetäänkö keskustelu?</string>
+    <string name="profile_clear_chat_desc">Kaikki viestit poistetaan.</string>
+    <string name="profile_clear_btn">Tyhjennä</string>
+    <string name="profile_unblock_confirm">Poistetaanko esto?</string>
+    <string name="profile_block_confirm">Estetäänkö yhteyshenkilö?</string>
+    <string name="profile_unblock_desc">Voit taas vastaanottaa viestejä.</string>
+    <string name="profile_block_desc">Yhteyshenkilö ei voi lähettää viestejä tai soittaa.</string>
+    <string name="profile_unblock_btn">Poista esto</string>
+    <string name="profile_block_btn">Estä</string>
+    <string name="profile_report_title">Ilmoita</string>
+    <string name="profile_report_desc">Ilmoitus lähetetään MESA-tukeen.</string>
+    <string name="profile_report_send">Lähetä</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galleria</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Tiedosto</string>
+    <string name="attach_location">Sijainti</string>
+    <string name="attach_contact">Yhteyshenkilö</string>
+    <string name="attach_camera_toast">Kamera on käytettävissä gallerian kautta</string>
+    <string name="attach_sheet_gallery">Galleria</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Tiedosto</string>
+    <string name="attach_sheet_location">Sijainti</string>
+    <string name="attach_sheet_contact">Yhteyshenkilö</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Ei vielä yhteisöjä</string>
+    <string name="comm_empty_subtitle">Luo ryhmä tai kanava valikosta</string>
+    <string name="comm_nothing_found">Ei tuloksia</string>
+    <string name="comm_members_count">%1$d jäsentä</string>
+    <string name="comm_subscribers_count">%1$d tilaajaa</string>
+    <string name="comm_info">Tiedot</string>
+    <string name="comm_admin_only">Vain ylläpitäjät voivat julkaista</string>
+    <string name="comm_selected_only">Vain valitut jäsenet voivat kirjoittaa</string>
+    <string name="newchat_title">Valitse</string>
+    <string name="newchat_contacts_count">%1$d yhteystietoa</string>
+    <string name="newchat_new_contact">Uusi yhteyshenkilö</string>
+    <string name="newchat_new_community">Uusi yhteisö</string>
+    <string name="newchat_invite">Kutsu ystävä</string>
+    <string name="newchat_mesa_contacts">MESA-yhteyshenkilöt</string>
+    <string name="newchat_no_mesa_contacts">Ei vielä MESA-yhteyshenkilöitä</string>
+    <string name="newchat_all_contacts">Kaikki yhteyshenkilöt</string>
+    <string name="newchat_all_in_mesa">Kaikki yhteyshenkilöt ovat MESAssa</string>
+    <string name="newchat_invite_btn">Kutsu</string>
+    <string name="newchat_qr_invalid">Tämä ei ole MESA-QR-koodi</string>
+    <string name="newchat_qr_added">Yhteyshenkilö lisätty</string>
+    <string name="newchat_qr_exists">Yhteyshenkilö on jo olemassa</string>
+    <string name="newchat_share_error">Jakaminen epäonnistui</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Ulkoasu</string>
+    <string name="appearance_wallpaper">Keskustelun taustakuva</string>
+    <string name="appearance_wallpaper_desc">Tausta viestialueella</string>
+    <string name="appearance_theme">Sovelluksen teema</string>
+    <string name="appearance_selected_theme">Valittu teema: %1$s</string>
+    <string name="appearance_preview">Esikatselu</string>
+    <string name="appearance_settings">Asetukset</string>
+    <string name="appearance_use_bg">Käytä taustakuvaa</string>
+    <string name="appearance_pick_gallery">Valitse galleriasta</string>
+    <string name="appearance_reset_bg">Nollaa taustakuva</string>
+    <string name="appearance_reset_bg_desc">Palaa teeman väriin</string>
+    <string name="appearance_use_bg_desc">Näytä viestialueella</string>
+    <string name="appearance_pick_first">Valitse ensin taustakuva</string>
+    <string name="appearance_custom_img">Mukautettu kuva</string>
+    <string name="appearance_wallpaper_set">Taustakuva asetettu</string>
+    <string name="appearance_preview_msg">Tältä keskustelu näyttää</string>
+    <string name="appearance_sent_msg">Hienoa!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Tallennustila</string>
+    <string name="data_mgmt">Hallinnoi tallennustilaa</string>
+    <string name="data_clear_cache">Tyhjennä välimuisti</string>
+    <string name="data_app_settings">Sovelluksen asetukset</string>
+    <string name="data_app_settings_desc">Käyttöoikeudet, akku, muisti</string>
+    <string name="data_auto_download">Automaattinen lataus</string>
+    <string name="data_auto_desc">Kaikki valitut ladataan automaattisesti. Ääniviestit ladataan aina.</string>
+    <string name="data_mobile">Mobiilidata</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Verkkovierailu</string>
+    <string name="data_none">Ei mitään</string>
+    <string name="data_clear_cache_confirm">Tyhjennetäänkö välimuisti?</string>
+    <string name="data_clear_cache_desc">Vapauttaa %1$s. Viestit tai media eivät poistu.</string>
+    <string name="data_clear_btn">Tyhjennä</string>
+    <string name="data_occupied">sovelluksen käytössä</string>
+    <string name="data_by_category">Luokittain</string>
+    <string name="data_clear_all">Tyhjennä välimuisti ja väliaikaiset tiedot</string>
+    <string name="data_clear_category_confirm">Tyhjennetäänkö?</string>
+    <string name="data_clear_category_desc">Kohteen \"%1$s\" (%2$s) sisältö poistetaan.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Ohje ja palaute</string>
+    <string name="help_center">Ohjekeskus</string>
+    <string name="help_center_desc">Ohje, palaute, ota yhteyttä</string>
+    <string name="help_terms">Käyttöehdot ja Tietosuoja</string>
+    <string name="help_report">Ilmoita kanavista</string>
+    <string name="help_about">Tietoja sovelluksesta</string>
+    <string name="help_faq">Usein kysytyt kysymykset</string>
+    <string name="help_feedback">Lähetä palautetta</string>
+    <string name="help_feedback_desc">Kerro, mikä on hyvää tai mitä pitäisi parantaa.</string>
+    <string name="help_contact_hint">Yhteystieto (sähköposti tai puhelin)</string>
+    <string name="help_message_hint">Viesti</string>
+    <string name="help_message_placeholder">Kuvaile ongelmaa...</string>
+    <string name="help_send_btn">Lähetä</string>
+    <string name="help_thanks">✓ Kiitos! Palautteesi on lähetetty.</string>
+    <string name="help_contact_direct">Ota suoraan yhteyttä</string>
+    <string name="help_support_email">Tuen sähköposti</string>
+    <string name="help_version">Versio %1$s</string>
+    <string name="help_developed">Kehittänyt SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Syötä viesti</string>
+    <string name="help_session_err">Istunto vanhentunut. Kirjaudu uudelleen.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Ilmoitukset</string>
+    <string name="notif_enable">Ilmoitukset</string>
+    <string name="notif_enable_desc">Näytä ilmoitukset uusista viesteistä</string>
+    <string name="notif_sound">Ääni</string>
+    <string name="notif_sound_desc">Toista ääni uudesta viestistä</string>
+    <string name="notif_sound_pick">Ilmoitusääni</string>
+    <string name="notif_vibe">Värinä</string>
+    <string name="notif_vibe_desc">Värise uudesta viestistä</string>
+    <string name="notif_preview">Näytä teksti</string>
+    <string name="notif_preview_desc">Näytä viestin teksti ilmoituksessa</string>
+    <string name="notif_calls">Puhelut</string>
+    <string name="notif_ringtone">Soittoääni</string>
+    <string name="notif_vibe_on">Päällä</string>
+    <string name="notif_vibe_off">Pois</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Tietosuoja</string>
+    <string name="privacy_who_sees">Kuka näkee tietoni</string>
+    <string name="privacy_last_seen">Viimeksi nähty &amp; paikalla</string>
+    <string name="privacy_profile_photo">Profiilikuva</string>
+    <string name="privacy_info">Tiedot</string>
+    <string name="privacy_links">Linkit</string>
+    <string name="privacy_read_receipts">Lukukuittaukset</string>
+    <string name="privacy_read_receipts_desc">Jos poistat käytöstä, et voi lähettää tai vastaanottaa niitä.</string>
+    <string name="privacy_calls">Puhelut</string>
+    <string name="privacy_calls_desc">Mykistä tuntemattomat numerot</string>
+    <string name="privacy_contacts">Yhteystiedot</string>
+    <string name="privacy_contacts_desc">Estetyt tilit</string>
+    <string name="privacy_everyone">Kaikki</string>
+    <string name="privacy_my_contacts">Omat yhteystiedot</string>
+    <string name="privacy_nobody">Ei kukaan</string>
+    <string name="privacy_mute_unknown">Mykistä tuntemattomat</string>
+    <string name="privacy_mute_unknown_desc">Tuntemattomien numeroiden soittoääni mykistetään.</string>
+    <string name="privacy_blocked_title">Estetyt yhteystiedot</string>
+    <string name="privacy_blocked_empty">Ei estettyjä yhteystietoja</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Usein yhteyshenkilöt</string>
+    <string name="updates_active_comms">Aktiiviset yhteisöt</string>
+    <string name="updates_msg_count">%1$d viestiä</string>
+    <string name="updates_empty">Nykyiset yhteystiedot näkyvät täällä</string>
+    <string name="updates_no_found">Ei tuloksia</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Välitä...</string>
+    <string name="forward_title_count">Välitä... (%1$d)</string>
+    <string name="forward_btn">Välitä</string>
+    <string name="forward_not_found">Ei tuloksia</string>
+    <string name="forward_community">Yhteisö</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Kuva</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Tiedosto</string>
+    <string name="media_error">Tiedoston lataus epäonnistui</string>
+    <string name="media_retry">Yritä uudelleen</string>
+    <string name="media_open">Avaa</string>
+    <string name="media_open_error">Tiedoston avaaminen epäonnistui</string>
+    <string name="media_no_media">Ei vielä mediaa</string>
+    <string name="media_no_media_desc">Kuvat, videot ja asiakirjat näkyvät täällä</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Lähetä MESAan</string>
+    <string name="share_sent">Lähetetty</string>
+    <string name="share_error">Virhe: %1$s</string>
+    <string name="share_no_chats">Ei keskusteluja lähetettäväksi</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Uusi ryhmä</string>
+    <string name="create_new_channel">Uusi kanava</string>
+    <string name="create_type">Tyyppi</string>
+    <string name="create_group">Ryhmä</string>
+    <string name="create_channel">Kanava</string>
+    <string name="create_title">Otsikko *</string>
+    <string name="create_desc">Kuvaus (valinnainen)</string>
+    <string name="create_visibility">Jäsenten näkyvyys</string>
+    <string name="create_visibility_list">Jäsenluettelo</string>
+    <string name="create_open">Avoin</string>
+    <string name="create_closed">Suljettu</string>
+    <string name="create_write">Kuka voi kirjoittaa</string>
+    <string name="create_write_perm">Käyttöoikeus</string>
+    <string name="create_all">Kaikki jäsenet</string>
+    <string name="create_admins">Vain ylläpitäjät</string>
+    <string name="create_selected">Valitut jäsenet</string>
+    <string name="create_members">Jäsenet (%1$d)</string>
+    <string name="create_subscribers">Tilaajat (%1$d)</string>
+    <string name="create_no_contacts">Yhteystietoja ei löytynyt</string>
+    <string name="create_btn">Luo</string>
+    <string name="create_error">Luontivirhe</string>
+    <string name="create_choose_photo">Valitse kuva</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanava</string>
+    <string name="comm_detail_group">Ryhmä</string>
+    <string name="comm_detail_edit">Muokkaa</string>
+    <string name="comm_detail_open_chat">Avaa keskustelu</string>
+    <string name="comm_detail_open_channel">Avaa kanava</string>
+    <string name="comm_detail_can_write">Voit kirjoittaa</string>
+    <string name="comm_detail_admins_only">Vain ylläpitäjät voivat kirjoittaa</string>
+    <string name="comm_detail_write_perm">Kuka voi kirjoittaa</string>
+    <string name="comm_detail_visibility">Näkyvyys</string>
+    <string name="comm_detail_members">Jäsenet</string>
+    <string name="comm_detail_members_hidden">Jäsenluettelo piilotettu</string>
+    <string name="comm_detail_add_members">Lisää jäseniä</string>
+    <string name="comm_detail_add_subscribers">Lisää tilaajia</string>
+    <string name="comm_detail_remove">Poista</string>
+    <string name="comm_detail_delete">Poista yhteisö</string>
+    <string name="comm_detail_leave">Poistu yhteisöstä</string>
+    <string name="comm_detail_delete_confirm">Poistetaanko yhteisö?</string>
+    <string name="comm_detail_delete_desc">Kaikki viestit ja jäsenet poistetaan.</string>
+    <string name="comm_detail_leave_confirm">Poistutaanko yhteisöstä?</string>
+    <string name="comm_detail_leave_desc">Et enää näe tämän yhteisön viestejä.</string>
+    <string name="comm_detail_leave_btn">Poistu</string>
+    <string name="comm_detail_role_owner">Omistaja</string>
+    <string name="comm_detail_role_admin">Ylläpitäjä</string>
+    <string name="comm_detail_role_member">Jäsen</string>
+    <string name="comm_detail_role_subscriber">Tilaaja</string>
+    <string name="comm_detail_verification">Vahvistus</string>
+    <string name="comm_detail_verified">Virallinen kanava</string>
+    <string name="comm_detail_req_ver">Pyydä virallista tilaa</string>
+    <string name="comm_detail_ver_pending">Käsittelyssä</string>
+    <string name="comm_detail_ver_rejected">Hylätty — lähetä uudelleen</string>
+    <string name="comm_detail_ver_confirmed">Vahvistettu</string>
+    <string name="comm_detail_edit_title">Muokkaa</string>
+    <string name="comm_detail_edit_name">Nimi</string>
+    <string name="comm_detail_edit_desc_hint">Kuvaus</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Suosikit</string>
+    <string name="favorites_empty">Ei vielä suosikkeja</string>
+    <string name="favorites_person">Henkilö</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Listat</string>
+    <string name="lists_empty">Lista on tyhjä</string>
+    <string name="lists_empty_desc">Lisää keskusteluja tähän listaan</string>
+    <string name="lists_items_count">%1$d kohdetta</string>
+    <string name="lists_add_to">Lisää listaan</string>
+    <string name="lists_no_custom">Ei mukautettuja listoja. Luo sellainen kohdassa Asetukset → Listat.</string>
+    <string name="lists_select_lists">Valitse listat</string>
+    <string name="lists_edit">Muokkaa</string>
+    <string name="lists_list_filter_desc">Jokaisesta luodusta listasta tulee suodatin Keskustelut-välilehden yläosaan.</string>
+    <string name="lists_create_custom">Luo mukautettu lista</string>
+    <string name="lists_your_lists">Omat listat</string>
+    <string name="lists_available_presets">Saatavilla olevat esiasetukset</string>
+    <string name="lists_preset_desc">Jos poistat esiasetuksen, se on saatavilla täällä.</string>
+    <string name="lists_click_to_restore">Palauta napauttamalla</string>
+    <string name="lists_new_list">Uusi lista</string>
+    <string name="lists_enter_name_desc">Syötä nimi. Esim: \"Työ\", \"Perhe\".</string>
+    <string name="lists_name">Nimi</string>
+    <string name="lists_too_short">Nimi on liian lyhyt</string>
+    <string name="lists_create_btn">Luo</string>
+    <string name="lists_preset">Esiasetus</string>
+    <string name="lists_empty_subtitle">Lista on tyhjä</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Oma QR-koodini</string>
+    <string name="qr_show_to_add">Näytä tämä QR-koodi, jotta sinut voidaan lisätä MESAan</string>
+    <string name="qr_failed">QR-koodin luonti epäonnistui</string>
+    <string name="qr_name">Nimi</string>
+    <string name="qr_phone">Puhelin</string>
+    <string name="qr_email">Sähköposti</string>
+    <string name="qr_not_specified">Ei määritetty</string>
+    <string name="qr_code_desc">QR-koodi</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Palvelimen osoite</string>
+    <string name="login_username">Käyttäjänimi</string>
+    <string name="login_password">Salasana</string>
+    <string name="login_btn">Kirjaudu</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Vahvistus</string>
+    <string name="verify_req_title">Vahvistuspyyntö</string>
+    <string name="verify_req_desc">Täytä lomake kohteelle \"%1$s\".</string>
+    <string name="verify_contact">Yhteystieto</string>
+    <string name="verify_contact_hint">Puhelin tai sähköposti</string>
+    <string name="verify_reason">Syy</string>
+    <string name="verify_reason_hint">Miksi kanava pitäisi vahvistaa?</string>
+    <string name="verify_docs">Asiakirjat (enint. %1$d, enint. %2$s)</string>
+    <string name="verify_attach">Liitä asiakirja</string>
+    <string name="verify_submit">Lähetä pyyntö</string>
+    <string name="verify_pending_title">Käsittelyssä</string>
+    <string name="verify_pending_desc">Otamme sinuun yhteyttä pian.</string>
+    <string name="verify_docs_attached">Liitetyt asiakirjat: %1$d</string>
+    <string name="verify_approved_title">Yhteisö vahvistettu</string>
+    <string name="verify_approved_desc">Onnittelut!</string>
+    <string name="verify_rejected_title">Pyyntö hylätty</string>
+    <string name="verify_rejected_desc">Tarkista asiakirjat ja yritä uudelleen.</string>
+    <string name="verify_resubmit">Lähetä uudelleen</string>
+    <string name="verify_contact_err">Määritä yhteystieto</string>
+    <string name="verify_reason_err">Kuvaile syy</string>
+    <string name="verify_submit_err">Lähetys epäonnistui</string>
+    <string name="verify_docs_err">Lähetetty, %1$d asiakirjaa epäonnistui</string>
+    <string name="verify_submit_ok">Pyyntö lähetetty</string>
+    <string name="verify_file_too_large">%1$s: suurempi kuin %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Peruuta</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Poista</string>
+    <string name="qr_scan_title">Skannaa QR-koodi</string>
+    <string name="qr_scan_hint">Osoita MESA-QR-koodiin</string>
+    <string name="qr_scan_frame">Aseta QR-koodi kameraikkunaan</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Käyttöehdot</string>
+    <string name="about_pd">Henkilötietokäytäntö</string>
+    <string name="about_privacy">Tietosuojakäytäntö</string>
+    
+    <string name="update_dialog_title">Päivitys on saatavilla</string>
+<string name="update_dialog_message">Sovelluksesta on saatavilla uusi versio: %1$s\n\nSuosittelemme päivittämistä vakaan toiminnan takaamiseksi.</string>
+<string name="update_dialog_downloading">Lastaus: %1$d%%</string>
+<string name="update_dialog_btn_update">Lataa ja asenna</string>
+<string name="update_dialog_btn_later">Myöhemmin</string>
+<string name="crash_dialog_title">Sovellusvirhe</string>
+<string name="settings_language">Kieli</string>
+<string name="settings_language_desc">Vaihda sovelluksen kieli</string>
+</resources>

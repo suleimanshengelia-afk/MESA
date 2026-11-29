@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Ерөнхий -->
+    <string name="common_cancel">Цуцлах</string>
+    <string name="common_delete">Устгах</string>
+    <string name="common_close">Хаах</string>
+    <string name="common_search">Хайх</string>
+    <string name="common_yesterday">Өчигдөр</string>
+    <string name="common_today">Өнөөдөр</string>
+    <string name="common_no_messages">Зурвас байхгүй</string>
+    <string name="common_ok">За</string>
+    <string name="common_save">Хадгалах</string>
+    <string name="common_error">Алдаа</string>
+    <string name="common_loading">Ачаалж байна...</string>
+    <string name="common_back">Буцах</string>
+
+    <!-- Нэвтрэлт ба Утас -->
+    <string name="auth_login_subtitle">Бүртгэлдээ нэвтрэх</string>
+    <string name="auth_register_subtitle">Бүртгэл үүсгэх</string>
+    <string name="auth_forgot_subtitle">Нууц үг сэргээх</string>
+    <string name="auth_tab_phone">Утас</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Нэр</string>
+    <string name="auth_last_name">Овог</string>
+    <string name="auth_password">Нууц үг (хамгийн багадаа %1$d тэмдэгт)</string>
+    <string name="auth_new_password">Шинэ нууц үг (хамгийн багадаа %1$d тэмдэгт)</string>
+    <string name="auth_phone_number">Утасны дугаар</string>
+    <string name="auth_reset_phone">Сэргээх дугаар</string>
+    <string name="auth_login_btn">Нэвтрэх</string>
+    <string name="auth_register_btn">Бүртгүүлэх</string>
+    <string name="auth_get_code_btn">Код авах</string>
+    <string name="auth_change_pass_btn">Нууц үг солих</string>
+    <string name="auth_or">эсвэл</string>
+    <string name="auth_google_login">Google-ээр нэвтрэх</string>
+    <string name="auth_google_register">Google-ээр бүртгүүлэх</string>
+    <string name="auth_forgot_pass">Нууц үгээ мартсан уу?</string>
+    <string name="auth_no_account">Бүртгэл байхгүй юу? Бүртгүүлэх</string>
+    <string name="auth_have_account">Бүртгэл аль хэдийн байгаа юу? Нэвтрэх</string>
+    <string name="auth_back_to_login">Нэвтрэх хуудас руу буцах</string>
+    <string name="auth_terms_text">Би зөвшөөрч байна: </string>
+    <string name="auth_terms_link">хэрэглэх нөхцөл</string>
+    <string name="auth_privacy_link">нууцлалын бодлого</string>
+    <string name="auth_and">ба</string>
+    <string name="auth_pd_link">хувийн мэдээллийн бодлого</string>
+    <string name="auth_legal_info">Хуулийн мэдээлэл</string>
+    <string name="auth_terms_short">Нөхцөл</string>
+    <string name="auth_pd_short">Хувийн мэдээлэл</string>
+    <string name="auth_privacy_short">Нууцлал</string>
+    <string name="select_country">Улс сонгох</string>
+    <string name="search">Хайх...</string>
+    <string name="close">Хаах</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Тохиргоо -->
+    <string name="settings_title">Тохиргоо</string>
+    <string name="settings_account">Бүртгэл</string>
+    <string name="settings_account_desc">Аюулгүй байдлын мэдэгдэл, дугаар солих</string>
+    <string name="settings_privacy">Нууцлал</string>
+    <string name="settings_privacy_desc">Хаалттай бүртгэлүүд, арилдаг зурвасууд</string>
+    <string name="settings_lists">Жагсаалтууд</string>
+    <string name="settings_lists_desc">Холбоотон, бүлгийн удирдлага</string>
+    <string name="settings_appearance">Гадаад төрх</string>
+    <string name="settings_appearance_desc">Чатын загвар, аппын тэмдэг</string>
+    <string name="settings_notifications">Мэдэгдэл</string>
+    <string name="settings_notifications_desc">Зурвас, бүлэг, дуудлагын дуу чимээ</string>
+    <string name="settings_data">Өгөгдөл ба хадгалалт</string>
+    <string name="settings_data_desc">Сүлжээний хэрэглээ, автоматаар татах</string>
+    <string name="settings_help">Тусламж, санал</string>
+    <string name="settings_help_desc">Тусламжийн төв, бидэнтэй холбогдоно уу</string>
+    <string name="settings_version">Хувилбар %1$s</string>
+    <string name="settings_user_fallback">MESA хэрэглэгч</string>
+
+    <!-- Тохиргооны дэлгэрэнгүй -->
+    <string name="acc_share">Бүртгэлээ хуваалцах</string>
+    <string name="acc_email">Цахим шуудан</string>
+    <string name="acc_name">Овог, нэр</string>
+    <string name="acc_phone">Утасны дугаар солих</string>
+    <string name="acc_delete">Бүртгэлээ устгах</string>
+    <string name="acc_logout">Бүртгэлээс гарах</string>
+    <string name="acc_logout_confirm">Гарахдаа итгэлтэй байна уу? Дахин нэвтрэхдээ утасны дугаар, нууц үгээ дахин оруулах болно.</string>
+    <string name="acc_logout_btn">Гарах</string>
+    <string name="btn_save">Хадгалах</string>
+    <string name="session_expired">Сессийн хугацаа дууссан</string>
+    <string name="error_occurred">Алдаа гарлаа</string>
+
+    <!-- Үндсэн дэлгэц -->
+    <string name="tab_chats">Чат</string>
+    <string name="tab_updates">Шинэчлэлт</string>
+    <string name="tab_communities">Нийгэмлэг</string>
+    <string name="tab_calls">Дуудлага</string>
+    <string name="menu_new_group">Шинэ бүлэг</string>
+    <string name="menu_new_channel">Шинэ суваг</string>
+    <string name="menu_favorites">Дуртай</string>
+    <string name="menu_read_all">Бүгдийг унших</string>
+    <string name="menu_settings">Тохиргоо</string>
+
+    <!-- Чатын жагсаалт -->
+    <string name="chats_empty_title">Одоогоор чат байхгүй</string>
+    <string name="chats_empty_subtitle">Эхлэхийн тулд «+» дээр дарна уу</string>
+    <string name="chats_nothing_found">Олдсонгүй</string>
+    <string name="chat_mark_read">Уншсан гэж тэмдэглэх</string>
+    <string name="chat_delete">Чатыг устгах</string>
+    <string name="chat_block">Блоклох</string>
+    <string name="chat_info">Мэдээлэл</string>
+    <string name="chat_delete_confirm">Чатыг устгах уу?</string>
+    <string name="chat_delete_desc">Чат энэ төхөөрөмж болон серверээс устгагдана.</string>
+    <string name="chat_block_confirm">Блоклох уу?</string>
+    <string name="chat_block_desc">Холбоотон танд зурвас илгээх, дуудах, таны «онлайн» төлөвийг харах боломжгүй болно.</string>
+    <string name="chat_media_voice">🎤 Дуут зурвас</string>
+    <string name="chat_media_image">🖼 Зураг</string>
+    <string name="chat_media_video">🎥 Видео</string>
+    <string name="chat_media_doc">📎 Баримт</string>
+    <string name="chat_media_location">📍 Байршил</string>
+
+    <!-- Чатын дэлгэц -->
+    <string name="chat_typing">бичиж байна...</string>
+    <string name="chat_online">онлайн</string>
+    <string name="chat_connecting">холбогдож байна...</string>
+    <string name="chat_profile">Профайл</string>
+    <string name="chat_media_menu">Медиа</string>
+    <string name="chat_mute">Дуугүй</string>
+    <string name="chat_unmute">Дууг асаах</string>
+    <string name="chat_more">Дэлгэрэнгүй</string>
+    <string name="chat_export">Чат экспортлох</string>
+    <string name="chat_report">Гомдоллох</string>
+    <string name="chat_block_btn">Блоклох</string>
+    <string name="chat_unblock_btn">Блоклоос гаргах</string>
+    <string name="chat_clear">Чатыг цэвэрлэх</string>
+    <string name="chat_add_list">Жагсаалтад</string>
+    <string name="chat_loading">Ачаалж байна...</string>
+    <string name="chat_no_messages">Зурвас байхгүй</string>
+    <string name="chat_cancel_recording">← Цуцлах</string>
+    <string name="chat_sending">Илгээж байна...</string>
+    <string name="chat_message_hint">Зурвас...</string>
+    <string name="chat_uploading_files">Файлууд ачаалагдаж байна...</string>
+    <string name="chat_blocked_msg">Та энэ холбоотныг блоклосон байна</string>
+    <string name="msg_deleted">Зурвас устгагдлаа</string>
+    <string name="msg_edited">өөрчил.</string>
+    <string name="msg_forwarded">Дамжуулсан: %1$s</string>
+    <string name="msg_play">Тоглуулах</string>
+    <string name="msg_pause">Түр зогсоох</string>
+    <string name="msg_file">Файл</string>
+    <string name="msg_location">Миний байршил</string>
+    <string name="msg_saved_to">Хадгалагдлаа: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Файл хадгалж чадсангүй</string>
+    <string name="msg_forwarded_to">%1$d чатад дамжуулагдлаа</string>
+    <string name="chat_select_all">Бүгдийг сонгох</string>
+    <string name="chat_edit_msg">Зурвас засах</string>
+    <string name="chat_delete_msg">Зурвасуудыг устгах уу?</string>
+    <string name="chat_delete_msg_desc">Устгагдах болно: %1$d. Энэ үйлдлийг буцаах боломжгүй.</string>
+    <string name="chat_forward">Дамжуулах</string>
+    <string name="chat_forward_to">Дамжуулах... (%1$d)</string>
+    <string name="chat_forward_btn">Дамжуулах</string>
+    <string name="chat_export_title">Чат экспортлох</string>
+    <string name="chat_export_desc">%1$d зурвас экспортлогдоно.</string>
+    <string name="chat_export_path">Файл Download/MESA/Exports/ дотор хадгалагдана</string>
+    <string name="chat_export_btn">Экспортлох</string>
+    <string name="chat_export_success">Экспортлогдлоо: %1$s</string>
+    <string name="chat_export_error">Экспортолж чадсангүй</string>
+    <string name="chat_mute_title">Мэдэгдлийг хаах</string>
+    <string name="chat_mute_1h">1 цаг</string>
+    <string name="chat_mute_8h">8 цаг</string>
+    <string name="chat_mute_1d">1 өдөр</string>
+    <string name="chat_mute_1w">1 долоо хоног</string>
+    <string name="chat_mute_1m">1 сар</string>
+    <string name="chat_mute_always">Үргэлж</string>
+    <string name="chat_clear_title">Чатыг цэвэрлэх үү?</string>
+    <string name="chat_clear_desc">Бүх зурвас локалаар устгагдана.</string>
+    <string name="chat_clear_btn">Цэвэрлэх</string>
+    <string name="chat_block_title">Блоклох уу?</string>
+    <string name="chat_block_title_unblock">Блоклоос гаргах уу?</string>
+    <string name="chat_block_desc_short">Та дахин зурвас хүлээн авах боломжтой болно.</string>
+    <string name="chat_block_desc_long">Холбоотон танд зурвас илгээх боломжгүй болно.</string>
+    <string name="chat_block_confirm_btn">Блоклох</string>
+    <string name="chat_unblock_confirm_btn">Блоклоос гаргах</string>
+    <string name="chat_report_title">Гомдоллох</string>
+    <string name="chat_report_desc">Гомдол MESA тусламжид илгээгдэнэ. Бүртгэлийг шалгана.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">Доромжлол</string>
+    <string name="chat_report_reason_scam">Арга хулгай</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Бусад</string>
+    <string name="chat_report_comment_hint">Тайлбар (заавал биш)</string>
+    <string name="chat_report_send">Илгээх</string>
+    <string name="chat_report_success">Гомдол илгээгдлээ</string>
+    <string name="chat_report_error">Гомдол илгээж чадсангүй</string>
+    <string name="chat_search_hint">Хайх</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Дуудлагын дэлгэц -->
+    <string name="calls_empty_title">Одоогоор дуудлага байхгүй</string>
+    <string name="calls_nothing_found">Олдсонгүй</string>
+    <string name="call_video_prefix">Видео</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Алгассан</string>
+    <string name="call_failed">Амжилтгүй</string>
+    <string name="call_declined">Татгалзсан</string>
+    <string name="call_answered">Болсон</string>
+    <string name="call_back">Дуудах</string>
+
+    <!-- Дуудлагын дэлгэц -->
+    <string name="call_status_calling">Дуудаж байна...</string>
+    <string name="call_status_incoming">Ирж буй дуудлага</string>
+    <string name="call_status_connecting">Холбогдож байна...</string>
+    <string name="call_status_declined">Татгалзсан</string>
+    <string name="call_status_canceled">Цуцлагдсан</string>
+    <string name="call_status_missed">Алгассан</string>
+    <string name="call_status_ended">Дууслаа · %1$s</string>
+    <string name="call_decline_btn">Татгалзах</string>
+    <string name="call_answer_btn">Хариулах</string>
+    <string name="call_cancel_btn">Цуцлах</string>
+    <string name="call_end_btn">Дуусгах</string>
+    <string name="call_unknown_user">Хэрэглэгч</string>
+
+    <!-- Холбоотны профайл -->
+    <string name="profile_title">Профайл</string>
+    <string name="profile_more">Дэлгэрэнгүй</string>
+    <string name="profile_online">онлайн</string>
+    <string name="profile_last_seen_recently">саяхан онлайн байсан</string>
+    <string name="profile_last_seen_just_now">яг одоо онлайн байсан</string>
+    <string name="profile_last_seen_mins">%1$d минутын өмнө онлайн байсан</string>
+    <string name="profile_last_seen_at">онлайн байсан: %1$s</string>
+    <string name="profile_call">Дуудлага</string>
+    <string name="profile_video">Видео</string>
+    <string name="profile_search">Хайх</string>
+    <string name="profile_media">Медиа, холбоос, баримт</string>
+    <string name="profile_notifications">Мэдэгдэл</string>
+    <string name="profile_no_common_groups">Нийтлэг бүлэг байхгүй</string>
+    <string name="profile_create_group">Холбооттой бүлэг үүсгэх</string>
+    <string name="profile_add_to_groups">Бүлэгт нэмэх</string>
+    <string name="profile_add_favorites">Дуртайд нэмэх</string>
+    <string name="profile_add_list">Жагсаалтад нэмэх</string>
+    <string name="profile_clear_chat">Чатыг цэвэрлэх</string>
+    <string name="profile_block_user">Блоклох: %1$s</string>
+    <string name="profile_unblock_user">Блоклоос гаргах: %1$s</string>
+    <string name="profile_report_user">%1$s-д гомдоллох</string>
+    <string name="profile_clear_chat_confirm">Чатыг цэвэрлэх үү?</string>
+    <string name="profile_clear_chat_desc">Энэ чатын бүх зурвас устгагдана.</string>
+    <string name="profile_clear_btn">Цэвэрлэх</string>
+    <string name="profile_unblock_confirm">Холбоотныг блоклоос гаргах уу?</string>
+    <string name="profile_block_confirm">Холбоотныг блоклох уу?</string>
+    <string name="profile_unblock_desc">Та дахин зурвас хүлээн авах боломжтой болно.</string>
+    <string name="profile_block_desc">Холбоотон танд зурвас илгээх, дуудах боломжгүй болно.</string>
+    <string name="profile_unblock_btn">Блоклоос гаргах</string>
+    <string name="profile_block_btn">Блоклох</string>
+    <string name="profile_report_title">Гомдоллох</string>
+    <string name="profile_report_desc">Гомдол MESA тусламжид илгээгдэнэ. Бүртгэлийг дүрмийн зөрчил мөн эсэхийг шалгана.</string>
+    <string name="profile_report_send">Илгээх</string>
+
+    <!-- Хавсралтын цэс -->
+    <string name="attach_gallery">Цомог</string>
+    <string name="attach_camera">Камер</string>
+    <string name="attach_video">Видео</string>
+    <string name="attach_file">Файл</string>
+    <string name="attach_location">Байршил</string>
+    <string name="attach_contact">Холбоотон</string>
+    <string name="attach_camera_toast">Камер цомогоор дамжуулан ашиглах боломжтой</string>
+    <string name="attach_sheet_gallery">Цомог</string>
+    <string name="attach_sheet_camera">Камер</string>
+    <string name="attach_sheet_video">Видео</string>
+    <string name="attach_sheet_file">Файл</string>
+    <string name="attach_sheet_location">Байршил</string>
+    <string name="attach_sheet_contact">Холбоотон</string>
+
+    <!-- Нийгэмлэг ба Шинэ чат -->
+    <string name="comm_empty_title">Одоогоор нийгэмлэг байхгүй</string>
+    <string name="comm_empty_subtitle">Дээрх цэснээс бүлэг эсвэл суваг үүсгээрэй</string>
+    <string name="comm_nothing_found">Олдсонгүй</string>
+    <string name="comm_members_count">%1$d гишүүн</string>
+    <string name="comm_subscribers_count">%1$d дагагч</string>
+    <string name="comm_info">Мэдээлэл</string>
+    <string name="comm_admin_only">Зөвхөн админ нийтлэх боломжтой</string>
+    <string name="comm_selected_only">Зөвхөн сонгосон хүмүүс бичих боломжтой</string>
+    <string name="newchat_title">Сонгох</string>
+    <string name="newchat_contacts_count">%1$d холбоотон</string>
+    <string name="newchat_new_contact">Шинэ холбоотон</string>
+    <string name="newchat_new_community">Шинэ нийгэмлэг</string>
+    <string name="newchat_invite">Найзаа урих</string>
+    <string name="newchat_mesa_contacts">MESA дахь холбоотнууд</string>
+    <string name="newchat_no_mesa_contacts">MESA холбоотон одоогоор байхгүй</string>
+    <string name="newchat_all_contacts">Бүх холбоотон</string>
+    <string name="newchat_all_in_mesa">Бүх холбоотон MESA-д аль хэдийн байна</string>
+    <string name="newchat_invite_btn">Урих</string>
+    <string name="newchat_qr_invalid">Энэ бол MESA-ын QR код биш</string>
+    <string name="newchat_qr_added">Холбоотон нэмэгдлээ</string>
+    <string name="newchat_qr_exists">Холбоотон аль хэдийн байна</string>
+    <string name="newchat_share_error">Хуваалцаж чадсангүй</string>
+
+    <!-- Гадаад төрхийн дэлгэц -->
+    <string name="appearance_title">Гадаад төрх</string>
+    <string name="appearance_wallpaper">Чатын дэвсгэр</string>
+    <string name="appearance_wallpaper_desc">Зурвасны хэсгийн дэвсгэр</string>
+    <string name="appearance_theme">Аппын загвар</string>
+    <string name="appearance_selected_theme">Сонгосон загвар: %1$s</string>
+    <string name="appearance_preview">Урьдчилан харах</string>
+    <string name="appearance_settings">Тохиргоо</string>
+    <string name="appearance_use_bg">Дэвсгэр ашиглах</string>
+    <string name="appearance_pick_gallery">Цомогоос сонгох</string>
+    <string name="appearance_reset_bg">Дэвсгэрийг буцаах</string>
+    <string name="appearance_reset_bg_desc">Загварын өнгө рүү буцаах</string>
+    <string name="appearance_use_bg_desc">Зурвасны хэсэгт харуулах</string>
+    <string name="appearance_pick_first">Эхлээд дэвсгэр сонгоно уу</string>
+    <string name="appearance_custom_img">Өөрийн зураг</string>
+    <string name="appearance_wallpaper_set">Дэвсгэр тохируулагдлаа</string>
+    <string name="appearance_preview_msg">Чат ямар харагдах вэ</string>
+    <string name="appearance_sent_msg">Гайхалтай!</string>
+
+    <!-- Өгөгдөл ба хадгалалт -->
+    <string name="data_storage">Хадгалалт</string>
+    <string name="data_mgmt">Хадгалалтын удирдлага</string>
+    <string name="data_clear_cache">Кэш цэвэрлэх</string>
+    <string name="data_app_settings">Аппын тохиргоо</string>
+    <string name="data_app_settings_desc">Зөвшөөрөл, батарей, сан (системийн цэс)</string>
+    <string name="data_auto_download">Медиаг автоматаар татах</string>
+    <string name="data_auto_desc">Тэмдэглэсэн бүх зүйл аппын кэш рүү автоматаар татагдана. Дуут зурвас үргэлж татагдана.</string>
+    <string name="data_mobile">Мобайл трафик</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Роумингт</string>
+    <string name="data_none">Байхгүй</string>
+    <string name="data_clear_cache_confirm">Кэшийг цэвэрлэх үү?</string>
+    <string name="data_clear_cache_desc">%1$s суларна. Энэ нь зурвас, медиа файлыг устгахгүй.</string>
+    <string name="data_clear_btn">Цэвэрлэх</string>
+    <string name="data_occupied">аппын эзэлсэн</string>
+    <string name="data_by_category">Ангилалаар</string>
+    <string name="data_clear_all">Кэш, түр зуурын өгөгдлийг цэвэрлэх</string>
+    <string name="data_clear_category_confirm">Цэвэрлэх үү?</string>
+    <string name="data_clear_category_desc">«%1$s» (%2$s)-ийн агуулга устгагдана. Энэ үйлдлийг буцаах боломжгүй.</string>
+
+    <!-- Тусламжийн дэлгэц -->
+    <string name="help_title">Тусламж, санал</string>
+    <string name="help_center">Тусламжийн төв</string>
+    <string name="help_center_desc">Тусламж, санал, бидэнтэй холбогдох</string>
+    <string name="help_terms">Нөхцөл ба Нууцлалын бодлого</string>
+    <string name="help_report">Сувгийн гомдол</string>
+    <string name="help_about">Аппын тухай</string>
+    <string name="help_faq">Түгээмэл асуултууд</string>
+    <string name="help_feedback">Санал илгээх</string>
+    <string name="help_feedback_desc">Юу таалагдаж байгаа, юуг сайжруулах талаар бичээрэй. Бид бүх зурвасыг уншина.</string>
+    <string name="help_contact_hint">Холбогдох хаяг (имэйл эсвэл утас, заавал биш)</string>
+    <string name="help_message_hint">Зурвас</string>
+    <string name="help_message_placeholder">Асуудал эсвэл хүсэлтээ тайлбарла...</string>
+    <string name="help_send_btn">Илгээх</string>
+    <string name="help_thanks">✓ Баярлалаа! Таны санал илгээгдлээ.</string>
+    <string name="help_contact_direct">Шууд холбогдох</string>
+    <string name="help_support_email">Тусламжийн имэйл</string>
+    <string name="help_version">Хувилбар %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO-д хийсэн</string>
+    <string name="help_empty_msg">Зурвас оруулна уу</string>
+    <string name="help_session_err">Сессийн хугацаа дууслаа. Дахин нэвтэрнэ үү.</string>
+
+    <!-- Мэдэгдэл -->
+    <string name="notif_title">Мэдэгдэл</string>
+    <string name="notif_enable">Мэдэгдэл</string>
+    <string name="notif_enable_desc">Шинэ зурвасны мэдэгдлийг харуулах</string>
+    <string name="notif_sound">Дуу</string>
+    <string name="notif_sound_desc">Шинэ зурвас ирэхэд дуу тоглуулах</string>
+    <string name="notif_sound_pick">Мэдэгдлийн дуу</string>
+    <string name="notif_vibe">Чичиргээ</string>
+    <string name="notif_vibe_desc">Шинэ зурвас ирэхэд чичиргээ</string>
+    <string name="notif_preview">Текст харуулах</string>
+    <string name="notif_preview_desc">Мэдэгдэл дотор зурвасын текстийг харуулах</string>
+    <string name="notif_calls">Дуудлага</string>
+    <string name="notif_ringtone">Рингтон</string>
+    <string name="notif_vibe_on">Асаалттай</string>
+    <string name="notif_vibe_off">Унтраалттай</string>
+
+    <!-- Нууцлал -->
+    <string name="privacy_title">Нууцлал</string>
+    <string name="privacy_who_sees">Миний хувийн мэдээллийг хэн харах вэ</string>
+    <string name="privacy_last_seen">Сүүлийн зочилсон үе ба «онлайн» төлөв</string>
+    <string name="privacy_profile_photo">Профайлын зураг</string>
+    <string name="privacy_info">Мэдээлэл</string>
+    <string name="privacy_links">Холбоос</string>
+    <string name="privacy_read_receipts">Уншсан мэдэгдэл</string>
+    <string name="privacy_read_receipts_desc">Уншсан мэдэгдлийг хэрэв унтраавал илгээх, хүлээн авах боломжгүй болно. Энэ тохиргоог бүлгийн чатад унтраах боломжгүй.</string>
+    <string name="privacy_calls">Дуудлага</string>
+    <string name="privacy_calls_desc">Тодорхойгүй дугаарын дууг хаах</string>
+    <string name="privacy_contacts">Холбоотон</string>
+    <string name="privacy_contacts_desc">Хаалттай бүртгэлүүд, MESA холбоотнууд</string>
+    <string name="privacy_everyone">Бүгд</string>
+    <string name="privacy_my_contacts">Миний холбоотнууд</string>
+    <string name="privacy_nobody">Хэн ч биш</string>
+    <string name="privacy_mute_unknown">Тодорхойгүй дугаарын дууг хаах</string>
+    <string name="privacy_mute_unknown_desc">Тодорхойгүй дугаарын дуудлагын дуу хаагдана. Дуудлагын таб болон мэдэгдэлд хэвээр харагдана.</string>
+    <string name="privacy_blocked_title">Блоклосон холбоотнууд</string>
+    <string name="privacy_blocked_empty">Хар жагсаалтад холбоотон байхгүй</string>
+
+    <!-- Шинэчлэлт -->
+    <string name="updates_freq_contacts">Түгээмэл холбоотнууд</string>
+    <string name="updates_active_comms">Идэвхтэй нийгэмлэгүүд</string>
+    <string name="updates_msg_count">%1$d зурвас</string>
+    <string name="updates_empty">Энд шинэчилсэн холбоотнууд харагдана</string>
+    <string name="updates_no_found">Олдсонгүй</string>
+
+    <!-- Дамжуулах -->
+    <string name="forward_title">Дамжуулах...</string>
+    <string name="forward_title_count">Дамжуулах... (%1$d)</string>
+    <string name="forward_btn">Дамжуулах</string>
+    <string name="forward_not_found">Олдсонгүй</string>
+    <string name="forward_community">Нийгэмлэг</string>
+
+    <!-- Медиа үзүүлэгч -->
+    <string name="media_title">Медиа</string>
+    <string name="media_image">Зураг</string>
+    <string name="media_video">Видео</string>
+    <string name="media_file">Файл</string>
+    <string name="media_error">Файл ачаалж чадсангүй</string>
+    <string name="media_retry">Дахин оролдох</string>
+    <string name="media_open">Нээх</string>
+    <string name="media_open_error">Файл нээж чадсангүй</string>
+    <string name="media_no_media">Медиа одоогоор байхгүй</string>
+    <string name="media_no_media_desc">Энд зураг, бичлэг, холбоос, баримтууд харагдана</string>
+
+    <!-- Хуваалцах -->
+    <string name="share_title">MESA руу илгээх</string>
+    <string name="share_sent">Илгээгдлээ</string>
+    <string name="share_error">Алдаа: %1$s</string>
+    <string name="share_no_chats">Илгээх чат байхгүй</string>
+
+    <!-- Нийгэмлэг үүсгэх -->
+    <string name="create_new_group">Шинэ бүлэг</string>
+    <string name="create_new_channel">Шинэ суваг</string>
+    <string name="create_type">Төрөл</string>
+    <string name="create_group">Бүлэг</string>
+    <string name="create_channel">Суваг</string>
+    <string name="create_title">Нэр *</string>
+    <string name="create_desc">Тайлбар (заавал биш)</string>
+    <string name="create_visibility">Гишүүдийн харагдац</string>
+    <string name="create_visibility_list">Гишүүдийн жагсаалт</string>
+    <string name="create_open">Нээлттэй</string>
+    <string name="create_closed">Хаалттай</string>
+    <string name="create_write">Хэн бичих боломжтой</string>
+    <string name="create_write_perm">Зөвшөөрөл</string>
+    <string name="create_all">Бүх гишүүн</string>
+    <string name="create_admins">Зөвхөн админ</string>
+    <string name="create_selected">Сонгосон гишүүд</string>
+    <string name="create_members">Гишүүд (%1$d)</string>
+    <string name="create_subscribers">Дагагчид (%1$d)</string>
+    <string name="create_no_contacts">Холбоотон олдсонгүй</string>
+    <string name="create_btn">Үүсгэх</string>
+    <string name="create_error">Үүсгэхэд алдаа гарлаа</string>
+    <string name="create_choose_photo">Зураг сонгох</string>
+
+    <!-- Нийгэмлэгийн дэлгэрэнгүй -->
+    <string name="comm_detail_channel">Суваг</string>
+    <string name="comm_detail_group">Бүлэг</string>
+    <string name="comm_detail_edit">Өөрчлөх</string>
+    <string name="comm_detail_open_chat">Чатыг нээх</string>
+    <string name="comm_detail_open_channel">Сувгийг нээх</string>
+    <string name="comm_detail_can_write">Та бичих боломжтой</string>
+    <string name="comm_detail_admins_only">Зөвхөн админ бичих боломжтой</string>
+    <string name="comm_detail_write_perm">Хэн бичих боломжтой</string>
+    <string name="comm_detail_visibility">Гишүүдийн харагдац</string>
+    <string name="comm_detail_members">Гишүүд</string>
+    <string name="comm_detail_members_hidden">Гишүүдийн жагсаалт далд байна</string>
+    <string name="comm_detail_add_members">Гишүүн нэмэх</string>
+    <string name="comm_detail_add_subscribers">Дагагч нэмэх</string>
+    <string name="comm_detail_remove">Устгах</string>
+    <string name="comm_detail_delete">Нийгэмлэгийг устгах</string>
+    <string name="comm_detail_leave">Нийгэмлэгээс гарах</string>
+    <string name="comm_detail_delete_confirm">Нийгэмлэгийг устгах уу?</string>
+    <string name="comm_detail_delete_desc">Бүх зурвас, гишүүд устгагдана. Энэ үйлдлийг буцаах боломжгүй.</string>
+    <string name="comm_detail_leave_confirm">Нийгэмлэгээс гарах уу?</string>
+    <string name="comm_detail_leave_desc">Та энэ нийгэмлэгийн зурвасыг цаашид харах боломжгүй.</string>
+    <string name="comm_detail_leave_btn">Гарах</string>
+    <string name="comm_detail_role_owner">Эзэмшигч</string>
+    <string name="comm_detail_role_admin">Админ</string>
+    <string name="comm_detail_role_member">Гишүүн</string>
+    <string name="comm_detail_role_subscriber">Дагагч</string>
+    <string name="comm_detail_verification">Баталгаажуулалт</string>
+    <string name="comm_detail_verified">Албан ёсны суваг</string>
+    <string name="comm_detail_req_ver">Албан ёсны төлөв хүсэх</string>
+    <string name="comm_detail_ver_pending">Шалгагдаж байна</string>
+    <string name="comm_detail_ver_rejected">Татгалзсан — дахин илгээхийн тулд дарна уу</string>
+    <string name="comm_detail_ver_confirmed">Баталгаажсан</string>
+    <string name="comm_detail_edit_title">Өөрчлөх</string>
+    <string name="comm_detail_edit_name">Нэр</string>
+    <string name="comm_detail_edit_desc_hint">Тайлбар</string>
+
+    <!-- Дуртай -->
+    <string name="favorites_title">Дуртай</string>
+    <string name="favorites_empty">Дуртай дотор одоогоор юу байхгүй</string>
+    <string name="favorites_person">Холбоотон</string>
+
+    <!-- Жагсаалтууд -->
+    <string name="lists_title">Жагсаалтууд</string>
+    <string name="lists_empty">Жагсаалт хоосон</string>
+    <string name="lists_empty_desc">Чат, нийгэмлэгийг энэ жагсаалтад нэмээрэй</string>
+    <string name="lists_items_count">%1$d элемент</string>
+    <string name="lists_add_to">Жагсаалтад нэмэх</string>
+    <string name="lists_no_custom">Та одоогоор өөрийн жагсаалтгүй.\nТохиргоо → Жагсаалтууд хэсэгт жагсаалт үүсгээрэй.</string>
+    <string name="lists_select_lists">Жагсаалт сонгох</string>
+    <string name="lists_edit">Засах</string>
+    <string name="lists_list_filter_desc">Та үүсгэсэн ямар ч жагсаалт «Чат» табын дээд хэсэгт шүүлтүүр болно.</string>
+    <string name="lists_create_custom">Өөрийн жагсаалт үүсгэх</string>
+    <string name="lists_your_lists">Таны жагсаалтууд</string>
+    <string name="lists_available_presets">Боломжтой урьдчилан тохиргоо</string>
+    <string name="lists_preset_desc">Урьдчилан тохиргооны жагсаалтын нэгийг устгавал, тухайлбал «Уншаагүй» эсвэл «Бүлгүүд», энд дахин гарч ирнэ.</string>
+    <string name="lists_click_to_restore">Жагсаалтыг буцаахын тулд дарна уу</string>
+    <string name="lists_new_list">Шинэ жагсаалт</string>
+    <string name="lists_enter_name_desc">Жагсаалтын нэрийг оруулна уу. Жишээ нь: «Ажил», «Гэр бүл», «Найзууд».</string>
+    <string name="lists_name">Нэр</string>
+    <string name="lists_too_short">Нэр хэт богино</string>
+    <string name="lists_create_btn">Үүсгэх</string>
+    <string name="lists_preset">Урьдчилан тохиргоо</string>
+    <string name="lists_empty_subtitle">Жагсаалт хоосон</string>
+
+    <!-- QR ба Нэвтрэлт -->
+    <string name="qr_my_code">Миний QR код</string>
+    <string name="qr_show_to_add">Таныг MESA-д нэмэхийн тулд энэ QR кодыг харуулна уу</string>
+    <string name="qr_failed">QR үүсгэж чадсангүй</string>
+    <string name="qr_name">Нэр</string>
+    <string name="qr_phone">Утас</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Тодорхойгүй</string>
+    <string name="qr_code_desc">QR код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Серверийн хаяг</string>
+    <string name="login_username">Хэрэглэгчийн нэр</string>
+    <string name="login_password">Нууц үг</string>
+    <string name="login_btn">Нэвтрэх</string>
+
+    <!-- Баталгаажуулалт -->
+    <string name="verify_title">Баталгаажуулалт</string>
+    <string name="verify_req_title">Баталгаажуулалтын хүсэлт</string>
+    <string name="verify_req_desc">Маягтыг бөглөж, «%1$s» албан ёсны төлөвийн эрхийг нотлох баримтуудыг хавсарга.</string>
+    <string name="verify_contact">Холбогдох хаяг</string>
+    <string name="verify_contact_hint">Утас эсвэл имэйл</string>
+    <string name="verify_reason">Баталгаажуулалтын шалтгаан</string>
+    <string name="verify_reason_hint">Таны суваг/нийгэмлэг яагаад баталгаажуулах ёстойг тайлбарлана уу</string>
+    <string name="verify_docs">Баримтууд (%1$d хүртэл, бүр нь %2$s хүртэл)</string>
+    <string name="verify_attach">Баримт хавсаргах</string>
+    <string name="verify_submit">Хүсэлт илгээх</string>
+    <string name="verify_pending_title">Хүсэлт шалгагдаж байна</string>
+    <string name="verify_pending_desc">Баримтуудыг шалгаад, удахгүй хариу мэдэгдэнэ.</string>
+    <string name="verify_docs_attached">Хавсаргасан баримт: %1$d</string>
+    <string name="verify_approved_title">Нийгэмлэг баталгаажлаа</string>
+    <string name="verify_approved_desc">Баяр хүргэе! Таны суваг/нийгэмлэг албан ёсны төлөв авлаа.</string>
+    <string name="verify_rejected_title">Хүсэлт татгалзсан</string>
+    <string name="verify_rejected_desc">Хүсэлт татгалзсан. Баримтуудыг шалгаж, дахин оролдоно уу.</string>
+    <string name="verify_resubmit">Дахин илгээх</string>
+    <string name="verify_contact_err">Холбогдох хаягийг заана уу</string>
+    <string name="verify_reason_err">Баталгаажуулалтын шалтгааныг тайлбарлана уу</string>
+    <string name="verify_submit_err">Хүсэлт илгээж чадсангүй</string>
+    <string name="verify_docs_err">Хүсэлт илгээгдсэн ч %1$d баримт татагдаагүй</string>
+    <string name="verify_submit_ok">Хүсэлт илгээгдлээ</string>
+    <string name="verify_file_too_large">%1$s: %2$s хэмжээнээс том</string>
+
+    <string name="btn_cancel">Цуцлах</string>
+    <string name="btn_ok">За</string>
+    <string name="btn_delete">Устгах</string>
+    <string name="qr_scan_title">QR код скан хийх</string>
+    <string name="qr_scan_hint">MESA-ын QR код руу чиглүүл</string>
+    <string name="qr_scan_frame">QR кодыг камерийн хүрээнд байрлуул</string>
+    <string name="about_terms">Хэрэглэх нөхцөл</string>
+    <string name="about_pd">Хувийн мэдээллийн бодлого</string>
+    <string name="about_privacy">Нууцлалын бодлого</string>
+
+    <!-- Шинэчлэлт ба алдаанууд -->
+    <string name="update_dialog_title">Шинэчлэлт байна</string>
+    <string name="update_dialog_message">Аппын шинэ хувилбар гарлаа: %1$s\n\nТогтвортой ажиллахын тулд шинэчлэхийг зөвлөж байна.</string>
+    <string name="update_dialog_downloading">Таталт: %1$d%%</string>
+    <string name="update_dialog_btn_update">Татаж суулгах</string>
+    <string name="update_dialog_btn_later">Дараа</string>
+    <string name="crash_dialog_title">Аппын алдаа</string>
+    <string name="settings_language">Хэл</string>
+    <string name="settings_language_desc">Аппын хэлийг өөрчлөх</string>
+</resources>

@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Anulo</string>
+    <string name="common_delete">Fshi</string>
+    <string name="common_close">Mbyll</string>
+    <string name="common_search">Kërko</string>
+    <string name="common_yesterday">Dje</string>
+    <string name="common_today">Sot</string>
+    <string name="common_no_messages">Asnjë mesazh</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Ruaj</string>
+    <string name="common_error">Gabim</string>
+    <string name="common_loading">Po ngarkohet...</string>
+    <string name="common_back">Kthehu</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Hyr në llogari</string>
+    <string name="auth_register_subtitle">Krijo llogari</string>
+    <string name="auth_forgot_subtitle">Rikuperimi i fjalëkalimit</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Emri</string>
+    <string name="auth_last_name">Mbiemri</string>
+    <string name="auth_password">Fjalëkalimi (min. %1$d karaktere)</string>
+    <string name="auth_new_password">Fjalëkalimi i ri (min. %1$d karaktere)</string>
+    <string name="auth_phone_number">Numri i telefonit</string>
+    <string name="auth_reset_phone">Numri për rivendosje</string>
+    <string name="auth_login_btn">Hyr</string>
+    <string name="auth_register_btn">Regjistrohu</string>
+    <string name="auth_get_code_btn">Merr kodin</string>
+    <string name="auth_change_pass_btn">Ndrysho fjalëkalimin</string>
+    <string name="auth_or">ose</string>
+    <string name="auth_google_login">Hyr me Google</string>
+    <string name="auth_google_register">Regjistrohu me Google</string>
+    <string name="auth_forgot_pass">Keni harruar fjalëkalimin?</string>
+    <string name="auth_no_account">Nuk keni llogari? Regjistrohu</string>
+    <string name="auth_have_account">Keni tashmë një llogari? Hyr</string>
+    <string name="auth_back_to_login">Kthehu te identifikimi</string>
+    <string name="auth_terms_text">Pranoj </string>
+    <string name="auth_terms_link">kushtet e përdorimit</string>
+    <string name="auth_privacy_link">politikën e privatësisë</string>
+    <string name="auth_and">dhe </string>
+    <string name="auth_pd_link">politikën e të dhënave personale</string>
+    <string name="auth_legal_info">Informacione ligjore</string>
+    <string name="auth_terms_short">Kushtet</string>
+    <string name="auth_pd_short">Të dhëna pers.</string>
+    <string name="auth_privacy_short">Privatësia</string>
+    <string name="select_country">Zgjidh shtetin</string>
+    <string name="search">Kërko...</string>
+    <string name="close">Mbyll</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cilësimet</string>
+    <string name="settings_account">Llogaria</string>
+    <string name="settings_account_desc">Siguria, ndrysho numrin</string>
+    <string name="settings_privacy">Privatësia</string>
+    <string name="settings_privacy_desc">Llogari të bllokuara, mesazhe që zhduken</string>
+    <string name="settings_lists">Listat</string>
+    <string name="settings_lists_desc">Menaxho kontaktet dhe grupet</string>
+    <string name="settings_appearance">Dukja</string>
+    <string name="settings_appearance_desc">Tema e bisedës, ikona e aplikacionit</string>
+    <string name="settings_notifications">Njoftimet</string>
+    <string name="settings_notifications_desc">Tingujt e mesazheve, grupeve dhe thirrjeve</string>
+    <string name="settings_data">Të dhënat dhe memoria</string>
+    <string name="settings_data_desc">Përdorimi i rrjetit, shkarkimi automatik</string>
+    <string name="settings_help">Ndihmë dhe komente</string>
+    <string name="settings_help_desc">Qendra e ndihmës, na kontaktoni</string>
+    <string name="settings_version">Versioni %1$s</string>
+    <string name="settings_user_fallback">Përdoruesi i MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Ndaj llogarinë</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Emri dhe mbiemri</string>
+    <string name="acc_phone">Ndrysho numrin e telefonit</string>
+    <string name="acc_delete">Fshi llogarinë</string>
+    <string name="acc_logout">Shkëputu</string>
+    <string name="acc_logout_confirm">Jeni i sigurt që dëshironi të shkëputeni? Do t\'ju duhet të shkruani përsëri numrin e telefonit dhe fjalëkalimin.</string>
+    <string name="acc_logout_btn">Shkëputu</string>
+    <string name="btn_save">Ruaj</string>
+    <string name="session_expired">Sesioni skadoi</string>
+    <string name="error_occurred">Gabim</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Bisedat</string>
+    <string name="tab_updates">Përditësimet</string>
+    <string name="tab_communities">Komunitetet</string>
+    <string name="tab_calls">Thirrjet</string>
+    <string name="menu_new_group">Grup i ri</string>
+    <string name="menu_new_channel">Kanal i ri</string>
+    <string name="menu_favorites">Të preferuarat</string>
+    <string name="menu_read_all">Shëno të gjitha si të lexuara</string>
+    <string name="menu_settings">Cilësimet</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Nuk ka biseda ende</string>
+    <string name="chats_empty_subtitle">Trokitni \"+\" për të filluar</string>
+    <string name="chats_nothing_found">Asgjë nuk u gjet</string>
+    <string name="chat_mark_read">Shëno si të lexuar</string>
+    <string name="chat_delete">Fshi bisedën</string>
+    <string name="chat_block">Blloko</string>
+    <string name="chat_info">Informacione</string>
+    <string name="chat_delete_confirm">Të fshihet biseda?</string>
+    <string name="chat_delete_desc">Biseda do të fshihet nga kjo pajisje dhe nga serveri.</string>
+    <string name="chat_block_confirm">Të bllokohet?</string>
+    <string name="chat_block_desc">Kontakti nuk do të mund t\'ju shkruajë, t\'ju telefonojë ose të shohë statusin tuaj.</string>
+    <string name="chat_media_voice">🎤 Mesazh zanor</string>
+    <string name="chat_media_image">🖼 Imazh</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Vendndodhje</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">po shkruan...</string>
+    <string name="chat_online">në linjë</string>
+    <string name="chat_connecting">po lidhet...</string>
+    <string name="chat_profile">Profili</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Hiq tingullin</string>
+    <string name="chat_unmute">Aktivizo tingullin</string>
+    <string name="chat_more">Më shumë</string>
+    <string name="chat_export">Eksporto bisedën</string>
+    <string name="chat_report">Raporto</string>
+    <string name="chat_block_btn">Blloko</string>
+    <string name="chat_unblock_btn">Zhblloko</string>
+    <string name="chat_clear">Pastro bisedën</string>
+    <string name="chat_add_list">Shto në listë</string>
+    <string name="chat_loading">Po ngarkohet...</string>
+    <string name="chat_no_messages">Asnjë mesazh</string>
+    <string name="chat_cancel_recording">← Anulo</string>
+    <string name="chat_sending">Po dërgohet...</string>
+    <string name="chat_message_hint">Mesazh...</string>
+    <string name="chat_uploading_files">Po ngarkohen skedarët...</string>
+    <string name="chat_blocked_msg">Ju keni bllokuar këtë kontakt</string>
+    <string name="msg_deleted">Mesazhi u fshi</string>
+    <string name="msg_edited">redaktuar</string>
+    <string name="msg_forwarded">Përcjellë nga %1$s</string>
+    <string name="msg_play">Luaj</string>
+    <string name="msg_pause">Pauzë</string>
+    <string name="msg_file">Skedar</string>
+    <string name="msg_location">Vendndodhja ime</string>
+    <string name="msg_saved_to">Ruajtur: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Ruajtja e skedarit dështoi</string>
+    <string name="msg_forwarded_to">Përcjellë në %1$d biseda</string>
+    <string name="chat_select_all">Zgjidh të gjitha</string>
+    <string name="chat_edit_msg">Redakto mesazhin</string>
+    <string name="chat_delete_msg">Të fshihen mesazhet?</string>
+    <string name="chat_delete_msg_desc">Do të fshihen: %1$d. Ky veprim nuk mund të anulohet.</string>
+    <string name="chat_forward">Përcill</string>
+    <string name="chat_forward_to">Përcill në... (%1$d)</string>
+    <string name="chat_forward_btn">Përcill</string>
+    <string name="chat_export_title">Eksporto bisedën</string>
+    <string name="chat_export_desc">Do të eksportohen %1$d mesazhe.</string>
+    <string name="chat_export_path">Skedari do të ruhet në Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Eksporto</string>
+    <string name="chat_export_success">Eksportuar: %1$s</string>
+    <string name="chat_export_error">Eksportimi dështoi</string>
+    <string name="chat_mute_title">Hiq njoftimet</string>
+    <string name="chat_mute_1h">1 orë</string>
+    <string name="chat_mute_8h">8 orë</string>
+    <string name="chat_mute_1d">1 ditë</string>
+    <string name="chat_mute_1w">1 javë</string>
+    <string name="chat_mute_1m">1 muaj</string>
+    <string name="chat_mute_always">Gjithmonë</string>
+    <string name="chat_clear_title">Të pastrohet biseda?</string>
+    <string name="chat_clear_desc">Të gjitha mesazhet do të fshihen lokalisht.</string>
+    <string name="chat_clear_btn">Pastro</string>
+    <string name="chat_block_title">Të bllokohet?</string>
+    <string name="chat_block_title_unblock">Të zhbllokohet?</string>
+    <string name="chat_block_desc_short">Do të mund të merrni përsëri mesazhe.</string>
+    <string name="chat_block_desc_long">Kontakti nuk do të mund t\'ju shkruajë.</string>
+    <string name="chat_block_confirm_btn">Blloko</string>
+    <string name="chat_unblock_confirm_btn">Zhblloko</string>
+    <string name="chat_report_title">Raporto</string>
+    <string name="chat_report_desc">Raporti do të dërgohet në mbështetjen e MESA.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Keqpërdorim</string>
+    <string name="chat_report_reason_scam">Mashtrim</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Tjetër</string>
+    <string name="chat_report_comment_hint">Koment (opsional)</string>
+    <string name="chat_report_send">Dërgo</string>
+    <string name="chat_report_success">Raporti u dërgua</string>
+    <string name="chat_report_error">Dërgimi i raportit dështoi</string>
+    <string name="chat_search_hint">Kërko</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Nuk ka thirrje ende</string>
+    <string name="calls_nothing_found">Asgjë nuk u gjet</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Humbur</string>
+    <string name="call_failed">Dështoi</string>
+    <string name="call_declined">Refuzuar</string>
+    <string name="call_answered">Përgjigjur</string>
+    <string name="call_back">Telefono</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Po telefonon...</string>
+    <string name="call_status_incoming">Thirrje hyrëse</string>
+    <string name="call_status_connecting">Po lidhet...</string>
+    <string name="call_status_declined">Refuzuar</string>
+    <string name="call_status_canceled">Anuluar</string>
+    <string name="call_status_missed">Humbur</string>
+    <string name="call_status_ended">Përfunduar · %1$s</string>
+    <string name="call_decline_btn">Refuzo</string>
+    <string name="call_answer_btn">Përgjigju</string>
+    <string name="call_cancel_btn">Anulo</string>
+    <string name="call_end_btn">Përfundo</string>
+    <string name="call_unknown_user">Përdorues</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profili</string>
+    <string name="profile_more">Më shumë</string>
+    <string name="profile_online">në linjë</string>
+    <string name="profile_last_seen_recently">parë së fundmi</string>
+    <string name="profile_last_seen_just_now">parë tani</string>
+    <string name="profile_last_seen_mins">parë %1$d min më parë</string>
+    <string name="profile_last_seen_at">parë në %1$s</string>
+    <string name="profile_call">Telefono</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Kërko</string>
+    <string name="profile_media">Media, lidhje dhe dokumente</string>
+    <string name="profile_notifications">Njoftimet</string>
+    <string name="profile_no_common_groups">Asnjë grup i përbashkët</string>
+    <string name="profile_create_group">Krijo grup me kontaktin</string>
+    <string name="profile_add_to_groups">Shto në grupe</string>
+    <string name="profile_add_favorites">Shto në Të preferuarat</string>
+    <string name="profile_add_list">Shto në listë</string>
+    <string name="profile_clear_chat">Pastro bisedën</string>
+    <string name="profile_block_user">Blloko: %1$s</string>
+    <string name="profile_unblock_user">Zhblloko: %1$s</string>
+    <string name="profile_report_user">Raporto %1$s</string>
+    <string name="profile_clear_chat_confirm">Të pastrohet biseda?</string>
+    <string name="profile_clear_chat_desc">Të gjitha mesazhet në këtë bisedë do të fshihen.</string>
+    <string name="profile_clear_btn">Pastro</string>
+    <string name="profile_unblock_confirm">Të zhbllokohet kontakti?</string>
+    <string name="profile_block_confirm">Të bllokohet kontakti?</string>
+    <string name="profile_unblock_desc">Do të mund të merrni përsëri mesazhe.</string>
+    <string name="profile_block_desc">Kontakti nuk do të mund t\'ju dërgojë mesazhe ose të telefonojë.</string>
+    <string name="profile_unblock_btn">Zhblloko</string>
+    <string name="profile_block_btn">Blloko</string>
+    <string name="profile_report_title">Raporto</string>
+    <string name="profile_report_desc">Raporti do të dërgohet në mbështetjen e MESA.</string>
+    <string name="profile_report_send">Dërgo</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galeria</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Skedar</string>
+    <string name="attach_location">Vendndodhje</string>
+    <string name="attach_contact">Kontakt</string>
+    <string name="attach_camera_toast">Kamera është e disponueshme përmes galerisë</string>
+    <string name="attach_sheet_gallery">Galeria</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Skedar</string>
+    <string name="attach_sheet_location">Vendndodhje</string>
+    <string name="attach_sheet_contact">Kontakt</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Nuk ka komunitete ende</string>
+    <string name="comm_empty_subtitle">Krijo një grup ose kanal nga menyja</string>
+    <string name="comm_nothing_found">Asgjë nuk u gjet</string>
+    <string name="comm_members_count">%1$d anëtarë</string>
+    <string name="comm_subscribers_count">%1$d abonentë</string>
+    <string name="comm_info">Info</string>
+    <string name="comm_admin_only">Vetëm administratorët mund të postojnë</string>
+    <string name="comm_selected_only">Vetëm anëtarët e zgjedhur mund të shkruajnë</string>
+    <string name="newchat_title">Zgjidh</string>
+    <string name="newchat_contacts_count">%1$d kontakte</string>
+    <string name="newchat_new_contact">Kontakt i ri</string>
+    <string name="newchat_new_community">Komunitet i ri</string>
+    <string name="newchat_invite">Fto një mik</string>
+    <string name="newchat_mesa_contacts">Kontaktet në MESA</string>
+    <string name="newchat_no_mesa_contacts">Asnjë kontakt MESA ende</string>
+    <string name="newchat_all_contacts">Të gjitha kontaktet</string>
+    <string name="newchat_all_in_mesa">Të gjitha kontaktet janë tashmë në MESA</string>
+    <string name="newchat_invite_btn">Fto</string>
+    <string name="newchat_qr_invalid">Ky nuk është një kod QR i MESA</string>
+    <string name="newchat_qr_added">Kontakti u shtua</string>
+    <string name="newchat_qr_exists">Kontakti ekziston tashmë</string>
+    <string name="newchat_share_error">Ndërtimi dështoi</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Dukja</string>
+    <string name="appearance_wallpaper">Sfondi i bisedës</string>
+    <string name="appearance_wallpaper_desc">Sfond në zonën e mesazheve</string>
+    <string name="appearance_theme">Tema e aplikacionit</string>
+    <string name="appearance_selected_theme">Tema e zgjedhur: %1$s</string>
+    <string name="appearance_preview">Pamje paraprake</string>
+    <string name="appearance_settings">Cilësimet</string>
+    <string name="appearance_use_bg">Përdor sfondin</string>
+    <string name="appearance_pick_gallery">Zgjidh nga galeria</string>
+    <string name="appearance_reset_bg">Rivendos sfondin</string>
+    <string name="appearance_reset_bg_desc">Kthehu te ngjyra e temës</string>
+    <string name="appearance_use_bg_desc">Shfaq në zonën e mesazheve</string>
+    <string name="appearance_pick_first">Zgjidhni fillimisht një sfond</string>
+    <string name="appearance_custom_img">Imazh i personalizuar</string>
+    <string name="appearance_wallpaper_set">Sfondi u vendos</string>
+    <string name="appearance_preview_msg">Si do të duket biseda</string>
+    <string name="appearance_sent_msg">Shkëlqyeshëm!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Memoria</string>
+    <string name="data_mgmt">Menaxho memorien</string>
+    <string name="data_clear_cache">Pastro cache</string>
+    <string name="data_app_settings">Cilësimet e aplikacionit</string>
+    <string name="data_app_settings_desc">Lejet, bateria, memoria</string>
+    <string name="data_auto_download">Shkarkim automatik</string>
+    <string name="data_auto_desc">Çdo gjë e shënuar do të shkarkohet automatikisht. Mesazhet zanore shkarkohen gjithmonë.</string>
+    <string name="data_mobile">Të dhëna celulare</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Asnjë</string>
+    <string name="data_clear_cache_confirm">Të pastrohet cache?</string>
+    <string name="data_clear_cache_desc">Do të lirohen %1$s. Mesazhet ose skedarët media nuk do të fshihen.</string>
+    <string name="data_clear_btn">Pastro</string>
+    <string name="data_occupied">përdorur nga aplikacioni</string>
+    <string name="data_by_category">Sipas kategorisë</string>
+    <string name="data_clear_all">Pastro cache dhe të dhëna të përkohshme</string>
+    <string name="data_clear_category_confirm">Të pastrohet?</string>
+    <string name="data_clear_category_desc">Përmbajtja e \"%1$s\" (%2$s) do të fshihet.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Ndihmë dhe komente</string>
+    <string name="help_center">Qendra e ndihmës</string>
+    <string name="help_center_desc">Ndihmë, komente, na kontaktoni</string>
+    <string name="help_terms">Kushtet dhe Privatësia</string>
+    <string name="help_report">Raporto kanalet</string>
+    <string name="help_about">Rreth aplikacionit</string>
+    <string name="help_faq">Pyetje të shpeshta</string>
+    <string name="help_feedback">Dërgo komente</string>
+    <string name="help_feedback_desc">Na tregoni çfarë ju pëlqen ose çfarë duhet përmirësuar.</string>
+    <string name="help_contact_hint">Kontakt (email ose telefon)</string>
+    <string name="help_message_hint">Mesazh</string>
+    <string name="help_message_placeholder">Përshkruani problemin...</string>
+    <string name="help_send_btn">Dërgo</string>
+    <string name="help_thanks">✓ Faleminderit! Komentet tuaja u dërguan.</string>
+    <string name="help_contact_direct">Kontakt i drejtpërdrejtë</string>
+    <string name="help_support_email">Email i mbështetjes</string>
+    <string name="help_version">Versioni %1$s</string>
+    <string name="help_developed">Zhvilluar nga SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Vendosni një mesazh</string>
+    <string name="help_session_err">Sesioni skadoi. Hyni përsëri.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Njoftimet</string>
+    <string name="notif_enable">Njoftimet</string>
+    <string name="notif_enable_desc">Shfaq njoftime për mesazhe të reja</string>
+    <string name="notif_sound">Tingull</string>
+    <string name="notif_sound_desc">Luaj tingull për mesazhe të reja</string>
+    <string name="notif_sound_pick">Tingulli i njoftimit</string>
+    <string name="notif_vibe">Dridhje</string>
+    <string name="notif_vibe_desc">Dridhje për mesazhe të reja</string>
+    <string name="notif_preview">Shfaq tekstin</string>
+    <string name="notif_preview_desc">Shfaq tekstin e mesazhit në njoftim</string>
+    <string name="notif_calls">Thirrjet</string>
+    <string name="notif_ringtone">Zilja</string>
+    <string name="notif_vibe_on">Aktiv</string>
+    <string name="notif_vibe_off">Joaktiv</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privatësia</string>
+    <string name="privacy_who_sees">Kush mund t\'i shohë informacionet e mia</string>
+    <string name="privacy_last_seen">Parë së fundmi &amp; në linjë</string>
+    <string name="privacy_profile_photo">Foto e profilit</string>
+    <string name="privacy_info">Info</string>
+    <string name="privacy_links">Lidhje</string>
+    <string name="privacy_read_receipts">Konfirmimet e leximit</string>
+    <string name="privacy_read_receipts_desc">Nëse i çaktivizoni, nuk do të mund t\'i dërgoni ose merrni ato.</string>
+    <string name="privacy_calls">Thirrjet</string>
+    <string name="privacy_calls_desc">Hiq tingullin për numrat e panjohur</string>
+    <string name="privacy_contacts">Kontaktet</string>
+    <string name="privacy_contacts_desc">Llogari të bllokuara</string>
+    <string name="privacy_everyone">Të gjithë</string>
+    <string name="privacy_my_contacts">Kontaktet e mia</string>
+    <string name="privacy_nobody">Askush</string>
+    <string name="privacy_mute_unknown">Hiq tingullin për të panjohurit</string>
+    <string name="privacy_mute_unknown_desc">Tingulli i thirrjeve nga numrat e panjohur do të hiqet.</string>
+    <string name="privacy_blocked_title">Kontakte të bllokuara</string>
+    <string name="privacy_blocked_empty">Asnjë kontakt i bllokuar</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Kontakte të shpeshta</string>
+    <string name="updates_active_comms">Komunitete aktive</string>
+    <string name="updates_msg_count">%1$d mesazhe</string>
+    <string name="updates_empty">Kontaktet aktuale do të shfaqen këtu</string>
+    <string name="updates_no_found">Asgjë nuk u gjet</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Përcill në...</string>
+    <string name="forward_title_count">Përcill në... (%1$d)</string>
+    <string name="forward_btn">Përcill</string>
+    <string name="forward_not_found">Asgjë nuk u gjet</string>
+    <string name="forward_community">Komunitet</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Imazh</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Skedar</string>
+    <string name="media_error">Ngarkimi i skedarit dështoi</string>
+    <string name="media_retry">Provo përsëri</string>
+    <string name="media_open">Hap</string>
+    <string name="media_open_error">Nuk mund të hapet skedari</string>
+    <string name="media_no_media">Nuk ka media ende</string>
+    <string name="media_no_media_desc">Fotot, videot dhe dokumentet do të shfaqen këtu</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Dërgo në MESA</string>
+    <string name="share_sent">Dërguar</string>
+    <string name="share_error">Gabim: %1$s</string>
+    <string name="share_no_chats">Asnjë bisedë për të dërguar</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Grup i ri</string>
+    <string name="create_new_channel">Kanal i ri</string>
+    <string name="create_type">Lloji</string>
+    <string name="create_group">Grup</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Titulli *</string>
+    <string name="create_desc">Përshkrimi (opsional)</string>
+    <string name="create_visibility">Dukshmëria e anëtarëve</string>
+    <string name="create_visibility_list">Lista e anëtarëve</string>
+    <string name="create_open">Hapur</string>
+    <string name="create_closed">Mbyllur</string>
+    <string name="create_write">Kush mund të shkruajë</string>
+    <string name="create_write_perm">Leja</string>
+    <string name="create_all">Të gjithë anëtarët</string>
+    <string name="create_admins">Vetëm administratorët</string>
+    <string name="create_selected">Anëtarët e zgjedhur</string>
+    <string name="create_members">Anëtarë (%1$d)</string>
+    <string name="create_subscribers">Abonentë (%1$d)</string>
+    <string name="create_no_contacts">Asnjë kontakt nuk u gjet</string>
+    <string name="create_btn">Krijo</string>
+    <string name="create_error">Gabim gjatë krijimit</string>
+    <string name="create_choose_photo">Zgjidh foton</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Grup</string>
+    <string name="comm_detail_edit">Redakto</string>
+    <string name="comm_detail_open_chat">Hap bisedën</string>
+    <string name="comm_detail_open_channel">Hap kanalin</string>
+    <string name="comm_detail_can_write">Ju mund të shkruani</string>
+    <string name="comm_detail_admins_only">Vetëm administratorët mund të shkruajnë</string>
+    <string name="comm_detail_write_perm">Kush mund të shkruajë</string>
+    <string name="comm_detail_visibility">Dukshmëria</string>
+    <string name="comm_detail_members">Anëtarët</string>
+    <string name="comm_detail_members_hidden">Lista e anëtarëve është e fshehur</string>
+    <string name="comm_detail_add_members">Shto anëtarë</string>
+    <string name="comm_detail_add_subscribers">Shto abonentë</string>
+    <string name="comm_detail_remove">Hiq</string>
+    <string name="comm_detail_delete">Fshi komunitetin</string>
+    <string name="comm_detail_leave">Largohu nga komuniteti</string>
+    <string name="comm_detail_delete_confirm">Të fshihet komuniteti?</string>
+    <string name="comm_detail_delete_desc">Të gjitha mesazhet dhe anëtarët do të fshihen.</string>
+    <string name="comm_detail_leave_confirm">Të largohesh nga komuniteti?</string>
+    <string name="comm_detail_leave_desc">Nuk do të mund të shihni më mesazhet e këtij komuniteti.</string>
+    <string name="comm_detail_leave_btn">Largohu</string>
+    <string name="comm_detail_role_owner">Pronar</string>
+    <string name="comm_detail_role_admin">Administrator</string>
+    <string name="comm_detail_role_member">Anëtar</string>
+    <string name="comm_detail_role_subscriber">Abonent</string>
+    <string name="comm_detail_verification">Verifikimi</string>
+    <string name="comm_detail_verified">Kanal zyrtar</string>
+    <string name="comm_detail_req_ver">Kërko status zyrtar</string>
+    <string name="comm_detail_ver_pending">Në shqyrtim</string>
+    <string name="comm_detail_ver_rejected">Refuzuar — kliko për të ridërguar</string>
+    <string name="comm_detail_ver_confirmed">Konfirmuar</string>
+    <string name="comm_detail_edit_title">Redakto</string>
+    <string name="comm_detail_edit_name">Emri</string>
+    <string name="comm_detail_edit_desc_hint">Përshkrimi</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Të preferuarat</string>
+    <string name="favorites_empty">Asgjë në të preferuara ende</string>
+    <string name="favorites_person">Person</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Listat</string>
+    <string name="lists_empty">Lista është bosh</string>
+    <string name="lists_empty_desc">Shto biseda në këtë listë</string>
+    <string name="lists_items_count">%1$d artikuj</string>
+    <string name="lists_add_to">Shto në listë</string>
+    <string name="lists_no_custom">Nuk keni lista të personalizuara ende. Krijoni një te Cilësimet → Listat.</string>
+    <string name="lists_select_lists">Zgjidh listat</string>
+    <string name="lists_edit">Redakto</string>
+    <string name="lists_list_filter_desc">Çdo listë që krijoni bëhet një filtër në krye të skedës \"Bisedat\".</string>
+    <string name="lists_create_custom">Krijo listë të personalizuar</string>
+    <string name="lists_your_lists">Listat tuaja</string>
+    <string name="lists_available_presets">Paracaktime të disponueshme</string>
+    <string name="lists_preset_desc">Nëse fshini një paracaktim, ai do të jetë i disponueshëm këtu.</string>
+    <string name="lists_click_to_restore">Trokitni për të rikthyer</string>
+    <string name="lists_new_list">Listë e re</string>
+    <string name="lists_enter_name_desc">Futni një emër. P.sh.: \"Puna\", \"Familja\".</string>
+    <string name="lists_name">Emri</string>
+    <string name="lists_too_short">Emri është shumë i shkurtër</string>
+    <string name="lists_create_btn">Krijo</string>
+    <string name="lists_preset">Paracaktim</string>
+    <string name="lists_empty_subtitle">Lista është bosh</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Kodi im QR</string>
+    <string name="qr_show_to_add">Trego këtë kod QR për t\'u shtuar në MESA</string>
+    <string name="qr_failed">Krijimi i kodit QR dështoi</string>
+    <string name="qr_name">Emri</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Nuk është specifikuar</string>
+    <string name="qr_code_desc">Kodi QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Adresa e serverit</string>
+    <string name="login_username">Emri i përdoruesit</string>
+    <string name="login_password">Fjalëkalimi</string>
+    <string name="login_btn">Hyr</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifikimi</string>
+    <string name="verify_req_title">Kërkesë për verifikim</string>
+    <string name="verify_req_desc">Plotësoni formularin për \"%1$s\".</string>
+    <string name="verify_contact">Kontakti</string>
+    <string name="verify_contact_hint">Telefon ose email</string>
+    <string name="verify_reason">Arsyeja</string>
+    <string name="verify_reason_hint">Pse duhet të verifikohet kanali?</string>
+    <string name="verify_docs">Dokumentet (maks. %1$d, maks. %2$s)</string>
+    <string name="verify_attach">Bashkëngjit dokument</string>
+    <string name="verify_submit">Dërgo kërkesën</string>
+    <string name="verify_pending_title">Në shqyrtim</string>
+    <string name="verify_pending_desc">Do të kontaktojmë së shpejti.</string>
+    <string name="verify_docs_attached">Dokumentet e bashkëngjitura: %1$d</string>
+    <string name="verify_approved_title">Komuniteti u verifikua</string>
+    <string name="verify_approved_desc">Urime!</string>
+    <string name="verify_rejected_title">Kërkesa u refuzua</string>
+    <string name="verify_rejected_desc">Kontrolloni dokumentet dhe provoni përsëri.</string>
+    <string name="verify_resubmit">Dërgo përsëri</string>
+    <string name="verify_contact_err">Specifiko kontaktin</string>
+    <string name="verify_reason_err">Përshkruani arsyen</string>
+    <string name="verify_submit_err">Dërgimi dështoi</string>
+    <string name="verify_docs_err">Dërguar, %1$d dokumente dështuan</string>
+    <string name="verify_submit_ok">Kërkesa u dërgua</string>
+    <string name="verify_file_too_large">%1$s: më i madh se %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Anulo</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Fshi</string>
+    <string name="qr_scan_title">Skano kodin QR</string>
+    <string name="qr_scan_hint">Drejtohu nga kodi QR i MESA</string>
+    <string name="qr_scan_frame">Vendos kodin QR në dritaren e kamerës</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Kushtet e përdorimit</string>
+    <string name="about_pd">Politika e të dhënave personale</string>
+    <string name="about_privacy">Politika e privatësisë</string>
+    
+    <string name="update_dialog_title">Një përditësim është në dispozicion</string>
+<string name="update_dialog_message">Një version i ri i aplikacionit është i disponueshëm: %1$s\n\nNe rekomandojmë azhurnimin për funksionim të qëndrueshëm.</string>
+<string name="update_dialog_downloading">Ngarkimi: %1$d%%</string>
+<string name="update_dialog_btn_update">Shkarkoni dhe instaloni</string>
+<string name="update_dialog_btn_later">Më vonë</string>
+<string name="crash_dialog_title">Gabimi i aplikimit</string>
+<string name="settings_language">Gjuha</string>
+<string name="settings_language_desc">Ndryshoni gjuhën e aplikimit</string>
+</resources>

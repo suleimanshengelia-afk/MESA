@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">ביטול</string>
+    <string name="common_delete">מחיקה</string>
+    <string name="common_close">סגירה</string>
+    <string name="common_search">חיפוש</string>
+    <string name="common_yesterday">אתמול</string>
+    <string name="common_today">היום</string>
+    <string name="common_no_messages">אין הודעות</string>
+    <string name="common_ok">אישור</string>
+    <string name="common_save">שמירה</string>
+    <string name="common_error">שגיאה</string>
+    <string name="common_loading">טוען...</string>
+    <string name="common_back">חזרה</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">כניסה לחשבון</string>
+    <string name="auth_register_subtitle">יצירת חשבון</string>
+    <string name="auth_forgot_subtitle">שחזור סיסמה</string>
+    <string name="auth_tab_phone">טלפון</string>
+    <string name="auth_tab_email">אימייל</string>
+    <string name="auth_first_name">שם פרטי</string>
+    <string name="auth_last_name">שם משפחה</string>
+    <string name="auth_password">סיסמה (לפחות %1$d תווים)</string>
+    <string name="auth_new_password">סיסמה חדשה (לפחות %1$d תווים)</string>
+    <string name="auth_phone_number">מספר טלפון</string>
+    <string name="auth_reset_phone">מספר לאיפוס</string>
+    <string name="auth_login_btn">כניסה</string>
+    <string name="auth_register_btn">הרשמה</string>
+    <string name="auth_get_code_btn">קבלת קוד</string>
+    <string name="auth_change_pass_btn">שינוי סיסמה</string>
+    <string name="auth_or">או</string>
+    <string name="auth_google_login">כניסה עם Google</string>
+    <string name="auth_google_register">הרשמה עם Google</string>
+    <string name="auth_forgot_pass">שכחת סיסמה?</string>
+    <string name="auth_no_account">אין לך חשבון? הרשמה</string>
+    <string name="auth_have_account">יש לך כבר חשבון? כניסה</string>
+    <string name="auth_back_to_login">חזרה לכניסה</string>
+    <string name="auth_terms_text">אני מסכים/ה ל</string>
+    <string name="auth_terms_link">תנאי שימוש</string>
+    <string name="auth_privacy_link">מדיניות פרטיות</string>
+    <string name="auth_and">ו</string>
+    <string name="auth_pd_link">מדיניות נתונים אישיים</string>
+    <string name="auth_legal_info">מידע משפטי</string>
+    <string name="auth_terms_short">תנאים</string>
+    <string name="auth_pd_short">נתונים אישיים</string>
+    <string name="auth_privacy_short">פרטיות</string>
+    <string name="select_country">בחירת מדינה</string>
+    <string name="search">חיפוש...</string>
+    <string name="close">סגירה</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">הגדרות</string>
+    <string name="settings_account">חשבון</string>
+    <string name="settings_account_desc">התראות אבטחה, שינוי מספר</string>
+    <string name="settings_privacy">פרטיות</string>
+    <string name="settings_privacy_desc">חשבונות חסומים, הודעות נעלמות</string>
+    <string name="settings_lists">רשימות</string>
+    <string name="settings_lists_desc">ניהול אנשי קשר וקבוצות</string>
+    <string name="settings_appearance">מראה</string>
+    <string name="settings_appearance_desc">ערכת נושא לצ׳אט, סמל האפליקציה</string>
+    <string name="settings_notifications">התראות</string>
+    <string name="settings_notifications_desc">צלילי הודעות, קבוצות ושיחות</string>
+    <string name="settings_data">נתונים ואחסון</string>
+    <string name="settings_data_desc">שימוש ברשת, הורדה אוטומטית</string>
+    <string name="settings_help">עזרה ומשוב</string>
+    <string name="settings_help_desc">מרכז עזרה, צור קשר</string>
+    <string name="settings_version">גרסה %1$s</string>
+    <string name="settings_user_fallback">משתמש MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">שיתוף החשבון</string>
+    <string name="acc_email">דוא״ל</string>
+    <string name="acc_name">שם פרטי ושם משפחה</string>
+    <string name="acc_phone">שינוי מספר טלפון</string>
+    <string name="acc_delete">מחיקת חשבון</string>
+    <string name="acc_logout">יציאה מהחשבון</string>
+    <string name="acc_logout_confirm">האם אתה בטוח שברצונך לצאת? כדי להיכנס שוב יהיה צורך להזין מספר טלפון וסיסמה.</string>
+    <string name="acc_logout_btn">יציאה</string>
+    <string name="btn_save">שמירה</string>
+    <string name="session_expired">ההפעלה פגה</string>
+    <string name="error_occurred">שגיאה</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">צ׳אטים</string>
+    <string name="tab_updates">עדכונים</string>
+    <string name="tab_communities">קהילות</string>
+    <string name="tab_calls">שיחות</string>
+    <string name="menu_new_group">קבוצה חדשה</string>
+    <string name="menu_new_channel">ערוץ חדש</string>
+    <string name="menu_favorites">מועדפים</string>
+    <string name="menu_read_all">סימון הכול כנקרא</string>
+    <string name="menu_settings">הגדרות</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">אין צ׳אטים עדיין</string>
+    <string name="chats_empty_subtitle">הקש על «+» כדי להתחיל</string>
+    <string name="chats_nothing_found">לא נמצא דבר</string>
+    <string name="chat_mark_read">סימון כנקרא</string>
+    <string name="chat_delete">מחיקת צ׳אט</string>
+    <string name="chat_block">חסימה</string>
+    <string name="chat_info">מידע</string>
+    <string name="chat_delete_confirm">למחוק את הצ׳אט?</string>
+    <string name="chat_delete_desc">הצ׳אט יימחק במכשיר הזה ובשרת.</string>
+    <string name="chat_block_confirm">לחסום?</string>
+    <string name="chat_block_desc">איש הקשר לא יוכל לשלוח לך הודעות, להתקשר אליך או לראות את סטטוס «מחובר» שלך.</string>
+    <string name="chat_media_voice">🎤 הודעה קולית</string>
+    <string name="chat_media_image">🖼 תמונה</string>
+    <string name="chat_media_video">🎥 וידאו</string>
+    <string name="chat_media_doc">📎 מסמך</string>
+    <string name="chat_media_location">📍 מיקום</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">מקליד/ה...</string>
+    <string name="chat_online">מחובר/ת</string>
+    <string name="chat_connecting">מתחבר...</string>
+    <string name="chat_profile">פרופיל</string>
+    <string name="chat_media_menu">מדיה</string>
+    <string name="chat_mute">השתקה</string>
+    <string name="chat_unmute">ביטול השתקה</string>
+    <string name="chat_more">עוד</string>
+    <string name="chat_export">ייצוא צ׳אט</string>
+    <string name="chat_report">דיווח</string>
+    <string name="chat_block_btn">חסימה</string>
+    <string name="chat_unblock_btn">ביטול חסימה</string>
+    <string name="chat_clear">ניקוי צ׳אט</string>
+    <string name="chat_add_list">הוספה לרשימה</string>
+    <string name="chat_loading">טוען...</string>
+    <string name="chat_no_messages">אין הודעות</string>
+    <string name="chat_cancel_recording">← ביטול</string>
+    <string name="chat_sending">שולח...</string>
+    <string name="chat_message_hint">הודעה...</string>
+    <string name="chat_uploading_files">מעלה קבצים...</string>
+    <string name="chat_blocked_msg">חסמת את איש הקשר הזה</string>
+    <string name="msg_deleted">ההודעה נמחקה</string>
+    <string name="msg_edited">נערך</string>
+    <string name="msg_forwarded">הועבר מ־%1$s</string>
+    <string name="msg_play">נגן</string>
+    <string name="msg_pause">השהה</string>
+    <string name="msg_file">קובץ</string>
+    <string name="msg_location">המיקום שלי</string>
+    <string name="msg_saved_to">נשמר: Download/MESA/%1$s</string>
+    <string name="msg_save_error">לא ניתן היה לשמור את הקובץ</string>
+    <string name="msg_forwarded_to">הועבר ל־%1$d צ׳אטים</string>
+    <string name="chat_select_all">בחירת הכול</string>
+    <string name="chat_edit_msg">עריכת הודעה</string>
+    <string name="chat_delete_msg">למחוק הודעות?</string>
+    <string name="chat_delete_msg_desc">יימחקו: %1$d. לא ניתן לבטל פעולה זו.</string>
+    <string name="chat_forward">העברה</string>
+    <string name="chat_forward_to">העברה אל... (%1$d)</string>
+    <string name="chat_forward_btn">העברה</string>
+    <string name="chat_export_title">ייצוא צ׳אט</string>
+    <string name="chat_export_desc">ייוצאו %1$d הודעות.</string>
+    <string name="chat_export_path">הקובץ יישמר ב־Download/MESA/Exports/</string>
+    <string name="chat_export_btn">ייצוא</string>
+    <string name="chat_export_success">יוצא: %1$s</string>
+    <string name="chat_export_error">לא ניתן היה לייצא</string>
+    <string name="chat_mute_title">כיבוי התראות</string>
+    <string name="chat_mute_1h">שעה</string>
+    <string name="chat_mute_8h">8 שעות</string>
+    <string name="chat_mute_1d">יום</string>
+    <string name="chat_mute_1w">שבוע</string>
+    <string name="chat_mute_1m">חודש</string>
+    <string name="chat_mute_always">תמיד</string>
+    <string name="chat_clear_title">לנקות את הצ׳אט?</string>
+    <string name="chat_clear_desc">כל ההודעות יימחקו מקומית.</string>
+    <string name="chat_clear_btn">ניקוי</string>
+    <string name="chat_block_title">לחסום?</string>
+    <string name="chat_block_title_unblock">לבטל חסימה?</string>
+    <string name="chat_block_desc_short">תוכל/י שוב לקבל הודעות.</string>
+    <string name="chat_block_desc_long">איש הקשר לא יוכל לשלוח לך הודעות.</string>
+    <string name="chat_block_confirm_btn">חסימה</string>
+    <string name="chat_unblock_confirm_btn">ביטול חסימה</string>
+    <string name="chat_report_title">דיווח</string>
+    <string name="chat_report_desc">הדיווח יישלח לתמיכת MESA. נבדוק את החשבון.</string>
+    <string name="chat_report_reason_spam">ספאם</string>
+    <string name="chat_report_reason_abuse">עלבונות</string>
+    <string name="chat_report_reason_scam">הונאה</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">אחר</string>
+    <string name="chat_report_comment_hint">הערה (אופציונלי)</string>
+    <string name="chat_report_send">שליחה</string>
+    <string name="chat_report_success">הדיווח נשלח</string>
+    <string name="chat_report_error">לא ניתן היה לשלוח את הדיווח</string>
+    <string name="chat_search_hint">חיפוש</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">אין שיחות עדיין</string>
+    <string name="calls_nothing_found">לא נמצא דבר</string>
+    <string name="call_video_prefix">וידאו</string>
+    <string name="call_audio_prefix">שמע</string>
+    <string name="call_missed">שיחה שלא נענתה</string>
+    <string name="call_failed">נכשלה</string>
+    <string name="call_declined">נדחתה</string>
+    <string name="call_answered">התקיימה</string>
+    <string name="call_back">להתקשר</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">מתקשר...</string>
+    <string name="call_status_incoming">שיחה נכנסת</string>
+    <string name="call_status_connecting">מתחבר...</string>
+    <string name="call_status_declined">נדחתה</string>
+    <string name="call_status_canceled">בוטלה</string>
+    <string name="call_status_missed">הוחמצה</string>
+    <string name="call_status_ended">הסתיימה · %1$s</string>
+    <string name="call_decline_btn">דחייה</string>
+    <string name="call_answer_btn">מענה</string>
+    <string name="call_cancel_btn">ביטול</string>
+    <string name="call_end_btn">סיום</string>
+    <string name="call_unknown_user">משתמש</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">פרופיל</string>
+    <string name="profile_more">עוד</string>
+    <string name="profile_online">מחובר/ת</string>
+    <string name="profile_last_seen_recently">נראה/תה לאחרונה</string>
+    <string name="profile_last_seen_just_now">נראה/תה ממש עכשיו</string>
+    <string name="profile_last_seen_mins">נראה/תה לפני %1$d דקות</string>
+    <string name="profile_last_seen_at">נראה/תה ב־%1$s</string>
+    <string name="profile_call">שיחה</string>
+    <string name="profile_video">וידאו</string>
+    <string name="profile_search">חיפוש</string>
+    <string name="profile_media">מדיה, קישורים ומסמכים</string>
+    <string name="profile_notifications">התראות</string>
+    <string name="profile_no_common_groups">אין קבוצות משותפות</string>
+    <string name="profile_create_group">יצירת קבוצה עם איש הקשר</string>
+    <string name="profile_add_to_groups">הוספה לקבוצות</string>
+    <string name="profile_add_favorites">הוספה למועדפים</string>
+    <string name="profile_add_list">הוספה לרשימה</string>
+    <string name="profile_clear_chat">ניקוי צ׳אט</string>
+    <string name="profile_block_user">חסימה: %1$s</string>
+    <string name="profile_unblock_user">ביטול חסימה: %1$s</string>
+    <string name="profile_report_user">דיווח על %1$s</string>
+    <string name="profile_clear_chat_confirm">לנקות את הצ׳אט?</string>
+    <string name="profile_clear_chat_desc">כל ההודעות בצ׳אט הזה יימחקו.</string>
+    <string name="profile_clear_btn">ניקוי</string>
+    <string name="profile_unblock_confirm">לבטל את חסימת איש הקשר?</string>
+    <string name="profile_block_confirm">לחסום את איש הקשר?</string>
+    <string name="profile_unblock_desc">תוכל/י שוב לקבל הודעות.</string>
+    <string name="profile_block_desc">איש הקשר לא יוכל לשלוח לך הודעות או להתקשר אליך.</string>
+    <string name="profile_unblock_btn">ביטול חסימה</string>
+    <string name="profile_block_btn">חסימה</string>
+    <string name="profile_report_title">דיווח</string>
+    <string name="profile_report_desc">הדיווח יישלח לתמיכת MESA. נבדוק את החשבון לאיתור הפרת כללים.</string>
+    <string name="profile_report_send">שליחה</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">גלריה</string>
+    <string name="attach_camera">מצלמה</string>
+    <string name="attach_video">וידאו</string>
+    <string name="attach_file">קובץ</string>
+    <string name="attach_location">מיקום</string>
+    <string name="attach_contact">איש קשר</string>
+    <string name="attach_camera_toast">המצלמה זמינה דרך הגלריה</string>
+    <string name="attach_sheet_gallery">גלריה</string>
+    <string name="attach_sheet_camera">מצלמה</string>
+    <string name="attach_sheet_video">וידאו</string>
+    <string name="attach_sheet_file">קובץ</string>
+    <string name="attach_sheet_location">מיקום</string>
+    <string name="attach_sheet_contact">איש קשר</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">אין קהילות עדיין</string>
+    <string name="comm_empty_subtitle">צור/י קבוצה או ערוץ מהתפריט למעלה</string>
+    <string name="comm_nothing_found">לא נמצא דבר</string>
+    <string name="comm_members_count">%1$d משתתפים</string>
+    <string name="comm_subscribers_count">%1$d מנויים</string>
+    <string name="comm_info">מידע</string>
+    <string name="comm_admin_only">רק מנהלים יכולים לפרסם</string>
+    <string name="comm_selected_only">רק נבחרים יכולים לכתוב</string>
+    <string name="newchat_title">בחירה</string>
+    <string name="newchat_contacts_count">%1$d אנשי קשר</string>
+    <string name="newchat_new_contact">איש קשר חדש</string>
+    <string name="newchat_new_community">קהילה חדשה</string>
+    <string name="newchat_invite">הזמנת חבר</string>
+    <string name="newchat_mesa_contacts">אנשי קשר ב־MESA</string>
+    <string name="newchat_no_mesa_contacts">אין אנשי קשר ב־MESA עדיין</string>
+    <string name="newchat_all_contacts">כל אנשי הקשר</string>
+    <string name="newchat_all_in_mesa">כל אנשי הקשר כבר ב־MESA</string>
+    <string name="newchat_invite_btn">הזמנה</string>
+    <string name="newchat_qr_invalid">זה לא קוד QR של MESA</string>
+    <string name="newchat_qr_added">איש הקשר נוסף</string>
+    <string name="newchat_qr_exists">איש הקשר כבר קיים</string>
+    <string name="newchat_share_error">לא ניתן היה לשתף</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">מראה</string>
+    <string name="appearance_wallpaper">רקע הצ׳אט</string>
+    <string name="appearance_wallpaper_desc">רקע באזור ההודעות</string>
+    <string name="appearance_theme">ערכת נושא של האפליקציה</string>
+    <string name="appearance_selected_theme">ערכת הנושא שנבחרה: %1$s</string>
+    <string name="appearance_preview">תצוגה מקדימה</string>
+    <string name="appearance_settings">הגדרות</string>
+    <string name="appearance_use_bg">שימוש ברקע</string>
+    <string name="appearance_pick_gallery">בחירה מהגלריה</string>
+    <string name="appearance_reset_bg">איפוס הרקע</string>
+    <string name="appearance_reset_bg_desc">חזרה לצבע ערכת הנושא</string>
+    <string name="appearance_use_bg_desc">הצגה באזור ההודעות</string>
+    <string name="appearance_pick_first">יש לבחור קודם רקע</string>
+    <string name="appearance_custom_img">תמונה מותאמת</string>
+    <string name="appearance_wallpaper_set">הרקע הוגדר</string>
+    <string name="appearance_preview_msg">איך הצ׳אט ייראה</string>
+    <string name="appearance_sent_msg">מעולה!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">אחסון</string>
+    <string name="data_mgmt">ניהול אחסון</string>
+    <string name="data_clear_cache">ניקוי מטמון</string>
+    <string name="data_app_settings">הגדרות האפליקציה</string>
+    <string name="data_app_settings_desc">הרשאות, סוללה, זיכרון (תפריט המערכת)</string>
+    <string name="data_auto_download">הורדה אוטומטית של מדיה</string>
+    <string name="data_auto_desc">כל מה שמסומן יורד אוטומטית למטמון האפליקציה. הודעות קוליות תמיד מורדות.</string>
+    <string name="data_mobile">נתונים סלולריים</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">נדידה</string>
+    <string name="data_none">ללא</string>
+    <string name="data_clear_cache_confirm">לנקות מטמון?</string>
+    <string name="data_clear_cache_desc">ישוחררו %1$s. פעולה זו לא תמחק הודעות או קובצי מדיה.</string>
+    <string name="data_clear_btn">ניקוי</string>
+    <string name="data_occupied">בשימוש האפליקציה</string>
+    <string name="data_by_category">לפי קטגוריה</string>
+    <string name="data_clear_all">ניקוי מטמון ונתונים זמניים</string>
+    <string name="data_clear_category_confirm">לנקות?</string>
+    <string name="data_clear_category_desc">התוכן של «%1$s» (%2$s) יימחק. לא ניתן לבטל פעולה זו.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">עזרה ומשוב</string>
+    <string name="help_center">מרכז עזרה</string>
+    <string name="help_center_desc">עזרה, משוב, צור קשר</string>
+    <string name="help_terms">תנאים ומדיניות פרטיות</string>
+    <string name="help_report">דיווח על ערוצים</string>
+    <string name="help_about">אודות האפליקציה</string>
+    <string name="help_faq">שאלות נפוצות</string>
+    <string name="help_feedback">שליחת משוב</string>
+    <string name="help_feedback_desc">ספר/י לנו מה אוהבים או מה כדאי לשפר. אנחנו קוראים כל הודעה.</string>
+    <string name="help_contact_hint">איש קשר (אימייל או טלפון, אופציונלי)</string>
+    <string name="help_message_hint">הודעה</string>
+    <string name="help_message_placeholder">תאר/י את הבעיה או הבקשה...</string>
+    <string name="help_send_btn">שליחה</string>
+    <string name="help_thanks">✓ תודה! המשוב נשלח.</string>
+    <string name="help_contact_direct">יצירת קשר ישירה</string>
+    <string name="help_support_email">אימייל תמיכה</string>
+    <string name="help_version">גרסה %1$s</string>
+    <string name="help_developed">פותח ב־SHENSEL STUDIO</string>
+    <string name="help_empty_msg">יש להזין הודעה</string>
+    <string name="help_session_err">ההפעלה פגה. יש להתחבר מחדש.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">התראות</string>
+    <string name="notif_enable">התראות</string>
+    <string name="notif_enable_desc">הצגת התראות על הודעות חדשות</string>
+    <string name="notif_sound">צליל</string>
+    <string name="notif_sound_desc">השמעת צליל בעת הודעה חדשה</string>
+    <string name="notif_sound_pick">צליל התראה</string>
+    <string name="notif_vibe">רטט</string>
+    <string name="notif_vibe_desc">רטט בעת הודעה חדשה</string>
+    <string name="notif_preview">הצגת טקסט</string>
+    <string name="notif_preview_desc">הצגת טקסט ההודעה בהתראה</string>
+    <string name="notif_calls">שיחות</string>
+    <string name="notif_ringtone">רינגטון</string>
+    <string name="notif_vibe_on">מופעל</string>
+    <string name="notif_vibe_off">כבוי</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">פרטיות</string>
+    <string name="privacy_who_sees">מי רואה את המידע האישי שלי</string>
+    <string name="privacy_last_seen">מועד צפייה אחרון וסטטוס «מחובר»</string>
+    <string name="privacy_profile_photo">תמונת פרופיל</string>
+    <string name="privacy_info">מידע</string>
+    <string name="privacy_links">קישורים</string>
+    <string name="privacy_read_receipts">אישורי קריאה</string>
+    <string name="privacy_read_receipts_desc">אם תכבה/י אישורי קריאה, לא תוכל/י לשלוח ולקבל אישורים אלה. לא ניתן לכבות התראות אלה בצ׳אטים קבוצתיים.</string>
+    <string name="privacy_calls">שיחות</string>
+    <string name="privacy_calls_desc">השתקת מספרים לא מוכרים</string>
+    <string name="privacy_contacts">אנשי קשר</string>
+    <string name="privacy_contacts_desc">חשבונות חסומים, אנשי קשר ב־MESA</string>
+    <string name="privacy_everyone">כולם</string>
+    <string name="privacy_my_contacts">אנשי הקשר שלי</string>
+    <string name="privacy_nobody">אף אחד</string>
+    <string name="privacy_mute_unknown">השתקת מספרים לא מוכרים</string>
+    <string name="privacy_mute_unknown_desc">צליל השיחות ממספרים לא מוכרים יושתק. הם עדיין יופיעו בלשונית השיחות ובהתראות.</string>
+    <string name="privacy_blocked_title">אנשי קשר חסומים</string>
+    <string name="privacy_blocked_empty">אין אנשי קשר ברשימה החסומה</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">אנשי קשר תכופים</string>
+    <string name="updates_active_comms">קהילות פעילות</string>
+    <string name="updates_msg_count">%1$d הודעות</string>
+    <string name="updates_empty">כאן יופיעו אנשי קשר עדכניים</string>
+    <string name="updates_no_found">לא נמצא דבר</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">העברה אל...</string>
+    <string name="forward_title_count">העברה אל... (%1$d)</string>
+    <string name="forward_btn">העברה</string>
+    <string name="forward_not_found">לא נמצא דבר</string>
+    <string name="forward_community">קהילה</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">מדיה</string>
+    <string name="media_image">תמונה</string>
+    <string name="media_video">וידאו</string>
+    <string name="media_file">קובץ</string>
+    <string name="media_error">לא ניתן היה לטעון את הקובץ</string>
+    <string name="media_retry">ניסיון חוזר</string>
+    <string name="media_open">פתיחה</string>
+    <string name="media_open_error">לא ניתן היה לפתוח את הקובץ</string>
+    <string name="media_no_media">אין מדיה עדיין</string>
+    <string name="media_no_media_desc">כאן יופיעו תמונות, סרטונים, קישורים ומסמכים</string>
+
+    <!-- Share Target -->
+    <string name="share_title">שליחה אל MESA</string>
+    <string name="share_sent">נשלח</string>
+    <string name="share_error">שגיאה: %1$s</string>
+    <string name="share_no_chats">אין צ׳אטים לשליחה</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">קבוצה חדשה</string>
+    <string name="create_new_channel">ערוץ חדש</string>
+    <string name="create_type">סוג</string>
+    <string name="create_group">קבוצה</string>
+    <string name="create_channel">ערוץ</string>
+    <string name="create_title">שם *</string>
+    <string name="create_desc">תיאור (אופציונלי)</string>
+    <string name="create_visibility">נראות משתתפים</string>
+    <string name="create_visibility_list">רשימת משתתפים</string>
+    <string name="create_open">פתוח</string>
+    <string name="create_closed">סגור</string>
+    <string name="create_write">מי יכול לכתוב</string>
+    <string name="create_write_perm">הרשאה</string>
+    <string name="create_all">כל המשתתפים</string>
+    <string name="create_admins">מנהלים בלבד</string>
+    <string name="create_selected">משתתפים נבחרים</string>
+    <string name="create_members">משתתפים (%1$d)</string>
+    <string name="create_subscribers">מנויים (%1$d)</string>
+    <string name="create_no_contacts">לא נמצאו אנשי קשר</string>
+    <string name="create_btn">יצירה</string>
+    <string name="create_error">שגיאה ביצירה</string>
+    <string name="create_choose_photo">בחירת תמונה</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">ערוץ</string>
+    <string name="comm_detail_group">קבוצה</string>
+    <string name="comm_detail_edit">עריכה</string>
+    <string name="comm_detail_open_chat">פתיחת צ׳אט</string>
+    <string name="comm_detail_open_channel">פתיחת ערוץ</string>
+    <string name="comm_detail_can_write">אפשר לכתוב</string>
+    <string name="comm_detail_admins_only">רק מנהלים יכולים לכתוב</string>
+    <string name="comm_detail_write_perm">מי יכול לכתוב</string>
+    <string name="comm_detail_visibility">נראות משתתפים</string>
+    <string name="comm_detail_members">משתתפים</string>
+    <string name="comm_detail_members_hidden">רשימת המשתתפים מוסתרת</string>
+    <string name="comm_detail_add_members">הוספת משתתפים</string>
+    <string name="comm_detail_add_subscribers">הוספת מנויים</string>
+    <string name="comm_detail_remove">הסרה</string>
+    <string name="comm_detail_delete">מחיקת קהילה</string>
+    <string name="comm_detail_leave">יציאה מהקהילה</string>
+    <string name="comm_detail_delete_confirm">למחוק את הקהילה?</string>
+    <string name="comm_detail_delete_desc">כל ההודעות והמשתתפים יימחקו. לא ניתן לבטל פעולה זו.</string>
+    <string name="comm_detail_leave_confirm">לצאת מהקהילה?</string>
+    <string name="comm_detail_leave_desc">לא תוכל/י לראות הודעות של הקהילה הזו יותר.</string>
+    <string name="comm_detail_leave_btn">יציאה</string>
+    <string name="comm_detail_role_owner">בעלים</string>
+    <string name="comm_detail_role_admin">מנהל</string>
+    <string name="comm_detail_role_member">משתתף</string>
+    <string name="comm_detail_role_subscriber">מנוי</string>
+    <string name="comm_detail_verification">אימות</string>
+    <string name="comm_detail_verified">ערוץ רשמי</string>
+    <string name="comm_detail_req_ver">בקשת סטטוס רשמי</string>
+    <string name="comm_detail_ver_pending">בבדיקה</string>
+    <string name="comm_detail_ver_rejected">נדחה — יש להקיש כדי לשלוח שוב</string>
+    <string name="comm_detail_ver_confirmed">מאושר</string>
+    <string name="comm_detail_edit_title">עריכה</string>
+    <string name="comm_detail_edit_name">שם</string>
+    <string name="comm_detail_edit_desc_hint">תיאור</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">מועדפים</string>
+    <string name="favorites_empty">אין מועדפים עדיין</string>
+    <string name="favorites_person">איש קשר</string>
+
+    <!-- Lists -->
+    <string name="lists_title">רשימות</string>
+    <string name="lists_empty">הרשימה ריקה</string>
+    <string name="lists_empty_desc">הוסף/י צ׳אטים וקהילות לרשימה הזו</string>
+    <string name="lists_items_count">%1$d פריטים</string>
+    <string name="lists_add_to">הוספה לרשימה</string>
+    <string name="lists_no_custom">אין לך רשימות מותאמות עדיין.\nצור/י רשימה בהגדרות ← רשימות.</string>
+    <string name="lists_select_lists">בחירת רשימות</string>
+    <string name="lists_edit">עריכה</string>
+    <string name="lists_list_filter_desc">כל רשימה שתיצור/י תהפוך למסנן בחלק העליון של לשונית «צ׳אטים».</string>
+    <string name="lists_create_custom">יצירת רשימה מותאמת</string>
+    <string name="lists_your_lists">הרשימות שלך</string>
+    <string name="lists_available_presets">הגדרות מוכנות זמינות</string>
+    <string name="lists_preset_desc">אם תמחק/י אחת הרשימות המוכנות, כמו «לא נקרא» או «קבוצות», היא תהיה זמינה כאן.</string>
+    <string name="lists_click_to_restore">יש להקיש כדי לשחזר את הרשימה</string>
+    <string name="lists_new_list">רשימה חדשה</string>
+    <string name="lists_enter_name_desc">הזן/י שם רשימה. לדוגמה: «עבודה», «משפחה», «חברים».</string>
+    <string name="lists_name">שם</string>
+    <string name="lists_too_short">השם קצר מדי</string>
+    <string name="lists_create_btn">יצירה</string>
+    <string name="lists_preset">הגדרה מוכנה</string>
+    <string name="lists_empty_subtitle">הרשימה ריקה</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">קוד ה־QR שלי</string>
+    <string name="qr_show_to_add">הצג/י את קוד ה־QR הזה כדי שיוסיפו אותך ל־MESA</string>
+    <string name="qr_failed">לא ניתן היה ליצור QR</string>
+    <string name="qr_name">שם</string>
+    <string name="qr_phone">טלפון</string>
+    <string name="qr_email">אימייל</string>
+    <string name="qr_not_specified">לא צוין</string>
+    <string name="qr_code_desc">קוד QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">כתובת שרת</string>
+    <string name="login_username">שם משתמש</string>
+    <string name="login_password">סיסמה</string>
+    <string name="login_btn">כניסה</string>
+
+    <!-- Verification -->
+    <string name="verify_title">אימות</string>
+    <string name="verify_req_title">בקשת אימות</string>
+    <string name="verify_req_desc">מלא/י את הטופס וצרף/י מסמכים המאשרים את הזכות לסטטוס רשמי «%1$s».</string>
+    <string name="verify_contact">איש קשר</string>
+    <string name="verify_contact_hint">טלפון או אימייל</string>
+    <string name="verify_reason">סיבת האימות</string>
+    <string name="verify_reason_hint">הסבר/י מדוע יש לאמת את הערוץ/הקהילה שלך</string>
+    <string name="verify_docs">מסמכים (עד %1$d, עד %2$s כל אחד)</string>
+    <string name="verify_attach">צירוף מסמך</string>
+    <string name="verify_submit">שליחת בקשה</string>
+    <string name="verify_pending_title">הבקשה בבדיקה</string>
+    <string name="verify_pending_desc">נבדוק את המסמכים ונחזור אליך בהקדם.</string>
+    <string name="verify_docs_attached">מסמכים שצורפו: %1$d</string>
+    <string name="verify_approved_title">הקהילה אומתה</string>
+    <string name="verify_approved_desc">מזל טוב! הערוץ/הקהילה שלך קיבלו סטטוס רשמי.</string>
+    <string name="verify_rejected_title">הבקשה נדחתה</string>
+    <string name="verify_rejected_desc">הבקשה נדחתה. יש לבדוק את המסמכים ולנסות שוב.</string>
+    <string name="verify_resubmit">שליחה מחדש</string>
+    <string name="verify_contact_err">יש לציין איש קשר</string>
+    <string name="verify_reason_err">יש להסביר את סיבת האימות</string>
+    <string name="verify_submit_err">לא ניתן היה לשלוח את הבקשה</string>
+    <string name="verify_docs_err">הבקשה נשלחה, אך %1$d מסמכים לא הועלו</string>
+    <string name="verify_submit_ok">הבקשה נשלחה</string>
+    <string name="verify_file_too_large">%1$s: גדול מ־%2$s</string>
+
+    <string name="btn_cancel">ביטול</string>
+    <string name="btn_ok">אישור</string>
+    <string name="btn_delete">מחיקה</string>
+    <string name="qr_scan_title">סריקת קוד QR</string>
+    <string name="qr_scan_hint">כוון/י אל קוד ה־QR של MESA</string>
+    <string name="qr_scan_frame">מקם/י את קוד ה־QR בתוך מסגרת המצלמה</string>
+    <string name="about_terms">תנאי שימוש</string>
+    <string name="about_pd">מדיניות נתונים אישיים</string>
+    <string name="about_privacy">מדיניות פרטיות</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">קיים עדכון</string>
+    <string name="update_dialog_message">זמינה גרסה חדשה של האפליקציה: %1$s\n\nמומלץ לעדכן ליציבות האפליקציה.</string>
+    <string name="update_dialog_downloading">מוריד: %1$d%%</string>
+    <string name="update_dialog_btn_update">הורדה והתקנה</string>
+    <string name="update_dialog_btn_later">מאוחר יותר</string>
+    <string name="crash_dialog_title">שגיאת אפליקציה</string>
+    <string name="settings_language">שפה</string>
+    <string name="settings_language_desc">שינוי שפת האפליקציה</string>
+</resources>

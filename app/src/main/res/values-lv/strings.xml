@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Atcelt</string>
+    <string name="common_delete">Dzēst</string>
+    <string name="common_close">Aizvērt</string>
+    <string name="common_search">Meklēt</string>
+    <string name="common_yesterday">Vakar</string>
+    <string name="common_today">Šodien</string>
+    <string name="common_no_messages">Nav ziņojumu</string>
+    <string name="common_ok">Labi</string>
+    <string name="common_save">Saglabāt</string>
+    <string name="common_error">Kļūda</string>
+    <string name="common_loading">Ielāde...</string>
+    <string name="common_back">Atpakaļ</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Pieteikties kontā</string>
+    <string name="auth_register_subtitle">Izveidot kontu</string>
+    <string name="auth_forgot_subtitle">Paroles atjaunošana</string>
+    <string name="auth_tab_phone">Tālrunis</string>
+    <string name="auth_tab_email">E-pasts</string>
+    <string name="auth_first_name">Vārds</string>
+    <string name="auth_last_name">Uzvārds</string>
+    <string name="auth_password">Parole (min. %1$d rakstzīmes)</string>
+    <string name="auth_new_password">Jauna parole (min. %1$d rakstzīmes)</string>
+    <string name="auth_phone_number">Tālruņa numurs</string>
+    <string name="auth_reset_phone">Numurs atiestatīšanai</string>
+    <string name="auth_login_btn">Pieteikties</string>
+    <string name="auth_register_btn">Reģistrēties</string>
+    <string name="auth_get_code_btn">Iegūt kodu</string>
+    <string name="auth_change_pass_btn">Mainīt paroli</string>
+    <string name="auth_or">vai</string>
+    <string name="auth_google_login">Pieteikties ar Google</string>
+    <string name="auth_google_register">Reģistrēties ar Google</string>
+    <string name="auth_forgot_pass">Aizmirsāt paroli?</string>
+    <string name="auth_no_account">Nav konta? Reģistrēties</string>
+    <string name="auth_have_account">Jau ir konts? Pieteikties</string>
+    <string name="auth_back_to_login">Atgriezties pie pieteikšanās</string>
+    <string name="auth_terms_text">Es piekrītu </string>
+    <string name="auth_terms_link">lietošanas noteikumiem</string>
+    <string name="auth_privacy_link">privātuma politikai</string>
+    <string name="auth_and">un </string>
+    <string name="auth_pd_link">personas datu politikai</string>
+    <string name="auth_legal_info">Juridiskā informācija</string>
+    <string name="auth_terms_short">Noteikumi</string>
+    <string name="auth_pd_short">Pers. dati</string>
+    <string name="auth_privacy_short">Privātums</string>
+    <string name="select_country">Izvēlieties valsti</string>
+    <string name="search">Meklēt...</string>
+    <string name="close">Aizvērt</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Iestatījumi</string>
+    <string name="settings_account">Konts</string>
+    <string name="settings_account_desc">Drošība, numura maiņa</string>
+    <string name="settings_privacy">Privātums</string>
+    <string name="settings_privacy_desc">Bloķēti konti, pazušanas ziņojumi</string>
+    <string name="settings_lists">Saraksti</string>
+    <string name="settings_lists_desc">Pārvaldīt kontaktus un grupas</string>
+    <string name="settings_appearance">Izskats</string>
+    <string name="settings_appearance_desc">Tērzēšanas tēma, lietotnes ikona</string>
+    <string name="settings_notifications">Paziņojumi</string>
+    <string name="settings_notifications_desc">Ziņojumu, grupu un zvanu skaņas</string>
+    <string name="settings_data">Dati un krātuve</string>
+    <string name="settings_data_desc">Tīkla lietojums, automātiska lejupielāde</string>
+    <string name="settings_help">Palīdzība un atsauksmes</string>
+    <string name="settings_help_desc">Palīdzības centrs, sazinieties ar mums</string>
+    <string name="settings_version">Versija %1$s</string>
+    <string name="settings_user_fallback">MESA lietotājs</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Kopīgot kontu</string>
+    <string name="acc_email">E-pasts</string>
+    <string name="acc_name">Vārds un uzvārds</string>
+    <string name="acc_phone">Mainīt tālruņa numuru</string>
+    <string name="acc_delete">Dzēst kontu</string>
+    <string name="acc_logout">Iziet no konta</string>
+    <string name="acc_logout_confirm">Vai tiešām vēlaties iziet? Lai pieteiktos, jums būs vēlreiz jāievada tālruņa numurs un parole.</string>
+    <string name="acc_logout_btn">Iziet</string>
+    <string name="btn_save">Saglabāt</string>
+    <string name="session_expired">Sesija beigusies</string>
+    <string name="error_occurred">Kļūda</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Tērzēšana</string>
+    <string name="tab_updates">Atjauninājumi</string>
+    <string name="tab_communities">Kopienas</string>
+    <string name="tab_calls">Zvani</string>
+    <string name="menu_new_group">Jauna grupa</string>
+    <string name="menu_new_channel">Jauns kanāls</string>
+    <string name="menu_favorites">Izlase</string>
+    <string name="menu_read_all">Atzīmēt visu kā lasītu</string>
+    <string name="menu_settings">Iestatījumi</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Vēl nav nevienas tērzēšanas</string>
+    <string name="chats_empty_subtitle">Lai sāktu, pieskarieties \"+\"</string>
+    <string name="chats_nothing_found">Nekas nav atrasts</string>
+    <string name="chat_mark_read">Atzīmēt kā lasītu</string>
+    <string name="chat_delete">Dzēst tērzēšanu</string>
+    <string name="chat_block">Bloķēt</string>
+    <string name="chat_info">Informācija</string>
+    <string name="chat_delete_confirm">Dzēst tērzēšanu?</string>
+    <string name="chat_delete_desc">Tērzēšana tiks dzēsta šajā ierīcē un serverī.</string>
+    <string name="chat_block_confirm">Bloķēt?</string>
+    <string name="chat_block_desc">Kontakts nevarēs jums rakstīt, zvanīt vai redzēt jūsu tiešsaistes statusu.</string>
+    <string name="chat_media_voice">🎤 Balss ziņojums</string>
+    <string name="chat_media_image">🖼 Attēls</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokuments</string>
+    <string name="chat_media_location">📍 Atrašanās vieta</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">raksta...</string>
+    <string name="chat_online">tiešsaistē</string>
+    <string name="chat_connecting">savienošanās...</string>
+    <string name="chat_profile">Profils</string>
+    <string name="chat_media_menu">Multivide</string>
+    <string name="chat_mute">Izslēgt skaņu</string>
+    <string name="chat_unmute">Ieslēgt skaņu</string>
+    <string name="chat_more">Vairāk</string>
+    <string name="chat_export">Eksportēt tērzēšanu</string>
+    <string name="chat_report">Ziņot</string>
+    <string name="chat_block_btn">Bloķēt</string>
+    <string name="chat_unblock_btn">Atbloķēt</string>
+    <string name="chat_clear">Notīrīt tērzēšanu</string>
+    <string name="chat_add_list">Pievienot sarakstam</string>
+    <string name="chat_loading">Ielāde...</string>
+    <string name="chat_no_messages">Nav ziņojumu</string>
+    <string name="chat_cancel_recording">← Atcelt</string>
+    <string name="chat_sending">Sūta...</string>
+    <string name="chat_message_hint">Ziņojums...</string>
+    <string name="chat_uploading_files">Notiek failu augšupielāde...</string>
+    <string name="chat_blocked_msg">Jūs esat bloķējis šo kontaktu</string>
+    <string name="msg_deleted">Ziņojums izdzēsts</string>
+    <string name="msg_edited">labots</string>
+    <string name="msg_forwarded">Pārsūtīts no %1$s</string>
+    <string name="msg_play">Atskaņot</string>
+    <string name="msg_pause">Pauze</string>
+    <string name="msg_file">Fails</string>
+    <string name="msg_location">Mana atrašanās vieta</string>
+    <string name="msg_saved_to">Saglabāts: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Neizdevās saglabāt failu</string>
+    <string name="msg_forwarded_to">Pārsūtīts uz %1$d tērzēšanām</string>
+    <string name="chat_select_all">Atlasīt visu</string>
+    <string name="chat_edit_msg">Labot ziņojumu</string>
+    <string name="chat_delete_msg">Dzēst ziņojumus?</string>
+    <string name="chat_delete_msg_desc">Tiks dzēsts: %1$d. Šo darbību nevar atsaukt.</string>
+    <string name="chat_forward">Pārsūtīt</string>
+    <string name="chat_forward_to">Pārsūtīt uz... (%1$d)</string>
+    <string name="chat_forward_btn">Pārsūtīt</string>
+    <string name="chat_export_title">Eksportēt tērzēšanu</string>
+    <string name="chat_export_desc">Tiks eksportēti %1$d ziņojumi.</string>
+    <string name="chat_export_path">Fails tiks saglabāts Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Eksportēt</string>
+    <string name="chat_export_success">Eksportēts: %1$s</string>
+    <string name="chat_export_error">Neizdevās eksportēt</string>
+    <string name="chat_mute_title">Izslēgt paziņojumus</string>
+    <string name="chat_mute_1h">1 stunda</string>
+    <string name="chat_mute_8h">8 stundas</string>
+    <string name="chat_mute_1d">1 diena</string>
+    <string name="chat_mute_1w">1 nedēļa</string>
+    <string name="chat_mute_1m">1 mēnesis</string>
+    <string name="chat_mute_always">Vienmēr</string>
+    <string name="chat_clear_title">Notīrīt tērzēšanu?</string>
+    <string name="chat_clear_desc">Visi ziņojumi tiks dzēsti lokāli.</string>
+    <string name="chat_clear_btn">Notīrīt</string>
+    <string name="chat_block_title">Bloķēt?</string>
+    <string name="chat_block_title_unblock">Atbloķēt?</string>
+    <string name="chat_block_desc_short">Jūs atkal varēsiet saņemt ziņojumus.</string>
+    <string name="chat_block_desc_long">Kontakts nevarēs jums rakstīt.</string>
+    <string name="chat_block_confirm_btn">Bloķēt</string>
+    <string name="chat_unblock_confirm_btn">Atbloķēt</string>
+    <string name="chat_report_title">Ziņot</string>
+    <string name="chat_report_desc">Ziņojums tiks nosūtīts MESA atbalsta dienestam.</string>
+    <string name="chat_report_reason_spam">Mēstule</string>
+    <string name="chat_report_reason_abuse">Aizskaroša rīcība</string>
+    <string name="chat_report_reason_scam">Krāpšana</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Cits</string>
+    <string name="chat_report_comment_hint">Komentārs (neobligāts)</string>
+    <string name="chat_report_send">Sūtīt</string>
+    <string name="chat_report_success">Ziņojums nosūtīts</string>
+    <string name="chat_report_error">Neizdevās nosūtīt ziņojumu</string>
+    <string name="chat_search_hint">Meklēt</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Vēl nav zvanu</string>
+    <string name="calls_nothing_found">Nekas nav atrasts</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Neatbildēts</string>
+    <string name="call_failed">Neizdevās</string>
+    <string name="call_declined">Noraidīts</string>
+    <string name="call_answered">Atbildēts</string>
+    <string name="call_back">Zvanīt</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Zvana...</string>
+    <string name="call_status_incoming">Ienākošais zvans</string>
+    <string name="call_status_connecting">Savieno...</string>
+    <string name="call_status_declined">Noraidīts</string>
+    <string name="call_status_canceled">Atcelts</string>
+    <string name="call_status_missed">Neatbildēts</string>
+    <string name="call_status_ended">Beidzās · %1$s</string>
+    <string name="call_decline_btn">Noraidīt</string>
+    <string name="call_answer_btn">Atbildēt</string>
+    <string name="call_cancel_btn">Atcelt</string>
+    <string name="call_end_btn">Beigt</string>
+    <string name="call_unknown_user">Lietotājs</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profils</string>
+    <string name="profile_more">Vairāk</string>
+    <string name="profile_online">tiešsaistē</string>
+    <string name="profile_last_seen_recently">pēdējo reizi redzēts nesen</string>
+    <string name="profile_last_seen_just_now">pēdējo reizi redzēts tikko</string>
+    <string name="profile_last_seen_mins">pēdējo reizi redzēts pirms %1$d min.</string>
+    <string name="profile_last_seen_at">pēdējo reizi redzēts %1$s</string>
+    <string name="profile_call">Zvans</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Meklēt</string>
+    <string name="profile_media">Multivide, saites un dokumenti</string>
+    <string name="profile_notifications">Paziņojumi</string>
+    <string name="profile_no_common_groups">Nav kopīgu grupu</string>
+    <string name="profile_create_group">Izveidot grupu ar kontaktu</string>
+    <string name="profile_add_to_groups">Pievienot grupām</string>
+    <string name="profile_add_favorites">Pievienot izlasei</string>
+    <string name="profile_add_list">Pievienot sarakstam</string>
+    <string name="profile_clear_chat">Notīrīt tērzēšanu</string>
+    <string name="profile_block_user">Bloķēt: %1$s</string>
+    <string name="profile_unblock_user">Atbloķēt: %1$s</string>
+    <string name="profile_report_user">Ziņot par %1$s</string>
+    <string name="profile_clear_chat_confirm">Notīrīt tērzēšanu?</string>
+    <string name="profile_clear_chat_desc">Visi ziņojumi šajā tērzēšanā tiks izdzēsti.</string>
+    <string name="profile_clear_btn">Notīrīt</string>
+    <string name="profile_unblock_confirm">Atbloķēt kontaktu?</string>
+    <string name="profile_block_confirm">Bloķēt kontaktu?</string>
+    <string name="profile_unblock_desc">Jūs atkal varēsiet saņemt ziņojumus.</string>
+    <string name="profile_block_desc">Kontakts nevarēs jums sūtīt ziņojumus vai zvanīt.</string>
+    <string name="profile_unblock_btn">Atbloķēt</string>
+    <string name="profile_block_btn">Bloķēt</string>
+    <string name="profile_report_title">Ziņot</string>
+    <string name="profile_report_desc">Ziņojums tiks nosūtīts MESA atbalsta dienestam.</string>
+    <string name="profile_report_send">Sūtīt</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galerija</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fails</string>
+    <string name="attach_location">Atrašanās vieta</string>
+    <string name="attach_contact">Kontakts</string>
+    <string name="attach_camera_toast">Kamera ir pieejama galerijā</string>
+    <string name="attach_sheet_gallery">Galerija</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fails</string>
+    <string name="attach_sheet_location">Atrašanās vieta</string>
+    <string name="attach_sheet_contact">Kontakts</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Vēl nav kopienu</string>
+    <string name="comm_empty_subtitle">Izveidojiet grupu vai kanālu augšējā izvēlnē</string>
+    <string name="comm_nothing_found">Nekas nav atrasts</string>
+    <string name="comm_members_count">%1$d dalībnieki</string>
+    <string name="comm_subscribers_count">%1$d abonenti</string>
+    <string name="comm_info">Informācija</string>
+    <string name="comm_admin_only">Tikai administratori var publicēt</string>
+    <string name="comm_selected_only">Tikai atlasītie dalībnieki var rakstīt</string>
+    <string name="newchat_title">Atlasīt</string>
+    <string name="newchat_contacts_count">%1$d kontakti</string>
+    <string name="newchat_new_contact">Jauns kontakts</string>
+    <string name="newchat_new_community">Jauna kopiena</string>
+    <string name="newchat_invite">Uzaicināt draugu</string>
+    <string name="newchat_mesa_contacts">Kontakti pakalpojumā MESA</string>
+    <string name="newchat_no_mesa_contacts">Vēl nav MESA kontaktu</string>
+    <string name="newchat_all_contacts">Visi kontakti</string>
+    <string name="newchat_all_in_mesa">Visi kontakti jau ir MESA</string>
+    <string name="newchat_invite_btn">Uzaicināt</string>
+    <string name="newchat_qr_invalid">Šis nav MESA QR kods</string>
+    <string name="newchat_qr_added">Kontakts pievienots</string>
+    <string name="newchat_qr_exists">Kontakts jau pastāv</string>
+    <string name="newchat_share_error">Neizdevās kopīgot</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Izskats</string>
+    <string name="appearance_wallpaper">Tērzēšanas fons</string>
+    <string name="appearance_wallpaper_desc">Fons ziņojumu apgabalā</string>
+    <string name="appearance_theme">Lietotnes tēma</string>
+    <string name="appearance_selected_theme">Atlasītā tēma: %1$s</string>
+    <string name="appearance_preview">Priekšskatījums</string>
+    <string name="appearance_settings">Iestatījumi</string>
+    <string name="appearance_use_bg">Izmantot fona attēlu</string>
+    <string name="appearance_pick_gallery">Izvēlēties no galerijas</string>
+    <string name="appearance_reset_bg">Atiestatīt fonu</string>
+    <string name="appearance_reset_bg_desc">Atgriezties pie tēmas krāsas</string>
+    <string name="appearance_use_bg_desc">Rādīt ziņojumu apgabalā</string>
+    <string name="appearance_pick_first">Vispirms izvēlieties fona attēlu</string>
+    <string name="appearance_custom_img">Pielāgots attēls</string>
+    <string name="appearance_wallpaper_set">Fons iestatīts</string>
+    <string name="appearance_preview_msg">Kā izskatīsies tērzēšana</string>
+    <string name="appearance_sent_msg">Lieliski!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Krātuve</string>
+    <string name="data_mgmt">Pārvaldīt krātuvi</string>
+    <string name="data_clear_cache">Notīrīt kešatmiņu</string>
+    <string name="data_app_settings">Lietotnes iestatījumi</string>
+    <string name="data_app_settings_desc">Atļaujas, akumulators, atmiņa</string>
+    <string name="data_auto_download">Automātiska multivides lejupielāde</string>
+    <string name="data_auto_desc">Viss atzīmētais tiks automātiski lejupielādēts. Balss ziņojumi vienmēr tiek lejupielādēti.</string>
+    <string name="data_mobile">Mobilie dati</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Viesabonēšana</string>
+    <string name="data_none">Nav</string>
+    <string name="data_clear_cache_confirm">Notīrīt kešatmiņu?</string>
+    <string name="data_clear_cache_desc">Tiks atbrīvots %1$s. Ziņojumi vai multivides faili netiks dzēsti.</string>
+    <string name="data_clear_btn">Notīrīt</string>
+    <string name="data_occupied">aizņem lietotne</string>
+    <string name="data_by_category">Pēc kategorijas</string>
+    <string name="data_clear_all">Notīrīt kešatmiņu un pagaidu datus</string>
+    <string name="data_clear_category_confirm">Notīrīt?</string>
+    <string name="data_clear_category_desc">Tiks dzēsts \"%1$s\" (%2$s) saturs.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Palīdzība un atsauksmes</string>
+    <string name="help_center">Palīdzības centrs</string>
+    <string name="help_center_desc">Palīdzība, atsauksmes, sazinieties ar mums</string>
+    <string name="help_terms">Noteikumi un privātuma politika</string>
+    <string name="help_report">Ziņot par kanāliem</string>
+    <string name="help_about">Par lietotni</string>
+    <string name="help_faq">Biežāk uzdotie jautājumi</string>
+    <string name="help_feedback">Sūtīt atsauksmes</string>
+    <string name="help_feedback_desc">Pastāstiet, kas jums patīk vai kas būtu jāuzlabo.</string>
+    <string name="help_contact_hint">Kontakts (e-pasts vai tālrunis)</string>
+    <string name="help_message_hint">Ziņojums</string>
+    <string name="help_message_placeholder">Aprakstiet problēmu...</string>
+    <string name="help_send_btn">Sūtīt</string>
+    <string name="help_thanks">✓ Paldies! Jūsu atsauksmes ir nosūtītas.</string>
+    <string name="help_contact_direct">Sazināties tieši</string>
+    <string name="help_support_email">Atbalsta e-pasts</string>
+    <string name="help_version">Versija %1$s</string>
+    <string name="help_developed">Izstrādājis SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Ievadiet ziņojumu</string>
+    <string name="help_session_err">Sesija beigusies. Pieteikties vēlreiz.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Paziņojumi</string>
+    <string name="notif_enable">Paziņojumi</string>
+    <string name="notif_enable_desc">Rādīt paziņojumus par jauniem ziņojumiem</string>
+    <string name="notif_sound">Skaņa</string>
+    <string name="notif_sound_desc">Atskaņot skaņu, saņemot jaunu ziņojumu</string>
+    <string name="notif_sound_pick">Paziņojuma skaņa</string>
+    <string name="notif_vibe">Vibrācija</string>
+    <string name="notif_vibe_desc">Vibrēt, saņemot jaunu ziņojumu</string>
+    <string name="notif_preview">Rādīt tekstu</string>
+    <string name="notif_preview_desc">Rādīt ziņojuma tekstu paziņojumā</string>
+    <string name="notif_calls">Zvani</string>
+    <string name="notif_ringtone">Zvana signāls</string>
+    <string name="notif_vibe_on">Ieslēgta</string>
+    <string name="notif_vibe_off">Izslēgta</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privātums</string>
+    <string name="privacy_who_sees">Kas redz manu personīgo informāciju</string>
+    <string name="privacy_last_seen">Pēdējo reizi redzēts &amp; tiešsaistē</string>
+    <string name="privacy_profile_photo">Profila foto</string>
+    <string name="privacy_info">Informācija</string>
+    <string name="privacy_links">Saites</string>
+    <string name="privacy_read_receipts">Lasīšanas apstiprinājumi</string>
+    <string name="privacy_read_receipts_desc">Ja izslēgsiet lasīšanas apstiprinājumus, jūs tos nevarēsiet nosūtīt vai saņemt.</string>
+    <string name="privacy_calls">Zvani</string>
+    <string name="privacy_calls_desc">Izslēgt nezināmu numuru skaņu</string>
+    <string name="privacy_contacts">Kontakti</string>
+    <string name="privacy_contacts_desc">Bloķētie konti</string>
+    <string name="privacy_everyone">Visi</string>
+    <string name="privacy_my_contacts">Mani kontakti</string>
+    <string name="privacy_nobody">Neviens</string>
+    <string name="privacy_mute_unknown">Izslēgt nezināmu numuru skaņu</string>
+    <string name="privacy_mute_unknown_desc">Zvanu skaņa no nezināmiem numuriem tiks izslēgta.</string>
+    <string name="privacy_blocked_title">Bloķētie kontakti</string>
+    <string name="privacy_blocked_empty">Nav bloķētu kontaktu</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Biežie kontakti</string>
+    <string name="updates_active_comms">Aktīvās kopienas</string>
+    <string name="updates_msg_count">%1$d ziņojumi</string>
+    <string name="updates_empty">Šeit parādīsies pašreizējie kontakti</string>
+    <string name="updates_no_found">Nekas nav atrasts</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Pārsūtīt uz...</string>
+    <string name="forward_title_count">Pārsūtīt uz... (%1$d)</string>
+    <string name="forward_btn">Pārsūtīt</string>
+    <string name="forward_not_found">Nekas nav atrasts</string>
+    <string name="forward_community">Kopiena</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Multivide</string>
+    <string name="media_image">Attēls</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fails</string>
+    <string name="media_error">Neizdevās ielādēt failu</string>
+    <string name="media_retry">Mēģināt vēlreiz</string>
+    <string name="media_open">Atvērt</string>
+    <string name="media_open_error">Neizdevās atvērt failu</string>
+    <string name="media_no_media">Vēl nav multivides</string>
+    <string name="media_no_media_desc">Šeit parādīsies foto, video un dokumenti</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Sūtīt uz MESA</string>
+    <string name="share_sent">Nosūtīts</string>
+    <string name="share_error">Kļūda: %1$s</string>
+    <string name="share_no_chats">Nav tērzēšanu, uz kurām sūtīt</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Jauna grupa</string>
+    <string name="create_new_channel">Jauns kanāls</string>
+    <string name="create_type">Veids</string>
+    <string name="create_group">Grupa</string>
+    <string name="create_channel">Kanāls</string>
+    <string name="create_title">Nosaukums *</string>
+    <string name="create_desc">Apraksts (neobligāts)</string>
+    <string name="create_visibility">Dalībnieku redzamība</string>
+    <string name="create_visibility_list">Dalībnieku saraksts</string>
+    <string name="create_open">Atvērts</string>
+    <string name="create_closed">Slēgts</string>
+    <string name="create_write">Kas var rakstīt</string>
+    <string name="create_write_perm">Atļauja</string>
+    <string name="create_all">Visi dalībnieki</string>
+    <string name="create_admins">Tikai administratori</string>
+    <string name="create_selected">Atlasītie dalībnieki</string>
+    <string name="create_members">Dalībnieki (%1$d)</string>
+    <string name="create_subscribers">Abonenti (%1$d)</string>
+    <string name="create_no_contacts">Kontakti nav atrasti</string>
+    <string name="create_btn">Izveidot</string>
+    <string name="create_error">Izveides kļūda</string>
+    <string name="create_choose_photo">Izvēlēties foto</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanāls</string>
+    <string name="comm_detail_group">Grupa</string>
+    <string name="comm_detail_edit">Labot</string>
+    <string name="comm_detail_open_chat">Atvērt tērzēšanu</string>
+    <string name="comm_detail_open_channel">Atvērt kanālu</string>
+    <string name="comm_detail_can_write">Jūs varat rakstīt</string>
+    <string name="comm_detail_admins_only">Tikai administratori var rakstīt</string>
+    <string name="comm_detail_write_perm">Kas var rakstīt</string>
+    <string name="comm_detail_visibility">Dalībnieku redzamība</string>
+    <string name="comm_detail_members">Dalībnieki</string>
+    <string name="comm_detail_members_hidden">Dalībnieku saraksts ir paslēpts</string>
+    <string name="comm_detail_add_members">Pievienot dalībniekus</string>
+    <string name="comm_detail_add_subscribers">Pievienot abonentus</string>
+    <string name="comm_detail_remove">Noņemt</string>
+    <string name="comm_detail_delete">Dzēst kopienu</string>
+    <string name="comm_detail_leave">Pamest kopienu</string>
+    <string name="comm_detail_delete_confirm">Dzēst kopienu?</string>
+    <string name="comm_detail_delete_desc">Visi ziņojumi un dalībnieki tiks izdzēsti.</string>
+    <string name="comm_detail_leave_confirm">Pamest kopienu?</string>
+    <string name="comm_detail_leave_desc">Jūs vairs nevarēsiet redzēt šīs kopienas ziņojumus.</string>
+    <string name="comm_detail_leave_btn">Pamest</string>
+    <string name="comm_detail_role_owner">Īpašnieks</string>
+    <string name="comm_detail_role_admin">Administrators</string>
+    <string name="comm_detail_role_member">Dalībnieks</string>
+    <string name="comm_detail_role_subscriber">Abonents</string>
+    <string name="comm_detail_verification">Verifikācija</string>
+    <string name="comm_detail_verified">Oficiālais kanāls</string>
+    <string name="comm_detail_req_ver">Pieprasīt oficiālo statusu</string>
+    <string name="comm_detail_ver_pending">Tiek izskatīts</string>
+    <string name="comm_detail_ver_rejected">Noraidīts — noklikšķiniet, lai iesniegtu vēlreiz</string>
+    <string name="comm_detail_ver_confirmed">Apstiprināts</string>
+    <string name="comm_detail_edit_title">Labot</string>
+    <string name="comm_detail_edit_name">Nosaukums</string>
+    <string name="comm_detail_edit_desc_hint">Apraksts</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Izlase</string>
+    <string name="favorites_empty">Izlase vēl ir tukša</string>
+    <string name="favorites_person">Persona</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Saraksti</string>
+    <string name="lists_empty">Saraksts ir tukšs</string>
+    <string name="lists_empty_desc">Pievienojiet šim sarakstam tērzēšanas</string>
+    <string name="lists_items_count">%1$d vienumi</string>
+    <string name="lists_add_to">Pievienot sarakstam</string>
+    <string name="lists_no_custom">Jums vēl nav pielāgotu sarakstu. Izveidojiet sarakstu sadaļā Iestatījumi → Saraksti.</string>
+    <string name="lists_select_lists">Atlasīt sarakstus</string>
+    <string name="lists_edit">Labot</string>
+    <string name="lists_list_filter_desc">Jebkurš jūsu izveidotais saraksts kļūst par filtru cilnes \"Tērzēšana\" augšdaļā.</string>
+    <string name="lists_create_custom">Izveidot pielāgotu sarakstu</string>
+    <string name="lists_your_lists">Jūsu saraksti</string>
+    <string name="lists_available_presets">Pieejamie sākotnējie iestatījumi</string>
+    <string name="lists_preset_desc">Ja izdzēsīsiet kādu no iepriekš iestatītajiem sarakstiem, tas būs pieejams šeit.</string>
+    <string name="lists_click_to_restore">Pieskarieties, lai atjaunotu sarakstu</string>
+    <string name="lists_new_list">Jauns saraksts</string>
+    <string name="lists_enter_name_desc">Ievadiet saraksta nosaukumu. Piemēram: \"Darbs\", \"Ģimene\".</string>
+    <string name="lists_name">Nosaukums</string>
+    <string name="lists_too_short">Nosaukums ir pārāk īss</string>
+    <string name="lists_create_btn">Izveidot</string>
+    <string name="lists_preset">Sākotnējais iestatījums</string>
+    <string name="lists_empty_subtitle">Saraksts ir tukšs</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Mans QR kods</string>
+    <string name="qr_show_to_add">Parādiet šo QR kodu, lai jūs pievienotu MESA</string>
+    <string name="qr_failed">Neizdevās izveidot QR kodu</string>
+    <string name="qr_name">Vārds</string>
+    <string name="qr_phone">Tālrunis</string>
+    <string name="qr_email">E-pasts</string>
+    <string name="qr_not_specified">Nav norādīts</string>
+    <string name="qr_code_desc">QR kods</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Servera adrese</string>
+    <string name="login_username">Lietotājvārds</string>
+    <string name="login_password">Parole</string>
+    <string name="login_btn">Pieteikties</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifikācija</string>
+    <string name="verify_req_title">Verifikācijas pieprasījums</string>
+    <string name="verify_req_desc">Aizpildiet veidlapu un pievienojiet dokumentus \"%1$s\".</string>
+    <string name="verify_contact">Kontaktpersona</string>
+    <string name="verify_contact_hint">Tālrunis vai e-pasts</string>
+    <string name="verify_reason">Verifikācijas iemesls</string>
+    <string name="verify_reason_hint">Aprakstiet, kāpēc jūsu kanāls/kopiena ir jāverificē</string>
+    <string name="verify_docs">Dokumenti (līdz %1$d, līdz %2$s katrs)</string>
+    <string name="verify_attach">Pievienot dokumentu</string>
+    <string name="verify_submit">Iesniegt pieprasījumu</string>
+    <string name="verify_pending_title">Pieprasījums tiek izskatīts</string>
+    <string name="verify_pending_desc">Mēs izskatīsim dokumentus un drīzumā sazināsimies ar jums.</string>
+    <string name="verify_docs_attached">Pievienotie dokumenti: %1$d</string>
+    <string name="verify_approved_title">Kopiena verificēta</string>
+    <string name="verify_approved_desc">Apsveicam! Jūsu kanāls/kopiena ir saņēmusi oficiālo statusu.</string>
+    <string name="verify_rejected_title">Pieprasījums noraidīts</string>
+    <string name="verify_rejected_desc">Pieprasījums tika noraidīts. Pārbaudiet dokumentus un mēģiniet vēlreiz.</string>
+    <string name="verify_resubmit">Iesniegt vēlreiz</string>
+    <string name="verify_contact_err">Norādiet kontaktinformāciju</string>
+    <string name="verify_reason_err">Aprakstiet iemeslu</string>
+    <string name="verify_submit_err">Neizdevās iesniegt pieprasījumu</string>
+    <string name="verify_docs_err">Pieprasījums nosūtīts, bet %1$d dokuments(-i) netika augšupielādēts(-i)</string>
+    <string name="verify_submit_ok">Pieprasījums nosūtīts</string>
+    <string name="verify_file_too_large">%1$s: lielāks par %2$s</string>
+    <string name="btn_cancel">Atcelt</string>
+<string name="btn_ok">Labi</string>
+<string name="btn_delete">Dzēst</string>
+<string name="qr_scan_title">Skenēt QR kodu</string>
+<string name="qr_scan_hint">Vērsiet pret MESA QR kodu</string>
+<string name="qr_scan_frame">Ievietojiet QR kodu kameras logā</string>
+    <string name="about_terms">Lietošanas noteikumi</string>
+<string name="about_pd">Personas datu politika</string>
+<string name="about_privacy">Privātuma politika</string>
+    
+    <string name="update_dialog_title">Galima atnaujinti</string>
+<string name="update_dialog_message">Prieinama nauja programos versija: %1$s\n\nRekomenduojame atnaujinti stabilų darbą.</string>
+<string name="update_dialog_downloading">Apkrova: %1$d%%</string>
+<string name="update_dialog_btn_update">Atsisiųsti ir įdiegti</string>
+<string name="update_dialog_btn_later">Vėliau</string>
+<string name="crash_dialog_title">Programos klaida</string>
+<string name="settings_language">Kalba</string>
+<string name="settings_language_desc">Keisti programos kalbą</string>
+</resources>

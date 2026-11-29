@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Չեղարկել</string>
+    <string name="common_delete">Ջնջել</string>
+    <string name="common_close">Փակել</string>
+    <string name="common_search">Որոնում</string>
+    <string name="common_yesterday">Երեկ</string>
+    <string name="common_today">Այսօր</string>
+    <string name="common_no_messages">Հաղորդագրություններ չկան</string>
+    <string name="common_ok">Լավ</string>
+    <string name="common_save">Պահել</string>
+    <string name="common_error">Սխալ</string>
+    <string name="common_loading">Բեռնվում է...</string>
+    <string name="common_back">Հետ</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Մուտք գործել հաշիվ</string>
+    <string name="auth_register_subtitle">Ստեղծել հաշիվ</string>
+    <string name="auth_forgot_subtitle">Գաղտնաբառի վերականգնում</string>
+    <string name="auth_tab_phone">Հեռախոս</string>
+    <string name="auth_tab_email">Էլ. փոստ</string>
+    <string name="auth_first_name">Անուն</string>
+    <string name="auth_last_name">Ազգանուն</string>
+    <string name="auth_password">Գաղտնաբառ (նվազ. %1$d նշան)</string>
+    <string name="auth_new_password">Նոր գաղտնաբառ (նվազ. %1$d նշան)</string>
+    <string name="auth_phone_number">Հեռախոսահամար</string>
+    <string name="auth_reset_phone">Համար վերականգնման համար</string>
+    <string name="auth_login_btn">Մուտք</string>
+    <string name="auth_register_btn">Գրանցվել</string>
+    <string name="auth_get_code_btn">Ստանալ կոդ</string>
+    <string name="auth_change_pass_btn">Փոխել գաղտնաբառը</string>
+    <string name="auth_or">կամ</string>
+    <string name="auth_google_login">Մուտք Google-ով</string>
+    <string name="auth_google_register">Գրանցվել Google-ով</string>
+    <string name="auth_forgot_pass">Մոռացե՞լ եք գաղտնաբառը</string>
+    <string name="auth_no_account">Հաշիվ չունե՞ք։ Գրանցվել</string>
+    <string name="auth_have_account">Արդեն ունե՞ք հաշիվ։ Մուտք</string>
+    <string name="auth_back_to_login">Վերադառնալ մուտքին</string>
+    <string name="auth_terms_text">Ես համաձայն եմ </string>
+    <string name="auth_terms_link">օգտագործման պայմաններին</string>
+    <string name="auth_privacy_link">գաղտնիության քաղաքականությանը</string>
+    <string name="auth_and">և </string>
+    <string name="auth_pd_link">անձնական տվյալների քաղաքականությանը</string>
+    <string name="auth_legal_info">Իրավական տեղեկատվություն</string>
+    <string name="auth_terms_short">Պայմաններ</string>
+    <string name="auth_pd_short">Անձն. տվյալներ</string>
+    <string name="auth_privacy_short">Գաղտնիություն</string>
+    <string name="select_country">Ընտրեք երկիր</string>
+    <string name="search">Որոնում...</string>
+    <string name="close">Փակել</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Կարգավորումներ</string>
+    <string name="settings_account">Հաշիվ</string>
+    <string name="settings_account_desc">Անվտանգություն, համարի փոփոխություն</string>
+    <string name="settings_privacy">Գաղտնիություն</string>
+    <string name="settings_privacy_desc">Արգելափակված հաշիվներ</string>
+    <string name="settings_lists">Ցանկեր</string>
+    <string name="settings_lists_desc">Կառավարել կոնտակտներն ու խմբերը</string>
+    <string name="settings_appearance">Արտաքին տեսք</string>
+    <string name="settings_appearance_desc">Զրույցի թեմա, հավելվածի պատկերակ</string>
+    <string name="settings_notifications">Ծանուցումներ</string>
+    <string name="settings_notifications_desc">Հաղորդագրությունների, խմբերի և զանգերի ձայներ</string>
+    <string name="settings_data">Տվյալներ և պահոց</string>
+    <string name="settings_data_desc">Ցանցի օգտագործում, ավտոմատ ներբեռնում</string>
+    <string name="settings_help">Օգնություն և կարծիք</string>
+    <string name="settings_help_desc">Օգնության կենտրոն, կապ մեզ հետ</string>
+    <string name="settings_version">Տարբերակ %1$s</string>
+    <string name="settings_user_fallback">MESA օգտատեր</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Կիսվել հաշվով</string>
+    <string name="acc_email">Էլ. փոստ</string>
+    <string name="acc_name">Անուն և ազգանուն</string>
+    <string name="acc_phone">Փոխել հեռախոսահամարը</string>
+    <string name="acc_delete">Ջնջել հաշիվը</string>
+    <string name="acc_logout">Դուրս գալ հաշվից</string>
+    <string name="acc_logout_confirm">Համոզվա՞ծ եք, որ ցանկանում եք դուրս գալ։ Մուտք գործելու համար նորից պետք է մուտքագրեք ձեր հեռախոսահամարն ու գաղտնաբառը։</string>
+    <string name="acc_logout_btn">Դուրս գալ</string>
+    <string name="btn_save">Պահել</string>
+    <string name="session_expired">Նստաշրջանը լրացել է</string>
+    <string name="error_occurred">Սխալ</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Զրույցներ</string>
+    <string name="tab_updates">Թարմացումներ</string>
+    <string name="tab_communities">Համայնքներ</string>
+    <string name="tab_calls">Զանգեր</string>
+    <string name="menu_new_group">Նոր խումբ</string>
+    <string name="menu_new_channel">Նոր ալիք</string>
+    <string name="menu_favorites">Ընտրյալներ</string>
+    <string name="menu_read_all">Նշել բոլորը որպես կարդացված</string>
+    <string name="menu_settings">Կարգավորումներ</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Դեռ զրույցներ չկան</string>
+    <string name="chats_empty_subtitle">Սեղմեք «+»՝ սկսելու համար</string>
+    <string name="chats_nothing_found">Ոչինչ չի գտնվել</string>
+    <string name="chat_mark_read">Նշել որպես կարդացված</string>
+    <string name="chat_delete">Ջնջել զրույցը</string>
+    <string name="chat_block">Արգելափակել</string>
+    <string name="chat_info">Տեղեկություն</string>
+    <string name="chat_delete_confirm">Ջնջե՞լ զրույցը։</string>
+    <string name="chat_delete_desc">Զրույցը կջնջվի այս սարքից և սերվերից։</string>
+    <string name="chat_block_confirm">Արգելափակե՞լ։</string>
+    <string name="chat_block_desc">Կոնտակտը չի կարողանա գրել ձեզ, զանգահարել կամ տեսնել ձեր կարգավիճակը։</string>
+    <string name="chat_media_voice">🎤 Ձայնային հաղորդագրություն</string>
+    <string name="chat_media_image">🖼 Պատկեր</string>
+    <string name="chat_media_video">🎥 Տեսանյութ</string>
+    <string name="chat_media_doc">📎 Փաստաթուղթ</string>
+    <string name="chat_media_location">📍 Տեղադրություն</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">գրում է...</string>
+    <string name="chat_online">առցանց</string>
+    <string name="chat_connecting">միացում...</string>
+    <string name="chat_profile">Անձնագիր</string>
+    <string name="chat_media_menu">Մեդիա</string>
+    <string name="chat_mute">Անջատել ձայնը</string>
+    <string name="chat_unmute">Միացնել ձայնը</string>
+    <string name="chat_more">Ավելին</string>
+    <string name="chat_export">Արտահանել զրույցը</string>
+    <string name="chat_report">Բողոքել</string>
+    <string name="chat_block_btn">Արգելափակել</string>
+    <string name="chat_unblock_btn">Ապաարգելափակել</string>
+    <string name="chat_clear">Մաքրել զրույցը</string>
+    <string name="chat_add_list">Ավելացնել ցանկին</string>
+    <string name="chat_loading">Բեռնվում է...</string>
+    <string name="chat_no_messages">Հաղորդագրություններ չկան</string>
+    <string name="chat_cancel_recording">← Չեղարկել</string>
+    <string name="chat_sending">Ուղարկվում է...</string>
+    <string name="chat_message_hint">Հաղորդագրություն...</string>
+    <string name="chat_uploading_files">Ֆայլերի վերբեռնում...</string>
+    <string name="chat_blocked_msg">Դուք արգելափակել եք այս կոնտակտին</string>
+    <string name="msg_deleted">Հաղորդագրությունը ջնջված է</string>
+    <string name="msg_edited">խմբրված</string>
+    <string name="msg_forwarded">Փոխանցվել է %1$s-ից</string>
+    <string name="msg_play">Նվագարկել</string>
+    <string name="msg_pause">Դադար</string>
+    <string name="msg_file">Ֆայլ</string>
+    <string name="msg_location">Իմ տեղադրությունը</string>
+    <string name="msg_saved_to">Պահվել է՝ Download/MESA/%1$s</string>
+    <string name="msg_save_error">Չհաջողվեց պահել ֆայլը</string>
+    <string name="msg_forwarded_to">Փոխանցվել է %1$d զրույցի</string>
+    <string name="chat_select_all">Ընտրել բոլորը</string>
+    <string name="chat_edit_msg">Խմբագրել հաղորդագրությունը</string>
+    <string name="chat_delete_msg">Ջնջե՞լ հաղորդագրությունները։</string>
+    <string name="chat_delete_msg_desc">Կջնջվի՝ %1$d։ Այս գործողությունը հնարավոր չէ հետարկել։</string>
+    <string name="chat_forward">Փոխանցել</string>
+    <string name="chat_forward_to">Փոխանցել... (%1$d)</string>
+    <string name="chat_forward_btn">Փոխանցել</string>
+    <string name="chat_export_title">Արտահանել զրույցը</string>
+    <string name="chat_export_desc">Կարտահանվի %1$d հաղորդագրություն։</string>
+    <string name="chat_export_path">Ֆայլը կպահվի Download/MESA/Exports/ պանակում</string>
+    <string name="chat_export_btn">Արտահանել</string>
+    <string name="chat_export_success">Արտահանվել է՝ %1$s</string>
+    <string name="chat_export_error">Չհաջողվեց արտահանել</string>
+    <string name="chat_mute_title">Անջատել ծանուցումները</string>
+    <string name="chat_mute_1h">1 ժամ</string>
+    <string name="chat_mute_8h">8 ժամ</string>
+    <string name="chat_mute_1d">1 օր</string>
+    <string name="chat_mute_1w">1 շաբաթ</string>
+    <string name="chat_mute_1m">1 ամիս</string>
+    <string name="chat_mute_always">Միշտ</string>
+    <string name="chat_clear_title">Մաքրե՞լ զրույցը։</string>
+    <string name="chat_clear_desc">Բոլոր հաղորդագրությունները կջնջվեն տեղում։</string>
+    <string name="chat_clear_btn">Մաքրել</string>
+    <string name="chat_block_title">Արգելափակե՞լ։</string>
+    <string name="chat_block_title_unblock">Ապաարգելափակե՞լ։</string>
+    <string name="chat_block_desc_short">Դուք կրկին կկարողանաք հաղորդագրություններ ստանալ։</string>
+    <string name="chat_block_desc_long">Կոնտակտը չի կարողանա գրել ձեզ։</string>
+    <string name="chat_block_confirm_btn">Արգելափակել</string>
+    <string name="chat_unblock_confirm_btn">Ապաարգելափակել</string>
+    <string name="chat_report_title">Բողոքել</string>
+    <string name="chat_report_desc">Բողոքը կուղարկվի MESA-ի աջակցությանը։</string>
+    <string name="chat_report_reason_spam">Սպամ</string>
+    <string name="chat_report_reason_abuse">Չարաշահում</string>
+    <string name="chat_report_reason_scam">Խաբեություն</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Այլ</string>
+    <string name="chat_report_comment_hint">Մեկնաբանություն (ըստ ցանկության)</string>
+    <string name="chat_report_send">Ուղարկել</string>
+    <string name="chat_report_success">Բողոքն ուղարկված է</string>
+    <string name="chat_report_error">Չհաջողվեց ուղարկել բողոքը</string>
+    <string name="chat_search_hint">Որոնում</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Դեռ զանգեր չկան</string>
+    <string name="calls_nothing_found">Ոչինչ չի գտնվել</string>
+    <string name="call_video_prefix">Տեսազանգ</string>
+    <string name="call_audio_prefix">Ձայնային</string>
+    <string name="call_missed">Բաց թողնված</string>
+    <string name="call_failed">Չհաջողված</string>
+    <string name="call_declined">Մերժված</string>
+    <string name="call_answered">Պատասխանված</string>
+    <string name="call_back">Զանգահարել</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Զանգում...</string>
+    <string name="call_status_incoming">Մուտքային զանգ</string>
+    <string name="call_status_connecting">Միացում...</string>
+    <string name="call_status_declined">Մերժված</string>
+    <string name="call_status_canceled">Չեղարկված</string>
+    <string name="call_status_missed">Բաց թողնված</string>
+    <string name="call_status_ended">Ավարտված · %1$s</string>
+    <string name="call_decline_btn">Մերժել</string>
+    <string name="call_answer_btn">Պատասխանել</string>
+    <string name="call_cancel_btn">Չեղարկել</string>
+    <string name="call_end_btn">Ավարտել</string>
+    <string name="call_unknown_user">Օգտատեր</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Անձնագիր</string>
+    <string name="profile_more">Ավելին</string>
+    <string name="profile_online">առցանց</string>
+    <string name="profile_last_seen_recently">վերջին անգամ երևացել է վերջերս</string>
+    <string name="profile_last_seen_just_now">վերջին անգամ երևացել է հենց նոր</string>
+    <string name="profile_last_seen_mins">վերջին անգամ երևացել է %1$d ր առաջ</string>
+    <string name="profile_last_seen_at">վերջին անգամ երևացել է %1$s-ին</string>
+    <string name="profile_call">Զանգ</string>
+    <string name="profile_video">Տեսանյութ</string>
+    <string name="profile_search">Որոնում</string>
+    <string name="profile_media">Մեդիա, հղումներ և փաստ.</string>
+    <string name="profile_notifications">Ծանուցումներ</string>
+    <string name="profile_no_common_groups">Ընդհանուր խմբեր չկան</string>
+    <string name="profile_create_group">Ստեղծել խումբ կոնտակտի հետ</string>
+    <string name="profile_add_to_groups">Ավելացնել խմբերին</string>
+    <string name="profile_add_favorites">Ավելացնել Ընտրյալներին</string>
+    <string name="profile_add_list">Ավելացնել ցանկին</string>
+    <string name="profile_clear_chat">Մաքրել զրույցը</string>
+    <string name="profile_block_user">Արգելափակել՝ %1$s</string>
+    <string name="profile_unblock_user">Ապաարգելափակել՝ %1$s</string>
+    <string name="profile_report_user">Բողոքել %1$s-ից</string>
+    <string name="profile_clear_chat_confirm">Մաքրե՞լ զրույցը։</string>
+    <string name="profile_clear_chat_desc">Այս զրույցի բոլոր հաղորդագրությունները կջնջվեն։</string>
+    <string name="profile_clear_btn">Մաքրել</string>
+    <string name="profile_unblock_confirm">Ապաարգելափակե՞լ կոնտակտին։</string>
+    <string name="profile_block_confirm">Արգելափակե՞լ կոնտակտին։</string>
+    <string name="profile_unblock_desc">Դուք կրկին կկարողանաք հաղորդագրություններ ստանալ։</string>
+    <string name="profile_block_desc">Կոնտակտը չի կարողանա ձեզ հաղորդագրություն ուղարկել կամ զանգահարել։</string>
+    <string name="profile_unblock_btn">Ապաարգելափակել</string>
+    <string name="profile_block_btn">Արգելափակել</string>
+    <string name="profile_report_title">Բողոքել</string>
+    <string name="profile_report_desc">Բողոքը կուղարկվի MESA-ի աջակցությանը։</string>
+    <string name="profile_report_send">Ուղարկել</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Պատկերասրահ</string>
+    <string name="attach_camera">Տեսախցիկ</string>
+    <string name="attach_video">Տեսանյութ</string>
+    <string name="attach_file">Ֆայլ</string>
+    <string name="attach_location">Տեղադրություն</string>
+    <string name="attach_contact">Կոնտակտ</string>
+    <string name="attach_camera_toast">Տեսախցիկը հասանելի է պատկերասրահի միջոցով</string>
+    <string name="attach_sheet_gallery">Պատկերասրահ</string>
+    <string name="attach_sheet_camera">Տեսախցիկ</string>
+    <string name="attach_sheet_video">Տեսանյութ</string>
+    <string name="attach_sheet_file">Ֆայլ</string>
+    <string name="attach_sheet_location">Տեղադրություն</string>
+    <string name="attach_sheet_contact">Կոնտակտ</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Դեռ համայնքներ չկան</string>
+    <string name="comm_empty_subtitle">Ստեղծեք խումբ կամ ալիք վերին ընտրացանկից</string>
+    <string name="comm_nothing_found">Ոչինչ չի գտնվել</string>
+    <string name="comm_members_count">%1$d անդամ</string>
+    <string name="comm_subscribers_count">%1$d բաժանորդ</string>
+    <string name="comm_info">Տեղեկություն</string>
+    <string name="comm_admin_only">Միայն ադմինները կարող են հրապարակել</string>
+    <string name="comm_selected_only">Միայն ընտրված անդամները կարող են գրել</string>
+    <string name="newchat_title">Ընտրել</string>
+    <string name="newchat_contacts_count">%1$d կոնտակտ</string>
+    <string name="newchat_new_contact">Նոր կոնտակտ</string>
+    <string name="newchat_new_community">Նոր համայնք</string>
+    <string name="newchat_invite">Հրավիրել ընկերոջը</string>
+    <string name="newchat_mesa_contacts">Կոնտակտներ MESA-ում</string>
+    <string name="newchat_no_mesa_contacts">MESA-ի կոնտակտներ դեռ չկան</string>
+    <string name="newchat_all_contacts">Բոլոր կոնտակտները</string>
+    <string name="newchat_all_in_mesa">Բոլոր կոնտակտներն արդեն MESA-ում են</string>
+    <string name="newchat_invite_btn">Հրավիրել</string>
+    <string name="newchat_qr_invalid">Սա MESA-ի QR կոդ չէ</string>
+    <string name="newchat_qr_added">Կոնտակտն ավելացված է</string>
+    <string name="newchat_qr_exists">Կոնտակտն արդեն գոյություն ունի</string>
+    <string name="newchat_share_error">Չհաջողվեց կիսվել</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Արտաքին տեսք</string>
+    <string name="appearance_wallpaper">Զրույցի ֆոն</string>
+    <string name="appearance_wallpaper_desc">Ֆոնը հաղորդագրությունների տարածքում</string>
+    <string name="appearance_theme">Հավելվածի թեմա</string>
+    <string name="appearance_selected_theme">Ընտրված թեմա՝ %1$s</string>
+    <string name="appearance_preview">Նախադիտում</string>
+    <string name="appearance_settings">Կարգավորումներ</string>
+    <string name="appearance_use_bg">Օգտագործել ֆոն</string>
+    <string name="appearance_pick_gallery">Ընտրել պատկերասրահից</string>
+    <string name="appearance_reset_bg">Վերականգնել ֆոնը</string>
+    <string name="appearance_reset_bg_desc">Վերադառնալ թեմայի գույնին</string>
+    <string name="appearance_use_bg_desc">Ցուցադրել հաղորդագրությունների տարածքում</string>
+    <string name="appearance_pick_first">Նախ ընտրեք ֆոն</string>
+    <string name="appearance_custom_img">Սեփական պատկեր</string>
+    <string name="appearance_wallpaper_set">Ֆոնը սահմանված է</string>
+    <string name="appearance_preview_msg">Ինչպես կհայտնվի զրույցը</string>
+    <string name="appearance_sent_msg">Հիանալի է!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Պահոց</string>
+    <string name="data_mgmt">Կառավարել պահոցը</string>
+    <string name="data_clear_cache">Մաքրել քեշը</string>
+    <string name="data_app_settings">Հավելվածի կարգավորումներ</string>
+    <string name="data_app_settings_desc">Թույլտվություններ, մարտկոց, հիշողություն</string>
+    <string name="data_auto_download">Մեդիայի ավտոմատ ներբեռնում</string>
+    <string name="data_auto_desc">Նշված ամեն ինչ ավտոմատ կներբեռնվի։ Ձայնային հաղորդագրությունները միշտ ներբեռնվում են։</string>
+    <string name="data_mobile">Բջջային տրաֆիկ</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Ռոումինգում</string>
+    <string name="data_none">Չկա</string>
+    <string name="data_clear_cache_confirm">Մաքրե՞լ քեշը։</string>
+    <string name="data_clear_cache_desc">Կազատվի %1$s։ Սա չի ջնջի հաղորդագրությունները կամ մեդիա ֆայլերը։</string>
+    <string name="data_clear_btn">Մաքրել</string>
+    <string name="data_occupied">զբաղված է հավելվածով</string>
+    <string name="data_by_category">Ըստ կատեգորիաների</string>
+    <string name="data_clear_all">Մաքրել քեշը և ժամանակավոր տվյալները</string>
+    <string name="data_clear_category_confirm">Մաքրե՞լ։</string>
+    <string name="data_clear_category_desc">Կջնջվի «%1$s»-ի (%2$s) պարունակությունը։</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Օգնություն և կարծիք</string>
+    <string name="help_center">Օգնության կենտրոն</string>
+    <string name="help_center_desc">Օգնություն, կարծիք, կապ մեզ հետ</string>
+    <string name="help_terms">Պայմաններ և Գաղտնիության քաղաքականություն</string>
+    <string name="help_report">Բողոքել ալիքներից</string>
+    <string name="help_about">Հավելվածի մասին</string>
+    <string name="help_faq">Հաճախ տրվող հարցեր</string>
+    <string name="help_feedback">Ուղարկել կարծիք</string>
+    <string name="help_feedback_desc">Պատմեք, թե ինչն է ձեզ դուր գալիս կամ ինչը պետք է բարելավել։</string>
+    <string name="help_contact_hint">Կոնտակտ (էլ. փոստ կամ հեռախոս)</string>
+    <string name="help_message_hint">Հաղորդագրություն</string>
+    <string name="help_message_placeholder">Նկարագրեք խնդիրը...</string>
+    <string name="help_send_btn">Ուղարկել</string>
+    <string name="help_thanks">✓ Շնորհակալություն։ Ձեր կարծիքն ուղարկված է։</string>
+    <string name="help_contact_direct">Ուղղակի կապ</string>
+    <string name="help_support_email">Աջակցության էլ. փոստ</string>
+    <string name="help_version">Տարբերակ %1$s</string>
+    <string name="help_developed">Մշակվել է SHENSEL STUDIO-ի կողմից</string>
+    <string name="help_empty_msg">Մուտքագրեք հաղորդագրություն</string>
+    <string name="help_session_err">Նստաշրջանը լրացել է։ Մուտք գործեք նորից։</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Ծանուցումներ</string>
+    <string name="notif_enable">Ծանուցումներ</string>
+    <string name="notif_enable_desc">Ցուցադրել ծանուցումներ նոր հաղորդագրությունների մասին</string>
+    <string name="notif_sound">Ձայն</string>
+    <string name="notif_sound_desc">Նվագարկել ձայն</string>
+    <string name="notif_sound_pick">Ծանուցման ձայն</string>
+    <string name="notif_vibe">Վիբրացիա</string>
+    <string name="notif_vibe_desc">Վիբրացիա նոր հաղորդագրության դեպքում</string>
+    <string name="notif_preview">Ցուցադրել տեքստը</string>
+    <string name="notif_preview_desc">Ցուցադրել հաղորդագրության տեքստը ծանուցման մեջ</string>
+    <string name="notif_calls">Զանգեր</string>
+    <string name="notif_ringtone">Զանգի ձայն</string>
+    <string name="notif_vibe_on">Միացված</string>
+    <string name="notif_vibe_off">Անջատված</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Գաղտնիություն</string>
+    <string name="privacy_who_sees">Ով է տեսնում իմ անձնական տվյալները</string>
+    <string name="privacy_last_seen">Վերջին այց &amp; առցանց</string>
+    <string name="privacy_profile_photo">Անձնագրի լուսանկար</string>
+    <string name="privacy_info">Տեղեկություն</string>
+    <string name="privacy_links">Հղումներ</string>
+    <string name="privacy_read_receipts">Կարդալու հաստատումներ</string>
+    <string name="privacy_read_receipts_desc">Եթե անջատեք, չեք կարողանա ուղարկել կամ ստանալ դրանք։</string>
+    <string name="privacy_calls">Զանգեր</string>
+    <string name="privacy_calls_desc">Անջատել անհայտ համարների ձայնը</string>
+    <string name="privacy_contacts">Կոնտակտներ</string>
+    <string name="privacy_contacts_desc">Արգելափակված հաշիվներ</string>
+    <string name="privacy_everyone">Բոլորը</string>
+    <string name="privacy_my_contacts">Իմ կոնտակտները</string>
+    <string name="privacy_nobody">Ոչ ոք</string>
+    <string name="privacy_mute_unknown">Անջատել անհայտ համարները</string>
+    <string name="privacy_mute_unknown_desc">Անհայտ համարներից զանգերի ձայնը կանջատվի։</string>
+    <string name="privacy_blocked_title">Արգելափակված կոնտակտներ</string>
+    <string name="privacy_blocked_empty">Արգելափակված կոնտակտներ չկան</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Հաճախակի կոնտակտներ</string>
+    <string name="updates_active_comms">Ակտիվ համայնքներ</string>
+    <string name="updates_msg_count">%1$d հաղորդագրություն</string>
+    <string name="updates_empty">Այստեղ կհայտնվեն արդիական կոնտակտները</string>
+    <string name="updates_no_found">Ոչինչ չի գտնվել</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Փոխանցել...</string>
+    <string name="forward_title_count">Փոխանցել... (%1$d)</string>
+    <string name="forward_btn">Փոխանցել</string>
+    <string name="forward_not_found">Ոչինչ չի գտնվել</string>
+    <string name="forward_community">Համայնք</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Մեդիա</string>
+    <string name="media_image">Պատկեր</string>
+    <string name="media_video">Տեսանյութ</string>
+    <string name="media_file">Ֆայլ</string>
+    <string name="media_error">Չհաջողվեց բեռնել ֆայլը</string>
+    <string name="media_retry">Կրկնել</string>
+    <string name="media_open">Բացել</string>
+    <string name="media_open_error">Չհաջողվեց բացել ֆայլը</string>
+    <string name="media_no_media">Մեդիա դեռ չկա</string>
+    <string name="media_no_media_desc">Այստեղ կհայտնվեն լուսանկարներ, տեսանյութեր և փաստաթղթեր</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Ուղարկել MESA</string>
+    <string name="share_sent">Ուղարկված է</string>
+    <string name="share_error">Սխալ՝ %1$s</string>
+    <string name="share_no_chats">Ուղարկելու զրույցներ չկան</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Նոր խումբ</string>
+    <string name="create_new_channel">Նոր ալիք</string>
+    <string name="create_type">Տեսակ</string>
+    <string name="create_group">Խումբ</string>
+    <string name="create_channel">Ալիք</string>
+    <string name="create_title">Վերնագիր *</string>
+    <string name="create_desc">Նկարագրություն (ըստ ցանկության)</string>
+    <string name="create_visibility">Անդամների տեսանելիություն</string>
+    <string name="create_visibility_list">Անդամների ցանկ</string>
+    <string name="create_open">Բաց</string>
+    <string name="create_closed">Փակ</string>
+    <string name="create_write">Ով կարող է գրել</string>
+    <string name="create_write_perm">Թույլտվություն</string>
+    <string name="create_all">Բոլոր անդամները</string>
+    <string name="create_admins">Միայն ադմինները</string>
+    <string name="create_selected">Ընտրված անդամները</string>
+    <string name="create_members">Անդամներ (%1$d)</string>
+    <string name="create_subscribers">Բաժանորդներ (%1$d)</string>
+    <string name="create_no_contacts">Կոնտակտներ չեն գտնվել</string>
+    <string name="create_btn">Ստեղծել</string>
+    <string name="create_error">Ստեղծման սխալ</string>
+    <string name="create_choose_photo">Ընտրել լուսանկար</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Ալիք</string>
+    <string name="comm_detail_group">Խումբ</string>
+    <string name="comm_detail_edit">Խմբագրել</string>
+    <string name="comm_detail_open_chat">Բացել զրույցը</string>
+    <string name="comm_detail_open_channel">Բացել ալիքը</string>
+    <string name="comm_detail_can_write">Դուք կարող եք գրել</string>
+    <string name="comm_detail_admins_only">Միայն ադմինները կարող են գրել</string>
+    <string name="comm_detail_write_perm">Ով կարող է գրել</string>
+    <string name="comm_detail_visibility">Անդամների տեսանելիություն</string>
+    <string name="comm_detail_members">Անդամներ</string>
+    <string name="comm_detail_members_hidden">Անդամների ցանկը թաքցված է</string>
+    <string name="comm_detail_add_members">Ավելացնել անդամներ</string>
+    <string name="comm_detail_add_subscribers">Ավելացնել բաժանորդներ</string>
+    <string name="comm_detail_remove">Հեռացնել</string>
+    <string name="comm_detail_delete">Ջնջել համայնքը</string>
+    <string name="comm_detail_leave">Լքել համայնքը</string>
+    <string name="comm_detail_delete_confirm">Ջնջե՞լ համայնքը։</string>
+    <string name="comm_detail_delete_desc">Բոլոր հաղորդագրություններն ու անդամները կջնջվեն։</string>
+    <string name="comm_detail_leave_confirm">Լքե՞լ համայնքը։</string>
+    <string name="comm_detail_leave_desc">Դուք այլևս չեք տեսնի այս համայնքի հաղորդագրությունները։</string>
+    <string name="comm_detail_leave_btn">Լքել</string>
+    <string name="comm_detail_role_owner">Սեփականատեր</string>
+    <string name="comm_detail_role_admin">Ադմինիստրատոր</string>
+    <string name="comm_detail_role_member">Անդամ</string>
+    <string name="comm_detail_role_subscriber">Բաժանորդ</string>
+    <string name="comm_detail_verification">Վավերացում</string>
+    <string name="comm_detail_verified">Պաշտոնական ալիք</string>
+    <string name="comm_detail_req_ver">Պահանջել պաշտոնական կարգավիճակ</string>
+    <string name="comm_detail_ver_pending">Դիտարկման փուլում</string>
+    <string name="comm_detail_ver_rejected">Մերժված — սեղմեք նորից ուղարկելու համար</string>
+    <string name="comm_detail_ver_confirmed">Հաստատված</string>
+    <string name="comm_detail_edit_title">Խմբագրել</string>
+    <string name="comm_detail_edit_name">Անուն</string>
+    <string name="comm_detail_edit_desc_hint">Նկարագրություն</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Ընտրյալներ</string>
+    <string name="favorites_empty">Ընտրյալներում դեռ ոչինչ չկա</string>
+    <string name="favorites_person">Անձ</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Ցանկեր</string>
+    <string name="lists_empty">Ցանկը դատարկ է</string>
+    <string name="lists_empty_desc">Ավելացրեք զրույցներ այս ցանկին</string>
+    <string name="lists_items_count">%1$d տարր</string>
+    <string name="lists_add_to">Ավելացնել ցանկին</string>
+    <string name="lists_no_custom">Դուք դեռ սեփական ցանկեր չունեք։ Ստեղծեք ցանկ Կարգավորումներ → Ցանկեր բաժնում։</string>
+    <string name="lists_select_lists">Ընտրել ցանկերը</string>
+    <string name="lists_edit">Խմբագրել</string>
+    <string name="lists_list_filter_desc">Ձեր ստեղծած ցանկացած ցանկ դառնում է ֆիլտր «Զրույցներ» ներդիրի վերևում։</string>
+    <string name="lists_create_custom">Ստեղծել սեփական ցանկ</string>
+    <string name="lists_your_lists">Ձեր ցանկերը</string>
+    <string name="lists_available_presets">Հասանելի նախադրվածներ</string>
+    <string name="lists_preset_desc">Եթե ջնջեք նախադրված ցանկերից մեկը, այն հասանելի կլինի այստեղ։</string>
+    <string name="lists_click_to_restore">Սեղմեք վերականգնելու համար</string>
+    <string name="lists_new_list">Նոր ցանկ</string>
+    <string name="lists_enter_name_desc">Մուտքագրեք ցանկի անվանումը։ Օրինակ՝ «Աշխատանք», «Ընտանիք»։</string>
+    <string name="lists_name">Անվանում</string>
+    <string name="lists_too_short">Անվանումը շատ կարճ է</string>
+    <string name="lists_create_btn">Ստեղծել</string>
+    <string name="lists_preset">Նախադրված</string>
+    <string name="lists_empty_subtitle">Ցանկը դատարկ է</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Իմ QR կոդը</string>
+    <string name="qr_show_to_add">Ցույց տվեք այս QR կոդը՝ MESA-ում ձեզ ավելացնելու համար</string>
+    <string name="qr_failed">Չհաջողվեց ստեղծել QR կոդ</string>
+    <string name="qr_name">Անուն</string>
+    <string name="qr_phone">Հեռախոս</string>
+    <string name="qr_email">Էլ. փոստ</string>
+    <string name="qr_not_specified">Նշված չէ</string>
+    <string name="qr_code_desc">QR կոդ</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Սերվերի հասցե</string>
+    <string name="login_username">Օգտանուն</string>
+    <string name="login_password">Գաղտնաբառ</string>
+    <string name="login_btn">Մուտք</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Վավերացում</string>
+    <string name="verify_req_title">Վավերացման հայտ</string>
+    <string name="verify_req_desc">Լրացրեք ձևը և կցեք փաստաթղթեր «%1$s»-ի համար։</string>
+    <string name="verify_contact">Կոնտակտ</string>
+    <string name="verify_contact_hint">Հեռախոս կամ էլ. փոստ</string>
+    <string name="verify_reason">Պատճառ</string>
+    <string name="verify_reason_hint">Նկարագրեք, թե ինչու պետք է վավերացվի ալիքը/համայնքը</string>
+    <string name="verify_docs">Փաստաթղթեր (առավ. %1$d, առավ. %2$s յուրաքանչյուրը)</string>
+    <string name="verify_attach">Կցել փաստաթուղթ</string>
+    <string name="verify_submit">Ուղարկել հայտը</string>
+    <string name="verify_pending_title">Հայտը դիտարկվում է</string>
+    <string name="verify_pending_desc">Մենք կստուգենք փաստաթղթերը և շուտով կկապվենք ձեզ հետ։</string>
+    <string name="verify_docs_attached">Կցված փաստաթղթեր՝ %1$d</string>
+    <string name="verify_approved_title">Համայնքը վավերացված է</string>
+    <string name="verify_approved_desc">Շնորհավորում ենք։ Ձեր ալիքը/համայնքը ստացել է պաշտոնական կարգավիճակ։</string>
+    <string name="verify_rejected_title">Հայտը մերժված է</string>
+    <string name="verify_rejected_desc">Հայտը մերժվել է։ Ստուգեք փաստաթղթերը և փորձեք նորից։</string>
+    <string name="verify_resubmit">Ուղարկել նորից</string>
+    <string name="verify_contact_err">Նշեք կոնտակտ</string>
+    <string name="verify_reason_err">Նկարագրեք պատճառը</string>
+    <string name="verify_submit_err">Չհաջողվեց ուղարկել հայտը</string>
+    <string name="verify_docs_err">Հայտն ուղարկված է, բայց %1$d փաստաթուղթ չի վերբեռնվել</string>
+    <string name="verify_submit_ok">Հայտն ուղարկված է</string>
+    <string name="verify_file_too_large">%1$s-ը մեծ է %2$s-ից</string>
+    <string name="btn_cancel">Չեղարկել</string>
+<string name="btn_ok">Լավ</string>
+<string name="btn_delete">Ջնջել</string>
+<string name="qr_scan_title">Սկանավորել QR կոդը</string>
+<string name="qr_scan_hint">Ուղղեք MESA-ի QR կոդին</string>
+<string name="qr_scan_frame">Տեղադրեք QR կոդը տեսախցիկի պատուհանում</string>
+    <string name="about_terms">Օգտագործման պայմաններ</string>
+<string name="about_pd">Անձնական տվյալների քաղաքականություն</string>
+<string name="about_privacy">Գաղտնիության քաղաքականություն</string>
+    <string name="update_dialog_title">Թարմացումը հասանելի է</string>
+<string name="update_dialog_message">Հավելվածի նոր տարբերակը հասանելի է:%1$s\n\nԿայուն աշխատանքի համար խորհուրդ ենք տալիս թարմացնել։</string>
+<string name="update_dialog_downloading">Բեռնվում է: %1$d%%</string>
+<string name="update_dialog_btn_update">Ներբեռնել և տեղադրել</string>
+<string name="update_dialog_btn_later">Ավելի ուշ</string>
+<string name="crash_dialog_title">Ծրագրի սխալ</string>
+    <string name="settings_language">Լեզու</string>
+<string name="settings_language_desc">Փոխել հավելվածի լեզուն</string>
+</resources>

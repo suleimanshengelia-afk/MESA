@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">ยกเลิก</string>
+    <string name="common_delete">ลบ</string>
+    <string name="common_close">ปิด</string>
+    <string name="common_search">ค้นหา</string>
+    <string name="common_yesterday">เมื่อวาน</string>
+    <string name="common_today">วันนี้</string>
+    <string name="common_no_messages">ไม่มีข้อความ</string>
+    <string name="common_ok">ตกลง</string>
+    <string name="common_save">บันทึก</string>
+    <string name="common_error">ข้อผิดพลาด</string>
+    <string name="common_loading">กำลังโหลด...</string>
+    <string name="common_back">ย้อนกลับ</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">เข้าสู่ระบบบัญชี</string>
+    <string name="auth_register_subtitle">สร้างบัญชี</string>
+    <string name="auth_forgot_subtitle">กู้คืนรหัสผ่าน</string>
+    <string name="auth_tab_phone">โทรศัพท์</string>
+    <string name="auth_tab_email">อีเมล</string>
+    <string name="auth_first_name">ชื่อ</string>
+    <string name="auth_last_name">นามสกุล</string>
+    <string name="auth_password">รหัสผ่าน (อย่างน้อย %1$d ตัวอักษร)</string>
+    <string name="auth_new_password">รหัสผ่านใหม่ (อย่างน้อย %1$d ตัวอักษร)</string>
+    <string name="auth_phone_number">หมายเลขโทรศัพท์</string>
+    <string name="auth_reset_phone">หมายเลขสำหรับรีเซ็ต</string>
+    <string name="auth_login_btn">เข้าสู่ระบบ</string>
+    <string name="auth_register_btn">ลงทะเบียน</string>
+    <string name="auth_get_code_btn">รับรหัส</string>
+    <string name="auth_change_pass_btn">เปลี่ยนรหัสผ่าน</string>
+    <string name="auth_or">หรือ</string>
+    <string name="auth_google_login">เข้าสู่ระบบด้วย Google</string>
+    <string name="auth_google_register">ลงทะเบียนด้วย Google</string>
+    <string name="auth_forgot_pass">ลืมรหัสผ่าน?</string>
+    <string name="auth_no_account">ยังไม่มีบัญชี? ลงทะเบียน</string>
+    <string name="auth_have_account">มีบัญชีอยู่แล้ว? เข้าสู่ระบบ</string>
+    <string name="auth_back_to_login">กลับไปหน้าเข้าสู่ระบบ</string>
+    <string name="auth_terms_text">ฉันยอมรับ </string>
+    <string name="auth_terms_link">ข้อกำหนดการใช้งาน</string>
+    <string name="auth_privacy_link">นโยบายความเป็นส่วนตัว</string>
+    <string name="auth_and">และ</string>
+    <string name="auth_pd_link">นโยบายข้อมูลส่วนบุคคล</string>
+    <string name="auth_legal_info">ข้อมูลทางกฎหมาย</string>
+    <string name="auth_terms_short">ข้อกำหนด</string>
+    <string name="auth_pd_short">ข้อมูลส่วนบุคคล</string>
+    <string name="auth_privacy_short">ความเป็นส่วนตัว</string>
+    <string name="select_country">เลือกประเทศ</string>
+    <string name="search">ค้นหา...</string>
+    <string name="close">ปิด</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_account">บัญชี</string>
+    <string name="settings_account_desc">การแจ้งเตือนความปลอดภัย, เปลี่ยนหมายเลข</string>
+    <string name="settings_privacy">ความเป็นส่วนตัว</string>
+    <string name="settings_privacy_desc">บัญชีที่ถูกบล็อก, ข้อความที่หายไป</string>
+    <string name="settings_lists">รายการ</string>
+    <string name="settings_lists_desc">จัดการรายชื่อและกลุ่ม</string>
+    <string name="settings_appearance">รูปลักษณ์</string>
+    <string name="settings_appearance_desc">ธีมแชท, ไอคอนแอป</string>
+    <string name="settings_notifications">การแจ้งเตือน</string>
+    <string name="settings_notifications_desc">เสียงข้อความ, กลุ่มและสายเรียกเข้า</string>
+    <string name="settings_data">ข้อมูลและพื้นที่จัดเก็บ</string>
+    <string name="settings_data_desc">การใช้เครือข่าย, ดาวน์โหลดอัตโนมัติ</string>
+    <string name="settings_help">ความช่วยเหลือและข้อเสนอแนะ</string>
+    <string name="settings_help_desc">ศูนย์ช่วยเหลือ, ติดต่อเรา</string>
+    <string name="settings_version">เวอร์ชัน %1$s</string>
+    <string name="settings_user_fallback">ผู้ใช้ MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">แชร์บัญชี</string>
+    <string name="acc_email">อีเมล</string>
+    <string name="acc_name">ชื่อและนามสกุล</string>
+    <string name="acc_phone">เปลี่ยนหมายเลขโทรศัพท์</string>
+    <string name="acc_delete">ลบบัญชี</string>
+    <string name="acc_logout">ออกจากระบบ</string>
+    <string name="acc_logout_confirm">คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ? ในการเข้าสู่ระบบอีกครั้งคุณจะต้องป้อนหมายเลขโทรศัพท์และรหัสผ่าน</string>
+    <string name="acc_logout_btn">ออกจากระบบ</string>
+    <string name="btn_save">บันทึก</string>
+    <string name="session_expired">เซสชันหมดอายุ</string>
+    <string name="error_occurred">ข้อผิดพลาด</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">แชท</string>
+    <string name="tab_updates">อัปเดต</string>
+    <string name="tab_communities">ชุมชน</string>
+    <string name="tab_calls">การโทร</string>
+    <string name="menu_new_group">กลุ่มใหม่</string>
+    <string name="menu_new_channel">ช่องใหม่</string>
+    <string name="menu_favorites">รายการโปรด</string>
+    <string name="menu_read_all">ทำเครื่องหมายว่าอ่านทั้งหมด</string>
+    <string name="menu_settings">การตั้งค่า</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">ยังไม่มีแชท</string>
+    <string name="chats_empty_subtitle">แตะ «+» เพื่อเริ่มต้น</string>
+    <string name="chats_nothing_found">ไม่พบสิ่งใด</string>
+    <string name="chat_mark_read">ทำเครื่องหมายว่าอ่านแล้ว</string>
+    <string name="chat_delete">ลบแชท</string>
+    <string name="chat_block">บล็อก</string>
+    <string name="chat_info">ข้อมูล</string>
+    <string name="chat_delete_confirm">ลบแชท?</string>
+    <string name="chat_delete_desc">แชทจะถูกลบในอุปกรณ์นี้และบนเซิร์ฟเวอร์</string>
+    <string name="chat_block_confirm">บล็อก?</string>
+    <string name="chat_block_desc">ผู้ติดต่อจะไม่สามารถส่งข้อความ, โทรหาคุณ หรือดูสถานะ «ออนไลน์» ของคุณได้</string>
+    <string name="chat_media_voice">🎤 ข้อความเสียง</string>
+    <string name="chat_media_image">🖼 รูปภาพ</string>
+    <string name="chat_media_video">🎥 วิดีโอ</string>
+    <string name="chat_media_doc">📎 เอกสาร</string>
+    <string name="chat_media_location">📍 ตำแหน่ง</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">กำลังพิมพ์...</string>
+    <string name="chat_online">ออนไลน์</string>
+    <string name="chat_connecting">กำลังเชื่อมต่อ...</string>
+    <string name="chat_profile">โปรไฟล์</string>
+    <string name="chat_media_menu">สื่อ</string>
+    <string name="chat_mute">ปิดเสียง</string>
+    <string name="chat_unmute">เปิดเสียง</string>
+    <string name="chat_more">เพิ่มเติม</string>
+    <string name="chat_export">ส่งออกแชท</string>
+    <string name="chat_report">รายงาน</string>
+    <string name="chat_block_btn">บล็อก</string>
+    <string name="chat_unblock_btn">เลิกบล็อก</string>
+    <string name="chat_clear">ล้างแชท</string>
+    <string name="chat_add_list">เพิ่มในรายการ</string>
+    <string name="chat_loading">กำลังโหลด...</string>
+    <string name="chat_no_messages">ไม่มีข้อความ</string>
+    <string name="chat_cancel_recording">← ยกเลิก</string>
+    <string name="chat_sending">กำลังส่ง...</string>
+    <string name="chat_message_hint">ข้อความ...</string>
+    <string name="chat_uploading_files">กำลังอัปโหลดไฟล์...</string>
+    <string name="chat_blocked_msg">คุณได้บล็อกผู้ติดต่อนี้</string>
+    <string name="msg_deleted">ข้อความถูกลบ</string>
+    <string name="msg_edited">แก้ไขแล้ว</string>
+    <string name="msg_forwarded">ส่งต่อจาก %1$s</string>
+    <string name="msg_play">เล่น</string>
+    <string name="msg_pause">หยุดชั่วคราว</string>
+    <string name="msg_file">ไฟล์</string>
+    <string name="msg_location">ตำแหน่งของฉัน</string>
+    <string name="msg_saved_to">บันทึกแล้ว: Download/MESA/%1$s</string>
+    <string name="msg_save_error">ไม่สามารถบันทึกไฟล์ได้</string>
+    <string name="msg_forwarded_to">ส่งต่อไปยัง %1$d แชท</string>
+    <string name="chat_select_all">เลือกทั้งหมด</string>
+    <string name="chat_edit_msg">แก้ไขข้อความ</string>
+    <string name="chat_delete_msg">ลบข้อความ?</string>
+    <string name="chat_delete_msg_desc">จะถูกลบ: %1$d. การกระทำนี้ไม่สามารถย้อนกลับได้</string>
+    <string name="chat_forward">ส่งต่อ</string>
+    <string name="chat_forward_to">ส่งต่อไปยัง... (%1$d)</string>
+    <string name="chat_forward_btn">ส่งต่อ</string>
+    <string name="chat_export_title">ส่งออกแชท</string>
+    <string name="chat_export_desc">จะส่งออก %1$d ข้อความ</string>
+    <string name="chat_export_path">ไฟล์จะถูกบันทึกใน Download/MESA/Exports/</string>
+    <string name="chat_export_btn">ส่งออก</string>
+    <string name="chat_export_success">ส่งออกแล้ว: %1$s</string>
+    <string name="chat_export_error">ไม่สามารถส่งออกได้</string>
+    <string name="chat_mute_title">ปิดการแจ้งเตือน</string>
+    <string name="chat_mute_1h">1 ชั่วโมง</string>
+    <string name="chat_mute_8h">8 ชั่วโมง</string>
+    <string name="chat_mute_1d">1 วัน</string>
+    <string name="chat_mute_1w">1 สัปดาห์</string>
+    <string name="chat_mute_1m">1 เดือน</string>
+    <string name="chat_mute_always">เสมอ</string>
+    <string name="chat_clear_title">ล้างแชท?</string>
+    <string name="chat_clear_desc">ข้อความทั้งหมดจะถูกลบในเครื่อง</string>
+    <string name="chat_clear_btn">ล้าง</string>
+    <string name="chat_block_title">บล็อก?</string>
+    <string name="chat_block_title_unblock">เลิกบล็อก?</string>
+    <string name="chat_block_desc_short">คุณจะสามารถรับข้อความได้อีกครั้ง</string>
+    <string name="chat_block_desc_long">ผู้ติดต่อจะไม่สามารถส่งข้อความถึงคุณได้</string>
+    <string name="chat_block_confirm_btn">บล็อก</string>
+    <string name="chat_unblock_confirm_btn">เลิกบล็อก</string>
+    <string name="chat_report_title">รายงาน</string>
+    <string name="chat_report_desc">รายงานจะถูกส่งไปยังฝ่ายสนับสนุน MESA เราจะตรวจสอบบัญชี</string>
+    <string name="chat_report_reason_spam">สแปม</string>
+    <string name="chat_report_reason_abuse">การดูหมิ่น</string>
+    <string name="chat_report_reason_scam">การหลอกลวง</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">อื่นๆ</string>
+    <string name="chat_report_comment_hint">ความคิดเห็น (ไม่บังคับ)</string>
+    <string name="chat_report_send">ส่ง</string>
+    <string name="chat_report_success">ส่งรายงานแล้ว</string>
+    <string name="chat_report_error">ไม่สามารถส่งรายงานได้</string>
+    <string name="chat_search_hint">ค้นหา</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">ยังไม่มีการโทร</string>
+    <string name="calls_nothing_found">ไม่พบสิ่งใด</string>
+    <string name="call_video_prefix">วิดีโอ</string>
+    <string name="call_audio_prefix">เสียง</string>
+    <string name="call_missed">ไม่ได้รับสาย</string>
+    <string name="call_failed">ล้มเหลว</string>
+    <string name="call_declined">ถูกปฏิเสธ</string>
+    <string name="call_answered">เกิดขึ้นแล้ว</string>
+    <string name="call_back">โทรกลับ</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">กำลังโทร...</string>
+    <string name="call_status_incoming">สายเรียกเข้า</string>
+    <string name="call_status_connecting">กำลังเชื่อมต่อ...</string>
+    <string name="call_status_declined">ถูกปฏิเสธ</string>
+    <string name="call_status_canceled">ถูกยกเลิก</string>
+    <string name="call_status_missed">ไม่ได้รับสาย</string>
+    <string name="call_status_ended">สิ้นสุด · %1$s</string>
+    <string name="call_decline_btn">ปฏิเสธ</string>
+    <string name="call_answer_btn">รับสาย</string>
+    <string name="call_cancel_btn">ยกเลิก</string>
+    <string name="call_end_btn">สิ้นสุด</string>
+    <string name="call_unknown_user">ผู้ใช้</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">โปรไฟล์</string>
+    <string name="profile_more">เพิ่มเติม</string>
+    <string name="profile_online">ออนไลน์</string>
+    <string name="profile_last_seen_recently">ใช้งานล่าสุดเมื่อเร็วๆ นี้</string>
+    <string name="profile_last_seen_just_now">ใช้งานล่าสุดเมื่อสักครู่</string>
+    <string name="profile_last_seen_mins">ใช้งานล่าสุด %1$d นาทีที่แล้ว</string>
+    <string name="profile_last_seen_at">ใช้งานล่าสุดเมื่อ %1$s</string>
+    <string name="profile_call">โทร</string>
+    <string name="profile_video">วิดีโอ</string>
+    <string name="profile_search">ค้นหา</string>
+    <string name="profile_media">สื่อ, ลิงก์และเอกสาร</string>
+    <string name="profile_notifications">การแจ้งเตือน</string>
+    <string name="profile_no_common_groups">ไม่มีกลุ่มที่ใช้ร่วมกัน</string>
+    <string name="profile_create_group">สร้างกลุ่มกับผู้ติดต่อ</string>
+    <string name="profile_add_to_groups">เพิ่มในกลุ่ม</string>
+    <string name="profile_add_favorites">เพิ่มในรายการโปรด</string>
+    <string name="profile_add_list">เพิ่มในรายการ</string>
+    <string name="profile_clear_chat">ล้างแชท</string>
+    <string name="profile_block_user">บล็อก: %1$s</string>
+    <string name="profile_unblock_user">เลิกบล็อก: %1$s</string>
+    <string name="profile_report_user">รายงาน %1$s</string>
+    <string name="profile_clear_chat_confirm">ล้างแชท?</string>
+    <string name="profile_clear_chat_desc">ข้อความทั้งหมดในแชทนี้จะถูกลบ</string>
+    <string name="profile_clear_btn">ล้าง</string>
+    <string name="profile_unblock_confirm">เลิกบล็อกผู้ติดต่อ?</string>
+    <string name="profile_block_confirm">บล็อกผู้ติดต่อ?</string>
+    <string name="profile_unblock_desc">คุณจะสามารถรับข้อความได้อีกครั้ง</string>
+    <string name="profile_block_desc">ผู้ติดต่อจะไม่สามารถส่งข้อความหรือโทรหาคุณได้</string>
+    <string name="profile_unblock_btn">เลิกบล็อก</string>
+    <string name="profile_block_btn">บล็อก</string>
+    <string name="profile_report_title">รายงาน</string>
+    <string name="profile_report_desc">รายงานจะถูกส่งไปยังฝ่ายสนับสนุน MESA เราจะตรวจสอบบัญชีสำหรับการละเมิดกฎ</string>
+    <string name="profile_report_send">ส่ง</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">แกลเลอรี</string>
+    <string name="attach_camera">กล้อง</string>
+    <string name="attach_video">วิดีโอ</string>
+    <string name="attach_file">ไฟล์</string>
+    <string name="attach_location">ตำแหน่ง</string>
+    <string name="attach_contact">ผู้ติดต่อ</string>
+    <string name="attach_camera_toast">กล้องสามารถใช้ได้ผ่านแกลเลอรี</string>
+    <string name="attach_sheet_gallery">แกลเลอรี</string>
+    <string name="attach_sheet_camera">กล้อง</string>
+    <string name="attach_sheet_video">วิดีโอ</string>
+    <string name="attach_sheet_file">ไฟล์</string>
+    <string name="attach_sheet_location">ตำแหน่ง</string>
+    <string name="attach_sheet_contact">ผู้ติดต่อ</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">ยังไม่มีชุมชน</string>
+    <string name="comm_empty_subtitle">สร้างกลุ่มหรือช่องจากเมนูด้านบน</string>
+    <string name="comm_nothing_found">ไม่พบสิ่งใด</string>
+    <string name="comm_members_count">%1$d สมาชิก</string>
+    <string name="comm_subscribers_count">%1$d ผู้ติดตาม</string>
+    <string name="comm_info">ข้อมูล</string>
+    <string name="comm_admin_only">เฉพาะผู้ดูแลระบบเท่านั้นที่สามารถโพสต์ได้</string>
+    <string name="comm_selected_only">เฉพาะผู้ที่ถูกเลือกเท่านั้นที่สามารถเขียนได้</string>
+    <string name="newchat_title">เลือก</string>
+    <string name="newchat_contacts_count">%1$d ผู้ติดต่อ</string>
+    <string name="newchat_new_contact">ผู้ติดต่อใหม่</string>
+    <string name="newchat_new_community">ชุมชนใหม่</string>
+    <string name="newchat_invite">เชิญเพื่อน</string>
+    <string name="newchat_mesa_contacts">ผู้ติดต่อใน MESA</string>
+    <string name="newchat_no_mesa_contacts">ยังไม่มีผู้ติดต่อใน MESA</string>
+    <string name="newchat_all_contacts">ผู้ติดต่อทั้งหมด</string>
+    <string name="newchat_all_in_mesa">ผู้ติดต่อทั้งหมดอยู่ใน MESA แล้ว</string>
+    <string name="newchat_invite_btn">เชิญ</string>
+    <string name="newchat_qr_invalid">นี่ไม่ใช่คิวอาร์โค้ดของ MESA</string>
+    <string name="newchat_qr_added">เพิ่มผู้ติดต่อแล้ว</string>
+    <string name="newchat_qr_exists">มีผู้ติดต่อนี้อยู่แล้ว</string>
+    <string name="newchat_share_error">ไม่สามารถแชร์ได้</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">รูปลักษณ์</string>
+    <string name="appearance_wallpaper">พื้นหลังแชท</string>
+    <string name="appearance_wallpaper_desc">พื้นหลังในพื้นที่ข้อความ</string>
+    <string name="appearance_theme">ธีมแอป</string>
+    <string name="appearance_selected_theme">ธีมที่เลือก: %1$s</string>
+    <string name="appearance_preview">ตัวอย่าง</string>
+    <string name="appearance_settings">การตั้งค่า</string>
+    <string name="appearance_use_bg">ใช้พื้นหลัง</string>
+    <string name="appearance_pick_gallery">เลือกจากแกลเลอรี</string>
+    <string name="appearance_reset_bg">รีเซ็ตพื้นหลัง</string>
+    <string name="appearance_reset_bg_desc">กลับไปใช้สีของธีม</string>
+    <string name="appearance_use_bg_desc">แสดงในพื้นที่ข้อความ</string>
+    <string name="appearance_pick_first">เลือกพื้นหลังก่อน</string>
+    <string name="appearance_custom_img">รูปภาพที่กำหนดเอง</string>
+    <string name="appearance_wallpaper_set">ตั้งค่าพื้นหลังแล้ว</string>
+    <string name="appearance_preview_msg">ตัวอย่างการแสดงผลแชท</string>
+    <string name="appearance_sent_msg">เยี่ยม!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">พื้นที่จัดเก็บ</string>
+    <string name="data_mgmt">จัดการพื้นที่จัดเก็บ</string>
+    <string name="data_clear_cache">ล้างแคช</string>
+    <string name="data_app_settings">การตั้งค่าแอป</string>
+    <string name="data_app_settings_desc">สิทธิ์, แบตเตอรี่, หน่วยความจำ (เมนูระบบ)</string>
+    <string name="data_auto_download">ดาวน์โหลดสื่ออัตโนมัติ</string>
+    <string name="data_auto_desc">ทุกอย่างที่ทำเครื่องหมายจะถูกดาวน์โหลดอัตโนมัติไปยังแคชของแอป ข้อความเสียงจะถูกดาวน์โหลดเสมอ</string>
+    <string name="data_mobile">ข้อมูลมือถือ</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">โรมมิ่ง</string>
+    <string name="data_none">ไม่มี</string>
+    <string name="data_clear_cache_confirm">ล้างแคช?</string>
+    <string name="data_clear_cache_desc">จะเพิ่มพื้นที่ว่าง %1$s การดำเนินการนี้จะไม่ลบข้อความหรือไฟล์สื่อ</string>
+    <string name="data_clear_btn">ล้าง</string>
+    <string name="data_occupied">ถูกใช้งานโดยแอป</string>
+    <string name="data_by_category">ตามหมวดหมู่</string>
+    <string name="data_clear_all">ล้างแคชและข้อมูลชั่วคราว</string>
+    <string name="data_clear_category_confirm">ล้าง?</string>
+    <string name="data_clear_category_desc">เนื้อหาของ «%1$s» (%2$s) จะถูกลบ การกระทำนี้ไม่สามารถย้อนกลับได้</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">ความช่วยเหลือและข้อเสนอแนะ</string>
+    <string name="help_center">ศูนย์ช่วยเหลือ</string>
+    <string name="help_center_desc">ความช่วยเหลือ, ข้อเสนอแนะ, ติดต่อเรา</string>
+    <string name="help_terms">ข้อกำหนดและนโยบายความเป็นส่วนตัว</string>
+    <string name="help_report">รายงานช่อง</string>
+    <string name="help_about">เกี่ยวกับแอป</string>
+    <string name="help_faq">คำถามที่พบบ่อย</string>
+    <string name="help_feedback">ส่งข้อเสนอแนะ</string>
+    <string name="help_feedback_desc">บอกเราว่าคุณชอบอะไรหรืออะไรที่ควรปรับปรุง เราอ่านทุกข้อความ</string>
+    <string name="help_contact_hint">ผู้ติดต่อ (อีเมลหรือโทรศัพท์, ไม่บังคับ)</string>
+    <string name="help_message_hint">ข้อความ</string>
+    <string name="help_message_placeholder">อธิบายปัญหา或ข้อเสนอแนะ...</string>
+    <string name="help_send_btn">ส่ง</string>
+    <string name="help_thanks">✓ ขอบคุณ! ข้อเสนอแนะของคุณถูกส่งแล้ว</string>
+    <string name="help_contact_direct">ติดต่อโดยตรง</string>
+    <string name="help_support_email">อีเมลสนับสนุน</string>
+    <string name="help_version">เวอร์ชัน %1$s</string>
+    <string name="help_developed">พัฒนาโดย SHENSEL STUDIO</string>
+    <string name="help_empty_msg">ป้อนข้อความ</string>
+    <string name="help_session_err">เซสชันหมดอายุ กรุณาเข้าสู่ระบบอีกครั้ง</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">การแจ้งเตือน</string>
+    <string name="notif_enable">การแจ้งเตือน</string>
+    <string name="notif_enable_desc">แสดงการแจ้งเตือนสำหรับข้อความใหม่</string>
+    <string name="notif_sound">เสียง</string>
+    <string name="notif_sound_desc">เล่นเสียงเมื่อมีข้อความใหม่</string>
+    <string name="notif_sound_pick">เสียงการแจ้งเตือน</string>
+    <string name="notif_vibe">การสั่น</string>
+    <string name="notif_vibe_desc">สั่นเมื่อมีข้อความใหม่</string>
+    <string name="notif_preview">แสดงข้อความ</string>
+    <string name="notif_preview_desc">แสดงข้อความใน notification</string>
+    <string name="notif_calls">การโทร</string>
+    <string name="notif_ringtone">เสียงเรียกเข้า</string>
+    <string name="notif_vibe_on">เปิด</string>
+    <string name="notif_vibe_off">ปิด</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">ความเป็นส่วนตัว</string>
+    <string name="privacy_who_sees">ใครเห็นข้อมูลส่วนตัวของฉัน</string>
+    <string name="privacy_last_seen">เข้าชมล่าสุดและสถานะ «ออนไลน์»</string>
+    <string name="privacy_profile_photo">รูปโปรไฟล์</string>
+    <string name="privacy_info">ข้อมูล</string>
+    <string name="privacy_links">ลิงก์</string>
+    <string name="privacy_read_receipts">การอ่านรายงาน</string>
+    <string name="privacy_read_receipts_desc">หากคุณปิดใช้งานรายงานการอ่าน คุณจะไม่สามารถส่งและรับรายงานเหล่านี้ได้ การแจ้งเตือนเหล่านี้ไม่สามารถปิดใช้งานสำหรับแชทกลุ่มได้</string>
+    <string name="privacy_calls">การโทร</string>
+    <string name="privacy_calls_desc">ปิดเสียงสำหรับหมายเลขที่ไม่รู้จัก</string>
+    <string name="privacy_contacts">รายชื่อ</string>
+    <string name="privacy_contacts_desc">บัญชีที่ถูกบล็อก, รายชื่อใน MESA</string>
+    <string name="privacy_everyone">ทุกคน</string>
+    <string name="privacy_my_contacts">รายชื่อของฉัน</string>
+    <string name="privacy_nobody">ไม่มีใคร</string>
+    <string name="privacy_mute_unknown">ปิดเสียงสำหรับหมายเลขที่ไม่รู้จัก</string>
+    <string name="privacy_mute_unknown_desc">เสียงการโทรจากหมายเลขที่ไม่รู้จักจะถูกปิด พวกเขาจะยังคงแสดงในแท็บการโทรและการแจ้งเตือน</string>
+    <string name="privacy_blocked_title">รายชื่อที่ถูกบล็อก</string>
+    <string name="privacy_blocked_empty">ไม่มีรายชื่อในบัญชีดำ</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">รายชื่อที่ติดต่อบ่อย</string>
+    <string name="updates_active_comms">ชุมชนที่ใช้งานอยู่</string>
+    <string name="updates_msg_count">%1$d ข้อความ</string>
+    <string name="updates_empty">รายชื่อล่าสุดจะปรากฏที่นี่</string>
+    <string name="updates_no_found">ไม่พบสิ่งใด</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">ส่งต่อไปยัง...</string>
+    <string name="forward_title_count">ส่งต่อไปยัง... (%1$d)</string>
+    <string name="forward_btn">ส่งต่อ</string>
+    <string name="forward_not_found">ไม่พบสิ่งใด</string>
+    <string name="forward_community">ชุมชน</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">สื่อ</string>
+    <string name="media_image">รูปภาพ</string>
+    <string name="media_video">วิดีโอ</string>
+    <string name="media_file">ไฟล์</string>
+    <string name="media_error">ไม่สามารถโหลดไฟล์ได้</string>
+    <string name="media_retry">ลองอีกครั้ง</string>
+    <string name="media_open">เปิด</string>
+    <string name="media_open_error">ไม่สามารถเปิดไฟล์ได้</string>
+    <string name="media_no_media">ยังไม่มีสื่อ</string>
+    <string name="media_no_media_desc">รูปภาพ, วิดีโอ, ลิงก์และเอกสารจะปรากฏที่นี่</string>
+
+    <!-- Share Target -->
+    <string name="share_title">ส่งไปยัง MESA</string>
+    <string name="share_sent">ส่งแล้ว</string>
+    <string name="share_error">ข้อผิดพลาด: %1$s</string>
+    <string name="share_no_chats">ไม่มีแชทให้ส่ง</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">กลุ่มใหม่</string>
+    <string name="create_new_channel">ช่องใหม่</string>
+    <string name="create_type">ประเภท</string>
+    <string name="create_group">กลุ่ม</string>
+    <string name="create_channel">ช่อง</string>
+    <string name="create_title">ชื่อ *</string>
+    <string name="create_desc">คำอธิบาย (ไม่บังคับ)</string>
+    <string name="create_visibility">การมองเห็นสมาชิก</string>
+    <string name="create_visibility_list">รายชื่อสมาชิก</string>
+    <string name="create_open">เปิด</string>
+    <string name="create_closed">ปิด</string>
+    <string name="create_write">ใครสามารถเขียนได้</string>
+    <string name="create_write_perm">สิทธิ์</string>
+    <string name="create_all">สมาชิกทั้งหมด</string>
+    <string name="create_admins">เฉพาะผู้ดูแลระบบ</string>
+    <string name="create_selected">สมาชิกที่เลือก</string>
+    <string name="create_members">สมาชิก (%1$d)</string>
+    <string name="create_subscribers">ผู้ติดตาม (%1$d)</string>
+    <string name="create_no_contacts">ไม่พบผู้ติดต่อ</string>
+    <string name="create_btn">สร้าง</string>
+    <string name="create_error">ข้อผิดพลาดในการสร้าง</string>
+    <string name="create_choose_photo">เลือกรูปภาพ</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">ช่อง</string>
+    <string name="comm_detail_group">กลุ่ม</string>
+    <string name="comm_detail_edit">แก้ไข</string>
+    <string name="comm_detail_open_chat">เปิดแชท</string>
+    <string name="comm_detail_open_channel">เปิดช่อง</string>
+    <string name="comm_detail_can_write">คุณสามารถเขียนได้</string>
+    <string name="comm_detail_admins_only">เฉพาะผู้ดูแลระบบเท่านั้นที่สามารถเขียนได้</string>
+    <string name="comm_detail_write_perm">ใครสามารถเขียนได้</string>
+    <string name="comm_detail_visibility">การมองเห็นสมาชิก</string>
+    <string name="comm_detail_members">สมาชิก</string>
+    <string name="comm_detail_members_hidden">รายชื่อสมาชิกถูกซ่อน</string>
+    <string name="comm_detail_add_members">เพิ่มสมาชิก</string>
+    <string name="comm_detail_add_subscribers">เพิ่มผู้ติดตาม</string>
+    <string name="comm_detail_remove">ลบ</string>
+    <string name="comm_detail_delete">ลบชุมชน</string>
+    <string name="comm_detail_leave">ออกจากชุมชน</string>
+    <string name="comm_detail_delete_confirm">ลบชุมชน?</string>
+    <string name="comm_detail_delete_desc">ข้อความและสมาชิกทั้งหมดจะถูกลบ การกระทำนี้ไม่สามารถย้อนกลับได้</string>
+    <string name="comm_detail_leave_confirm">ออกจากชุมชน?</string>
+    <string name="comm_detail_leave_desc">คุณจะไม่สามารถเห็นข้อความของชุมชนนี้ได้อีกต่อไป</string>
+    <string name="comm_detail_leave_btn">ออก</string>
+    <string name="comm_detail_role_owner">เจ้าของ</string>
+    <string name="comm_detail_role_admin">ผู้ดูแลระบบ</string>
+    <string name="comm_detail_role_member">สมาชิก</string>
+    <string name="comm_detail_role_subscriber">ผู้ติดตาม</string>
+    <string name="comm_detail_verification">การยืนยัน</string>
+    <string name="comm_detail_verified">ช่องทางการอย่างเป็นทางการ</string>
+    <string name="comm_detail_req_ver">ขอสถานะอย่างเป็นทางการ</string>
+    <string name="comm_detail_ver_pending">อยู่ระหว่างการตรวจสอบ</string>
+    <string name="comm_detail_ver_rejected">ถูกปฏิเสธ — แตะเพื่อส่งใหม่</string>
+    <string name="comm_detail_ver_confirmed">ยืนยันแล้ว</string>
+    <string name="comm_detail_edit_title">แก้ไข</string>
+    <string name="comm_detail_edit_name">ชื่อ</string>
+    <string name="comm_detail_edit_desc_hint">คำอธิบาย</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">รายการโปรด</string>
+    <string name="favorites_empty">ยังไม่มีรายการโปรด</string>
+    <string name="favorites_person">ผู้ติดต่อ</string>
+
+    <!-- Lists -->
+    <string name="lists_title">รายการ</string>
+    <string name="lists_empty">รายการว่างเปล่า</string>
+    <string name="lists_empty_desc">เพิ่มแชทและชุมชนในรายการนี้</string>
+    <string name="lists_items_count">%1$d รายการ</string>
+    <string name="lists_add_to">เพิ่มในรายการ</string>
+    <string name="lists_no_custom">คุณยังไม่มีรายการที่กำหนดเอง\nสร้างรายการในการตั้งค่า → รายการ</string>
+    <string name="lists_select_lists">เลือกรายการ</string>
+    <string name="lists_edit">แก้ไข</string>
+    <string name="lists_list_filter_desc">รายการใดๆ ที่คุณสร้างจะกลายเป็นตัวกรองที่ด้านบนของแท็บ «แชท»</string>
+    <string name="lists_create_custom">สร้างรายการที่กำหนดเอง</string>
+    <string name="lists_your_lists">รายการของคุณ</string>
+    <string name="lists_available_presets">พรีเซ็ตที่ใช้ได้</string>
+    <string name="lists_preset_desc">หากคุณลบหนึ่งในพรีเซ็ต เช่น «ยังไม่ได้อ่าน» หรือ «กลุ่ม» พรีเซ็ตนั้นจะพร้อมใช้งานที่นี่</string>
+    <string name="lists_click_to_restore">แตะเพื่อกู้คืนรายการ</string>
+    <string name="lists_new_list">รายการใหม่</string>
+    <string name="lists_enter_name_desc">ป้อนชื่อรายการ ตัวอย่าง: «งาน», «ครอบครัว», «เพื่อน»</string>
+    <string name="lists_name">ชื่อ</string>
+    <string name="lists_too_short">ชื่อสั้นเกินไป</string>
+    <string name="lists_create_btn">สร้าง</string>
+    <string name="lists_preset">พรีเซ็ต</string>
+    <string name="lists_empty_subtitle">รายการว่างเปล่า</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">คิวอาร์โค้ดของฉัน</string>
+    <string name="qr_show_to_add">แสดงคิวอาร์โค้ดนี้เพื่อให้คุณถูกเพิ่มใน MESA</string>
+    <string name="qr_failed">ไม่สามารถสร้างคิวอาร์โค้ดได้</string>
+    <string name="qr_name">ชื่อ</string>
+    <string name="qr_phone">โทรศัพท์</string>
+    <string name="qr_email">อีเมล</string>
+    <string name="qr_not_specified">ไม่ได้ระบุ</string>
+    <string name="qr_code_desc">คิวอาร์โค้ด</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">ที่อยู่เซิร์ฟเวอร์</string>
+    <string name="login_username">ชื่อผู้ใช้</string>
+    <string name="login_password">รหัสผ่าน</string>
+    <string name="login_btn">เข้าสู่ระบบ</string>
+
+    <!-- Verification -->
+    <string name="verify_title">การยืนยัน</string>
+    <string name="verify_req_title">คำขอการยืนยัน</string>
+    <string name="verify_req_desc">กรอกแบบฟอร์มและแนบเอกสารที่ยืนยันสิทธิ์ในสถานะอย่างเป็นทางการ «%1$s»</string>
+    <string name="verify_contact">ผู้ติดต่อ</string>
+    <string name="verify_contact_hint">โทรศัพท์หรืออีเมล</string>
+    <string name="verify_reason">เหตุผลในการยืนยัน</string>
+    <string name="verify_reason_hint">อธิบายว่าทำไมช่อง/ชุมชนของคุณจึงควรได้รับการยืนยัน</string>
+    <string name="verify_docs">เอกสาร (สูงสุด %1$d, สูงสุด %2$s ต่อไฟล์)</string>
+    <string name="verify_attach">แนบเอกสาร</string>
+    <string name="verify_submit">ส่งคำขอ</string>
+    <string name="verify_pending_title">คำขออยู่ระหว่างการตรวจสอบ</string>
+    <string name="verify_pending_desc">เราจะตรวจสอบเอกสารและติดต่อกลับโดยเร็วที่สุด</string>
+    <string name="verify_docs_attached">เอกสารที่แนบ: %1$d</string>
+    <string name="verify_approved_title">ชุมชนได้รับการยืนยันแล้ว</string>
+    <string name="verify_approved_desc">ขอแสดงความยินดี! ช่อง/ชุมชนของคุณได้รับสถานะอย่างเป็นทางการ</string>
+    <string name="verify_rejected_title">คำขอถูกปฏิเสธ</string>
+    <string name="verify_rejected_desc">คำขอถูกปฏิเสธ ตรวจสอบเอกสารและลองอีกครั้ง</string>
+    <string name="verify_resubmit">ส่งใหม่</string>
+    <string name="verify_contact_err">ระบุผู้ติดต่อ</string>
+    <string name="verify_reason_err">อธิบายเหตุผลในการยืนยัน</string>
+    <string name="verify_submit_err">ไม่สามารถส่งคำขอได้</string>
+    <string name="verify_docs_err">ส่งคำขอแล้ว แต่ %1$d เอกสารไม่สามารถอัปโหลดได้</string>
+    <string name="verify_submit_ok">ส่งคำขอแล้ว</string>
+    <string name="verify_file_too_large">%1$s: ใหญ่กว่า %2$s</string>
+    
+    <string name="btn_cancel">ยกเลิก</string>
+    <string name="btn_ok">ตกลง</string>
+    <string name="btn_delete">ลบ</string>
+    <string name="qr_scan_title">สแกนคิวอาร์โค้ด</string>
+    <string name="qr_scan_hint">เล็งไปที่คิวอาร์โค้ดของ MESA</string>
+    <string name="qr_scan_frame">วางคิวอาร์โค้ดในกรอบกล้อง</string>
+    <string name="about_terms">ข้อกำหนดการใช้งาน</string>
+    <string name="about_pd">นโยบายข้อมูลส่วนบุคคล</string>
+    <string name="about_privacy">นโยบายความเป็นส่วนตัว</string>
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">มีการอัปเดต</string>
+    <string name="update_dialog_message">มีเวอร์ชันใหม่ของแอป: %1$s\n\nแนะนำให้อัปเดตเพื่อการทำงานที่เสถียร</string>
+    <string name="update_dialog_downloading">กำลังดาวน์โหลด: %1$d%%</string>
+    <string name="update_dialog_btn_update">ดาวน์โหลดและติดตั้ง</string>
+    <string name="update_dialog_btn_later">ภายหลัง</string>
+    <string name="crash_dialog_title">ข้อผิดพลาดของแอป</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="settings_language_desc">เปลี่ยนภาษาของแอป</string>
+</resources>

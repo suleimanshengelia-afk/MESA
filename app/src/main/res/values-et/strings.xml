@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Tühista</string>
+    <string name="common_delete">Kustuta</string>
+    <string name="common_close">Sulge</string>
+    <string name="common_search">Otsi</string>
+    <string name="common_yesterday">Eile</string>
+    <string name="common_today">Täna</string>
+    <string name="common_no_messages">Sõnumeid pole</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Salvesta</string>
+    <string name="common_error">Viga</string>
+    <string name="common_loading">Laadimine...</string>
+    <string name="common_back">Tagasi</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Logi kontole sisse</string>
+    <string name="auth_register_subtitle">Loo konto</string>
+    <string name="auth_forgot_subtitle">Parooli taastamine</string>
+    <string name="auth_tab_phone">Telefon</string>
+    <string name="auth_tab_email">E-post</string>
+    <string name="auth_first_name">Eesnimi</string>
+    <string name="auth_last_name">Perekonnanimi</string>
+    <string name="auth_password">Parool (min. %1$d tähemärki)</string>
+    <string name="auth_new_password">Uus parool (min. %1$d tähemärki)</string>
+    <string name="auth_phone_number">Telefoninumber</string>
+    <string name="auth_reset_phone">Lähtestamise number</string>
+    <string name="auth_login_btn">Logi sisse</string>
+    <string name="auth_register_btn">Registreeru</string>
+    <string name="auth_get_code_btn">Hangi kood</string>
+    <string name="auth_change_pass_btn">Muuda parooli</string>
+    <string name="auth_or">või</string>
+    <string name="auth_google_login">Logi sisse Google\'iga</string>
+    <string name="auth_google_register">Registreeru Google\'iga</string>
+    <string name="auth_forgot_pass">Unustasid parooli?</string>
+    <string name="auth_no_account">Pole kontot? Registreeru</string>
+    <string name="auth_have_account">On juba konto? Logi sisse</string>
+    <string name="auth_back_to_login">Tagasi sisselogimise juurde</string>
+    <string name="auth_terms_text">Nõustun </string>
+    <string name="auth_terms_link">kasutustingimustega</string>
+    <string name="auth_privacy_link">privaatsuspoliitikaga</string>
+    <string name="auth_and">ja </string>
+    <string name="auth_pd_link">isikuandmete töötlemise poliitikaga</string>
+    <string name="auth_legal_info">Juriidiline teave</string>
+    <string name="auth_terms_short">Tingimused</string>
+    <string name="auth_pd_short">Isikuandmed</string>
+    <string name="auth_privacy_short">Privaatsus</string>
+    <string name="select_country">Vali riik</string>
+    <string name="search">Otsi...</string>
+    <string name="close">Sulge</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Seaded</string>
+    <string name="settings_account">Konto</string>
+    <string name="settings_account_desc">Turvalisus, numbri muutmine</string>
+    <string name="settings_privacy">Privaatsus</string>
+    <string name="settings_privacy_desc">Blokeeritud kontod, kaduvad sõnumid</string>
+    <string name="settings_lists">Loendid</string>
+    <string name="settings_lists_desc">Halda kontakte ja gruppe</string>
+    <string name="settings_appearance">Välimus</string>
+    <string name="settings_appearance_desc">Vestluse teema, rakenduse ikoon</string>
+    <string name="settings_notifications">Märguanded</string>
+    <string name="settings_notifications_desc">Sõnumite, gruppide ja kõnede helid</string>
+    <string name="settings_data">Andmed ja salvestusruum</string>
+    <string name="settings_data_desc">Võrgu kasutamine, automaatne allalaadimine</string>
+    <string name="settings_help">Abi ja tagasiside</string>
+    <string name="settings_help_desc">Abikeskus, võtke meiega ühendust</string>
+    <string name="settings_version">Versioon %1$s</string>
+    <string name="settings_user_fallback">MESA kasutaja</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Jaga kontot</string>
+    <string name="acc_email">E-post</string>
+    <string name="acc_name">Nimi ja perekonnanimi</string>
+    <string name="acc_phone">Muuda telefoninumbrit</string>
+    <string name="acc_delete">Kustuta konto</string>
+    <string name="acc_logout">Logi kontolt välja</string>
+    <string name="acc_logout_confirm">Kas olete kindel, et soovite välja logida? Sisselogimiseks peate uuesti sisestama oma telefoninumbri ja parooli.</string>
+    <string name="acc_logout_btn">Logi välja</string>
+    <string name="btn_save">Salvesta</string>
+    <string name="session_expired">Seanss on aegunud</string>
+    <string name="error_occurred">Viga</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Vestlused</string>
+    <string name="tab_updates">Uuendused</string>
+    <string name="tab_communities">Kogukonnad</string>
+    <string name="tab_calls">Kõned</string>
+    <string name="menu_new_group">Uus grupp</string>
+    <string name="menu_new_channel">Uus kanal</string>
+    <string name="menu_favorites">Lemmikud</string>
+    <string name="menu_read_all">Märgi kõik loetuks</string>
+    <string name="menu_settings">Seaded</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Vestlusi veel pole</string>
+    <string name="chats_empty_subtitle">Alustamiseks puudutage \"+\"</string>
+    <string name="chats_nothing_found">Midagi ei leitud</string>
+    <string name="chat_mark_read">Märgi loetuks</string>
+    <string name="chat_delete">Kustuta vestlus</string>
+    <string name="chat_block">Blokeeri</string>
+    <string name="chat_info">Teave</string>
+    <string name="chat_delete_confirm">Kustuta vestlus?</string>
+    <string name="chat_delete_desc">Vestlus kustutatakse sellest seadmest ja serverist.</string>
+    <string name="chat_block_confirm">Blokeerida?</string>
+    <string name="chat_block_desc">Kontakt ei saa teile kirjutada, helistada ega näha teie võrguolekut.</string>
+    <string name="chat_media_voice">🎤 Häälsõnum</string>
+    <string name="chat_media_image">🖼 Pilt</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Asukoht</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">kirjutab...</string>
+    <string name="chat_online">võrgus</string>
+    <string name="chat_connecting">ühendamine...</string>
+    <string name="chat_profile">Profiil</string>
+    <string name="chat_media_menu">Meedia</string>
+    <string name="chat_mute">Vaigista</string>
+    <string name="chat_unmute">Lülita heli sisse</string>
+    <string name="chat_more">Rohkem</string>
+    <string name="chat_export">Ekspordi vestlus</string>
+    <string name="chat_report">Teata</string>
+    <string name="chat_block_btn">Blokeeri</string>
+    <string name="chat_unblock_btn">Tühista blokeering</string>
+    <string name="chat_clear">Tühjenda vestlus</string>
+    <string name="chat_add_list">Lisa loendisse</string>
+    <string name="chat_loading">Laadimine...</string>
+    <string name="chat_no_messages">Sõnumeid pole</string>
+    <string name="chat_cancel_recording">← Tühista</string>
+    <string name="chat_sending">Saatmine...</string>
+    <string name="chat_message_hint">Sõnum...</string>
+    <string name="chat_uploading_files">Failide üleslaadimine...</string>
+    <string name="chat_blocked_msg">Olete selle kontakti blokeerinud</string>
+    <string name="msg_deleted">Sõnum kustutatud</string>
+    <string name="msg_edited">muudetud</string>
+    <string name="msg_forwarded">Edastatud kasutajalt %1$s</string>
+    <string name="msg_play">Esita</string>
+    <string name="msg_pause">Paus</string>
+    <string name="msg_file">Fail</string>
+    <string name="msg_location">Minu asukoht</string>
+    <string name="msg_saved_to">Salvestatud: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Faili salvestamine ebaõnnestus</string>
+    <string name="msg_forwarded_to">Edastatud %1$d vestlusesse</string>
+    <string name="chat_select_all">Vali kõik</string>
+    <string name="chat_edit_msg">Muuda sõnumit</string>
+    <string name="chat_delete_msg">Kustuta sõnumid?</string>
+    <string name="chat_delete_msg_desc">Kustutatakse: %1$d. Seda toimingut ei saa tagasi võtta.</string>
+    <string name="chat_forward">Edasta</string>
+    <string name="chat_forward_to">Edasta... (%1$d)</string>
+    <string name="chat_forward_btn">Edasta</string>
+    <string name="chat_export_title">Ekspordi vestlus</string>
+    <string name="chat_export_desc">Eksporditakse %1$d sõnumit.</string>
+    <string name="chat_export_path">Fail salvestatakse kausta Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Ekspordi</string>
+    <string name="chat_export_success">Eksporditud: %1$s</string>
+    <string name="chat_export_error">Eksportimine ebaõnnestus</string>
+    <string name="chat_mute_title">Vaigista märguanded</string>
+    <string name="chat_mute_1h">1 tund</string>
+    <string name="chat_mute_8h">8 tundi</string>
+    <string name="chat_mute_1d">1 päev</string>
+    <string name="chat_mute_1w">1 nädal</string>
+    <string name="chat_mute_1m">1 kuu</string>
+    <string name="chat_mute_always">Alati</string>
+    <string name="chat_clear_title">Tühjenda vestlus?</string>
+    <string name="chat_clear_desc">Kõik sõnumid kustutatakse kohalikult.</string>
+    <string name="chat_clear_btn">Tühjenda</string>
+    <string name="chat_block_title">Blokeerida?</string>
+    <string name="chat_block_title_unblock">Tühista blokeering?</string>
+    <string name="chat_block_desc_short">Saate uuesti sõnumeid vastu võtta.</string>
+    <string name="chat_block_desc_long">Kontakt ei saa teile kirjutada.</string>
+    <string name="chat_block_confirm_btn">Blokeeri</string>
+    <string name="chat_unblock_confirm_btn">Tühista blokeering</string>
+    <string name="chat_report_title">Teata</string>
+    <string name="chat_report_desc">Teade saadetakse MESA-toele.</string>
+    <string name="chat_report_reason_spam">Rämpspost</string>
+    <string name="chat_report_reason_abuse">Solvamine</string>
+    <string name="chat_report_reason_scam">Pettus</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Muu</string>
+    <string name="chat_report_comment_hint">Kommentaar (valikuline)</string>
+    <string name="chat_report_send">Saada</string>
+    <string name="chat_report_success">Teade saadetud</string>
+    <string name="chat_report_error">Teate saatmine ebaõnnestus</string>
+    <string name="chat_search_hint">Otsi</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Kõnesid veel pole</string>
+    <string name="calls_nothing_found">Midagi ei leitud</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Vastamata</string>
+    <string name="call_failed">Ebaõnnestus</string>
+    <string name="call_declined">Tagasi lükatud</string>
+    <string name="call_answered">Vastatud</string>
+    <string name="call_back">Helista</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Helistamine...</string>
+    <string name="call_status_incoming">Sissetulev kõne</string>
+    <string name="call_status_connecting">Ühendamine...</string>
+    <string name="call_status_declined">Tagasi lükatud</string>
+    <string name="call_status_canceled">Tühistatud</string>
+    <string name="call_status_missed">Vastamata</string>
+    <string name="call_status_ended">Lõppenud · %1$s</string>
+    <string name="call_decline_btn">Lükka tagasi</string>
+    <string name="call_answer_btn">Vasta</string>
+    <string name="call_cancel_btn">Tühista</string>
+    <string name="call_end_btn">Lõpeta</string>
+    <string name="call_unknown_user">Kasutaja</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profiil</string>
+    <string name="profile_more">Rohkem</string>
+    <string name="profile_online">võrgus</string>
+    <string name="profile_last_seen_recently">viimati nähtud hiljuti</string>
+    <string name="profile_last_seen_just_now">viimati nähtud äsja</string>
+    <string name="profile_last_seen_mins">viimati nähtud %1$d min tagasi</string>
+    <string name="profile_last_seen_at">viimati nähtud kell %1$s</string>
+    <string name="profile_call">Helista</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Otsi</string>
+    <string name="profile_media">Meedia, lingid ja dokumendid</string>
+    <string name="profile_notifications">Märguanded</string>
+    <string name="profile_no_common_groups">Ühiseid gruppe pole</string>
+    <string name="profile_create_group">Loo kontaktiga grupp</string>
+    <string name="profile_add_to_groups">Lisa gruppidesse</string>
+    <string name="profile_add_favorites">Lisa lemmikutesse</string>
+    <string name="profile_add_list">Lisa loendisse</string>
+    <string name="profile_clear_chat">Tühjenda vestlus</string>
+    <string name="profile_block_user">Blokeeri: %1$s</string>
+    <string name="profile_unblock_user">Tühista blokeering: %1$s</string>
+    <string name="profile_report_user">Teata kasutajast %1$s</string>
+    <string name="profile_clear_chat_confirm">Tühjenda vestlus?</string>
+    <string name="profile_clear_chat_desc">Kõik sõnumid selles vestluses kustutatakse.</string>
+    <string name="profile_clear_btn">Tühjenda</string>
+    <string name="profile_unblock_confirm">Tühista kontakti blokeering?</string>
+    <string name="profile_block_confirm">Blokeeri kontakt?</string>
+    <string name="profile_unblock_desc">Saate uuesti sõnumeid vastu võtta.</string>
+    <string name="profile_block_desc">Kontakt ei saa teile sõnumeid saata ega helistada.</string>
+    <string name="profile_unblock_btn">Tühista blokeering</string>
+    <string name="profile_block_btn">Blokeeri</string>
+    <string name="profile_report_title">Teata</string>
+    <string name="profile_report_desc">Teade saadetakse MESA-toele.</string>
+    <string name="profile_report_send">Saada</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galerii</string>
+    <string name="attach_camera">Kaamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Fail</string>
+    <string name="attach_location">Asukoht</string>
+    <string name="attach_contact">Kontakt</string>
+    <string name="attach_camera_toast">Kaamera on saadaval galerii kaudu</string>
+    <string name="attach_sheet_gallery">Galerii</string>
+    <string name="attach_sheet_camera">Kaamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Fail</string>
+    <string name="attach_sheet_location">Asukoht</string>
+    <string name="attach_sheet_contact">Kontakt</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Kogukondi veel pole</string>
+    <string name="comm_empty_subtitle">Looge grupp või kanal ülamenüü kaudu</string>
+    <string name="comm_nothing_found">Midagi ei leitud</string>
+    <string name="comm_members_count">%1$d liiget</string>
+    <string name="comm_subscribers_count">%1$d tellijat</string>
+    <string name="comm_info">Teave</string>
+    <string name="comm_admin_only">Ainult administraatorid saavad postitada</string>
+    <string name="comm_selected_only">Ainult valitud liikmed saavad kirjutada</string>
+    <string name="newchat_title">Vali</string>
+    <string name="newchat_contacts_count">%1$d kontakti</string>
+    <string name="newchat_new_contact">Uus kontakt</string>
+    <string name="newchat_new_community">Uus kogukond</string>
+    <string name="newchat_invite">Kutsu sõber</string>
+    <string name="newchat_mesa_contacts">Kontaktid MESAs</string>
+    <string name="newchat_no_mesa_contacts">MESA kontakte veel pole</string>
+    <string name="newchat_all_contacts">Kõik kontaktid</string>
+    <string name="newchat_all_in_mesa">Kõik kontaktid on juba MESAs</string>
+    <string name="newchat_invite_btn">Kutsu</string>
+    <string name="newchat_qr_invalid">See pole MESA QR-kood</string>
+    <string name="newchat_qr_added">Kontakt lisatud</string>
+    <string name="newchat_qr_exists">Kontakt on juba olemas</string>
+    <string name="newchat_share_error">Jagamine ebaõnnestus</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Välimus</string>
+    <string name="appearance_wallpaper">Vestluse taustapilt</string>
+    <string name="appearance_wallpaper_desc">Taust sõnumite alal</string>
+    <string name="appearance_theme">Rakenduse teema</string>
+    <string name="appearance_selected_theme">Valitud teema: %1$s</string>
+    <string name="appearance_preview">Eelvaade</string>
+    <string name="appearance_settings">Seaded</string>
+    <string name="appearance_use_bg">Kasuta taustapilti</string>
+    <string name="appearance_pick_gallery">Vali galeriist</string>
+    <string name="appearance_reset_bg">Lähtesta taustapilt</string>
+    <string name="appearance_reset_bg_desc">Tagasi teema värvi juurde</string>
+    <string name="appearance_use_bg_desc">Näita sõnumite alal</string>
+    <string name="appearance_pick_first">Kõigepealt valige taustapilt</string>
+    <string name="appearance_custom_img">Kohandatud pilt</string>
+    <string name="appearance_wallpaper_set">Taustapilt seatud</string>
+    <string name="appearance_preview_msg">Kuidas vestlus välja näeb</string>
+    <string name="appearance_sent_msg">Suurepärane!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Salvestusruum</string>
+    <string name="data_mgmt">Halda salvestusruumi</string>
+    <string name="data_clear_cache">Tühjenda vahemälu</string>
+    <string name="data_app_settings">Rakenduse seaded</string>
+    <string name="data_app_settings_desc">Load, aku, mälu</string>
+    <string name="data_auto_download">Meedia automaatne allalaadimine</string>
+    <string name="data_auto_desc">Kõik märgitud laaditakse automaatselt alla. Häälsõnumid laaditakse alati alla.</string>
+    <string name="data_mobile">Mobiilne andmeside</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Rändlus</string>
+    <string name="data_none">Puudub</string>
+    <string name="data_clear_cache_confirm">Tühjenda vahemälu?</string>
+    <string name="data_clear_cache_desc">Vabastatakse %1$s. See ei kustuta sõnumeid ega meediumifaile.</string>
+    <string name="data_clear_btn">Tühjenda</string>
+    <string name="data_occupied">rakenduse poolt hõivatud</string>
+    <string name="data_by_category">Kategooriate kaupa</string>
+    <string name="data_clear_all">Tühjenda vahemälu ja ajutised andmed</string>
+    <string name="data_clear_category_confirm">Tühjenda?</string>
+    <string name="data_clear_category_desc">Kustutatakse \"%1$s\" (%2$s) sisu.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Abi ja tagasiside</string>
+    <string name="help_center">Abikeskus</string>
+    <string name="help_center_desc">Abi, tagasiside, võtke meiega ühendust</string>
+    <string name="help_terms">Tingimused ja privaatsuspoliitika</string>
+    <string name="help_report">Teata kanalitest</string>
+    <string name="help_about">Rakenduse kohta</string>
+    <string name="help_faq">Korduma kippuvad küsimused</string>
+    <string name="help_feedback">Saada tagasisidet</string>
+    <string name="help_feedback_desc">Rääkige, mis teile meeldib või mida tuleks parandada.</string>
+    <string name="help_contact_hint">Kontakt (e-post või telefon)</string>
+    <string name="help_message_hint">Sõnum</string>
+    <string name="help_message_placeholder">Kirjeldage probleemi...</string>
+    <string name="help_send_btn">Saada</string>
+    <string name="help_thanks">✓ Aitäh! Teie tagasiside on saadetud.</string>
+    <string name="help_contact_direct">Võtke otse ühendust</string>
+    <string name="help_support_email">Klienditoe e-post</string>
+    <string name="help_version">Versioon %1$s</string>
+    <string name="help_developed">Arendanud SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Sisestage sõnum</string>
+    <string name="help_session_err">Seanss on aegunud. Logige uuesti sisse.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Märguanded</string>
+    <string name="notif_enable">Märguanded</string>
+    <string name="notif_enable_desc">Kuva uute sõnumite märguanded</string>
+    <string name="notif_sound">Heli</string>
+    <string name="notif_sound_desc">Esita uue sõnumi korral heli</string>
+    <string name="notif_sound_pick">Märguande heli</string>
+    <string name="notif_vibe">Vibratsioon</string>
+    <string name="notif_vibe_desc">Vibreeri uue sõnumi korral</string>
+    <string name="notif_preview">Kuva tekst</string>
+    <string name="notif_preview_desc">Kuva märguandes sõnumi tekst</string>
+    <string name="notif_calls">Kõned</string>
+    <string name="notif_ringtone">Helin</string>
+    <string name="notif_vibe_on">Sees</string>
+    <string name="notif_vibe_off">Väljas</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privaatsus</string>
+    <string name="privacy_who_sees">Kes näeb minu isikuandmeid</string>
+    <string name="privacy_last_seen">Viimati nähtud &amp; võrgus</string>
+    <string name="privacy_profile_photo">Profiilifoto</string>
+    <string name="privacy_info">Teave</string>
+    <string name="privacy_links">Lingid</string>
+    <string name="privacy_read_receipts">Lugemisteatised</string>
+    <string name="privacy_read_receipts_desc">Kui lülitate lugemisteatised välja, ei saa te neid saata ega vastu võtta.</string>
+    <string name="privacy_calls">Kõned</string>
+    <string name="privacy_calls_desc">Vaigista tundmatud numbrid</string>
+    <string name="privacy_contacts">Kontaktid</string>
+    <string name="privacy_contacts_desc">Blokeeritud kontod</string>
+    <string name="privacy_everyone">Kõik</string>
+    <string name="privacy_my_contacts">Minu kontaktid</string>
+    <string name="privacy_nobody">Mitte keegi</string>
+    <string name="privacy_mute_unknown">Vaigista tundmatud numbrid</string>
+    <string name="privacy_mute_unknown_desc">Tundmatute numbrite kõnede heli vaigistatakse.</string>
+    <string name="privacy_blocked_title">Blokeeritud kontaktid</string>
+    <string name="privacy_blocked_empty">Blokeeritud kontakte pole</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Sagedased kontaktid</string>
+    <string name="updates_active_comms">Aktiivsed kogukonnad</string>
+    <string name="updates_msg_count">%1$d sõnumit</string>
+    <string name="updates_empty">Praegused kontaktid kuvatakse siin</string>
+    <string name="updates_no_found">Midagi ei leitud</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Edasta...</string>
+    <string name="forward_title_count">Edasta... (%1$d)</string>
+    <string name="forward_btn">Edasta</string>
+    <string name="forward_not_found">Midagi ei leitud</string>
+    <string name="forward_community">Kogukond</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Meedia</string>
+    <string name="media_image">Pilt</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Fail</string>
+    <string name="media_error">Faili laadimine ebaõnnestus</string>
+    <string name="media_retry">Proovi uuesti</string>
+    <string name="media_open">Ava</string>
+    <string name="media_open_error">Faili avamine ebaõnnestus</string>
+    <string name="media_no_media">Meediat veel pole</string>
+    <string name="media_no_media_desc">Fotod, videod ja dokumendid kuvatakse siin</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Saada MESAsse</string>
+    <string name="share_sent">Saadetud</string>
+    <string name="share_error">Viga: %1$s</string>
+    <string name="share_no_chats">Vestlusi saatmiseks pole</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Uus grupp</string>
+    <string name="create_new_channel">Uus kanal</string>
+    <string name="create_type">Tüüp</string>
+    <string name="create_group">Grupp</string>
+    <string name="create_channel">Kanal</string>
+    <string name="create_title">Pealkiri *</string>
+    <string name="create_desc">Kirjeldus (valikuline)</string>
+    <string name="create_visibility">Liikmete nähtavus</string>
+    <string name="create_visibility_list">Liikmete nimekiri</string>
+    <string name="create_open">Avatud</string>
+    <string name="create_closed">Suletud</string>
+    <string name="create_write">Kes saab kirjutada</string>
+    <string name="create_write_perm">Luba</string>
+    <string name="create_all">Kõik liikmed</string>
+    <string name="create_admins">Ainult administraatorid</string>
+    <string name="create_selected">Valitud liikmed</string>
+    <string name="create_members">Liikmed (%1$d)</string>
+    <string name="create_subscribers">Tellijad (%1$d)</string>
+    <string name="create_no_contacts">Kontakte ei leitud</string>
+    <string name="create_btn">Loo</string>
+    <string name="create_error">Loomise viga</string>
+    <string name="create_choose_photo">Vali foto</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanal</string>
+    <string name="comm_detail_group">Grupp</string>
+    <string name="comm_detail_edit">Muuda</string>
+    <string name="comm_detail_open_chat">Ava vestlus</string>
+    <string name="comm_detail_open_channel">Ava kanal</string>
+    <string name="comm_detail_can_write">Saate kirjutada</string>
+    <string name="comm_detail_admins_only">Ainult administraatorid saavad kirjutada</string>
+    <string name="comm_detail_write_perm">Kes saab kirjutada</string>
+    <string name="comm_detail_visibility">Liikmete nähtavus</string>
+    <string name="comm_detail_members">Liikmed</string>
+    <string name="comm_detail_members_hidden">Liikmete nimekiri on peidetud</string>
+    <string name="comm_detail_add_members">Lisa liikmeid</string>
+    <string name="comm_detail_add_subscribers">Lisa tellijaid</string>
+    <string name="comm_detail_remove">Eemalda</string>
+    <string name="comm_detail_delete">Kustuta kogukond</string>
+    <string name="comm_detail_leave">Lahku kogukonnast</string>
+    <string name="comm_detail_delete_confirm">Kustuta kogukond?</string>
+    <string name="comm_detail_delete_desc">Kõik sõnumid ja liikmed kustutatakse.</string>
+    <string name="comm_detail_leave_confirm">Lahkuda kogukonnast?</string>
+    <string name="comm_detail_leave_desc">Te ei näe enam selle kogukonna sõnumeid.</string>
+    <string name="comm_detail_leave_btn">Lahku</string>
+    <string name="comm_detail_role_owner">Omanik</string>
+    <string name="comm_detail_role_admin">Administraator</string>
+    <string name="comm_detail_role_member">Liige</string>
+    <string name="comm_detail_role_subscriber">Tellija</string>
+    <string name="comm_detail_verification">Kinnitamine</string>
+    <string name="comm_detail_verified">Ametlik kanal</string>
+    <string name="comm_detail_req_ver">Taotle ametlikku staatust</string>
+    <string name="comm_detail_ver_pending">Ülevaatamisel</string>
+    <string name="comm_detail_ver_rejected">Tagasi lükatud — proovi uuesti</string>
+    <string name="comm_detail_ver_confirmed">Kinnitatud</string>
+    <string name="comm_detail_edit_title">Muuda</string>
+    <string name="comm_detail_edit_name">Nimi</string>
+    <string name="comm_detail_edit_desc_hint">Kirjeldus</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Lemmikud</string>
+    <string name="favorites_empty">Lemmikutes pole veel midagi</string>
+    <string name="favorites_person">Isik</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Loendid</string>
+    <string name="lists_empty">Loend on tühi</string>
+    <string name="lists_empty_desc">Lisage sellesse loendisse vestlusi</string>
+    <string name="lists_items_count">%1$d üksust</string>
+    <string name="lists_add_to">Lisa loendisse</string>
+    <string name="lists_no_custom">Teil pole veel kohandatud loendeid. Looge loend jaotises Seaded → Loendid.</string>
+    <string name="lists_select_lists">Vali loendid</string>
+    <string name="lists_edit">Muuda</string>
+    <string name="lists_list_filter_desc">Iga loodud loend muutub filtrina vahekaardi \"Vestlused\" ülaosas.</string>
+    <string name="lists_create_custom">Loo kohandatud loend</string>
+    <string name="lists_your_lists">Teie loendid</string>
+    <string name="lists_available_presets">Saadaolevad eelseaded</string>
+    <string name="lists_preset_desc">Kui kustutate mõne eelseadistatud loendi, on see siin saadaval.</string>
+    <string name="lists_click_to_restore">Loendi taastamiseks puudutage</string>
+    <string name="lists_new_list">Uus loend</string>
+    <string name="lists_enter_name_desc">Sisestage loendi nimi. Näiteks: \"Töö\", \"Pere\".</string>
+    <string name="lists_name">Nimi</string>
+    <string name="lists_too_short">Nimi on liiga lühike</string>
+    <string name="lists_create_btn">Loo</string>
+    <string name="lists_preset">Eelseade</string>
+    <string name="lists_empty_subtitle">Loend on tühi</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Minu QR-kood</string>
+    <string name="qr_show_to_add">Näidake seda QR-koodi, et teid MESA-sse lisataks</string>
+    <string name="qr_failed">QR-koodi loomine ebaõnnestus</string>
+    <string name="qr_name">Nimi</string>
+    <string name="qr_phone">Telefon</string>
+    <string name="qr_email">E-post</string>
+    <string name="qr_not_specified">Määramata</string>
+    <string name="qr_code_desc">QR-kood</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Serveri aadress</string>
+    <string name="login_username">Kasutajanimi</string>
+    <string name="login_password">Parool</string>
+    <string name="login_btn">Logi sisse</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Kinnitamine</string>
+    <string name="verify_req_title">Kinnitamise taotlus</string>
+    <string name="verify_req_desc">Täitke vorm ja lisage dokumendid \"%1$s\" jaoks.</string>
+    <string name="verify_contact">Kontakt</string>
+    <string name="verify_contact_hint">Telefon või e-post</string>
+    <string name="verify_reason">Kinnitamise põhjus</string>
+    <string name="verify_reason_hint">Kirjeldage, miks kanal/kogukond tuleks kinnitada</string>
+    <string name="verify_docs">Dokumendid (kuni %1$d, kuni %2$s igaüks)</string>
+    <string name="verify_attach">Lisa dokument</string>
+    <string name="verify_submit">Esita taotlus</string>
+    <string name="verify_pending_title">Taotlus on ülevaatamisel</string>
+    <string name="verify_pending_desc">Vaatame dokumendid üle ja võtame peagi ühendust.</string>
+    <string name="verify_docs_attached">Dokumendid lisatud: %1$d</string>
+    <string name="verify_approved_title">Kogukond on kinnitatud</string>
+    <string name="verify_approved_desc">Palju õnne! Teie kanal/kogukond on saanud ametliku staatuse.</string>
+    <string name="verify_rejected_title">Taotlus tagasi lükatud</string>
+    <string name="verify_rejected_desc">Taotlus lükati tagasi. Kontrollige dokumente ja proovige uuesti.</string>
+    <string name="verify_resubmit">Esita uuesti</string>
+    <string name="verify_contact_err">Määrake kontakt</string>
+    <string name="verify_reason_err">Kirjeldage põhjust</string>
+    <string name="verify_submit_err">Taotluse esitamine ebaõnnestus</string>
+    <string name="verify_docs_err">Taotlus saadetud, kuid %1$d dokument(i) ei laaditud üles</string>
+    <string name="verify_submit_ok">Taotlus saadetud</string>
+    <string name="verify_file_too_large">%1$s: suurem kui %2$s</string>
+    <string name="btn_cancel">Tühista</string>
+<string name="btn_ok">OK</string>
+<string name="btn_delete">Kustuta</string>
+<string name="qr_scan_title">Skaneeri QR-kood</string>
+<string name="qr_scan_hint">Suuna MESA QR-koodile</string>
+<string name="qr_scan_frame">Aseta QR-kood kaameraaknasse</string>
+    <string name="about_terms">Kasutustingimused</string>
+<string name="about_pd">Isikuandmete töötlemise poliitika</string>
+<string name="about_privacy">Privaatsuspoliitika</string>
+    
+    <string name="update_dialog_title">Saadaval uuendamine</string>
+<string name="update_dialog_message">Saadaval on rakenduse uus versioon: %1$s\n\nSoovitame uuendada stabiilseks tööks.</string>
+<string name="update_dialog_downloading">Allalaadimine: %1$d%%</string>
+<string name="update_dialog_btn_update">Alla laadida ja paigaldada</string>
+<string name="update_dialog_btn_later">Hiljem</string>
+<string name="crash_dialog_title">Rakenduse viga</string>
+<string name="settings_language">Keel</string>
+<string name="settings_language_desc">Muutke rakenduse keelt</string>
+</resources>

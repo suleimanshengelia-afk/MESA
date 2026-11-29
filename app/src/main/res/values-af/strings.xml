@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Kanselleer</string>
+    <string name="common_delete">Verwyder</string>
+    <string name="common_close">Sluit</string>
+    <string name="common_search">Soek</string>
+    <string name="common_yesterday">Gister</string>
+    <string name="common_today">Vandag</string>
+    <string name="common_no_messages">Geen boodskappe nie</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Stoor</string>
+    <string name="common_error">Fout</string>
+    <string name="common_loading">Laai...</string>
+    <string name="common_back">Terug</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Teken in op rekening</string>
+    <string name="auth_register_subtitle">Skep rekening</string>
+    <string name="auth_forgot_subtitle">Herstel wagwoord</string>
+    <string name="auth_tab_phone">Foon</string>
+    <string name="auth_tab_email">E-pos</string>
+    <string name="auth_first_name">Naam</string>
+    <string name="auth_last_name">Van</string>
+    <string name="auth_password">Wagwoord (min. %1$d karakters)</string>
+    <string name="auth_new_password">Nuwe wagwoord (min. %1$d karakters)</string>
+    <string name="auth_phone_number">Foonnommer</string>
+    <string name="auth_reset_phone">Nommer vir herstel</string>
+    <string name="auth_login_btn">Teken in</string>
+    <string name="auth_register_btn">Registreer</string>
+    <string name="auth_get_code_btn">Kry kode</string>
+    <string name="auth_change_pass_btn">Verander wagwoord</string>
+    <string name="auth_or">of</string>
+    <string name="auth_google_login">Teken in met Google</string>
+    <string name="auth_google_register">Registreer met Google</string>
+    <string name="auth_forgot_pass">Wagwoord vergeet?</string>
+    <string name="auth_no_account">Geen rekening nie? Registreer</string>
+    <string name="auth_have_account">Het reeds ’n rekening? Teken in</string>
+    <string name="auth_back_to_login">Terug na inteken</string>
+    <string name="auth_terms_text">Ek stem in tot </string>
+    <string name="auth_terms_link">gebruiksvoorwaardes</string>
+    <string name="auth_privacy_link">privaatheidbeleid</string>
+    <string name="auth_and">en</string>
+    <string name="auth_pd_link">persoonlike data-beleid</string>
+    <string name="auth_legal_info">Regsinligting</string>
+    <string name="auth_terms_short">Voorwaardes</string>
+    <string name="auth_pd_short">Persoonlike data</string>
+    <string name="auth_privacy_short">Privaatheid</string>
+    <string name="select_country">Kies land</string>
+    <string name="search">Soek...</string>
+    <string name="close">Sluit</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Instellings</string>
+    <string name="settings_account">Rekening</string>
+    <string name="settings_account_desc">Sekuriteitskennisgewings, verander nommer</string>
+    <string name="settings_privacy">Privaatheid</string>
+    <string name="settings_privacy_desc">Geblokkeerde rekeninge, verdwynende boodskappe</string>
+    <string name="settings_lists">Lyste</string>
+    <string name="settings_lists_desc">Bestuur kontakte en groepe</string>
+    <string name="settings_appearance">Voorkoms</string>
+    <string name="settings_appearance_desc">Klets-tema, app-ikoon</string>
+    <string name="settings_notifications">Kennisgewings</string>
+    <string name="settings_notifications_desc">Boodskap-, groep- en oproepklanke</string>
+    <string name="settings_data">Data en berging</string>
+    <string name="settings_data_desc">Netwerkgebruik, outomatiese aflaai</string>
+    <string name="settings_help">Hulp en terugvoer</string>
+    <string name="settings_help_desc">Hulpsentrum, kontak ons</string>
+    <string name="settings_version">Weergawe %1$s</string>
+    <string name="settings_user_fallback">MESA-gebruiker</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Deel rekening</string>
+    <string name="acc_email">E-pos</string>
+    <string name="acc_name">Naam en van</string>
+    <string name="acc_phone">Verander foonnommer</string>
+    <string name="acc_delete">Verwyder rekening</string>
+    <string name="acc_logout">Teken uit</string>
+    <string name="acc_logout_confirm">Is jy seker jy wil uitteken? Om weer in te teken sal jy die foonnommer en wagwoord weer moet invoer.</string>
+    <string name="acc_logout_btn">Teken uit</string>
+    <string name="btn_save">Stoor</string>
+    <string name="session_expired">Sessie het verval</string>
+    <string name="error_occurred">Fout</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Kletse</string>
+    <string name="tab_updates">Opdaterings</string>
+    <string name="tab_communities">Gemeenskappe</string>
+    <string name="tab_calls">Oproepe</string>
+    <string name="menu_new_group">Nuwe groep</string>
+    <string name="menu_new_channel">Nuwe kanaal</string>
+    <string name="menu_favorites">Gunstelinge</string>
+    <string name="menu_read_all">Merk alles as gelees</string>
+    <string name="menu_settings">Instellings</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Nog geen kletse nie</string>
+    <string name="chats_empty_subtitle">Tik “+” om te begin</string>
+    <string name="chats_nothing_found">Niks gevind nie</string>
+    <string name="chat_mark_read">Merk as gelees</string>
+    <string name="chat_delete">Verwyder klets</string>
+    <string name="chat_block">Blokkeer</string>
+    <string name="chat_info">Inligting</string>
+    <string name="chat_delete_confirm">Verwyder klets?</string>
+    <string name="chat_delete_desc">Die klets sal op hierdie toestel en op die bediener verwyder word.</string>
+    <string name="chat_block_confirm">Blokkeer?</string>
+    <string name="chat_block_desc">Die kontak sal nie aan jou kan skryf, jou kan bel of jou “aanlyn”-status kan sien nie.</string>
+    <string name="chat_media_voice">🎤 StemBoodskap</string>
+    <string name="chat_media_image">🖼 Beeld</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Ligging</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">tik...</string>
+    <string name="chat_online">aanlyn</string>
+    <string name="chat_connecting">verbind...</string>
+    <string name="chat_profile">Profiel</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Demp</string>
+    <string name="chat_unmute">Undemp</string>
+    <string name="chat_more">Meer</string>
+    <string name="chat_export">Voer klets uit</string>
+    <string name="chat_report">Rapporteer</string>
+    <string name="chat_block_btn">Blokkeer</string>
+    <string name="chat_unblock_btn">Ontblokkeer</string>
+    <string name="chat_clear">Vee klets uit</string>
+    <string name="chat_add_list">Voeg by lys</string>
+    <string name="chat_loading">Laai...</string>
+    <string name="chat_no_messages">Geen boodskappe nie</string>
+    <string name="chat_cancel_recording">← Kanselleer</string>
+    <string name="chat_sending">Stuur...</string>
+    <string name="chat_message_hint">Boodskap...</string>
+    <string name="chat_uploading_files">Laai lêers op...</string>
+    <string name="chat_blocked_msg">Jy het hierdie kontak geblokkeer</string>
+    <string name="msg_deleted">Boodskap verwyder</string>
+    <string name="msg_edited">gewysig</string>
+    <string name="msg_forwarded">Aangestuur vanaf %1$s</string>
+    <string name="msg_play">Speel</string>
+    <string name="msg_pause">Pouse</string>
+    <string name="msg_file">Lêer</string>
+    <string name="msg_location">My ligging</string>
+    <string name="msg_saved_to">Gestoor: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Kon nie die lêer stoor nie</string>
+    <string name="msg_forwarded_to">Aangestuur na %1$d klets(te)</string>
+    <string name="chat_select_all">Kies alles</string>
+    <string name="chat_edit_msg">Wysig boodskap</string>
+    <string name="chat_delete_msg">Verwyder boodskappe?</string>
+    <string name="chat_delete_msg_desc">Sal verwyder word: %1$d. Hierdie aksie kan nie ongedaan gemaak word nie.</string>
+    <string name="chat_forward">Stuur aan</string>
+    <string name="chat_forward_to">Stuur aan... (%1$d)</string>
+    <string name="chat_forward_btn">Stuur aan</string>
+    <string name="chat_export_title">Voer klets uit</string>
+    <string name="chat_export_desc">Sal %1$d boodskappe uitvoer.</string>
+    <string name="chat_export_path">Die lêer sal in Download/MESA/Exports/ gestoor word</string>
+    <string name="chat_export_btn">Voer uit</string>
+    <string name="chat_export_success">Uitgevoer: %1$s</string>
+    <string name="chat_export_error">Kon nie uitvoer nie</string>
+    <string name="chat_mute_title">Skakel kennisgewings af</string>
+    <string name="chat_mute_1h">1 uur</string>
+    <string name="chat_mute_8h">8 uur</string>
+    <string name="chat_mute_1d">1 dag</string>
+    <string name="chat_mute_1w">1 week</string>
+    <string name="chat_mute_1m">1 maand</string>
+    <string name="chat_mute_always">Altyd</string>
+    <string name="chat_clear_title">Vee klets uit?</string>
+    <string name="chat_clear_desc">Alle boodskappe sal plaaslik verwyder word.</string>
+    <string name="chat_clear_btn">Vee uit</string>
+    <string name="chat_block_title">Blokkeer?</string>
+    <string name="chat_block_title_unblock">Ontblokkeer?</string>
+    <string name="chat_block_desc_short">Jy sal weer boodskappe kan ontvang.</string>
+    <string name="chat_block_desc_long">Die kontak sal nie aan jou kan skryf nie.</string>
+    <string name="chat_block_confirm_btn">Blokkeer</string>
+    <string name="chat_unblock_confirm_btn">Ontblokkeer</string>
+    <string name="chat_report_title">Rapporteer</string>
+    <string name="chat_report_desc">Die rapport sal na MESA-ondersteuning gestuur word. Ons sal die rekening nagaan.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Beledigings</string>
+    <string name="chat_report_reason_scam">Bedrog</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Ander</string>
+    <string name="chat_report_comment_hint">Kommentaar (opsioneel)</string>
+    <string name="chat_report_send">Stuur</string>
+    <string name="chat_report_success">Rapport gestuur</string>
+    <string name="chat_report_error">Kon nie die rapport stuur nie</string>
+    <string name="chat_search_hint">Soek</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Nog geen oproepe nie</string>
+    <string name="calls_nothing_found">Niks gevind nie</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Klank</string>
+    <string name="call_missed">Gemiste</string>
+    <string name="call_failed">Misluk</string>
+    <string name="call_declined">Afgekeur</string>
+    <string name="call_answered">Beantwoord</string>
+    <string name="call_back">Bel terug</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Bel...</string>
+    <string name="call_status_incoming">Inkomende oproep</string>
+    <string name="call_status_connecting">Verbind...</string>
+    <string name="call_status_declined">Afgekeur</string>
+    <string name="call_status_canceled">Gekanselleer</string>
+    <string name="call_status_missed">Gemiste</string>
+    <string name="call_status_ended">Beëindig · %1$s</string>
+    <string name="call_decline_btn">Weier</string>
+    <string name="call_answer_btn">Antwoord</string>
+    <string name="call_cancel_btn">Kanselleer</string>
+    <string name="call_end_btn">Beëindig</string>
+    <string name="call_unknown_user">Gebruiker</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profiel</string>
+    <string name="profile_more">Meer</string>
+    <string name="profile_online">aanlyn</string>
+    <string name="profile_last_seen_recently">laas gesien onlangs</string>
+    <string name="profile_last_seen_just_now">laas gesien nou net</string>
+    <string name="profile_last_seen_mins">laas gesien %1$d min gelede</string>
+    <string name="profile_last_seen_at">laas gesien om %1$s</string>
+    <string name="profile_call">Oproep</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Soek</string>
+    <string name="profile_media">Media, skakels en dokumente</string>
+    <string name="profile_notifications">Kennisgewings</string>
+    <string name="profile_no_common_groups">Geen gemeenskaplike groepe nie</string>
+    <string name="profile_create_group">Skep groep met kontak</string>
+    <string name="profile_add_to_groups">Voeg by groepe</string>
+    <string name="profile_add_favorites">Voeg by Gunstelinge</string>
+    <string name="profile_add_list">Voeg by lys</string>
+    <string name="profile_clear_chat">Vee klets uit</string>
+    <string name="profile_block_user">Blokkeer: %1$s</string>
+    <string name="profile_unblock_user">Ontblokkeer: %1$s</string>
+    <string name="profile_report_user">Rapporteer %1$s</string>
+    <string name="profile_clear_chat_confirm">Vee klets uit?</string>
+    <string name="profile_clear_chat_desc">Alle boodskappe in hierdie klets sal verwyder word.</string>
+    <string name="profile_clear_btn">Vee uit</string>
+    <string name="profile_unblock_confirm">Ontblokkeer kontak?</string>
+    <string name="profile_block_confirm">Blokkeer kontak?</string>
+    <string name="profile_unblock_desc">Jy sal weer boodskappe kan ontvang.</string>
+    <string name="profile_block_desc">Die kontak sal nie aan jou boodskappe kan stuur of jou kan bel nie.</string>
+    <string name="profile_unblock_btn">Ontblokkeer</string>
+    <string name="profile_block_btn">Blokkeer</string>
+    <string name="profile_report_title">Rapporteer</string>
+    <string name="profile_report_desc">Die rapport sal na MESA-ondersteuning gestuur word. Ons sal die rekening nagaan vir oortredings van reëls.</string>
+    <string name="profile_report_send">Stuur</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galery</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Lêer</string>
+    <string name="attach_location">Ligging</string>
+    <string name="attach_contact">Kontak</string>
+    <string name="attach_camera_toast">Kamera is beskikbaar via galery</string>
+    <string name="attach_sheet_gallery">Galery</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Lêer</string>
+    <string name="attach_sheet_location">Ligging</string>
+    <string name="attach_sheet_contact">Kontak</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Nog geen gemeenskappe nie</string>
+    <string name="comm_empty_subtitle">Skep ’n groep of kanaal via die boonste kieslys</string>
+    <string name="comm_nothing_found">Niks gevind nie</string>
+    <string name="comm_members_count">%1$d lede</string>
+    <string name="comm_subscribers_count">%1$d intekenare</string>
+    <string name="comm_info">Inligting</string>
+    <string name="comm_admin_only">Slegs administrateurs kan plaas</string>
+    <string name="comm_selected_only">Slegs gekose lede kan skryf</string>
+    <string name="newchat_title">Kies</string>
+    <string name="newchat_contacts_count">%1$d kontakte</string>
+    <string name="newchat_new_contact">Nuwe kontak</string>
+    <string name="newchat_new_community">Nuwe gemeenskap</string>
+    <string name="newchat_invite">Nooi vriend</string>
+    <string name="newchat_mesa_contacts">Kontakte in MESA</string>
+    <string name="newchat_no_mesa_contacts">Nog geen MESA-kontakte nie</string>
+    <string name="newchat_all_contacts">Alle kontakte</string>
+    <string name="newchat_all_in_mesa">Alle kontakte is reeds in MESA</string>
+    <string name="newchat_invite_btn">Nooi</string>
+    <string name="newchat_qr_invalid">Dit is nie ’n MESA QR-kode nie</string>
+    <string name="newchat_qr_added">Kontak bygevoeg</string>
+    <string name="newchat_qr_exists">Kontak bestaan reeds</string>
+    <string name="newchat_share_error">Kon nie deel nie</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Voorkoms</string>
+    <string name="appearance_wallpaper">Klets-agtergrond</string>
+    <string name="appearance_wallpaper_desc">Agtergrond in die boodskaparea</string>
+    <string name="appearance_theme">App-tema</string>
+    <string name="appearance_selected_theme">Gekose tema: %1$s</string>
+    <string name="appearance_preview">Voorskou</string>
+    <string name="appearance_settings">Instellings</string>
+    <string name="appearance_use_bg">Gebruik agtergrond</string>
+    <string name="appearance_pick_gallery">Kies uit galery</string>
+    <string name="appearance_reset_bg">Herstel agtergrond</string>
+    <string name="appearance_reset_bg_desc">Keer terug na tema-kleur</string>
+    <string name="appearance_use_bg_desc">Wys in die boodskaparea</string>
+    <string name="appearance_pick_first">Kies eers ’n agtergrond</string>
+    <string name="appearance_custom_img">Pasgemaakte beeld</string>
+    <string name="appearance_wallpaper_set">Agtergrond gestel</string>
+    <string name="appearance_preview_msg">Hoe die klets sal lyk</string>
+    <string name="appearance_sent_msg">Puik!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Berging</string>
+    <string name="data_mgmt">Bestuur berging</string>
+    <string name="data_clear_cache">Vee kas uit</string>
+    <string name="data_app_settings">App-instellings</string>
+    <string name="data_app_settings_desc">Toestemmings, battery, geheue (stelselkieslys)</string>
+    <string name="data_auto_download">Outo-laai media af</string>
+    <string name="data_auto_desc">Alles wat gemerk is, sal outomaties na die app-kas afgelaai word. StemBoodskappe word altyd afgelaai.</string>
+    <string name="data_mobile">Mobiele data</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Geen</string>
+    <string name="data_clear_cache_confirm">Vee kas uit?</string>
+    <string name="data_clear_cache_desc">Sal %1$s vrymaak. Dit sal nie boodskappe of medialêers verwyder nie.</string>
+    <string name="data_clear_btn">Vee uit</string>
+    <string name="data_occupied">deur app gebruik</string>
+    <string name="data_by_category">Volgens kategorie</string>
+    <string name="data_clear_all">Vee kas en tydelike data uit</string>
+    <string name="data_clear_category_confirm">Vee uit?</string>
+    <string name="data_clear_category_desc">Inhoud van “%1$s” (%2$s) sal verwyder word. Hierdie aksie kan nie ongedaan gemaak word nie.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Hulp en terugvoer</string>
+    <string name="help_center">Hulpsentrum</string>
+    <string name="help_center_desc">Hulp, terugvoer, kontak ons</string>
+    <string name="help_terms">Voorwaardes en Privaatheidbeleid</string>
+    <string name="help_report">Rapporteer kanale</string>
+    <string name="help_about">Oor die app</string>
+    <string name="help_faq">Gereelde vrae</string>
+    <string name="help_feedback">Stuur terugvoer</string>
+    <string name="help_feedback_desc">Vertel ons wat jy like of wat verbeter moet word. Ons lees elke boodskap.</string>
+    <string name="help_contact_hint">Kontak (e-pos of foon, opsioneel)</string>
+    <string name="help_message_hint">Boodskap</string>
+    <string name="help_message_placeholder">Beskryf die probleem of voorstel...</string>
+    <string name="help_send_btn">Stuur</string>
+    <string name="help_thanks">✓ Dankie! Jou terugvoer is gestuur.</string>
+    <string name="help_contact_direct">Kontak direk</string>
+    <string name="help_support_email">Ondersteuning-e-pos</string>
+    <string name="help_version">Weergawe %1$s</string>
+    <string name="help_developed">Ontwikkel by SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Voer ’n boodskap in</string>
+    <string name="help_session_err">Sessie het verval. Teken weer in.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Kennisgewings</string>
+    <string name="notif_enable">Kennisgewings</string>
+    <string name="notif_enable_desc">Wys kennisgewings vir nuwe boodskappe</string>
+    <string name="notif_sound">Klank</string>
+    <string name="notif_sound_desc">Speel klank by nuwe boodskap</string>
+    <string name="notif_sound_pick">Kennisgewingklank</string>
+    <string name="notif_vibe">Vibrasie</string>
+    <string name="notif_vibe_desc">Vibreer by nuwe boodskap</string>
+    <string name="notif_preview">Wys teks</string>
+    <string name="notif_preview_desc">Wys boodskapteks in kennisgewing</string>
+    <string name="notif_calls">Oproepe</string>
+    <string name="notif_ringtone">Luitoon</string>
+    <string name="notif_vibe_on">Aan</string>
+    <string name="notif_vibe_off">Af</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privaatheid</string>
+    <string name="privacy_who_sees">Wie kan my persoonlike inligting sien</string>
+    <string name="privacy_last_seen">Laas gesien en aanlyn-status</string>
+    <string name="privacy_profile_photo">Profielfoto</string>
+    <string name="privacy_info">Inligting</string>
+    <string name="privacy_links">Skakels</string>
+    <string name="privacy_read_receipts">Leesbewyse</string>
+    <string name="privacy_read_receipts_desc">As jy leesbewyse afskakel, sal jy nie hierdie bewyse kan stuur en ontvang nie. Hierdie kennisgewing kan nie vir groepkletse afgeskakel word nie.</string>
+    <string name="privacy_calls">Oproepe</string>
+    <string name="privacy_calls_desc">Demp onbekende nommers</string>
+    <string name="privacy_contacts">Kontakte</string>
+    <string name="privacy_contacts_desc">Geblokkeerde rekeninge, MESA-kontakte</string>
+    <string name="privacy_everyone">Almal</string>
+    <string name="privacy_my_contacts">My kontakte</string>
+    <string name="privacy_nobody">Niemand</string>
+    <string name="privacy_mute_unknown">Demp onbekende nommers</string>
+    <string name="privacy_mute_unknown_desc">Klank vir oproepe van onbekende nommers sal gedemp word. Hulle sal steeds in die Oproepe-oortjie en kennisgewings verskyn.</string>
+    <string name="privacy_blocked_title">Geblokkeerde kontakte</string>
+    <string name="privacy_blocked_empty">Geen kontakte in die blokkeerlys nie</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Gereelde kontakte</string>
+    <string name="updates_active_comms">Aktiewe gemeenskappe</string>
+    <string name="updates_msg_count">%1$d boodskappe</string>
+    <string name="updates_empty">Onlangse kontakte sal hier verskyn</string>
+    <string name="updates_no_found">Niks gevind nie</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Stuur aan...</string>
+    <string name="forward_title_count">Stuur aan... (%1$d)</string>
+    <string name="forward_btn">Stuur aan</string>
+    <string name="forward_not_found">Niks gevind nie</string>
+    <string name="forward_community">Gemeenskap</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Beeld</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Lêer</string>
+    <string name="media_error">Kon nie die lêer laai nie</string>
+    <string name="media_retry">Probeer weer</string>
+    <string name="media_open">Open</string>
+    <string name="media_open_error">Kon nie die lêer open nie</string>
+    <string name="media_no_media">Nog geen media nie</string>
+    <string name="media_no_media_desc">Foto’s, video’s, skakels en dokumente sal hier verskyn</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Stuur na MESA</string>
+    <string name="share_sent">Gestuur</string>
+    <string name="share_error">Fout: %1$s</string>
+    <string name="share_no_chats">Geen kletse om aan te stuur nie</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Nuwe groep</string>
+    <string name="create_new_channel">Nuwe kanaal</string>
+    <string name="create_type">Tipe</string>
+    <string name="create_group">Groep</string>
+    <string name="create_channel">Kanaal</string>
+    <string name="create_title">Naam *</string>
+    <string name="create_desc">Beskrywing (opsioneel)</string>
+    <string name="create_visibility">Lidmaatsigbaarheid</string>
+    <string name="create_visibility_list">Ledelys</string>
+    <string name="create_open">Oop</string>
+    <string name="create_closed">Geslote</string>
+    <string name="create_write">Wie kan skryf</string>
+    <string name="create_write_perm">Toestemming</string>
+    <string name="create_all">Alle lede</string>
+    <string name="create_admins">Slegs administrateurs</string>
+    <string name="create_selected">Gekose lede</string>
+    <string name="create_members">Lede (%1$d)</string>
+    <string name="create_subscribers">Intekenare (%1$d)</string>
+    <string name="create_no_contacts">Geen kontakte gevind nie</string>
+    <string name="create_btn">Skep</string>
+    <string name="create_error">Fout by skep</string>
+    <string name="create_choose_photo">Kies foto</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kanaal</string>
+    <string name="comm_detail_group">Groep</string>
+    <string name="comm_detail_edit">Wysig</string>
+    <string name="comm_detail_open_chat">Open klets</string>
+    <string name="comm_detail_open_channel">Open kanaal</string>
+    <string name="comm_detail_can_write">Jy kan skryf</string>
+    <string name="comm_detail_admins_only">Slegs administrateurs kan skryf</string>
+    <string name="comm_detail_write_perm">Wie kan skryf</string>
+    <string name="comm_detail_visibility">Lidmaatsigbaarheid</string>
+    <string name="comm_detail_members">Lede</string>
+    <string name="comm_detail_members_hidden">Ledelys is verborge</string>
+    <string name="comm_detail_add_members">Voeg lede by</string>
+    <string name="comm_detail_add_subscribers">Voeg intekenare by</string>
+    <string name="comm_detail_remove">Verwyder</string>
+    <string name="comm_detail_delete">Verwyder gemeenskap</string>
+    <string name="comm_detail_leave">Verlaat gemeenskap</string>
+    <string name="comm_detail_delete_confirm">Verwyder gemeenskap?</string>
+    <string name="comm_detail_delete_desc">Alle boodskappe en lede sal verwyder word. Hierdie aksie kan nie ongedaan gemaak word nie.</string>
+    <string name="comm_detail_leave_confirm">Verlaat gemeenskap?</string>
+    <string name="comm_detail_leave_desc">Jy sal nie meer die boodskappe van hierdie gemeenskap kan sien nie.</string>
+    <string name="comm_detail_leave_btn">Verlaat</string>
+    <string name="comm_detail_role_owner">Eienaar</string>
+    <string name="comm_detail_role_admin">Administrateur</string>
+    <string name="comm_detail_role_member">Lid</string>
+    <string name="comm_detail_role_subscriber">Intekenaar</string>
+    <string name="comm_detail_verification">Verifikasie</string>
+    <string name="comm_detail_verified">Amptelike kanaal</string>
+    <string name="comm_detail_req_ver">Versoek amptelike status</string>
+    <string name="comm_detail_ver_pending">Onder hersiening</string>
+    <string name="comm_detail_ver_rejected">Afgekeur — tik om weer in te dien</string>
+    <string name="comm_detail_ver_confirmed">Bevestig</string>
+    <string name="comm_detail_edit_title">Wysig</string>
+    <string name="comm_detail_edit_name">Naam</string>
+    <string name="comm_detail_edit_desc_hint">Beskrywing</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Gunstelinge</string>
+    <string name="favorites_empty">Nog geen gunstelinge nie</string>
+    <string name="favorites_person">Kontak</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Lyste</string>
+    <string name="lists_empty">Lys is leeg</string>
+    <string name="lists_empty_desc">Voeg kletse en gemeenskappe by hierdie lys</string>
+    <string name="lists_items_count">%1$d items</string>
+    <string name="lists_add_to">Voeg by lys</string>
+    <string name="lists_no_custom">Jy het nog geen pasgemaakte lyste nie.\nSkep ’n lys in Instellings → Lyste.</string>
+    <string name="lists_select_lists">Kies lyste</string>
+    <string name="lists_edit">Wysig</string>
+    <string name="lists_list_filter_desc">Enige lys wat jy skep, word ’n filter bo-aan die “Kletse”-oortjie.</string>
+    <string name="lists_create_custom">Skep pasgemaakte lys</string>
+    <string name="lists_your_lists">Jou lyste</string>
+    <string name="lists_available_presets">Beskikbare voorafinstellings</string>
+    <string name="lists_preset_desc">As jy een van die voorafinstellingslyste verwyder, soos “Ongelees” of “Groepe”, sal dit hier beskikbaar wees.</string>
+    <string name="lists_click_to_restore">Tik om lys te herstel</string>
+    <string name="lists_new_list">Nuwe lys</string>
+    <string name="lists_enter_name_desc">Voer die lysnaam in. Byvoorbeeld: “Werk”, “Familie”, “Vriende”.</string>
+    <string name="lists_name">Naam</string>
+    <string name="lists_too_short">Naam te kort</string>
+    <string name="lists_create_btn">Skep</string>
+    <string name="lists_preset">Voorafinstelling</string>
+    <string name="lists_empty_subtitle">Lys is leeg</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">My QR-kode</string>
+    <string name="qr_show_to_add">Wys hierdie QR-kode sodat jy by MESA gevoeg kan word</string>
+    <string name="qr_failed">Kon nie QR skep nie</string>
+    <string name="qr_name">Naam</string>
+    <string name="qr_phone">Foon</string>
+    <string name="qr_email">E-pos</string>
+    <string name="qr_not_specified">Nie gespesifiseer nie</string>
+    <string name="qr_code_desc">QR-kode</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Bedieneradres</string>
+    <string name="login_username">Gebruikernaam</string>
+    <string name="login_password">Wagwoord</string>
+    <string name="login_btn">Teken in</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifikasie</string>
+    <string name="verify_req_title">Verifikasieversoek</string>
+    <string name="verify_req_desc">Vul die vorm in en heg dokumente aan wat die reg op amptelike status “%1$s” bevestig.</string>
+    <string name="verify_contact">Kontak vir skakeling</string>
+    <string name="verify_contact_hint">Foon of e-pos</string>
+    <string name="verify_reason">Rede vir verifikasie</string>
+    <string name="verify_reason_hint">Beskryf waarom jou kanaal/gemeenskap geverifieer moet word</string>
+    <string name="verify_docs">Dokumente (tot %1$d, tot %2$s elk)</string>
+    <string name="verify_attach">Heg dokument aan</string>
+    <string name="verify_submit">Stuur versoek</string>
+    <string name="verify_pending_title">Versoek word hersien</string>
+    <string name="verify_pending_desc">Ons sal die dokumente nagaan en so gou moontlik terugvoer gee.</string>
+    <string name="verify_docs_attached">Dokumente aangeheg: %1$d</string>
+    <string name="verify_approved_title">Gemeenskap is geverifieer</string>
+    <string name="verify_approved_desc">Baie geluk! Jou kanaal/gemeenskap het amptelike status ontvang.</string>
+    <string name="verify_rejected_title">Versoek is afgekeur</string>
+    <string name="verify_rejected_desc">Die versoek is afgekeur. Gaan die dokumente na en probeer weer.</string>
+    <string name="verify_resubmit">Dien weer in</string>
+    <string name="verify_contact_err">Verskaf ’n kontak</string>
+    <string name="verify_reason_err">Beskryf die rede vir verifikasie</string>
+    <string name="verify_submit_err">Kon nie die versoek stuur nie</string>
+    <string name="verify_docs_err">Versoek gestuur, maar %1$d dokument(e) is nie opgelaai nie</string>
+    <string name="verify_submit_ok">Versoek gestuur</string>
+    <string name="verify_file_too_large">%1$s: groter as %2$s</string>
+
+    <string name="btn_cancel">Kanselleer</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Verwyder</string>
+    <string name="qr_scan_title">Skandeer QR-kode</string>
+    <string name="qr_scan_hint">Rig op ’n MESA QR-kode</string>
+    <string name="qr_scan_frame">Plaas die QR-kode in die kamera-raam</string>
+    <string name="about_terms">Gebruiksvoorwaardes</string>
+    <string name="about_pd">Persoonlike data-beleid</string>
+    <string name="about_privacy">Privaatheidbeleid</string>
+
+    <!-- Opdaterings en foute -->
+    <string name="update_dialog_title">Opdatering beskikbaar</string>
+    <string name="update_dialog_message">’n Nuwe weergawe van die app is beskikbaar: %1$s\n\nOns beveel aan om op te dateer vir stabiele werking.</string>
+    <string name="update_dialog_downloading">Laai af: %1$d%%</string>
+    <string name="update_dialog_btn_update">Laai af en installeer</string>
+    <string name="update_dialog_btn_later">Later</string>
+    <string name="crash_dialog_title">App-fout</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_desc">Verander app-taal</string>
+</resources>

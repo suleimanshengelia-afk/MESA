@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Cealaigh</string>
+    <string name="common_delete">Scrios</string>
+    <string name="common_close">Dún</string>
+    <string name="common_search">Cuardaigh</string>
+    <string name="common_yesterday">Inné</string>
+    <string name="common_today">Inniu</string>
+    <string name="common_no_messages">Gan teachtaireachtaí</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Sábháil</string>
+    <string name="common_error">Earráid</string>
+    <string name="common_loading">Á lódáil...</string>
+    <string name="common_back">Ar ais</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Logáil isteach ar chuntas</string>
+    <string name="auth_register_subtitle">Cruthaigh cuntas</string>
+    <string name="auth_forgot_subtitle">Aisghabháil pasfhocail</string>
+    <string name="auth_tab_phone">Fón</string>
+    <string name="auth_tab_email">Ríomhphost</string>
+    <string name="auth_first_name">Céadainm</string>
+    <string name="auth_last_name">Sloinne</string>
+    <string name="auth_password">Pasfhocal (íosmhéid %1$d carachtar)</string>
+    <string name="auth_new_password">Pasfhocal nua (íosmhéid %1$d carachtar)</string>
+    <string name="auth_phone_number">Uimhir theileafóin</string>
+    <string name="auth_reset_phone">Uimhir le haghaidh athshocraithe</string>
+    <string name="auth_login_btn">Logáil isteach</string>
+    <string name="auth_register_btn">Cláraigh</string>
+    <string name="auth_get_code_btn">Faigh cód</string>
+    <string name="auth_change_pass_btn">Athraigh pasfhocal</string>
+    <string name="auth_or">nó</string>
+    <string name="auth_google_login">Logáil isteach le Google</string>
+    <string name="auth_google_register">Cláraigh le Google</string>
+    <string name="auth_forgot_pass">Dearmad ar phasfhocal?</string>
+    <string name="auth_no_account">Gan chuntas? Cláraigh</string>
+    <string name="auth_have_account">Tá cuntas agat cheana? Logáil isteach</string>
+    <string name="auth_back_to_login">Ar ais chuig logáil isteach</string>
+    <string name="auth_terms_text">Aontaím leis na </string>
+    <string name="auth_terms_link">téarmaí úsáide</string>
+    <string name="auth_privacy_link">polasaí príobháideachais</string>
+    <string name="auth_and">agus an </string>
+    <string name="auth_pd_link">polasaí sonraí pearsanta</string>
+    <string name="auth_legal_info">Faisnéis dhlíthiúil</string>
+    <string name="auth_terms_short">Téarmaí</string>
+    <string name="auth_pd_short">Sonraí pears.</string>
+    <string name="auth_privacy_short">Príobháideachas</string>
+    <string name="select_country">Roghnaigh tír</string>
+    <string name="search">Cuardaigh...</string>
+    <string name="close">Dún</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Socruithe</string>
+    <string name="settings_account">Cuntas</string>
+    <string name="settings_account_desc">Slándáil, athraigh uimhir</string>
+    <string name="settings_privacy">Príobháideachas</string>
+    <string name="settings_privacy_desc">Cuntais faoi bhloc, teachtaireachtaí ag imeacht</string>
+    <string name="settings_lists">Liostaí</string>
+    <string name="settings_lists_desc">Bainistigh teagmhálacha agus grúpaí</string>
+    <string name="settings_appearance">Cuma</string>
+    <string name="settings_appearance_desc">Téama comhrá, deilbhín aipe</string>
+    <string name="settings_notifications">Fógraí</string>
+    <string name="settings_notifications_desc">Fuaimeanna teachtaireachtaí, grúpaí agus glao</string>
+    <string name="settings_data">Sonraí agus stóráil</string>
+    <string name="settings_data_desc">Úsáid líonra, íoslódáil uathoibríoch</string>
+    <string name="settings_help">Cabhair agus aiseolas</string>
+    <string name="settings_help_desc">Ionad cabhrach, déan teagmháil linn</string>
+    <string name="settings_version">Leagan %1$s</string>
+    <string name="settings_user_fallback">Úsáideoir MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Roinn cuntas</string>
+    <string name="acc_email">Ríomhphost</string>
+    <string name="acc_name">Ainm agus sloinne</string>
+    <string name="acc_phone">Athraigh uimhir theileafóin</string>
+    <string name="acc_delete">Scrios cuntas</string>
+    <string name="acc_logout">Logáil amach</string>
+    <string name="acc_logout_confirm">An bhfuil tú cinnte gur mhaith leat logáil amach? Beidh ort d\'uimhir theileafóin agus do phasfhocal a chur isteach arís chun logáil isteach.</string>
+    <string name="acc_logout_btn">Logáil amach</string>
+    <string name="btn_save">Sábháil</string>
+    <string name="session_expired">Seisiún caite</string>
+    <string name="error_occurred">Earráid</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Comhráite</string>
+    <string name="tab_updates">Nuashonruithe</string>
+    <string name="tab_communities">Pobail</string>
+    <string name="tab_calls">Glaonna</string>
+    <string name="menu_new_group">Grúpa nua</string>
+    <string name="menu_new_channel">Cainéal nua</string>
+    <string name="menu_favorites">Ceanáin</string>
+    <string name="menu_read_all">Marcáil go léir mar léite</string>
+    <string name="menu_settings">Socruithe</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Níl aon chomhráite fós</string>
+    <string name="chats_empty_subtitle">Tapáil \"+\" le tosú</string>
+    <string name="chats_nothing_found">Ní bhfuarthas aon rud</string>
+    <string name="chat_mark_read">Marcáil mar léite</string>
+    <string name="chat_delete">Scrios comhrá</string>
+    <string name="chat_block">Blocáil</string>
+    <string name="chat_info">Eolas</string>
+    <string name="chat_delete_confirm">Scrios an comhrá?</string>
+    <string name="chat_delete_desc">Scriosfar an comhrá ón ngléas seo agus ón bhfreastalaí.</string>
+    <string name="chat_block_confirm">Blocáil?</string>
+    <string name="chat_block_desc">Ní bheidh an teagmhálaí in ann scríobh chugat, glao a chur ort nó do stádas ar líne a fheiceáil.</string>
+    <string name="chat_media_voice">🎤 Teachtaireacht ghutha</string>
+    <string name="chat_media_image">🖼 Íomhá</string>
+    <string name="chat_media_video">🎥 Físeán</string>
+    <string name="chat_media_doc">📎 Doiciméad</string>
+    <string name="chat_media_location">📍 Suíomh</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">ag cló...</string>
+    <string name="chat_online">ar líne</string>
+    <string name="chat_connecting">ag nascadh...</string>
+    <string name="chat_profile">Próifíl</string>
+    <string name="chat_media_menu">Meáin</string>
+    <string name="chat_mute">Balbhaigh</string>
+    <string name="chat_unmute">Díbhalbhaigh</string>
+    <string name="chat_more">Tuilleadh</string>
+    <string name="chat_export">Easpórtáil comhrá</string>
+    <string name="chat_report">Tuairiscigh</string>
+    <string name="chat_block_btn">Blocáil</string>
+    <string name="chat_unblock_btn">Díbhlocáil</string>
+    <string name="chat_clear">Glan comhrá</string>
+    <string name="chat_add_list">Cuir le liosta</string>
+    <string name="chat_loading">Á lódáil...</string>
+    <string name="chat_no_messages">Gan teachtaireachtaí</string>
+    <string name="chat_cancel_recording">← Cealaigh</string>
+    <string name="chat_sending">Á sheoladh...</string>
+    <string name="chat_message_hint">Teachtaireacht...</string>
+    <string name="chat_uploading_files">Ag uaslódáil comhad...</string>
+    <string name="chat_blocked_msg">Tá an teagmhálaí seo blocáilte agat</string>
+    <string name="msg_deleted">Teachtaireacht scriosta</string>
+    <string name="msg_edited">curtha in eagar</string>
+    <string name="msg_forwarded">Curtha ar aghaidh ó %1$s</string>
+    <string name="msg_play">Seinn</string>
+    <string name="msg_pause">Sos</string>
+    <string name="msg_file">Comhad</string>
+    <string name="msg_location">Mo shuíomh</string>
+    <string name="msg_saved_to">Sábháilte: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Theip ar shábháil an chomhaid</string>
+    <string name="msg_forwarded_to">Curtha ar aghaidh chuig %1$d comhrá</string>
+    <string name="chat_select_all">Roghnaigh go léir</string>
+    <string name="chat_edit_msg">Cuir teachtaireacht in eagar</string>
+    <string name="chat_delete_msg">Scrios teachtaireachtaí?</string>
+    <string name="chat_delete_msg_desc">Scriosfar: %1$d. Ní féidir an gníomh seo a chealú.</string>
+    <string name="chat_forward">Cuir ar aghaidh</string>
+    <string name="chat_forward_to">Cuir ar aghaidh chuig... (%1$d)</string>
+    <string name="chat_forward_btn">Cuir ar aghaidh</string>
+    <string name="chat_export_title">Easpórtáil comhrá</string>
+    <string name="chat_export_desc">Easpórtálfar %1$d teachtaireacht.</string>
+    <string name="chat_export_path">Sábháilfear an comhad i Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Easpórtáil</string>
+    <string name="chat_export_success">Easpórtáilte: %1$s</string>
+    <string name="chat_export_error">Theip ar an easpórtáil</string>
+    <string name="chat_mute_title">Balbhaigh fógraí</string>
+    <string name="chat_mute_1h">1 uair an chloig</string>
+    <string name="chat_mute_8h">8 n-uaire an chloig</string>
+    <string name="chat_mute_1d">1 lá</string>
+    <string name="chat_mute_1w">1 seachtain</string>
+    <string name="chat_mute_1m">1 mhí</string>
+    <string name="chat_mute_always">I gcónaí</string>
+    <string name="chat_clear_title">Glan an comhrá?</string>
+    <string name="chat_clear_desc">Scriosfar gach teachtaireacht go háitiúil.</string>
+    <string name="chat_clear_btn">Glan</string>
+    <string name="chat_block_title">Blocáil?</string>
+    <string name="chat_block_title_unblock">Díbhlocáil?</string>
+    <string name="chat_block_desc_short">Beidh tú in ann teachtaireachtaí a fháil arís.</string>
+    <string name="chat_block_desc_long">Ní bheidh an teagmhálaí in ann scríobh chugat.</string>
+    <string name="chat_block_confirm_btn">Blocáil</string>
+    <string name="chat_unblock_confirm_btn">Díbhlocáil</string>
+    <string name="chat_report_title">Tuairiscigh</string>
+    <string name="chat_report_desc">Seolfar an tuairisc chuig tacaíocht MESA.</string>
+    <string name="chat_report_reason_spam">Turscar</string>
+    <string name="chat_report_reason_abuse">Mí-úsáid</string>
+    <string name="chat_report_reason_scam">Scamall</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Eile</string>
+    <string name="chat_report_comment_hint">Trácht (roghnach)</string>
+    <string name="chat_report_send">Seol</string>
+    <string name="chat_report_success">Tuairisc seolta</string>
+    <string name="chat_report_error">Theip ar sheoladh na tuairisce</string>
+    <string name="chat_search_hint">Cuardaigh</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Níl aon ghlaonna fós</string>
+    <string name="calls_nothing_found">Ní bhfuarthas aon rud</string>
+    <string name="call_video_prefix">Físeán</string>
+    <string name="call_audio_prefix">Fuaim</string>
+    <string name="call_missed">Caillte</string>
+    <string name="call_failed">Theip</string>
+    <string name="call_declined">Diúltaithe</string>
+    <string name="call_answered">Freagraíodh</string>
+    <string name="call_back">Glaoigh</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Ag glaoch...</string>
+    <string name="call_status_incoming">Glao isteach</string>
+    <string name="call_status_connecting">Ag nascadh...</string>
+    <string name="call_status_declined">Diúltaithe</string>
+    <string name="call_status_canceled">Cealaithe</string>
+    <string name="call_status_missed">Caillte</string>
+    <string name="call_status_ended">Críochnaithe · %1$s</string>
+    <string name="call_decline_btn">Diúltaigh</string>
+    <string name="call_answer_btn">Freagair</string>
+    <string name="call_cancel_btn">Cealaigh</string>
+    <string name="call_end_btn">Críochnaigh</string>
+    <string name="call_unknown_user">Úsáideoir</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Próifíl</string>
+    <string name="profile_more">Tuilleadh</string>
+    <string name="profile_online">ar líne</string>
+    <string name="profile_last_seen_recently">chonacthas le déanaí</string>
+    <string name="profile_last_seen_just_now">chonacthas anois díreach</string>
+    <string name="profile_last_seen_mins">chonacthas %1$d nóim ó shin</string>
+    <string name="profile_last_seen_at">chonacthas ag %1$s</string>
+    <string name="profile_call">Glaoigh</string>
+    <string name="profile_video">Físeán</string>
+    <string name="profile_search">Cuardaigh</string>
+    <string name="profile_media">Meáin, naisc agus doiciméid</string>
+    <string name="profile_notifications">Fógraí</string>
+    <string name="profile_no_common_groups">Gan ghrúpaí comónta</string>
+    <string name="profile_create_group">Cruthaigh grúpa leis an teagmhálaí</string>
+    <string name="profile_add_to_groups">Cuir le grúpaí</string>
+    <string name="profile_add_favorites">Cuir le Ceanáin</string>
+    <string name="profile_add_list">Cuir le liosta</string>
+    <string name="profile_clear_chat">Glan comhrá</string>
+    <string name="profile_block_user">Blocáil: %1$s</string>
+    <string name="profile_unblock_user">Díbhlocáil: %1$s</string>
+    <string name="profile_report_user">Tuairiscigh %1$s</string>
+    <string name="profile_clear_chat_confirm">Glan an comhrá?</string>
+    <string name="profile_clear_chat_desc">Scriosfar gach teachtaireacht sa chomhrá seo.</string>
+    <string name="profile_clear_btn">Glan</string>
+    <string name="profile_unblock_confirm">Díbhlocáil an teagmhálaí?</string>
+    <string name="profile_block_confirm">Blocáil an teagmhálaí?</string>
+    <string name="profile_unblock_desc">Beidh tú in ann teachtaireachtaí a fháil arís.</string>
+    <string name="profile_block_desc">Ní bheidh an teagmhálaí in ann teachtaireachtaí a sheoladh chugat nó glaoch a chur ort.</string>
+    <string name="profile_unblock_btn">Díbhocáil</string>
+    <string name="profile_block_btn">Blocáil</string>
+    <string name="profile_report_title">Tuairiscigh</string>
+    <string name="profile_report_desc">Seolfar an tuairisc chuig tacaíocht MESA.</string>
+    <string name="profile_report_send">Seol</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Gailearaí</string>
+    <string name="attach_camera">Ceamara</string>
+    <string name="attach_video">Físeán</string>
+    <string name="attach_file">Comhad</string>
+    <string name="attach_location">Suíomh</string>
+    <string name="attach_contact">Teagmhálaí</string>
+    <string name="attach_camera_toast">Tá an ceamara ar fáil tríd an ngailearaí</string>
+    <string name="attach_sheet_gallery">Gailearaí</string>
+    <string name="attach_sheet_camera">Ceamara</string>
+    <string name="attach_sheet_video">Físeán</string>
+    <string name="attach_sheet_file">Comhad</string>
+    <string name="attach_sheet_location">Suíomh</string>
+    <string name="attach_sheet_contact">Teagmhálaí</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Níl aon phobail fós</string>
+    <string name="comm_empty_subtitle">Cruthaigh grúpa nó cainéal ón roghchlár</string>
+    <string name="comm_nothing_found">Ní bhfuarthas aon rud</string>
+    <string name="comm_members_count">%1$d ball</string>
+    <string name="comm_subscribers_count">%1$d síntiúsóir</string>
+    <string name="comm_info">Eolas</string>
+    <string name="comm_admin_only">Ní féidir ach le riarthóirí postáil</string>
+    <string name="comm_selected_only">Ní féidir ach le baill roghnaithe scríobh</string>
+    <string name="newchat_title">Roghnaigh</string>
+    <string name="newchat_contacts_count">%1$d teagmhálaí</string>
+    <string name="newchat_new_contact">Teagmhálaí nua</string>
+    <string name="newchat_new_community">Pobal nua</string>
+    <string name="newchat_invite">Tabhair cuireadh do chara</string>
+    <string name="newchat_mesa_contacts">Teagmhálacha ar MESA</string>
+    <string name="newchat_no_mesa_contacts">Níl aon teagmhálacha MESA fós</string>
+    <string name="newchat_all_contacts">Gach teagmhálaí</string>
+    <string name="newchat_all_in_mesa">Tá gach teagmhálaí ar MESA cheana féin</string>
+    <string name="newchat_invite_btn">Tabhair cuireadh</string>
+    <string name="newchat_qr_invalid">Ní cód QR MESA é seo</string>
+    <string name="newchat_qr_added">Teagmhálaí curtha leis</string>
+    <string name="newchat_qr_exists">Tá an teagmhálaí ann cheana féin</string>
+    <string name="newchat_share_error">Theip ar an roinnt</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Cuma</string>
+    <string name="appearance_wallpaper">Cúlbhrat comhrá</string>
+    <string name="appearance_wallpaper_desc">Cúlra i limistéar na dteachtaireachtaí</string>
+    <string name="appearance_theme">Téama aipe</string>
+    <string name="appearance_selected_theme">Téama roghnaithe: %1$s</string>
+    <string name="appearance_preview">Réamhamharc</string>
+    <string name="appearance_settings">Socruithe</string>
+    <string name="appearance_use_bg">Úsáid cúlbhrat</string>
+    <string name="appearance_pick_gallery">Roghnaigh ón ngailearaí</string>
+    <string name="appearance_reset_bg">Athshocraigh cúlbhrat</string>
+    <string name="appearance_reset_bg_desc">Fill ar dhath an téama</string>
+    <string name="appearance_use_bg_desc">Taispeáin i limistéar na dteachtaireachtaí</string>
+    <string name="appearance_pick_first">Roghnaigh cúlbhrat ar dtús</string>
+    <string name="appearance_custom_img">Íomhá saincheaptha</string>
+    <string name="appearance_wallpaper_set">Cúlbhrat socraithe</string>
+    <string name="appearance_preview_msg">Seo mar a bheidh an comhrá</string>
+    <string name="appearance_sent_msg">Iontach!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Stóráil</string>
+    <string name="data_mgmt">Bainistigh stóráil</string>
+    <string name="data_clear_cache">Glan taisce</string>
+    <string name="data_app_settings">Socruithe aipe</string>
+    <string name="data_app_settings_desc">Ceadanna, ceallraí, cuimhne</string>
+    <string name="data_auto_download">Íoslódáil uathoibríoch</string>
+    <string name="data_auto_desc">Íoslódálfar gach rud a bhfuil tic curtha leis. Íoslódáiltear teachtaireachtaí gutha i gcónaí.</string>
+    <string name="data_mobile">Sonraí móibíleacha</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Fánaíocht</string>
+    <string name="data_none">Ceann ar bith</string>
+    <string name="data_clear_cache_confirm">Glan an taisce?</string>
+    <string name="data_clear_cache_desc">Saorfaidh sé %1$s. Ní scriosfar teachtaireachtaí ná comhaid meán.</string>
+    <string name="data_clear_btn">Glan</string>
+    <string name="data_occupied">úsáidte ag an aip</string>
+    <string name="data_by_category">De réir catagóire</string>
+    <string name="data_clear_all">Glan taisce agus sonraí sealadacha</string>
+    <string name="data_clear_category_confirm">Glan?</string>
+    <string name="data_clear_category_desc">Scriosfar ábhar \"%1$s\" (%2$s).</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Cabhair agus aiseolas</string>
+    <string name="help_center">Ionad cabhrach</string>
+    <string name="help_center_desc">Cabhair, aiseolas, déan teagmháil linn</string>
+    <string name="help_terms">Téarmaí agus Príobháideachas</string>
+    <string name="help_report">Tuairiscigh cainéil</string>
+    <string name="help_about">Maidir leis an aip</string>
+    <string name="help_faq">Ceisteanna coitianta</string>
+    <string name="help_feedback">Seol aiseolas</string>
+    <string name="help_feedback_desc">Inis dúinn cad a thaitníonn leat nó cad ba cheart a fheabhsú.</string>
+    <string name="help_contact_hint">Teagmhálaí (ríomhphost nó fón)</string>
+    <string name="help_message_hint">Teachtaireacht</string>
+    <string name="help_message_placeholder">Déan cur síos ar an bhfadhb...</string>
+    <string name="help_send_btn">Seol</string>
+    <string name="help_thanks">✓ Go raibh maith agat! Seoladh do chuid aiseolais.</string>
+    <string name="help_contact_direct">Teagmháil dhíreach</string>
+    <string name="help_support_email">Ríomhphost tacaíochta</string>
+    <string name="help_version">Leagan %1$s</string>
+    <string name="help_developed">Forbartha ag SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Cuir isteach teachtaireacht</string>
+    <string name="help_session_err">Seisiún caite. Logáil isteach arís.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Fógraí</string>
+    <string name="notif_enable">Fógraí</string>
+    <string name="notif_enable_desc">Taispeáin fógraí le haghaidh teachtaireachtaí nua</string>
+    <string name="notif_sound">Fuaim</string>
+    <string name="notif_sound_desc">Seinn fuaim le haghaidh teachtaireachtaí nua</string>
+    <string name="notif_sound_pick">Fuaim fógra</string>
+    <string name="notif_vibe">Creathadh</string>
+    <string name="notif_vibe_desc">Creathadh le haghaidh teachtaireachtaí nua</string>
+    <string name="notif_preview">Taispeáin téacs</string>
+    <string name="notif_preview_desc">Taispeáin téacs na teachtaireachta sa fhógra</string>
+    <string name="notif_calls">Glaonna</string>
+    <string name="notif_ringtone">Fuinneog glao</string>
+    <string name="notif_vibe_on">Ar siúl</string>
+    <string name="notif_vibe_off">Múchta</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Príobháideachas</string>
+    <string name="privacy_who_sees">Cé a fheiceann mo chuid faisnéise</string>
+    <string name="privacy_last_seen">Chonacthas go deireanach &amp; ar líne</string>
+    <string name="privacy_profile_photo">Grianghraf próifíle</string>
+    <string name="privacy_info">Eolas</string>
+    <string name="privacy_links">Naisc</string>
+    <string name="privacy_read_receipts">Admhálacha léitheoireachta</string>
+    <string name="privacy_read_receipts_desc">Má mhúchann tú iad, ní bheidh tú in ann iad a sheoladh ná a fháil.</string>
+    <string name="privacy_calls">Glaonna</string>
+    <string name="privacy_calls_desc">Balbhaigh uimhreacha anaithnide</string>
+    <string name="privacy_contacts">Teagmhálacha</string>
+    <string name="privacy_contacts_desc">Cuntais faoi bhloc</string>
+    <string name="privacy_everyone">Gach duine</string>
+    <string name="privacy_my_contacts">Mo theagmhálacha</string>
+    <string name="privacy_nobody">Aon duine</string>
+    <string name="privacy_mute_unknown">Balbhaigh uimhreacha anaithnide</string>
+    <string name="privacy_mute_unknown_desc">Balbhófar fuaim glaonna ó uimhreacha anaithnide.</string>
+    <string name="privacy_blocked_title">Teagmhálacha faoi bhloc</string>
+    <string name="privacy_blocked_empty">Gan teagmhálacha faoi bhloc</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Teagmhálacha minice</string>
+    <string name="updates_active_comms">Pobail ghníomhacha</string>
+    <string name="updates_msg_count">%1$d teachtaireacht</string>
+    <string name="updates_empty">Taispeáinfear teagmhálacha reatha anseo</string>
+    <string name="updates_no_found">Ní bhfuarthas aon rud</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Cuir ar aghaidh chuig...</string>
+    <string name="forward_title_count">Cuir ar aghaidh chuig... (%1$d)</string>
+    <string name="forward_btn">Cuir ar aghaidh</string>
+    <string name="forward_not_found">Ní bhfuarthas aon rud</string>
+    <string name="forward_community">Pobal</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Meáin</string>
+    <string name="media_image">Íomhá</string>
+    <string name="media_video">Físeán</string>
+    <string name="media_file">Comhad</string>
+    <string name="media_error">Theip ar lódáil an chomhaid</string>
+    <string name="media_retry">Bain triail eile as</string>
+    <string name="media_open">Oscail</string>
+    <string name="media_open_error">Ní féidir an comhad a oscailt</string>
+    <string name="media_no_media">Gan meáin fós</string>
+    <string name="media_no_media_desc">Taispeáinfear grianghraif, físeáin agus doiciméid anseo</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Seol chuig MESA</string>
+    <string name="share_sent">Seolta</string>
+    <string name="share_error">Earráid: %1$s</string>
+    <string name="share_no_chats">Gan comhráite le seoladh chuig</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Grúpa nua</string>
+    <string name="create_new_channel">Cainéal nua</string>
+    <string name="create_type">Cineál</string>
+    <string name="create_group">Grúpa</string>
+    <string name="create_channel">Cainéal</string>
+    <string name="create_title">Teideal *</string>
+    <string name="create_desc">Cur síos (roghnach)</string>
+    <string name="create_visibility">Infheictheacht ball</string>
+    <string name="create_visibility_list">Liosta ball</string>
+    <string name="create_open">Oscailte</string>
+    <string name="create_closed">Dúnta</string>
+    <string name="create_write">Cé atá in ann scríobh</string>
+    <string name="create_write_perm">Cead</string>
+    <string name="create_all">Gach ball</string>
+    <string name="create_admins">Riarthóirí amháin</string>
+    <string name="create_selected">Baill roghnaithe</string>
+    <string name="create_members">Baill (%1$d)</string>
+    <string name="create_subscribers">Síntiúsóirí (%1$d)</string>
+    <string name="create_no_contacts">Ní bhfuarthas aon teagmhálacha</string>
+    <string name="create_btn">Cruthaigh</string>
+    <string name="create_error">Earráid chruthaithe</string>
+    <string name="create_choose_photo">Roghnaigh grianghraf</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Cainéal</string>
+    <string name="comm_detail_group">Grúpa</string>
+    <string name="comm_detail_edit">Cuir in eagar</string>
+    <string name="comm_detail_open_chat">Oscail comhrá</string>
+    <string name="comm_detail_open_channel">Oscail cainéal</string>
+    <string name="comm_detail_can_write">Is féidir leat scríobh</string>
+    <string name="comm_detail_admins_only">Ní féidir ach le riarthóirí scríobh</string>
+    <string name="comm_detail_write_perm">Cé atá in ann scríobh</string>
+    <string name="comm_detail_visibility">Infheictheacht</string>
+    <string name="comm_detail_members">Baill</string>
+    <string name="comm_detail_members_hidden">Tá liosta na mball i bhfolach</string>
+    <string name="comm_detail_add_members">Cuir baill leis</string>
+    <string name="comm_detail_add_subscribers">Cuir síntiúsóirí leis</string>
+    <string name="comm_detail_remove">Bain</string>
+    <string name="comm_detail_delete">Scrios pobal</string>
+    <string name="comm_detail_leave">Fág an pobal</string>
+    <string name="comm_detail_delete_confirm">Scrios an pobal?</string>
+    <string name="comm_detail_delete_desc">Scriosfar gach teachtaireacht agus ball.</string>
+    <string name="comm_detail_leave_confirm">Fág an pobal?</string>
+    <string name="comm_detail_leave_desc">Ní bheidh tú in ann teachtaireachtaí ón bpobal seo a fheiceáil a thuilleadh.</string>
+    <string name="comm_detail_leave_btn">Fág</string>
+    <string name="comm_detail_role_owner">Úinéir</string>
+    <string name="comm_detail_role_admin">Riarthóir</string>
+    <string name="comm_detail_role_member">Ball</string>
+    <string name="comm_detail_role_subscriber">Síntiúsóir</string>
+    <string name="comm_detail_verification">Fíorú</string>
+    <string name="comm_detail_verified">Cainéal oifigiúil</string>
+    <string name="comm_detail_req_ver">Iarr stádas oifigiúil</string>
+    <string name="comm_detail_ver_pending">Á athbhreithniú</string>
+    <string name="comm_detail_ver_rejected">Diúltaithe — cliceáil le cur isteach arís</string>
+    <string name="comm_detail_ver_confirmed">Deimhnithe</string>
+    <string name="comm_detail_edit_title">Cuir in eagar</string>
+    <string name="comm_detail_edit_name">Ainm</string>
+    <string name="comm_detail_edit_desc_hint">Cur síos</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Ceanáin</string>
+    <string name="favorites_empty">Níl aon rud sna ceanáin fós</string>
+    <string name="favorites_person">Duine</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Liostaí</string>
+    <string name="lists_empty">Tá an liosta folamh</string>
+    <string name="lists_empty_desc">Cuir comhráite leis an liosta seo</string>
+    <string name="lists_items_count">%1$d mír</string>
+    <string name="lists_add_to">Cuir le liosta</string>
+    <string name="lists_no_custom">Níl aon liostaí saincheaptha agat fós. Cruthaigh ceann i Socruithe → Liostaí.</string>
+    <string name="lists_select_lists">Roghnaigh liostaí</string>
+    <string name="lists_edit">Cuir in eagar</string>
+    <string name="lists_list_filter_desc">Déanfaidh aon liosta a chruthaíonn tú scagaire ag barr an chluaisín \"Comhráite\".</string>
+    <string name="lists_create_custom">Cruthaigh liosta saincheaptha</string>
+    <string name="lists_your_lists">Do liostaí</string>
+    <string name="lists_available_presets">Réamhshocruithe atá ar fáil</string>
+    <string name="lists_preset_desc">Má scriosann tú réamhshocrú, beidh sé ar fáil anseo.</string>
+    <string name="lists_click_to_restore">Tapáil le hathchóiriú</string>
+    <string name="lists_new_list">Liosta nua</string>
+    <string name="lists_enter_name_desc">Iontráil ainm. M.sh.: \"Obair\", \"Teaghlach\".</string>
+    <string name="lists_name">Ainm</string>
+    <string name="lists_too_short">Tá an t-ainm ró-ghearr</string>
+    <string name="lists_create_btn">Cruthaigh</string>
+    <string name="lists_preset">Réamhshocrú</string>
+    <string name="lists_empty_subtitle">Tá an liosta folamh</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Mo chód QR</string>
+    <string name="qr_show_to_add">Taispeáin an cód QR seo le cur le MESA</string>
+    <string name="qr_failed">Theip ar chruthú an chóid QR</string>
+    <string name="qr_name">Ainm</string>
+    <string name="qr_phone">Fón</string>
+    <string name="qr_email">Ríomhphost</string>
+    <string name="qr_not_specified">Gan sainiú</string>
+    <string name="qr_code_desc">Cód QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Seoladh freastalaí</string>
+    <string name="login_username">Ainm úsáideora</string>
+    <string name="login_password">Pasfhocal</string>
+    <string name="login_btn">Logáil isteach</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Fíorú</string>
+    <string name="verify_req_title">Iarratas fíorúcháin</string>
+    <string name="verify_req_desc">Líon isteach an fhoirm do \"%1$s\".</string>
+    <string name="verify_contact">Teagmhálaí</string>
+    <string name="verify_contact_hint">Fón nó ríomhphost</string>
+    <string name="verify_reason">Cúis</string>
+    <string name="verify_reason_hint">Cén fáth ar cheart an cainéal a fhíorú?</string>
+    <string name="verify_docs">Doiciméid (uasmhéid %1$d, uasmhéid %2$s)</string>
+    <string name="verify_attach">Ceangail doiciméad</string>
+    <string name="verify_submit">Seol iarratas</string>
+    <string name="verify_pending_title">Á athbhreithniú</string>
+    <string name="verify_pending_desc">Déanfaimid teagmháil leat go luath.</string>
+    <string name="verify_docs_attached">Doiciméid ceangailte: %1$d</string>
+    <string name="verify_approved_title">Pobal fíoraithe</string>
+    <string name="verify_approved_desc">Comhghairdeas!</string>
+    <string name="verify_rejected_title">Iarratas diúltaithe</string>
+    <string name="verify_rejected_desc">Seiceáil na doiciméid agus bain triail eile as.</string>
+    <string name="verify_resubmit">Seol arís</string>
+    <string name="verify_contact_err">Sonraigh teagmhálaí</string>
+    <string name="verify_reason_err">Déan cur síos ar an gcúis</string>
+    <string name="verify_submit_err">Theip ar sheoladh</string>
+    <string name="verify_docs_err">Seolta, theip ar %1$d doiciméad</string>
+    <string name="verify_submit_ok">Iarratas seolta</string>
+    <string name="verify_file_too_large">%1$s: níos mó ná %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Cealaigh</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Scrios</string>
+    <string name="qr_scan_title">Scan cód QR</string>
+    <string name="qr_scan_hint">Dírigh ar chód QR MESA</string>
+    <string name="qr_scan_frame">Cuir an cód QR i bhfuinneog an cheamara</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Téarmaí Úsáide</string>
+    <string name="about_pd">Polasaí Sonraí Pearsanta</string>
+    <string name="about_privacy">Polasaí Príobháideachais</string>
+    
+    <string name="update_dialog_title">Tá nuashonrú ar fáil</string>
+<string name="update_dialog_message">Tá leagan nua den aip ar fáil: %1$s\n\nMolaimid nuashonrú le haghaidh oibriú cobhsaí.</string>
+<string name="update_dialog_downloading">Á luchtú: %1$d%%</string>
+<string name="update_dialog_btn_update">Íoslódáil agus suiteáil</string>
+<string name="update_dialog_btn_later">Níos déanaí</string>
+<string name="crash_dialog_title">Earráid iarratais</string>
+<string name="settings_language">Teanga</string>
+<string name="settings_language_desc">Athraigh teanga an fheidhmchláir</string>
+</resources>

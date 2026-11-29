@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Všeobecné -->
+    <string name="common_cancel">Zrušiť</string>
+    <string name="common_delete">Odstrániť</string>
+    <string name="common_close">Zavrieť</string>
+    <string name="common_search">Hľadať</string>
+    <string name="common_yesterday">Včera</string>
+    <string name="common_today">Dnes</string>
+    <string name="common_no_messages">Žiadne správy</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Uložiť</string>
+    <string name="common_error">Chyba</string>
+    <string name="common_loading">Načítava sa...</string>
+    <string name="common_back">Späť</string>
+
+    <!-- Prihlásenie a telefón -->
+    <string name="auth_login_subtitle">Prihláste sa do účtu</string>
+    <string name="auth_register_subtitle">Vytvorte si účet</string>
+    <string name="auth_forgot_subtitle">Obnovenie hesla</string>
+    <string name="auth_tab_phone">Telefón</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Meno</string>
+    <string name="auth_last_name">Priezvisko</string>
+    <string name="auth_password">Heslo (min. %1$d znakov)</string>
+    <string name="auth_new_password">Nové heslo (min. %1$d znakov)</string>
+    <string name="auth_phone_number">Telefónne číslo</string>
+    <string name="auth_reset_phone">Číslo na obnovenie</string>
+    <string name="auth_login_btn">Prihlásiť sa</string>
+    <string name="auth_register_btn">Zaregistrovať sa</string>
+    <string name="auth_get_code_btn">Získať kód</string>
+    <string name="auth_change_pass_btn">Zmeniť heslo</string>
+    <string name="auth_or">alebo</string>
+    <string name="auth_google_login">Prihlásiť sa cez Google</string>
+    <string name="auth_google_register">Zaregistrovať sa cez Google</string>
+    <string name="auth_forgot_pass">Zabudli ste heslo?</string>
+    <string name="auth_no_account">Nemáte účet? Zaregistrovať sa</string>
+    <string name="auth_have_account">Už máte účet? Prihlásiť sa</string>
+    <string name="auth_back_to_login">Späť na prihlásenie</string>
+    <string name="auth_terms_text">Súhlasím s </string>
+    <string name="auth_terms_link">podmienkami používania</string>
+    <string name="auth_privacy_link">zásadami ochrany súkromia</string>
+    <string name="auth_and">a</string>
+    <string name="auth_pd_link">zásadami spracúvania osobných údajov</string>
+    <string name="auth_legal_info">Právne informácie</string>
+    <string name="auth_terms_short">Podmienky</string>
+    <string name="auth_pd_short">Osobné údaje</string>
+    <string name="auth_privacy_short">Súkromie</string>
+    <string name="select_country">Výber krajiny</string>
+    <string name="search">Hľadať...</string>
+    <string name="close">Zavrieť</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Nastavenia -->
+    <string name="settings_title">Nastavenia</string>
+    <string name="settings_account">Účet</string>
+    <string name="settings_account_desc">Bezpečnostné upozornenia, zmena čísla</string>
+    <string name="settings_privacy">Súkromie</string>
+    <string name="settings_privacy_desc">Zablokované účty, miznúce správy</string>
+    <string name="settings_lists">Zoznamy</string>
+    <string name="settings_lists_desc">Správa kontaktov a skupín</string>
+    <string name="settings_appearance">Vzhľad</string>
+    <string name="settings_appearance_desc">Téma četu, ikona aplikácie</string>
+    <string name="settings_notifications">Upozornenia</string>
+    <string name="settings_notifications_desc">Zvuky správ, skupín a hovorov</string>
+    <string name="settings_data">Údaje a úložisko</string>
+    <string name="settings_data_desc">Využitie siete, automatické sťahovanie</string>
+    <string name="settings_help">Pomoc a spätná väzba</string>
+    <string name="settings_help_desc">Centrum pomoci, spojte sa s nami</string>
+    <string name="settings_version">Verzia %1$s</string>
+    <string name="settings_user_fallback">Používateľ MESA</string>
+
+    <!-- Detaily nastavení -->
+    <string name="acc_share">Zdieľať účet</string>
+    <string name="acc_email">E-mail</string>
+    <string name="acc_name">Meno a priezvisko</string>
+    <string name="acc_phone">Zmeniť telefónne číslo</string>
+    <string name="acc_delete">Odstrániť účet</string>
+    <string name="acc_logout">Odhlásiť sa</string>
+    <string name="acc_logout_confirm">Naozaj sa chcete odhlásiť? Na ďalšie prihlásenie budete musieť znova zadať telefónne číslo a heslo.</string>
+    <string name="acc_logout_btn">Odhlásiť</string>
+    <string name="btn_save">Uložiť</string>
+    <string name="session_expired">Relácia vypršala</string>
+    <string name="error_occurred">Chyba</string>
+
+    <!-- Hlavná obrazovka -->
+    <string name="tab_chats">Čety</string>
+    <string name="tab_updates">Aktualné</string>
+    <string name="tab_communities">Komunity</string>
+    <string name="tab_calls">Hovory</string>
+    <string name="menu_new_group">Nová skupina</string>
+    <string name="menu_new_channel">Nový kanál</string>
+    <string name="menu_favorites">Obľúbené</string>
+    <string name="menu_read_all">Prečítať všetko</string>
+    <string name="menu_settings">Nastavenia</string>
+
+    <!-- Zoznam četov -->
+    <string name="chats_empty_title">Zatiaľ žiadne čety</string>
+    <string name="chats_empty_subtitle">Ťuknite na «+» a začnite</string>
+    <string name="chats_nothing_found">Nič sa nenašlo</string>
+    <string name="chat_mark_read">Označiť ako prečítané</string>
+    <string name="chat_delete">Odstrániť čet</string>
+    <string name="chat_block">Zablokovať</string>
+    <string name="chat_info">Informácie</string>
+    <string name="chat_delete_confirm">Odstrániť čet?</string>
+    <string name="chat_delete_desc">Čet bude odstránený na tomto zariadení aj na serveri.</string>
+    <string name="chat_block_confirm">Zablokovať?</string>
+    <string name="chat_block_desc">Kontakt vám nebude môcť písať, volať ani vidieť váš stav «online».</string>
+    <string name="chat_media_voice">🎤 Hlasová správa</string>
+    <string name="chat_media_image">🖼 Obrázok</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokument</string>
+    <string name="chat_media_location">📍 Poloha</string>
+
+    <!-- Obrazovka četu -->
+    <string name="chat_typing">píše...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">pripája sa...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Médiá</string>
+    <string name="chat_mute">Bez zvuku</string>
+    <string name="chat_unmute">Zapnúť zvuk</string>
+    <string name="chat_more">Ďalšie</string>
+    <string name="chat_export">Export četu</string>
+    <string name="chat_report">Nahlásiť</string>
+    <string name="chat_block_btn">Zablokovať</string>
+    <string name="chat_unblock_btn">Odblokovať</string>
+    <string name="chat_clear">Vymazať čet</string>
+    <string name="chat_add_list">Do zoznamu</string>
+    <string name="chat_loading">Načítava sa...</string>
+    <string name="chat_no_messages">Žiadne správy</string>
+    <string name="chat_cancel_recording">← Zrušiť</string>
+    <string name="chat_sending">Odosiela sa...</string>
+    <string name="chat_message_hint">Správa...</string>
+    <string name="chat_uploading_files">Načítavajú sa súbory...</string>
+    <string name="chat_blocked_msg">Tohto kontaktu ste zablokovali</string>
+    <string name="msg_deleted">Správa bola odstránená</string>
+    <string name="msg_edited">upr.</string>
+    <string name="msg_forwarded">Preposlané od %1$s</string>
+    <string name="msg_play">Prehrať</string>
+    <string name="msg_pause">Pozastaviť</string>
+    <string name="msg_file">Súbor</string>
+    <string name="msg_location">Moja poloha</string>
+    <string name="msg_saved_to">Uložené: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Súbor sa nepodarilo uložiť</string>
+    <string name="msg_forwarded_to">Preposlané do četov: %1$d</string>
+    <string name="chat_select_all">Vybrať všetko</string>
+    <string name="chat_edit_msg">Upraviť správu</string>
+    <string name="chat_delete_msg">Odstrániť správy?</string>
+    <string name="chat_delete_msg_desc">Bude odstránené: %1$d. Túto akciu nie je možné vrátiť späť.</string>
+    <string name="chat_forward">Preposlať</string>
+    <string name="chat_forward_to">Preposlať do... (%1$d)</string>
+    <string name="chat_forward_btn">Preposlať</string>
+    <string name="chat_export_title">Export četu</string>
+    <string name="chat_export_desc">Exportuje sa správ: %1$d.</string>
+    <string name="chat_export_path">Súbor sa uloží do Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Exportovať</string>
+    <string name="chat_export_success">Exportované: %1$s</string>
+    <string name="chat_export_error">Export sa nepodaril</string>
+    <string name="chat_mute_title">Vypnúť upozornenia</string>
+    <string name="chat_mute_1h">1 hodina</string>
+    <string name="chat_mute_8h">8 hodín</string>
+    <string name="chat_mute_1d">1 deň</string>
+    <string name="chat_mute_1w">1 týždeň</string>
+    <string name="chat_mute_1m">1 mesiac</string>
+    <string name="chat_mute_always">Vždy</string>
+    <string name="chat_clear_title">Vymazať čet?</string>
+    <string name="chat_clear_desc">Všetky správy sa odstránia lokálne.</string>
+    <string name="chat_clear_btn">Vymazať</string>
+    <string name="chat_block_title">Zablokovať?</string>
+    <string name="chat_block_title_unblock">Odblokovať?</string>
+    <string name="chat_block_desc_short">Znovu budete môcť prijímať správy.</string>
+    <string name="chat_block_desc_long">Kontakt vám nebude môcť písať.</string>
+    <string name="chat_block_confirm_btn">Zablokovať</string>
+    <string name="chat_unblock_confirm_btn">Odblokovať</string>
+    <string name="chat_report_title">Nahlásiť</string>
+    <string name="chat_report_desc">Sťažnosť sa odošle podpore MESA. Účet skontrolujeme.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Urážky</string>
+    <string name="chat_report_reason_scam">Podvody</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Iné</string>
+    <string name="chat_report_comment_hint">Komentár (nepovinné)</string>
+    <string name="chat_report_send">Odoslať</string>
+    <string name="chat_report_success">Sťažnosť bola odoslaná</string>
+    <string name="chat_report_error">Sťažnosť sa nepodarilo odoslať</string>
+    <string name="chat_search_hint">Hľadať</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Zoznam hovorov -->
+    <string name="calls_empty_title">Zatiaľ žiadne hovory</string>
+    <string name="calls_nothing_found">Nič sa nenašlo</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Zmeškaný</string>
+    <string name="call_failed">Neúspešný</string>
+    <string name="call_declined">Odmietnutý</string>
+    <string name="call_answered">Uskutočnený</string>
+    <string name="call_back">Zavolať</string>
+
+    <!-- Obrazovka hovoru -->
+    <string name="call_status_calling">Volá sa...</string>
+    <string name="call_status_incoming">Prichádzajúci hovor</string>
+    <string name="call_status_connecting">Pripájanie...</string>
+    <string name="call_status_declined">Odmietnutý</string>
+    <string name="call_status_canceled">Zrušený</string>
+    <string name="call_status_missed">Zmeškaný</string>
+    <string name="call_status_ended">Ukončený · %1$s</string>
+    <string name="call_decline_btn">Odmietnuť</string>
+    <string name="call_answer_btn">Prijať</string>
+    <string name="call_cancel_btn">Zrušiť</string>
+    <string name="call_end_btn">Ukončiť</string>
+    <string name="call_unknown_user">Používateľ</string>
+
+    <!-- Profil kontaktu -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Ďalšie</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">nedávno online</string>
+    <string name="profile_last_seen_just_now">práve teraz online</string>
+    <string name="profile_last_seen_mins">online pred %1$d min</string>
+    <string name="profile_last_seen_at">online: %1$s</string>
+    <string name="profile_call">Hovor</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Hľadať</string>
+    <string name="profile_media">Médiá, odkazy a dokumenty</string>
+    <string name="profile_notifications">Upozornenia</string>
+    <string name="profile_no_common_groups">Žiadne spoločné skupiny</string>
+    <string name="profile_create_group">Vytvoriť skupinu s kontaktom</string>
+    <string name="profile_add_to_groups">Pridanie do skupín</string>
+    <string name="profile_add_favorites">Pridať do Obľúbených</string>
+    <string name="profile_add_list">Pridať do zoznamu</string>
+    <string name="profile_clear_chat">Vymazať čet</string>
+    <string name="profile_block_user">Zablokovať: %1$s</string>
+    <string name="profile_unblock_user">Odblokovať: %1$s</string>
+    <string name="profile_report_user">Nahlásiť: %1$s</string>
+    <string name="profile_clear_chat_confirm">Vymazať čet?</string>
+    <string name="profile_clear_chat_desc">Všetky správy v tomto čete sa odstránia.</string>
+    <string name="profile_clear_btn">Vymazať</string>
+    <string name="profile_unblock_confirm">Odblokovať kontakt?</string>
+    <string name="profile_block_confirm">Zablokovať kontakt?</string>
+    <string name="profile_unblock_desc">Znovu budete môcť prijímať správy.</string>
+    <string name="profile_block_desc">Kontakt vám nebude môcť posielať správy ani vás volať.</string>
+    <string name="profile_unblock_btn">Odblokovať</string>
+    <string name="profile_block_btn">Zablokovať</string>
+    <string name="profile_report_title">Nahlásiť</string>
+    <string name="profile_report_desc">Sťažnosť sa odošle podpore MESA. Účet skontrolujeme na porušenie pravidiel.</string>
+    <string name="profile_report_send">Odoslať</string>
+
+    <!-- Panel príloh -->
+    <string name="attach_gallery">Galéria</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">Súbor</string>
+    <string name="attach_location">Poloha</string>
+    <string name="attach_contact">Kontakt</string>
+    <string name="attach_camera_toast">Kamera je dostupná cez galériu</string>
+    <string name="attach_sheet_gallery">Galéria</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">Súbor</string>
+    <string name="attach_sheet_location">Poloha</string>
+    <string name="attach_sheet_contact">Kontakt</string>
+
+    <!-- Komunity a nový čet -->
+    <string name="comm_empty_title">Zatiaľ žiadne komunity</string>
+    <string name="comm_empty_subtitle">Vytvorte skupinu alebo kanál v hornom menu</string>
+    <string name="comm_nothing_found">Nič sa nenašlo</string>
+    <string name="comm_members_count">Počet členov: %1$d</string>
+    <string name="comm_subscribers_count">Počet predplatiteľov: %1$d</string>
+    <string name="comm_info">Informácie</string>
+    <string name="comm_admin_only">Publikovať môžu iba správcovia</string>
+    <string name="comm_selected_only">Písať môžu iba vybraní</string>
+    <string name="newchat_title">Vybrať</string>
+    <string name="newchat_contacts_count">Počet kontaktov: %1$d</string>
+    <string name="newchat_new_contact">Nový kontakt</string>
+    <string name="newchat_new_community">Nová komunita</string>
+    <string name="newchat_invite">Pozvať priateľa</string>
+    <string name="newchat_mesa_contacts">Kontakty v MESA</string>
+    <string name="newchat_no_mesa_contacts">Kontakty MESA zatiaľ nie sú</string>
+    <string name="newchat_all_contacts">Všetky kontakty</string>
+    <string name="newchat_all_in_mesa">Všetky kontakty už sú v MESA</string>
+    <string name="newchat_invite_btn">Pozvať</string>
+    <string name="newchat_qr_invalid">Toto nie je QR kód MESA</string>
+    <string name="newchat_qr_added">Kontakt bol pridaný</string>
+    <string name="newchat_qr_exists">Kontakt už existuje</string>
+    <string name="newchat_share_error">Zdieľanie sa nepodarilo</string>
+
+    <!-- Obrazovka vzhľadu -->
+    <string name="appearance_title">Vzhľad</string>
+    <string name="appearance_wallpaper">Pozadie četu</string>
+    <string name="appearance_wallpaper_desc">Pozadie v oblasti správ</string>
+    <string name="appearance_theme">Téma aplikácie</string>
+    <string name="appearance_selected_theme">Vybraná téma: %1$s</string>
+    <string name="appearance_preview">Náhľad</string>
+    <string name="appearance_settings">Nastavenia</string>
+    <string name="appearance_use_bg">Použiť pozadie</string>
+    <string name="appearance_pick_gallery">Vybrať z galérie</string>
+    <string name="appearance_reset_bg">Obnoviť pozadie</string>
+    <string name="appearance_reset_bg_desc">Vrátiť farbu témy</string>
+    <string name="appearance_use_bg_desc">Zobraziť v oblasti správ</string>
+    <string name="appearance_pick_first">Najprv vyberte pozadie</string>
+    <string name="appearance_custom_img">Vlastný obrázok</string>
+    <string name="appearance_wallpaper_set">Pozadie bolo nastavené</string>
+    <string name="appearance_preview_msg">Ako bude čet vyzerať</string>
+    <string name="appearance_sent_msg">Výborne!</string>
+
+    <!-- Údaje a úložisko -->
+    <string name="data_storage">Úložisko</string>
+    <string name="data_mgmt">Správa úložiska</string>
+    <string name="data_clear_cache">Vymazať cache</string>
+    <string name="data_app_settings">Nastavenia aplikácie</string>
+    <string name="data_app_settings_desc">Povolenia, batéria, pamäť (systémová ponuka)</string>
+    <string name="data_auto_download">Automatické sťahovanie médií</string>
+    <string name="data_auto_desc">Všetko označené sa automaticky stiahne do cache aplikácie. Hlasové správy sa sťahujú vždy.</string>
+    <string name="data_mobile">Mobilné dáta</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">V roamingu</string>
+    <string name="data_none">Žiadne</string>
+    <string name="data_clear_cache_confirm">Vymazať cache?</string>
+    <string name="data_clear_cache_desc">Uvoľní sa %1$s. Správy ani médiá sa neodstránia.</string>
+    <string name="data_clear_btn">Vymazať</string>
+    <string name="data_occupied">obsadené aplikáciou</string>
+    <string name="data_by_category">Podľa kategórií</string>
+    <string name="data_clear_all">Vymazať cache a dočasné údaje</string>
+    <string name="data_clear_category_confirm">Vymazať?</string>
+    <string name="data_clear_category_desc">Odstráni sa obsah «%1$s» (%2$s). Túto akciu nie je možné vrátiť späť.</string>
+
+    <!-- Obrazovka pomoci -->
+    <string name="help_title">Pomoc a spätná väzba</string>
+    <string name="help_center">Centrum pomoci</string>
+    <string name="help_center_desc">Pomoc, spätná väzba, spojte sa s nami</string>
+    <string name="help_terms">Podmienky a Ochrana súkromia</string>
+    <string name="help_report">Nahlásenia kanálov</string>
+    <string name="help_about">O aplikácii</string>
+    <string name="help_faq">Časté otázky</string>
+    <string name="help_feedback">Poslať spätnú väzbu</string>
+    <string name="help_feedback_desc">Povedzte nám, čo sa vám páči alebo čo možno zlepšiť. Každú správu si prečítame.</string>
+    <string name="help_contact_hint">Kontakt (e-mail alebo telefón, nepovinné)</string>
+    <string name="help_message_hint">Správa</string>
+    <string name="help_message_placeholder">Popíšte problém alebo prianie...</string>
+    <string name="help_send_btn">Odoslať</string>
+    <string name="help_thanks">✓ Ďakujeme! Vaša spätná väzba bola odoslaná.</string>
+    <string name="help_contact_direct">Kontaktujte nás priamo</string>
+    <string name="help_support_email">E-mail podpory</string>
+    <string name="help_version">Verzia %1$s</string>
+    <string name="help_developed">Vyvinuté v SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Zadajte správu</string>
+    <string name="help_session_err">Relácia vypršala. Prihláste sa znova.</string>
+
+    <!-- Upozornenia -->
+    <string name="notif_title">Upozornenia</string>
+    <string name="notif_enable">Upozornenia</string>
+    <string name="notif_enable_desc">Zobraziť upozornenia na nové správy</string>
+    <string name="notif_sound">Zvuk</string>
+    <string name="notif_sound_desc">Prehrať zvuk pri novej správe</string>
+    <string name="notif_sound_pick">Zvuk upozornenia</string>
+    <string name="notif_vibe">Vibrácie</string>
+    <string name="notif_vibe_desc">Vibrácie pri novej správe</string>
+    <string name="notif_preview">Zobraziť text</string>
+    <string name="notif_preview_desc">Zobraziť text správy v upozornení</string>
+    <string name="notif_calls">Hovory</string>
+    <string name="notif_ringtone">Zvonenie</string>
+    <string name="notif_vibe_on">Zapnuté</string>
+    <string name="notif_vibe_off">Vypnuté</string>
+
+    <!-- Súkromie -->
+    <string name="privacy_title">Súkromie</string>
+    <string name="privacy_who_sees">Kto vidí moje osobné informácie</string>
+    <string name="privacy_last_seen">Posledná návšteva a stav «online»</string>
+    <string name="privacy_profile_photo">Fotografia profilu</string>
+    <string name="privacy_info">Informácie</string>
+    <string name="privacy_links">Odkazy</string>
+    <string name="privacy_read_receipts">Potvrdenia o prečítaní</string>
+    <string name="privacy_read_receipts_desc">Ak potvrdenia o prečítaní vypnete, nebudete ich môcť odosielať ani prijímať. V skupinových četoch ich vypnúť nemožno.</string>
+    <string name="privacy_calls">Hovory</string>
+    <string name="privacy_calls_desc">Vypnúť zvuk pre neznáme čísla</string>
+    <string name="privacy_contacts">Kontakty</string>
+    <string name="privacy_contacts_desc">Zablokované účty, kontakty MESA</string>
+    <string name="privacy_everyone">Všetci</string>
+    <string name="privacy_my_contacts">Moje kontakty</string>
+    <string name="privacy_nobody">Nikto</string>
+    <string name="privacy_mute_unknown">Vypnúť zvuk pre neznáme čísla</string>
+    <string name="privacy_mute_unknown_desc">Zvuk hovorov z neznámych čísel sa vypne. Stále sa zobrazia na karte Hovory a v upozorneniach.</string>
+    <string name="privacy_blocked_title">Zablokované kontakty</string>
+    <string name="privacy_blocked_empty">V zozname blokovaných nie sú žiadne kontakty</string>
+
+    <!-- Aktualné -->
+    <string name="updates_freq_contacts">Časté kontakty</string>
+    <string name="updates_active_comms">Aktívne komunity</string>
+    <string name="updates_msg_count">Počet správ: %1$d</string>
+    <string name="updates_empty">Tu sa zobrazia aktualizované kontakty</string>
+    <string name="updates_no_found">Nič sa nenašlo</string>
+
+    <!-- Preposielanie -->
+    <string name="forward_title">Preposlať do...</string>
+    <string name="forward_title_count">Preposlať do... (%1$d)</string>
+    <string name="forward_btn">Preposlať</string>
+    <string name="forward_not_found">Nič sa nenašlo</string>
+    <string name="forward_community">Komunita</string>
+
+    <!-- Prehliadač médií -->
+    <string name="media_title">Médiá</string>
+    <string name="media_image">Obrázok</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">Súbor</string>
+    <string name="media_error">Súbor sa nepodarilo načítať</string>
+    <string name="media_retry">Skúsiť znova</string>
+    <string name="media_open">Otvoriť</string>
+    <string name="media_open_error">Súbor sa nepodarilo otvoriť</string>
+    <string name="media_no_media">Médiá zatiaľ nie sú</string>
+    <string name="media_no_media_desc">Tu sa zobrazia fotky, videá, odkazy a dokumenty</string>
+
+    <!-- Zdieľanie -->
+    <string name="share_title">Odoslať do MESA</string>
+    <string name="share_sent">Odoslané</string>
+    <string name="share_error">Chyba: %1$s</string>
+    <string name="share_no_chats">Žiadne čety na odoslanie</string>
+
+    <!-- Vytvorenie komunity -->
+    <string name="create_new_group">Nová skupina</string>
+    <string name="create_new_channel">Nový kanál</string>
+    <string name="create_type">Typ</string>
+    <string name="create_group">Skupina</string>
+    <string name="create_channel">Kanál</string>
+    <string name="create_title">Názov *</string>
+    <string name="create_desc">Popis (nepovinné)</string>
+    <string name="create_visibility">Viditeľnosť členov</string>
+    <string name="create_visibility_list">Zoznam členov</string>
+    <string name="create_open">Otvorený</string>
+    <string name="create_closed">Zatvorený</string>
+    <string name="create_write">Kto môže písať</string>
+    <string name="create_write_perm">Povolenie</string>
+    <string name="create_all">Všetci členovia</string>
+    <string name="create_admins">Iba správcovia</string>
+    <string name="create_selected">Vybraní členovia</string>
+    <string name="create_members">Členovia (%1$d)</string>
+    <string name="create_subscribers">Predplatitelia (%1$d)</string>
+    <string name="create_no_contacts">Kontakty sa nenašli</string>
+    <string name="create_btn">Vytvoriť</string>
+    <string name="create_error">Chyba pri vytváraní</string>
+    <string name="create_choose_photo">Vybrať fotku</string>
+
+    <!-- Detail komunity -->
+    <string name="comm_detail_channel">Kanál</string>
+    <string name="comm_detail_group">Skupina</string>
+    <string name="comm_detail_edit">Upraviť</string>
+    <string name="comm_detail_open_chat">Otvoriť čet</string>
+    <string name="comm_detail_open_channel">Otvoriť kanál</string>
+    <string name="comm_detail_can_write">Môžete písať</string>
+    <string name="comm_detail_admins_only">Písať môžu iba správcovia</string>
+    <string name="comm_detail_write_perm">Kto môže písať</string>
+    <string name="comm_detail_visibility">Viditeľnosť členov</string>
+    <string name="comm_detail_members">Členovia</string>
+    <string name="comm_detail_members_hidden">Zoznam členov je skrytý</string>
+    <string name="comm_detail_add_members">Pridať členov</string>
+    <string name="comm_detail_add_subscribers">Pridať predplatiteľov</string>
+    <string name="comm_detail_remove">Odstrániť</string>
+    <string name="comm_detail_delete">Odstrániť komunitu</string>
+    <string name="comm_detail_leave">Opustiť komunitu</string>
+    <string name="comm_detail_delete_confirm">Odstrániť komunitu?</string>
+    <string name="comm_detail_delete_desc">Všetky správy a členovia budú odstránení. Túto akciu nie je možné vrátiť späť.</string>
+    <string name="comm_detail_leave_confirm">Opustiť komunitu?</string>
+    <string name="comm_detail_leave_desc">Už nebudete vidieť správy tejto komunity.</string>
+    <string name="comm_detail_leave_btn">Opustiť</string>
+    <string name="comm_detail_role_owner">Majiteľ</string>
+    <string name="comm_detail_role_admin">Správca</string>
+    <string name="comm_detail_role_member">Člen</string>
+    <string name="comm_detail_role_subscriber">Predplatiteľ</string>
+    <string name="comm_detail_verification">Overenie</string>
+    <string name="comm_detail_verified">Oficiálny kanál</string>
+    <string name="comm_detail_req_ver">Požiadať o oficiálny status</string>
+    <string name="comm_detail_ver_pending">Posudzuje sa</string>
+    <string name="comm_detail_ver_rejected">Odmietnuté — ťuknite, ak chcete podať znova</string>
+    <string name="comm_detail_ver_confirmed">Potvrdené</string>
+    <string name="comm_detail_edit_title">Upraviť</string>
+    <string name="comm_detail_edit_name">Názov</string>
+    <string name="comm_detail_edit_desc_hint">Popis</string>
+
+    <!-- Obľúbené -->
+    <string name="favorites_title">Obľúbené</string>
+    <string name="favorites_empty">V obľúbených zatiaľ nič nie je</string>
+    <string name="favorites_person">Kontakt</string>
+
+    <!-- Zoznamy -->
+    <string name="lists_title">Zoznamy</string>
+    <string name="lists_empty">Zoznam je prázdny</string>
+    <string name="lists_empty_desc">Pridajte čety a komunity do tohto zoznamu</string>
+    <string name="lists_items_count">Počet položiek: %1$d</string>
+    <string name="lists_add_to">Pridať do zoznamu</string>
+    <string name="lists_no_custom">Zatiaľ nemáte vlastné zoznamy.\nVytvorte zoznam v Nastavenia → Zoznamy.</string>
+    <string name="lists_select_lists">Vybrať zoznamy</string>
+    <string name="lists_edit">Upraviť</string>
+    <string name="lists_list_filter_desc">Každý zoznam, ktorý vytvoríte, sa stane filtrom v hornej časti karty «Čety».</string>
+    <string name="lists_create_custom">Vytvorenie vlastného zoznamu</string>
+    <string name="lists_your_lists">Vaše zoznamy</string>
+    <string name="lists_available_presets">Dostupné predvoľby</string>
+    <string name="lists_preset_desc">Ak odstránite jeden z predvolených zoznamov, napr. «Neprečítané» alebo «Skupiny», bude dostupný tu.</string>
+    <string name="lists_click_to_restore">Ťuknite, ak chcete zoznam vrátiť</string>
+    <string name="lists_new_list">Nový zoznam</string>
+    <string name="lists_enter_name_desc">Zadajte názov zoznamu. Napr.: «Práca», «Rodina», «Priatelia».</string>
+    <string name="lists_name">Názov</string>
+    <string name="lists_too_short">Príliš krátky názov</string>
+    <string name="lists_create_btn">Vytvoriť</string>
+    <string name="lists_preset">Predvoľba</string>
+    <string name="lists_empty_subtitle">Zoznam je prázdny</string>
+
+    <!-- QR a prihlásenie -->
+    <string name="qr_my_code">Môj QR kód</string>
+    <string name="qr_show_to_add">Zobrazte tento QR kód, aby vás pridali do MESA</string>
+    <string name="qr_failed">QR kód sa nepodarilo vytvoriť</string>
+    <string name="qr_name">Meno</string>
+    <string name="qr_phone">Telefón</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Nezadané</string>
+    <string name="qr_code_desc">QR kód</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Adresa servera</string>
+    <string name="login_username">Používateľské meno</string>
+    <string name="login_password">Heslo</string>
+    <string name="login_btn">Prihlásiť sa</string>
+
+    <!-- Overenie -->
+    <string name="verify_title">Overenie</string>
+    <string name="verify_req_title">Žiadosť o overenie</string>
+    <string name="verify_req_desc">Vyplňte formulár a priložte dokumenty potvrdzujúce nárok na oficiálny status «%1$s».</string>
+    <string name="verify_contact">Kontakt na spojenie</string>
+    <string name="verify_contact_hint">Telefón alebo e-mail</string>
+    <string name="verify_reason">Dôvod overenia</string>
+    <string name="verify_reason_hint">Popíšte, prečo by mal byť váš kanál/komunita overený</string>
+    <string name="verify_docs">Dokumenty (max. %1$d, každý max. %2$s)</string>
+    <string name="verify_attach">Priložiť dokument</string>
+    <string name="verify_submit">Odoslať žiadosť</string>
+    <string name="verify_pending_title">Žiadosť sa posudzuje</string>
+    <string name="verify_pending_desc">Skontrolujeme dokumenty a čoskoro sa ozveme s odpoveďou.</string>
+    <string name="verify_docs_attached">Priložených dokumentov: %1$d</string>
+    <string name="verify_approved_title">Komunita bola overená</string>
+    <string name="verify_approved_desc">Gratulujeme! Váš kanál/komunita získal oficiálny status.</string>
+    <string name="verify_rejected_title">Žiadosť bola odmietnutá</string>
+    <string name="verify_rejected_desc">Žiadosť bola odmietnutá. Skontrolujte dokumenty a skúste to znova.</string>
+    <string name="verify_resubmit">Podať znova</string>
+    <string name="verify_contact_err">Zadajte kontakt</string>
+    <string name="verify_reason_err">Popíšte dôvod overenia</string>
+    <string name="verify_submit_err">Žiadosť sa nepodarilo odoslať</string>
+    <string name="verify_docs_err">Žiadosť bola odoslaná, ale nenačítalo sa dokumentov: %1$d</string>
+    <string name="verify_submit_ok">Žiadosť bola odoslaná</string>
+    <string name="verify_file_too_large">%1$s: väčšie ako %2$s</string>
+
+    <string name="btn_cancel">Zrušiť</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Odstrániť</string>
+    <string name="qr_scan_title">Naskenovať QR kód</string>
+    <string name="qr_scan_hint">Namierte na QR kód MESA</string>
+    <string name="qr_scan_frame">Umiestnite QR kód do okienka kamery</string>
+    <string name="about_terms">Podmienky používania</string>
+    <string name="about_pd">Zásady spracúvania osobných údajov</string>
+    <string name="about_privacy">Zásady ochrany súkromia</string>
+
+    <!-- Aktualizácie a chyby -->
+    <string name="update_dialog_title">K dispozícii je aktualizácia</string>
+    <string name="update_dialog_message">Je dostupná nová verzia aplikácie: %1$s\n\nPre stabilné fungovanie odporúčame aktualizovať.</string>
+    <string name="update_dialog_downloading">Sťahuje sa: %1$d%%</string>
+    <string name="update_dialog_btn_update">Stiahnuť a nainštalovať</string>
+    <string name="update_dialog_btn_later">Neskôr</string>
+    <string name="crash_dialog_title">Chyba aplikácie</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="settings_language_desc">Zmeniť jazyk aplikácie</string>
+</resources>

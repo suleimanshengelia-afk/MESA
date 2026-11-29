@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">გაუქმება</string>
+    <string name="common_delete">წაშლა</string>
+    <string name="common_close">დახურვა</string>
+    <string name="common_search">ძიება</string>
+    <string name="common_yesterday">გუშინ</string>
+    <string name="common_today">დღეს</string>
+    <string name="common_no_messages">შეტყობინებები არ არის</string>
+    <string name="common_ok">კარგი</string>
+    <string name="common_save">შენახვა</string>
+    <string name="common_error">შეცდომა</string>
+    <string name="common_loading">იტვირთება...</string>
+    <string name="common_back">უკან</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">ანგარიშზე შესვლა</string>
+    <string name="auth_register_subtitle">ანგარიშის შექმნა</string>
+    <string name="auth_forgot_subtitle">პაროლის აღდგენა</string>
+    <string name="auth_tab_phone">ტელეფონი</string>
+    <string name="auth_tab_email">ელფოსტა</string>
+    <string name="auth_first_name">სახელი</string>
+    <string name="auth_last_name">გვარი</string>
+    <string name="auth_password">პაროლი (მინ. %1$d სიმბოლო)</string>
+    <string name="auth_new_password">ახალი პაროლი (მინ. %1$d სიმბოლო)</string>
+    <string name="auth_phone_number">ტელეფონის ნომერი</string>
+    <string name="auth_reset_phone">ნომერი აღდგენისთვის</string>
+    <string name="auth_login_btn">შესვლა</string>
+    <string name="auth_register_btn">რეგისტრაცია</string>
+    <string name="auth_get_code_btn">კოდის მიღება</string>
+    <string name="auth_change_pass_btn">პაროლის შეცვლა</string>
+    <string name="auth_or">ან</string>
+    <string name="auth_google_login">Google-ით შესვლა</string>
+    <string name="auth_google_register">Google-ით რეგისტრაცია</string>
+    <string name="auth_forgot_pass">დაგავიწყდათ პაროლი?</string>
+    <string name="auth_no_account">არ გაქვთ ანგარიში? რეგისტრაცია</string>
+    <string name="auth_have_account">უკვე გაქვთ ანგარიში? შესვლა</string>
+    <string name="auth_back_to_login">შესვლაზე დაბრუნება</string>
+    <string name="auth_terms_text">ვეთანხმები </string>
+    <string name="auth_terms_link">გამოყენების პირობებს</string>
+    <string name="auth_privacy_link">კონფიდენციალურობის პოლიტიკას</string>
+    <string name="auth_and">და </string>
+    <string name="auth_pd_link">პერსონალურ მონაცემთა პოლიტიკას</string>
+    <string name="auth_legal_info">სამართლებრივი ინფორმაცია</string>
+    <string name="auth_terms_short">პირობები</string>
+    <string name="auth_pd_short">პერს. მონაცემები</string>
+    <string name="auth_privacy_short">კონფიდენციალურობა</string>
+    <string name="select_country">აირჩიეთ ქვეყანა</string>
+    <string name="search">ძიება...</string>
+    <string name="close">დახურვა</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">პარამეტრები</string>
+    <string name="settings_account">ანგარიში</string>
+    <string name="settings_account_desc">უსაფრთხოება, ნომრის შეცვლა</string>
+    <string name="settings_privacy">კონფიდენციალურობა</string>
+    <string name="settings_privacy_desc">დაბლოკილი ანგარიშები</string>
+    <string name="settings_lists">სიები</string>
+    <string name="settings_lists_desc">კონტაქტებისა და ჯგუფების მართვა</string>
+    <string name="settings_appearance">გარეგნობა</string>
+    <string name="settings_appearance_desc">ჩატის თემა, აპლიკაციის ხატულა</string>
+    <string name="settings_notifications">შეტყობინებები</string>
+    <string name="settings_notifications_desc">შეტყობინებების, ჯგუფებისა და ზარების ხმები</string>
+    <string name="settings_data">მონაცემები და საცავი</string>
+    <string name="settings_data_desc">ქსელის გამოყენება, ავტომატური ჩამოტვირთვა</string>
+    <string name="settings_help">დახმარება და გამოხმაურება</string>
+    <string name="settings_help_desc">დახმარების ცენტრი, დაგვიკავშირდით</string>
+    <string name="settings_version">ვერსია %1$s</string>
+    <string name="settings_user_fallback">MESA-ს მომხმარებელი</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">ანგარიშის გაზიარება</string>
+    <string name="acc_email">ელფოსტა</string>
+    <string name="acc_name">სახელი და გვარი</string>
+    <string name="acc_phone">ტელეფონის ნომრის შეცვლა</string>
+    <string name="acc_delete">ანგარიშის წაშლა</string>
+    <string name="acc_logout">ანგარიშიდან გასვლა</string>
+    <string name="acc_logout_confirm">დარწმუნებული ხართ, რომ გსურთ გასვლა? შესასვლელად კვლავ მოგიწევთ ტელეფონის ნომრისა და პაროლის შეყვანა.</string>
+    <string name="acc_logout_btn">გასვლა</string>
+    <string name="btn_save">შენახვა</string>
+    <string name="session_expired">სესია ამოიწურა</string>
+    <string name="error_occurred">შეცდომა</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">ჩატები</string>
+    <string name="tab_updates">სიახლეები</string>
+    <string name="tab_communities">საზოგადოებები</string>
+    <string name="tab_calls">ზარები</string>
+    <string name="menu_new_group">ახალი ჯგუფი</string>
+    <string name="menu_new_channel">ახალი არხი</string>
+    <string name="menu_favorites">რჩეულები</string>
+    <string name="menu_read_all">ყველას წაკითხულად მონიშვნა</string>
+    <string name="menu_settings">პარამეტრები</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">ჯერ არ არის ჩატები</string>
+    <string name="chats_empty_subtitle">დასაწყებად შეეხეთ \"+\"-ს</string>
+    <string name="chats_nothing_found">ვერაფერი მოიძებნა</string>
+    <string name="chat_mark_read">წაკითხულად მონიშვნა</string>
+    <string name="chat_delete">ჩატის წაშლა</string>
+    <string name="chat_block">დაბლოკვა</string>
+    <string name="chat_info">ინფორმაცია</string>
+    <string name="chat_delete_confirm">წავშალოთ ჩატი?</string>
+    <string name="chat_delete_desc">ჩატი წაიშლება ამ მოწყობილობიდან და სერვერიდან.</string>
+    <string name="chat_block_confirm">დავბლოკოთ?</string>
+    <string name="chat_block_desc">კონტაქტი ვეღარ შეძლებს მოგწეროთ, დაგირეკოთ ან ნახოს თქვენი სტატუსი.</string>
+    <string name="chat_media_voice">🎤 ხმოვანი შეტყობინება</string>
+    <string name="chat_media_image">🖼 სურათი</string>
+    <string name="chat_media_video">🎥 ვიდეო</string>
+    <string name="chat_media_doc">📎 დოკუმენტი</string>
+    <string name="chat_media_location">📍 მდებარეობა</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">წერს...</string>
+    <string name="chat_online">ონლაინ</string>
+    <string name="chat_connecting">უკავშირდება...</string>
+    <string name="chat_profile">პროფილი</string>
+    <string name="chat_media_menu">მედია</string>
+    <string name="chat_mute">ხმის გამორთვა</string>
+    <string name="chat_unmute">ხმის ჩართვა</string>
+    <string name="chat_more">მეტი</string>
+    <string name="chat_export">ჩატის ექსპორტი</string>
+    <string name="chat_report">დაფიცხება</string>
+    <string name="chat_block_btn">დაბლოკვა</string>
+    <string name="chat_unblock_btn">ბლოკის მოხსნა</string>
+    <string name="chat_clear">ჩატის გასუფთავება</string>
+    <string name="chat_add_list">სიაში დამატება</string>
+    <string name="chat_loading">იტვირთება...</string>
+    <string name="chat_no_messages">შეტყობინებები არ არის</string>
+    <string name="chat_cancel_recording">← გაუქმება</string>
+    <string name="chat_sending">იგზავნება...</string>
+    <string name="chat_message_hint">შეტყობინება...</string>
+    <string name="chat_uploading_files">ფაილების ატვირთვა...</string>
+    <string name="chat_blocked_msg">თქვენ დაბლოკეთ ეს კონტაქტი</string>
+    <string name="msg_deleted">შეტყობინება წაიშალა</string>
+    <string name="msg_edited">შესწ.</string>
+    <string name="msg_forwarded">გადაგზავნილია %1$s-ისგან</string>
+    <string name="msg_play">დაკვრა</string>
+    <string name="msg_pause">პაუზა</string>
+    <string name="msg_file">ფაილი</string>
+    <string name="msg_location">ჩემი მდებარეობა</string>
+    <string name="msg_saved_to">შენახულია: Download/MESA/%1$s</string>
+    <string name="msg_save_error">ფაილის შენახვა ვერ მოხერხდა</string>
+    <string name="msg_forwarded_to">გადაგზავნილია %1$d ჩატში</string>
+    <string name="chat_select_all">ყველას არჩევა</string>
+    <string name="chat_edit_msg">შეტყობინების რედაქტირება</string>
+    <string name="chat_delete_msg">წავშალოთ შეტყობინებები?</string>
+    <string name="chat_delete_msg_desc">წაიშლება: %1$d. ამ მოქმედების გაუქმება შეუძლებელია.</string>
+    <string name="chat_forward">გადაგზავნა</string>
+    <string name="chat_forward_to">გადაგზავნა... (%1$d)</string>
+    <string name="chat_forward_btn">გადაგზავნა</string>
+    <string name="chat_export_title">ჩატის ექსპორტი</string>
+    <string name="chat_export_desc">ექსპორტირდება %1$d შეტყობინება.</string>
+    <string name="chat_export_path">ფაილი შეინახება Download/MESA/Exports/-ში</string>
+    <string name="chat_export_btn">ექსპორტი</string>
+    <string name="chat_export_success">ექსპორტირებულია: %1$s</string>
+    <string name="chat_export_error">ექსპორტი ვერ მოხერხდა</string>
+    <string name="chat_mute_title">შეტყობინებების გამორთვა</string>
+    <string name="chat_mute_1h">1 საათი</string>
+    <string name="chat_mute_8h">8 საათი</string>
+    <string name="chat_mute_1d">1 დღე</string>
+    <string name="chat_mute_1w">1 კვირა</string>
+    <string name="chat_mute_1m">1 თვე</string>
+    <string name="chat_mute_always">ყოველთვის</string>
+    <string name="chat_clear_title">გავასუფთავოთ ჩატი?</string>
+    <string name="chat_clear_desc">ყველა შეტყობინება წაიშლება ლოკალურად.</string>
+    <string name="chat_clear_btn">გასუფთავება</string>
+    <string name="chat_block_title">დავბლოკოთ?</string>
+    <string name="chat_block_title_unblock">მოვხსნათ ბლოკი?</string>
+    <string name="chat_block_desc_short">თქვენ კვლავ შეძლებთ შეტყობინებების მიღებას.</string>
+    <string name="chat_block_desc_long">კონტაქტი ვეღარ შეძლებს მოგწეროთ.</string>
+    <string name="chat_block_confirm_btn">დაბლოკვა</string>
+    <string name="chat_unblock_confirm_btn">ბლოკის მოხსნა</string>
+    <string name="chat_report_title">დაფიცხება</string>
+    <string name="chat_report_desc">საჩივარი გაიგზავნება MESA-ს მხარდაჭერაში.</string>
+    <string name="chat_report_reason_spam">სპამი</string>
+    <string name="chat_report_reason_abuse">შეურაცხყოფა</string>
+    <string name="chat_report_reason_scam">თაღლითობა</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">სხვა</string>
+    <string name="chat_report_comment_hint">კომენტარი (არასავალდებულო)</string>
+    <string name="chat_report_send">გაგზავნა</string>
+    <string name="chat_report_success">საჩივარი გაიგზავნა</string>
+    <string name="chat_report_error">საჩივარი ვერ გაიგზავნა</string>
+    <string name="chat_search_hint">ძიება</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">ჯერ არ არის ზარები</string>
+    <string name="calls_nothing_found">ვერაფერი მოიძებნა</string>
+    <string name="call_video_prefix">ვიდეო</string>
+    <string name="call_audio_prefix">აუდიო</string>
+    <string name="call_missed">გამოტოვებული</string>
+    <string name="call_failed">წარუმატებელი</string>
+    <string name="call_declined">უარყოფილი</string>
+    <string name="call_answered">დაკავშირდა</string>
+    <string name="call_back">დარეკვა</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">ზარი...</string>
+    <string name="call_status_incoming">შემომავალი ზარი</string>
+    <string name="call_status_connecting">უკავშირდება...</string>
+    <string name="call_status_declined">უარყოფილი</string>
+    <string name="call_status_canceled">გაუქმებული</string>
+    <string name="call_status_missed">გამოტოვებული</string>
+    <string name="call_status_ended">დასრულდა · %1$s</string>
+    <string name="call_decline_btn">უარყოფა</string>
+    <string name="call_answer_btn">პასუხი</string>
+    <string name="call_cancel_btn">გაუქმება</string>
+    <string name="call_end_btn">დასრულება</string>
+    <string name="call_unknown_user">მომხმარებელი</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">პროფილი</string>
+    <string name="profile_more">მეტი</string>
+    <string name="profile_online">ონლაინ</string>
+    <string name="profile_last_seen_recently">ბოლოს ნანახი ახლახანს</string>
+    <string name="profile_last_seen_just_now">ბოლოს ნანახი ახლახან</string>
+    <string name="profile_last_seen_mins">ბოლოს ნანახი %1$d წთ წინ</string>
+    <string name="profile_last_seen_at">ბოლოს ნანახი %1$s-ზე</string>
+    <string name="profile_call">ზარი</string>
+    <string name="profile_video">ვიდეო</string>
+    <string name="profile_search">ძიება</string>
+    <string name="profile_media">მედია, ბმულები და დოკ.</string>
+    <string name="profile_notifications">შეტყობინებები</string>
+    <string name="profile_no_common_groups">საერთო ჯგუფები არ არის</string>
+    <string name="profile_create_group">ჯგუფის შექმნა კონტაქტთან</string>
+    <string name="profile_add_to_groups">ჯგუფებში დამატება</string>
+    <string name="profile_add_favorites">რჩეულებში დამატება</string>
+    <string name="profile_add_list">სიაში დამატება</string>
+    <string name="profile_clear_chat">ჩატის გასუფთავება</string>
+    <string name="profile_block_user">დაბლოკვა: %1$s</string>
+    <string name="profile_unblock_user">ბლოკის მოხსნა: %1$s</string>
+    <string name="profile_report_user">%1$s-ზე დაფიცხება</string>
+    <string name="profile_clear_chat_confirm">გავასუფთავოთ ჩატი?</string>
+    <string name="profile_clear_chat_desc">ყველა შეტყობინება ამ ჩატში წაიშლება.</string>
+    <string name="profile_clear_btn">გასუფთავება</string>
+    <string name="profile_unblock_confirm">მოვხსნათ კონტაქტის ბლოკი?</string>
+    <string name="profile_block_confirm">დავბლოკოთ კონტაქტი?</string>
+    <string name="profile_unblock_desc">თქვენ კვლავ შეძლებთ შეტყობინებების მიღებას.</string>
+    <string name="profile_block_desc">კონტაქტი ვეღარ შეძლებს შეტყობინების გაგზავნას ან დარეკვას.</string>
+    <string name="profile_unblock_btn">ბლოკის მოხსნა</string>
+    <string name="profile_block_btn">დაბლოკვა</string>
+    <string name="profile_report_title">დაფიცხება</string>
+    <string name="profile_report_desc">საჩივარი გაიგზავნება MESA-ს მხარდაჭერაში.</string>
+    <string name="profile_report_send">გაგზავნა</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">გალერეა</string>
+    <string name="attach_camera">კამერა</string>
+    <string name="attach_video">ვიდეო</string>
+    <string name="attach_file">ფაილი</string>
+    <string name="attach_location">მდებარეობა</string>
+    <string name="attach_contact">კონტაქტი</string>
+    <string name="attach_camera_toast">კამერა ხელმისაწვდომია გალერეის მეშვეობით</string>
+    <string name="attach_sheet_gallery">გალერეა</string>
+    <string name="attach_sheet_camera">კამერა</string>
+    <string name="attach_sheet_video">ვიდეო</string>
+    <string name="attach_sheet_file">ფაილი</string>
+    <string name="attach_sheet_location">მდებარეობა</string>
+    <string name="attach_sheet_contact">კონტაქტი</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">ჯერ არ არის საზოგადოებები</string>
+    <string name="comm_empty_subtitle">შექმენით ჯგუფი ან არხი ზედა მენიუდან</string>
+    <string name="comm_nothing_found">ვერაფერი მოიძებნა</string>
+    <string name="comm_members_count">%1$d წევრი</string>
+    <string name="comm_subscribers_count">%1$d გამომწერი</string>
+    <string name="comm_info">ინფო</string>
+    <string name="comm_admin_only">მხოლოდ ადმინებს შეუძლიათ პოსტის გამოქვეყნება</string>
+    <string name="comm_selected_only">მხოლოდ არჩეულ წევრებს შეუძლიათ წერა</string>
+    <string name="newchat_title">არჩევა</string>
+    <string name="newchat_contacts_count">%1$d კონტაქტი</string>
+    <string name="newchat_new_contact">ახალი კონტაქტი</string>
+    <string name="newchat_new_community">ახალი საზოგადოება</string>
+    <string name="newchat_invite">მეგობრის მოწვევა</string>
+    <string name="newchat_mesa_contacts">კონტაქტები MESA-ში</string>
+    <string name="newchat_no_mesa_contacts">MESA-ს კონტაქტები ჯერ არ არის</string>
+    <string name="newchat_all_contacts">ყველა კონტაქტი</string>
+    <string name="newchat_all_in_mesa">ყველა კონტაქტი უკვე MESA-შია</string>
+    <string name="newchat_invite_btn">მოწვევა</string>
+    <string name="newchat_qr_invalid">ეს არ არის MESA-ს QR კოდი</string>
+    <string name="newchat_qr_added">კონტაქტი დაემატა</string>
+    <string name="newchat_qr_exists">კონტაქტი უკვე არსებობს</string>
+    <string name="newchat_share_error">გაზიარება ვერ მოხერხდა</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">გარეგნობა</string>
+    <string name="appearance_wallpaper">ჩატის ფონი</string>
+    <string name="appearance_wallpaper_desc">ფონი შეტყობინებების არეში</string>
+    <string name="appearance_theme">აპლიკაციის თემა</string>
+    <string name="appearance_selected_theme">არჩეული თემა: %1$s</string>
+    <string name="appearance_preview">გადახედვა</string>
+    <string name="appearance_settings">პარამეტრები</string>
+    <string name="appearance_use_bg">ფონის გამოყენება</string>
+    <string name="appearance_pick_gallery">გალერეიდან არჩევა</string>
+    <string name="appearance_reset_bg">ფონის გადატვირთვა</string>
+    <string name="appearance_reset_bg_desc">თემის ფერზე დაბრუნება</string>
+    <string name="appearance_use_bg_desc">ჩვენება შეტყობინებების არეში</string>
+    <string name="appearance_pick_first">ჯერ აირჩიეთ ფონი</string>
+    <string name="appearance_custom_img">საკუთარი სურათი</string>
+    <string name="appearance_wallpaper_set">ფონი დაყენდა</string>
+    <string name="appearance_preview_msg">როგორ გამოიყურება ჩატი</string>
+    <string name="appearance_sent_msg">მშვენიერია!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">საცავი</string>
+    <string name="data_mgmt">საცავის მართვა</string>
+    <string name="data_clear_cache">ქეშის გასუფთავება</string>
+    <string name="data_app_settings">აპლიკაციის პარამეტრები</string>
+    <string name="data_app_settings_desc">ნებართვები, ბატარეა, მეხსიერება</string>
+    <string name="data_auto_download">მედიის ავტომატური ჩამოტვირთვა</string>
+    <string name="data_auto_desc">ყველაფერი მონიშნული ავტომატურად ჩამოიტვირთება. ხმოვანი შეტყობინებები ყოველთვის იტვირთება.</string>
+    <string name="data_mobile">მობილური ინტერნეტი</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">როუმინგი</string>
+    <string name="data_none">არცერთი</string>
+    <string name="data_clear_cache_confirm">გავასუფთავოთ ქეში?</string>
+    <string name="data_clear_cache_desc">გათავისუფლდება %1$s. შეტყობინებები ან მედია არ წაიშლება.</string>
+    <string name="data_clear_btn">გასუფთავება</string>
+    <string name="data_occupied">აპის მიერ დაკავებული</string>
+    <string name="data_by_category">კატეგორიების მიხედვით</string>
+    <string name="data_clear_all">ქეშისა და დროებითი მონაცემების გასუფთავება</string>
+    <string name="data_clear_category_confirm">გავასუფთავოთ?</string>
+    <string name="data_clear_category_desc">წაიშლება \"%1$s\" (%2$s).</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">დახმარება და გამოხმაურება</string>
+    <string name="help_center">დახმარების ცენტრი</string>
+    <string name="help_center_desc">დახმარება, გამოხმაურება, დაკავშირება</string>
+    <string name="help_terms">პირობები და კონფიდენციალურობა</string>
+    <string name="help_report">არხებზე დაფიცხება</string>
+    <string name="help_about">აპლიკაციის შესახებ</string>
+    <string name="help_faq">ხშირად დასმული კითხვები</string>
+    <string name="help_feedback">გამოხმაურების გაგზავნა</string>
+    <string name="help_feedback_desc">მოგვიყევით რა მოგწონთ ან რა უნდა გაუმჯობესდეს.</string>
+    <string name="help_contact_hint">კონტაქტი (ელფოსტა ან ტელეფონი)</string>
+    <string name="help_message_hint">შეტყობინება</string>
+    <string name="help_message_placeholder">აღწერეთ პრობლემა...</string>
+    <string name="help_send_btn">გაგზავნა</string>
+    <string name="help_thanks">✓ მადლობა! თქვენი გამოხმაურება გაიგზავნა.</string>
+    <string name="help_contact_direct">პირდაპირი კავშირი</string>
+    <string name="help_support_email">მხარდაჭერის ელფოსტა</string>
+    <string name="help_version">ვერსია %1$s</string>
+    <string name="help_developed">შექმნილია SHENSEL STUDIO-ს მიერ</string>
+    <string name="help_empty_msg">შეიყვანეთ შეტყობინება</string>
+    <string name="help_session_err">სესია ამოიწურა. გაიარეთ ავტორიზაცია.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">შეტყობინებები</string>
+    <string name="notif_enable">შეტყობინებები</string>
+    <string name="notif_enable_desc">ახალი შეტყობინებების ჩვენება</string>
+    <string name="notif_sound">ხმა</string>
+    <string name="notif_sound_desc">ხმის დაკვრა ახალ შეტყობინებაზე</string>
+    <string name="notif_sound_pick">შეტყობინების ხმა</string>
+    <string name="notif_vibe">ვიბრაცია</string>
+    <string name="notif_vibe_desc">ვიბრაცია ახალ შეტყობინებაზე</string>
+    <string name="notif_preview">ტექსტის ჩვენება</string>
+    <string name="notif_preview_desc">შეტყობინების ტექსტის ჩვენება</string>
+    <string name="notif_calls">ზარები</string>
+    <string name="notif_ringtone">რინგტონი</string>
+    <string name="notif_vibe_on">ჩართულია</string>
+    <string name="notif_vibe_off">გამორთულია</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">კონფიდენციალურობა</string>
+    <string name="privacy_who_sees">ვინ ხედავს ჩემს ინფორმაციას</string>
+    <string name="privacy_last_seen">ბოლო ვიზიტი &amp; ონლაინ</string>
+    <string name="privacy_profile_photo">პროფილის ფოტო</string>
+    <string name="privacy_info">ინფორმაცია</string>
+    <string name="privacy_links">ბმულები</string>
+    <string name="privacy_read_receipts">წაკითხვის დადასტურება</string>
+    <string name="privacy_read_receipts_desc">თუ გამორთავთ, ვეღარ გააგზავნით ან მიიღებთ მათ.</string>
+    <string name="privacy_calls">ზარები</string>
+    <string name="privacy_calls_desc">უცნობი ნომრების ხმის გამორთვა</string>
+    <string name="privacy_contacts">კონტაქტები</string>
+    <string name="privacy_contacts_desc">დაბლოკილი ანგარიშები</string>
+    <string name="privacy_everyone">ყველა</string>
+    <string name="privacy_my_contacts">ჩემი კონტაქტები</string>
+    <string name="privacy_nobody">არავინ</string>
+    <string name="privacy_mute_unknown">უცნობი ნომრების გამორთვა</string>
+    <string name="privacy_mute_unknown_desc">უცნობი ნომრებიდან ზარების ხმა გაითიშება.</string>
+    <string name="privacy_blocked_title">დაბლოკილი კონტაქტები</string>
+    <string name="privacy_blocked_empty">დაბლოკილი კონტაქტები არ არის</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">ხშირი კონტაქტები</string>
+    <string name="updates_active_comms">აქტიური საზოგადოებები</string>
+    <string name="updates_msg_count">%1$d შეტყობინება</string>
+    <string name="updates_empty">აქ გამოჩნდება აქტუალური კონტაქტები</string>
+    <string name="updates_no_found">ვერაფერი მოიძებნა</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">გადაგზავნა...</string>
+    <string name="forward_title_count">გადაგზავნა... (%1$d)</string>
+    <string name="forward_btn">გადაგზავნა</string>
+    <string name="forward_not_found">ვერაფერი მოიძებნა</string>
+    <string name="forward_community">საზოგადოება</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">მედია</string>
+    <string name="media_image">სურათი</string>
+    <string name="media_video">ვიდეო</string>
+    <string name="media_file">ფაილი</string>
+    <string name="media_error">ფაილის ჩატვირთვა ვერ მოხერხდა</string>
+    <string name="media_retry">გამეორება</string>
+    <string name="media_open">გახსნა</string>
+    <string name="media_open_error">ფაილის გახსნა ვერ მოხერხდა</string>
+    <string name="media_no_media">მედია ჯერ არ არის</string>
+    <string name="media_no_media_desc">აქ გამოჩნდება ფოტოები, ვიდეოები და დოკუმენტები</string>
+
+    <!-- Share Target -->
+    <string name="share_title">MESA-ში გაგზავნა</string>
+    <string name="share_sent">გაიგზავნა</string>
+    <string name="share_error">შეცდომა: %1$s</string>
+    <string name="share_no_chats">გასაგზავნი ჩატები არ არის</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">ახალი ჯგუფი</string>
+    <string name="create_new_channel">ახალი არხი</string>
+    <string name="create_type">ტიპი</string>
+    <string name="create_group">ჯგუფი</string>
+    <string name="create_channel">არხი</string>
+    <string name="create_title">სათაური *</string>
+    <string name="create_desc">აღწერა (არასავალდებულო)</string>
+    <string name="create_visibility">წევრების ხილვადობა</string>
+    <string name="create_visibility_list">წევრების სია</string>
+    <string name="create_open">ღია</string>
+    <string name="create_closed">დახურული</string>
+    <string name="create_write">ვის შეუძლია წერა</string>
+    <string name="create_write_perm">ნებართვა</string>
+    <string name="create_all">ყველა წევრი</string>
+    <string name="create_admins">მხოლოდ ადმინები</string>
+    <string name="create_selected">არჩეული წევრები</string>
+    <string name="create_members">წევრები (%1$d)</string>
+    <string name="create_subscribers">გამომწერები (%1$d)</string>
+    <string name="create_no_contacts">კონტაქტები ვერ მოიძებნა</string>
+    <string name="create_btn">შექმნა</string>
+    <string name="create_error">შექმნის შეცდომა</string>
+    <string name="create_choose_photo">ფოტოს არჩევა</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">არხი</string>
+    <string name="comm_detail_group">ჯგუფი</string>
+    <string name="comm_detail_edit">რედაქტირება</string>
+    <string name="comm_detail_open_chat">ჩატის გახსნა</string>
+    <string name="comm_detail_open_channel">არხის გახსნა</string>
+    <string name="comm_detail_can_write">თქვენ შეგიძლიათ წერა</string>
+    <string name="comm_detail_admins_only">მხოლოდ ადმინებს შეუძლიათ წერა</string>
+    <string name="comm_detail_write_perm">ვის შეუძლია წერა</string>
+    <string name="comm_detail_visibility">წევრების ხილვადობა</string>
+    <string name="comm_detail_members">წევრები</string>
+    <string name="comm_detail_members_hidden">წევრების სია დამალულია</string>
+    <string name="comm_detail_add_members">წევრების დამატება</string>
+    <string name="comm_detail_add_subscribers">გამომწერების დამატება</string>
+    <string name="comm_detail_remove">მოცილება</string>
+    <string name="comm_detail_delete">საზოგადოების წაშლა</string>
+    <string name="comm_detail_leave">საზოგადოების დატოვება</string>
+    <string name="comm_detail_delete_confirm">წავშალოთ საზოგადოება?</string>
+    <string name="comm_detail_delete_desc">ყველა შეტყობინება და წევრი წაიშლება.</string>
+    <string name="comm_detail_leave_confirm">დავტოვოთ საზოგადოება?</string>
+    <string name="comm_detail_leave_desc">თქვენ ვეღარ ნახავთ ამ საზოგადოების შეტყობინებებს.</string>
+    <string name="comm_detail_leave_btn">დატოვება</string>
+    <string name="comm_detail_role_owner">მფლობელი</string>
+    <string name="comm_detail_role_admin">ადმინისტრატორი</string>
+    <string name="comm_detail_role_member">წევრი</string>
+    <string name="comm_detail_role_subscriber">გამომწერი</string>
+    <string name="comm_detail_verification">ვერიფიკაცია</string>
+    <string name="comm_detail_verified">ოფიციალური არხი</string>
+    <string name="comm_detail_req_ver">ოფიციალური სტატუსის მოთხოვნა</string>
+    <string name="comm_detail_ver_pending">განიხილება</string>
+    <string name="comm_detail_ver_rejected">უარყოფილია — დააწკაპუნეთ ხელახლა გასაგზავნად</string>
+    <string name="comm_detail_ver_confirmed">დადასტურებულია</string>
+    <string name="comm_detail_edit_title">რედაქტირება</string>
+    <string name="comm_detail_edit_name">სახელი</string>
+    <string name="comm_detail_edit_desc_hint">აღწერა</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">რჩეულები</string>
+    <string name="favorites_empty">რჩეულებში ჯერ არაფერია</string>
+    <string name="favorites_person">პირი</string>
+
+    <!-- Lists -->
+    <string name="lists_title">სიები</string>
+    <string name="lists_empty">სია ცარიელია</string>
+    <string name="lists_empty_desc">დაამატეთ ჩატები ამ სიაში</string>
+    <string name="lists_items_count">%1$d ელემენტი</string>
+    <string name="lists_add_to">სიაში დამატება</string>
+    <string name="lists_no_custom">ჯერ არ გაქვთ საკუთარი სიები. შექმენით სია პარამეტრები → სიები.</string>
+    <string name="lists_select_lists">სიების არჩევა</string>
+    <string name="lists_edit">რედაქტირება</string>
+    <string name="lists_list_filter_desc">ნებისმიერი შექმნილი სია ხდება ფილტრი ჩანართის \"ჩატები\" ზედა ნაწილში.</string>
+    <string name="lists_create_custom">საკუთარი სიის შექმნა</string>
+    <string name="lists_your_lists">თქვენი სიები</string>
+    <string name="lists_available_presets">ხელმისაწვდომი წინასწარ განსაზღვრული</string>
+    <string name="lists_preset_desc">თუ წაშლით წინასწარ განსაზღვრულ სიას, ის აქ იქნება ხელმისაწვდომი.</string>
+    <string name="lists_click_to_restore">შეეხეთ აღსადგენად</string>
+    <string name="lists_new_list">ახალი სია</string>
+    <string name="lists_enter_name_desc">შეიყვანეთ სიის სახელი. მაგ.: \"სამსახური\", \"ოჯახი\".</string>
+    <string name="lists_name">სახელი</string>
+    <string name="lists_too_short">სახელი ძალიან მოკლეა</string>
+    <string name="lists_create_btn">შექმნა</string>
+    <string name="lists_preset">წინასწარ განსაზღვრული</string>
+    <string name="lists_empty_subtitle">სია ცარიელია</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">ჩემი QR კოდი</string>
+    <string name="qr_show_to_add">აჩვენეთ ეს QR კოდი MESA-ში დასამატებლად</string>
+    <string name="qr_failed">QR კოდის შექმნა ვერ მოხერხდა</string>
+    <string name="qr_name">სახელი</string>
+    <string name="qr_phone">ტელეფონი</string>
+    <string name="qr_email">ელფოსტა</string>
+    <string name="qr_not_specified">არ არის მითითებული</string>
+    <string name="qr_code_desc">QR კოდი</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">სერვერის მისამართი</string>
+    <string name="login_username">მომხმარებლის სახელი</string>
+    <string name="login_password">პაროლი</string>
+    <string name="login_btn">შესვლა</string>
+
+    <!-- Verification -->
+    <string name="verify_title">ვერიფიკაცია</string>
+    <string name="verify_req_title">ვერიფიკაციის მოთხოვნა</string>
+    <string name="verify_req_desc">შეავსეთ ფორმა და მიამაგრეთ დოკუმენტები \"%1$s\"-სთვის.</string>
+    <string name="verify_contact">საკონტაქტო პირი</string>
+    <string name="verify_contact_hint">ტელეფონი ან ელფოსტა</string>
+    <string name="verify_reason">მიზეზი</string>
+    <string name="verify_reason_hint">აღწერეთ რატომ უნდა დადასტურდეს არხი/საზოგადოება</string>
+    <string name="verify_docs">დოკუმენტები (მაქს. %1$d, თითო მაქს. %2$s)</string>
+    <string name="verify_attach">დოკუმენტის მიმაგრება</string>
+    <string name="verify_submit">მოთხოვნის გაგზავნა</string>
+    <string name="verify_pending_title">განიხილება</string>
+    <string name="verify_pending_desc">ჩვენ განვიხილავთ დოკუმენტებს და მალე დაგიკავშირდებით.</string>
+    <string name="verify_docs_attached">მიმაგრებული დოკუმენტები: %1$d</string>
+    <string name="verify_approved_title">საზოგადოება დადასტურდა</string>
+    <string name="verify_approved_desc">გილოცავთ!</string>
+    <string name="verify_rejected_title">მოთხოვნა უარყოფილია</string>
+    <string name="verify_rejected_desc">მოთხოვნა უარყოფილია. შეამოწმეთ დოკუმენტები და სცადეთ ხელახლა.</string>
+    <string name="verify_resubmit">ხელახლა გაგზავნა</string>
+    <string name="verify_contact_err">მიუთითეთ კონტაქტი</string>
+    <string name="verify_reason_err">აღწერეთ მიზეზი</string>
+    <string name="verify_submit_err">გაგზავნა ვერ მოხერხდა</string>
+    <string name="verify_docs_err">მოთხოვნა გაიგზავნა, მაგრამ %1$d დოკუმენტი ვერ აიტვირთა</string>
+    <string name="verify_submit_ok">მოთხოვნა გაიგზავნა</string>
+    <string name="verify_file_too_large">%1$s: აღემატება %2$s-ს</string>
+    <string name="btn_cancel">გაუქმება</string>
+<string name="btn_ok">კარგი</string>
+<string name="btn_delete">წაშლა</string>
+<string name="qr_scan_title">QR კოდის სკანირება</string>
+<string name="qr_scan_hint">მიუთითეთ MESA-ს QR კოდზე</string>
+<string name="qr_scan_frame">მოათავსეთ QR კოდი კამერის ფანჯარაში</string>
+    <string name="about_terms">გამოყენების პირობები</string>
+<string name="about_pd">პერსონალურ მონაცემთა პოლიტიკა</string>
+<string name="about_privacy">კონფიდენციალურობის პოლიტიკა</string>
+    <string name="update_dialog_title">განახლება ხელმისაწვდომია</string>
+<string name="update_dialog_message">აპლიკაციის ახალი ვერსია ხელმისაწვდომია:%1$s\n\nსტაბილური მუშაობისთვის გირჩევთ განახლებას</string>
+<string name="update_dialog_downloading">იტვირთება: %1$d%%</string>
+<string name="update_dialog_btn_update">ჩამოტვირთვა და ინსტალაცია</string>
+<string name="update_dialog_btn_later">მოგვიანებით</string>
+<string name="crash_dialog_title">აპლიკაციის შეცდომა</string>
+    <string name="settings_language">ენა</string>
+<string name="settings_language_desc">შეცვალეთ განაცხადის ენა</string>
+</resources>

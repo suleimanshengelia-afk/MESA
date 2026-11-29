@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Kanselahin</string>
+    <string name="common_delete">Burahin</string>
+    <string name="common_close">Isara</string>
+    <string name="common_search">Maghanap</string>
+    <string name="common_yesterday">Kahapon</string>
+    <string name="common_today">Ngayon</string>
+    <string name="common_no_messages">Walang mensahe</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">I-save</string>
+    <string name="common_error">Error</string>
+    <string name="common_loading">Naglo-load...</string>
+    <string name="common_back">Bumalik</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Mag-log in sa account</string>
+    <string name="auth_register_subtitle">Gumawa ng account</string>
+    <string name="auth_forgot_subtitle">Pagbawi ng password</string>
+    <string name="auth_tab_phone">Telepono</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Pangalan</string>
+    <string name="auth_last_name">Apelyido</string>
+    <string name="auth_password">Password (min. %1$d character)</string>
+    <string name="auth_new_password">Bagong password (min. %1$d character)</string>
+    <string name="auth_phone_number">Numero ng telepono</string>
+    <string name="auth_reset_phone">Numero para sa reset</string>
+    <string name="auth_login_btn">Mag-log in</string>
+    <string name="auth_register_btn">Magrehistro</string>
+    <string name="auth_get_code_btn">Kunin ang code</string>
+    <string name="auth_change_pass_btn">Palitan ang password</string>
+    <string name="auth_or">o</string>
+    <string name="auth_google_login">Mag-log in gamit ang Google</string>
+    <string name="auth_google_register">Magrehistro gamit ang Google</string>
+    <string name="auth_forgot_pass">Nakalimutan ang password?</string>
+    <string name="auth_no_account">Walang account? Magrehistro</string>
+    <string name="auth_have_account">May account na? Mag-log in</string>
+    <string name="auth_back_to_login">Bumalik sa login</string>
+    <string name="auth_terms_text">Sumasang-ayon ako sa </string>
+    <string name="auth_terms_link">mga tuntunin ng paggamit</string>
+    <string name="auth_privacy_link">patakaran sa privacy</string>
+    <string name="auth_and">at</string>
+    <string name="auth_pd_link">patakaran sa personal na data</string>
+    <string name="auth_legal_info">Legal na impormasyon</string>
+    <string name="auth_terms_short">Mga Tuntunin</string>
+    <string name="auth_pd_short">Personal na data</string>
+    <string name="auth_privacy_short">Privacy</string>
+    <string name="select_country">Pumili ng bansa</string>
+    <string name="search">Maghanap...</string>
+    <string name="close">Isara</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_account_desc">Mga notification sa seguridad, palitan ang numero</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_desc">Mga naka-block na account, nawawalang mensahe</string>
+    <string name="settings_lists">Mga Listahan</string>
+    <string name="settings_lists_desc">Pamahalaan ang mga contact at grupo</string>
+    <string name="settings_appearance">Hitsura</string>
+    <string name="settings_appearance_desc">Tema ng chat, icon ng app</string>
+    <string name="settings_notifications">Mga Notification</string>
+    <string name="settings_notifications_desc">Tunog ng mensahe, grupo, at tawag</string>
+    <string name="settings_data">Data at storage</string>
+    <string name="settings_data_desc">Paggamit ng network, auto-download</string>
+    <string name="settings_help">Tulong at feedback</string>
+    <string name="settings_help_desc">Help center, makipag-ugnayan sa amin</string>
+    <string name="settings_version">Bersyon %1$s</string>
+    <string name="settings_user_fallback">MESA user</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Ibahagi ang account</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Pangalan at apelyido</string>
+    <string name="acc_phone">Palitan ang numero ng telepono</string>
+    <string name="acc_delete">Burahin ang account</string>
+    <string name="acc_logout">Mag-log out</string>
+    <string name="acc_logout_confirm">Sigurado ka bang gusto mong mag-log out? Para makapag-log in muli, kailangan mong ilagay muli ang numero ng telepono at password.</string>
+    <string name="acc_logout_btn">Mag-log out</string>
+    <string name="btn_save">I-save</string>
+    <string name="session_expired">Nag-expire ang session</string>
+    <string name="error_occurred">Error</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Mga Chat</string>
+    <string name="tab_updates">Mga Update</string>
+    <string name="tab_communities">Mga Komunidad</string>
+    <string name="tab_calls">Mga Tawag</string>
+    <string name="menu_new_group">Bagong grupo</string>
+    <string name="menu_new_channel">Bagong channel</string>
+    <string name="menu_favorites">Mga Paborito</string>
+    <string name="menu_read_all">Markahan lahat bilang nabasa</string>
+    <string name="menu_settings">Mga Setting</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Wala pang chat</string>
+    <string name="chats_empty_subtitle">Pindutin ang «+» para magsimula</string>
+    <string name="chats_nothing_found">Walang nakita</string>
+    <string name="chat_mark_read">Markahan bilang nabasa</string>
+    <string name="chat_delete">Burahin ang chat</string>
+    <string name="chat_block">I-block</string>
+    <string name="chat_info">Impormasyon</string>
+    <string name="chat_delete_confirm">Burahin ang chat?</string>
+    <string name="chat_delete_desc">Buburahin ang chat sa device na ito at sa server.</string>
+    <string name="chat_block_confirm">I-block?</string>
+    <string name="chat_block_desc">Hindi ka na makakapagpadala ng mensahe, makakatawag, o makikita ang iyong «online» na status ng contact.</string>
+    <string name="chat_media_voice">🎤 Voice message</string>
+    <string name="chat_media_image">🖼 Larawan</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokumento</string>
+    <string name="chat_media_location">📍 Lokasyon</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">nagta-type...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">kumokonekta...</string>
+    <string name="chat_profile">Profile</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">I-mute</string>
+    <string name="chat_unmute">I-unmute</string>
+    <string name="chat_more">Higit pa</string>
+    <string name="chat_export">I-export ang chat</string>
+    <string name="chat_report">I-report</string>
+    <string name="chat_block_btn">I-block</string>
+    <string name="chat_unblock_btn">I-unblock</string>
+    <string name="chat_clear">I-clear ang chat</string>
+    <string name="chat_add_list">Idagdag sa listahan</string>
+    <string name="chat_loading">Naglo-load...</string>
+    <string name="chat_no_messages">Walang mensahe</string>
+    <string name="chat_cancel_recording">← Kanselahin</string>
+    <string name="chat_sending">Nagpapadala...</string>
+    <string name="chat_message_hint">Mensahe...</string>
+    <string name="chat_uploading_files">Nag-a-upload ng mga file...</string>
+    <string name="chat_blocked_msg">Na-block mo ang contact na ito</string>
+    <string name="msg_deleted">Nabura ang mensahe</string>
+    <string name="msg_edited">inedit</string>
+    <string name="msg_forwarded">Ipinasa mula kay %1$s</string>
+    <string name="msg_play">I-play</string>
+    <string name="msg_pause">I-pause</string>
+    <string name="msg_file">File</string>
+    <string name="msg_location">Aking lokasyon</string>
+    <string name="msg_saved_to">Na-save: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Hindi ma-save ang file</string>
+    <string name="msg_forwarded_to">Ipinasa sa %1$d chat</string>
+    <string name="chat_select_all">Piliin lahat</string>
+    <string name="chat_edit_msg">I-edit ang mensahe</string>
+    <string name="chat_delete_msg">Burahin ang mga mensahe?</string>
+    <string name="chat_delete_msg_desc">Buburahin: %1$d. Hindi na maibabalik ang aksyong ito.</string>
+    <string name="chat_forward">Ipasa</string>
+    <string name="chat_forward_to">Ipasa sa... (%1$d)</string>
+    <string name="chat_forward_btn">Ipasa</string>
+    <string name="chat_export_title">I-export ang chat</string>
+    <string name="chat_export_desc">Ie-export ang %1$d mensahe.</string>
+    <string name="chat_export_path">Mase-save ang file sa Download/MESA/Exports/</string>
+    <string name="chat_export_btn">I-export</string>
+    <string name="chat_export_success">Na-export: %1$s</string>
+    <string name="chat_export_error">Hindi ma-export</string>
+    <string name="chat_mute_title">I-off ang mga notification</string>
+    <string name="chat_mute_1h">1 oras</string>
+    <string name="chat_mute_8h">8 oras</string>
+    <string name="chat_mute_1d">1 araw</string>
+    <string name="chat_mute_1w">1 linggo</string>
+    <string name="chat_mute_1m">1 buwan</string>
+    <string name="chat_mute_always">Palagi</string>
+    <string name="chat_clear_title">I-clear ang chat?</string>
+    <string name="chat_clear_desc">Buburahin ang lahat ng mensahe sa lokal na device.</string>
+    <string name="chat_clear_btn">I-clear</string>
+    <string name="chat_block_title">I-block?</string>
+    <string name="chat_block_title_unblock">I-unblock?</string>
+    <string name="chat_block_desc_short">Makatatanggap ka muli ng mga mensahe.</string>
+    <string name="chat_block_desc_long">Hindi ka na makakapagpadala ng mensahe ng contact.</string>
+    <string name="chat_block_confirm_btn">I-block</string>
+    <string name="chat_unblock_confirm_btn">I-unblock</string>
+    <string name="chat_report_title">I-report</string>
+    <string name="chat_report_desc">Ipadadala ang report sa MESA support. Susuriin namin ang account.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Panlalait</string>
+    <string name="chat_report_reason_scam">Panloloko</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Iba pa</string>
+    <string name="chat_report_comment_hint">Komento (opsyonal)</string>
+    <string name="chat_report_send">Ipadala</string>
+    <string name="chat_report_success">Naipadala ang report</string>
+    <string name="chat_report_error">Hindi maipadala ang report</string>
+    <string name="chat_search_hint">Maghanap</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Wala pang tawag</string>
+    <string name="calls_nothing_found">Walang nakita</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Hindi nasagot</string>
+    <string name="call_failed">Nabigo</string>
+    <string name="call_declined">Tinanggihan</string>
+    <string name="call_answered">Sinagot</string>
+    <string name="call_back">Tumawag</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Tumatawag...</string>
+    <string name="call_status_incoming">Papasok na tawag</string>
+    <string name="call_status_connecting">Kumokonekta...</string>
+    <string name="call_status_declined">Tinanggihan</string>
+    <string name="call_status_canceled">Kinansela</string>
+    <string name="call_status_missed">Hindi nasagot</string>
+    <string name="call_status_ended">Natapos · %1$s</string>
+    <string name="call_decline_btn">Tanggihan</string>
+    <string name="call_answer_btn">Sagutin</string>
+    <string name="call_cancel_btn">Kanselahin</string>
+    <string name="call_end_btn">Tapusin</string>
+    <string name="call_unknown_user">User</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_more">Higit pa</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">huling nakita kamakailan</string>
+    <string name="profile_last_seen_just_now">huling nakita ngayon lang</string>
+    <string name="profile_last_seen_mins">huling nakita %1$d min ang nakalipas</string>
+    <string name="profile_last_seen_at">huling nakita noong %1$s</string>
+    <string name="profile_call">Tawag</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Maghanap</string>
+    <string name="profile_media">Media, link, at dokumento</string>
+    <string name="profile_notifications">Mga Notification</string>
+    <string name="profile_no_common_groups">Walang magkakaparehong grupo</string>
+    <string name="profile_create_group">Gumawa ng grupo kasama ang contact</string>
+    <string name="profile_add_to_groups">Idagdag sa mga grupo</string>
+    <string name="profile_add_favorites">Idagdag sa Paborito</string>
+    <string name="profile_add_list">Idagdag sa listahan</string>
+    <string name="profile_clear_chat">I-clear ang chat</string>
+    <string name="profile_block_user">I-block: %1$s</string>
+    <string name="profile_unblock_user">I-unblock: %1$s</string>
+    <string name="profile_report_user">I-report si %1$s</string>
+    <string name="profile_clear_chat_confirm">I-clear ang chat?</string>
+    <string name="profile_clear_chat_desc">Buburahin ang lahat ng mensahe sa chat na ito.</string>
+    <string name="profile_clear_btn">I-clear</string>
+    <string name="profile_unblock_confirm">I-unblock ang contact?</string>
+    <string name="profile_block_confirm">I-block ang contact?</string>
+    <string name="profile_unblock_desc">Makatatanggap ka muli ng mga mensahe.</string>
+    <string name="profile_block_desc">Hindi ka na makakapagpadala ng mensahe o makakatawag sa iyo ang contact.</string>
+    <string name="profile_unblock_btn">I-unblock</string>
+    <string name="profile_block_btn">I-block</string>
+    <string name="profile_report_title">I-report</string>
+    <string name="profile_report_desc">Ipadadala ang report sa MESA support. Susuriin namin ang account para sa paglabag sa mga patakaran.</string>
+    <string name="profile_report_send">Ipadala</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Gallery</string>
+    <string name="attach_camera">Camera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">File</string>
+    <string name="attach_location">Lokasyon</string>
+    <string name="attach_contact">Contact</string>
+    <string name="attach_camera_toast">Magagamit ang camera sa gallery</string>
+    <string name="attach_sheet_gallery">Gallery</string>
+    <string name="attach_sheet_camera">Camera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">File</string>
+    <string name="attach_sheet_location">Lokasyon</string>
+    <string name="attach_sheet_contact">Contact</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Wala pang komunidad</string>
+    <string name="comm_empty_subtitle">Gumawa ng grupo o channel mula sa menu sa itaas</string>
+    <string name="comm_nothing_found">Walang nakita</string>
+    <string name="comm_members_count">%1$d miyembro</string>
+    <string name="comm_subscribers_count">%1$d subscriber</string>
+    <string name="comm_info">Impormasyon</string>
+    <string name="comm_admin_only">Mga admin lang ang puwedeng mag-post</string>
+    <string name="comm_selected_only">Mga pinili lang ang puwedeng magsulat</string>
+    <string name="newchat_title">Pumili</string>
+    <string name="newchat_contacts_count">%1$d contact</string>
+    <string name="newchat_new_contact">Bagong contact</string>
+    <string name="newchat_new_community">Bagong komunidad</string>
+    <string name="newchat_invite">Mag-imbita ng kaibigan</string>
+    <string name="newchat_mesa_contacts">Mga contact sa MESA</string>
+    <string name="newchat_no_mesa_contacts">Wala pang contact sa MESA</string>
+    <string name="newchat_all_contacts">Lahat ng contact</string>
+    <string name="newchat_all_in_mesa">Nasa MESA na ang lahat ng contact</string>
+    <string name="newchat_invite_btn">Imbitahan</string>
+    <string name="newchat_qr_invalid">Hindi ito QR code ng MESA</string>
+    <string name="newchat_qr_added">Naidagdag ang contact</string>
+    <string name="newchat_qr_exists">Mayroon nang contact</string>
+    <string name="newchat_share_error">Hindi maibahagi</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Hitsura</string>
+    <string name="appearance_wallpaper">Wallpaper ng chat</string>
+    <string name="appearance_wallpaper_desc">Background sa lugar ng mga mensahe</string>
+    <string name="appearance_theme">Tema ng app</string>
+    <string name="appearance_selected_theme">Napiling tema: %1$s</string>
+    <string name="appearance_preview">Preview</string>
+    <string name="appearance_settings">Mga Setting</string>
+    <string name="appearance_use_bg">Gamitin ang background</string>
+    <string name="appearance_pick_gallery">Pumili mula sa gallery</string>
+    <string name="appearance_reset_bg">I-reset ang background</string>
+    <string name="appearance_reset_bg_desc">Bumalik sa kulay ng tema</string>
+    <string name="appearance_use_bg_desc">Ipakita sa lugar ng mga mensahe</string>
+    <string name="appearance_pick_first">Pumili muna ng background</string>
+    <string name="appearance_custom_img">Custom na larawan</string>
+    <string name="appearance_wallpaper_set">Naitakda ang background</string>
+    <string name="appearance_preview_msg">Itsura ng chat</string>
+    <string name="appearance_sent_msg">Magaling!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Storage</string>
+    <string name="data_mgmt">Pamahalaan ang storage</string>
+    <string name="data_clear_cache">I-clear ang cache</string>
+    <string name="data_app_settings">Mga setting ng app</string>
+    <string name="data_app_settings_desc">Mga permiso, baterya, memory (system menu)</string>
+    <string name="data_auto_download">Auto-download ng media</string>
+    <string name="data_auto_desc">Lahat ng naka-check ay awtomatikong dina-download sa cache ng app. Laging dina-download ang mga voice message.</string>
+    <string name="data_mobile">Mobile data</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Wala</string>
+    <string name="data_clear_cache_confirm">I-clear ang cache?</string>
+    <string name="data_clear_cache_desc">Mabibigyan ng %1$s na espasyo. Hindi buburahin ang mga mensahe o media file.</string>
+    <string name="data_clear_btn">I-clear</string>
+    <string name="data_occupied">ginagamit ng app</string>
+    <string name="data_by_category">Ayon sa kategorya</string>
+    <string name="data_clear_all">I-clear ang cache at temporary data</string>
+    <string name="data_clear_category_confirm">I-clear?</string>
+    <string name="data_clear_category_desc">Buburahin ang nilalaman ng «%1$s» (%2$s). Hindi na maibabalik ang aksyong ito.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Tulong at feedback</string>
+    <string name="help_center">Help center</string>
+    <string name="help_center_desc">Tulong, feedback, makipag-ugnayan sa amin</string>
+    <string name="help_terms">Mga Tuntunin at Patakaran sa Privacy</string>
+    <string name="help_report">Mga report sa channel</string>
+    <string name="help_about">Tungkol sa app</string>
+    <string name="help_faq">Mga madalas itanong</string>
+    <string name="help_feedback">Magpadala ng feedback</string>
+    <string name="help_feedback_desc">Sabihin sa amin kung ano ang gusto mo o ano ang dapat pagbutihin. Binabasa namin ang bawat mensahe.</string>
+    <string name="help_contact_hint">Contact (email o telepono, opsyonal)</string>
+    <string name="help_message_hint">Mensahe</string>
+    <string name="help_message_placeholder">Ilarawan ang problema o mungkahi...</string>
+    <string name="help_send_btn">Ipadala</string>
+    <string name="help_thanks">✓ Salamat! Naipadala na ang iyong feedback.</string>
+    <string name="help_contact_direct">Direktang makipag-ugnayan</string>
+    <string name="help_support_email">Email ng suporta</string>
+    <string name="help_version">Bersyon %1$s</string>
+    <string name="help_developed">Binuo sa SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Maglagay ng mensahe</string>
+    <string name="help_session_err">Nag-expire ang session. Mag-log in muli.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Mga Notification</string>
+    <string name="notif_enable">Mga Notification</string>
+    <string name="notif_enable_desc">Ipakita ang mga notification para sa mga bagong mensahe</string>
+    <string name="notif_sound">Tunog</string>
+    <string name="notif_sound_desc">Magpatunog kapag may bagong mensahe</string>
+    <string name="notif_sound_pick">Tunog ng notification</string>
+    <string name="notif_vibe">Vibration</string>
+    <string name="notif_vibe_desc">Mag-vibrate kapag may bagong mensahe</string>
+    <string name="notif_preview">Ipakita ang text</string>
+    <string name="notif_preview_desc">Ipakita ang text ng mensahe sa notification</string>
+    <string name="notif_calls">Mga Tawag</string>
+    <string name="notif_ringtone">Ringtone</string>
+    <string name="notif_vibe_on">Naka-on</string>
+    <string name="notif_vibe_off">Naka-off</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_who_sees">Sino ang makakakita ng aking personal na impormasyon</string>
+    <string name="privacy_last_seen">Huling nakita at online status</string>
+    <string name="privacy_profile_photo">Larawan sa profile</string>
+    <string name="privacy_info">Impormasyon</string>
+    <string name="privacy_links">Mga Link</string>
+    <string name="privacy_read_receipts">Mga read receipt</string>
+    <string name="privacy_read_receipts_desc">Kung i-off mo ang mga read receipt, hindi ka makakapagpadala at makatatanggap ng mga receipt na ito. Hindi maaaring i-off ang notification na ito para sa mga group chat.</string>
+    <string name="privacy_calls">Mga Tawag</string>
+    <string name="privacy_calls_desc">I-mute ang mga hindi kilalang numero</string>
+    <string name="privacy_contacts">Mga Contact</string>
+    <string name="privacy_contacts_desc">Mga naka-block na account, mga contact sa MESA</string>
+    <string name="privacy_everyone">Lahat</string>
+    <string name="privacy_my_contacts">Aking mga contact</string>
+    <string name="privacy_nobody">Walang sinuman</string>
+    <string name="privacy_mute_unknown">I-mute ang mga hindi kilalang numero</string>
+    <string name="privacy_mute_unknown_desc">Mute ang tunog ng mga tawag mula sa hindi kilalang numero. Lalabas pa rin ang mga ito sa Calls tab at sa mga notification.</string>
+    <string name="privacy_blocked_title">Mga naka-block na contact</string>
+    <string name="privacy_blocked_empty">Walang contact sa block list</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Madalas na contact</string>
+    <string name="updates_active_comms">Aktibong komunidad</string>
+    <string name="updates_msg_count">%1$d mensahe</string>
+    <string name="updates_empty">Lalabas dito ang mga kamakailang contact</string>
+    <string name="updates_no_found">Walang nakita</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Ipasa sa...</string>
+    <string name="forward_title_count">Ipasa sa... (%1$d)</string>
+    <string name="forward_btn">Ipasa</string>
+    <string name="forward_not_found">Walang nakita</string>
+    <string name="forward_community">Komunidad</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Larawan</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">File</string>
+    <string name="media_error">Hindi ma-load ang file</string>
+    <string name="media_retry">Subukan muli</string>
+    <string name="media_open">Buksan</string>
+    <string name="media_open_error">Hindi mabuksan ang file</string>
+    <string name="media_no_media">Wala pang media</string>
+    <string name="media_no_media_desc">Lalabas dito ang mga larawan, video, link, at dokumento</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Ipadala sa MESA</string>
+    <string name="share_sent">Naipadala</string>
+    <string name="share_error">Error: %1$s</string>
+    <string name="share_no_chats">Walang chat na mapagpapadalahan</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Bagong grupo</string>
+    <string name="create_new_channel">Bagong channel</string>
+    <string name="create_type">Uri</string>
+    <string name="create_group">Grupo</string>
+    <string name="create_channel">Channel</string>
+    <string name="create_title">Pangalan *</string>
+    <string name="create_desc">Paglalarawan (opsyonal)</string>
+    <string name="create_visibility">Visibility ng miyembro</string>
+    <string name="create_visibility_list">Listahan ng miyembro</string>
+    <string name="create_open">Bukas</string>
+    <string name="create_closed">Sarado</string>
+    <string name="create_write">Sino ang puwedeng magsulat</string>
+    <string name="create_write_perm">Pahintulot</string>
+    <string name="create_all">Lahat ng miyembro</string>
+    <string name="create_admins">Mga admin lang</string>
+    <string name="create_selected">Mga piling miyembro</string>
+    <string name="create_members">Mga miyembro (%1$d)</string>
+    <string name="create_subscribers">Mga subscriber (%1$d)</string>
+    <string name="create_no_contacts">Walang nakitang contact</string>
+    <string name="create_btn">Gumawa</string>
+    <string name="create_error">Error sa paggawa</string>
+    <string name="create_choose_photo">Pumili ng larawan</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Channel</string>
+    <string name="comm_detail_group">Grupo</string>
+    <string name="comm_detail_edit">I-edit</string>
+    <string name="comm_detail_open_chat">Buksan ang chat</string>
+    <string name="comm_detail_open_channel">Buksan ang channel</string>
+    <string name="comm_detail_can_write">Maaari kang magsulat</string>
+    <string name="comm_detail_admins_only">Mga admin lang ang puwedeng magsulat</string>
+    <string name="comm_detail_write_perm">Sino ang puwedeng magsulat</string>
+    <string name="comm_detail_visibility">Visibility ng miyembro</string>
+    <string name="comm_detail_members">Mga miyembro</string>
+    <string name="comm_detail_members_hidden">Nakatago ang listahan ng miyembro</string>
+    <string name="comm_detail_add_members">Magdagdag ng miyembro</string>
+    <string name="comm_detail_add_subscribers">Magdagdag ng subscriber</string>
+    <string name="comm_detail_remove">Alisin</string>
+    <string name="comm_detail_delete">Burahin ang komunidad</string>
+    <string name="comm_detail_leave">Umalis sa komunidad</string>
+    <string name="comm_detail_delete_confirm">Burahin ang komunidad?</string>
+    <string name="comm_detail_delete_desc">Buburahin ang lahat ng mensahe at miyembro. Hindi na maibabalik ang aksyong ito.</string>
+    <string name="comm_detail_leave_confirm">Umalis sa komunidad?</string>
+    <string name="comm_detail_leave_desc">Hindi mo na makikita ang mga mensahe ng komunidad na ito.</string>
+    <string name="comm_detail_leave_btn">Umalis</string>
+    <string name="comm_detail_role_owner">May-ari</string>
+    <string name="comm_detail_role_admin">Admin</string>
+    <string name="comm_detail_role_member">Miyembro</string>
+    <string name="comm_detail_role_subscriber">Subscriber</string>
+    <string name="comm_detail_verification">Verification</string>
+    <string name="comm_detail_verified">Opisyal na channel</string>
+    <string name="comm_detail_req_ver">Humiling ng opisyal na status</string>
+    <string name="comm_detail_ver_pending">Sinusuri</string>
+    <string name="comm_detail_ver_rejected">Tinanggihan — pindutin para muling isumite</string>
+    <string name="comm_detail_ver_confirmed">Kumpirmado</string>
+    <string name="comm_detail_edit_title">I-edit</string>
+    <string name="comm_detail_edit_name">Pangalan</string>
+    <string name="comm_detail_edit_desc_hint">Paglalarawan</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Mga Paborito</string>
+    <string name="favorites_empty">Wala pang paborito</string>
+    <string name="favorites_person">Contact</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Mga Listahan</string>
+    <string name="lists_empty">Walang laman ang listahan</string>
+    <string name="lists_empty_desc">Magdagdag ng chat at komunidad sa listahang ito</string>
+    <string name="lists_items_count">%1$d item</string>
+    <string name="lists_add_to">Idagdag sa listahan</string>
+    <string name="lists_no_custom">Wala ka pang custom na listahan.\nGumawa ng listahan sa Settings → Lists.</string>
+    <string name="lists_select_lists">Pumili ng listahan</string>
+    <string name="lists_edit">I-edit</string>
+    <string name="lists_list_filter_desc">Ang anumang listahang ginawa mo ay magiging filter sa itaas ng «Chats» tab.</string>
+    <string name="lists_create_custom">Gumawa ng custom na listahan</string>
+    <string name="lists_your_lists">Iyong mga listahan</string>
+    <string name="lists_available_presets">Mga available na preset</string>
+    <string name="lists_preset_desc">Kung buburahin mo ang isa sa mga preset na listahan, tulad ng «Hindi pa nababasa» o «Mga Grupo», available ito rito.</string>
+    <string name="lists_click_to_restore">Pindutin para i-restore ang listahan</string>
+    <string name="lists_new_list">Bagong listahan</string>
+    <string name="lists_enter_name_desc">Ilagay ang pangalan ng listahan. Halimbawa: «Trabaho», «Pamilya», «Mga Kaibigan».</string>
+    <string name="lists_name">Pangalan</string>
+    <string name="lists_too_short">Masyadong maikli ang pangalan</string>
+    <string name="lists_create_btn">Gumawa</string>
+    <string name="lists_preset">Preset</string>
+    <string name="lists_empty_subtitle">Walang laman ang listahan</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Aking QR code</string>
+    <string name="qr_show_to_add">Ipakita ang QR code na ito para maidagdag ka sa MESA</string>
+    <string name="qr_failed">Hindi magawa ang QR</string>
+    <string name="qr_name">Pangalan</string>
+    <string name="qr_phone">Telepono</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Hindi tinukoy</string>
+    <string name="qr_code_desc">QR code</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Address ng server</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_btn">Mag-log in</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verification</string>
+    <string name="verify_req_title">Kahilingan sa verification</string>
+    <string name="verify_req_desc">Punan ang form at maglakip ng mga dokumentong nagpapatunay ng karapatan sa opisyal na status na «%1$s».</string>
+    <string name="verify_contact">Contact para sa komunikasyon</string>
+    <string name="verify_contact_hint">Telepono o email</string>
+    <string name="verify_reason">Dahilan ng verification</string>
+    <string name="verify_reason_hint">Ipaliwanag kung bakit dapat i-verify ang iyong channel/komunidad</string>
+    <string name="verify_docs">Mga dokumento (hanggang %1$d, hanggang %2$s bawat isa)</string>
+    <string name="verify_attach">Maglakip ng dokumento</string>
+    <string name="verify_submit">Ipadala ang kahilingan</string>
+    <string name="verify_pending_title">Sinusuri ang kahilingan</string>
+    <string name="verify_pending_desc">Susuriin namin ang mga dokumento at magbabalik sa lalong madaling panahon.</string>
+    <string name="verify_docs_attached">Mga nakalakip na dokumento: %1$d</string>
+    <string name="verify_approved_title">Na-verify ang komunidad</string>
+    <string name="verify_approved_desc">Binabati kita! Nakuha ng iyong channel/komunidad ang opisyal na status.</string>
+    <string name="verify_rejected_title">Tinanggihan ang kahilingan</string>
+    <string name="verify_rejected_desc">Tinanggihan ang kahilingan. Suriin ang mga dokumento at subukan muli.</string>
+    <string name="verify_resubmit">Muling isumite</string>
+    <string name="verify_contact_err">Maglagay ng contact</string>
+    <string name="verify_reason_err">Ipaliwanag ang dahilan ng verification</string>
+    <string name="verify_submit_err">Hindi maipadala ang kahilingan</string>
+    <string name="verify_docs_err">Naipadala ang kahilingan, ngunit %1$d dokumento ang hindi na-upload</string>
+    <string name="verify_submit_ok">Naipadala ang kahilingan</string>
+    <string name="verify_file_too_large">%1$s: mas malaki sa %2$s</string>
+
+    <string name="btn_cancel">Kanselahin</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Burahin</string>
+    <string name="qr_scan_title">I-scan ang QR code</string>
+    <string name="qr_scan_hint">Itutok sa MESA QR code</string>
+    <string name="qr_scan_frame">Ilagay ang QR code sa loob ng frame ng camera</string>
+    <string name="about_terms">Mga Tuntunin ng Paggamit</string>
+    <string name="about_pd">Patakaran sa Personal na Data</string>
+    <string name="about_privacy">Patakaran sa Privacy</string>
+
+    <!-- Mga Update at error -->
+    <string name="update_dialog_title">May available na update</string>
+    <string name="update_dialog_message">May bagong bersyon ng app: %1$s\n\nInirerekomenda naming mag-update para sa stable na operasyon.</string>
+    <string name="update_dialog_downloading">Nagda-download: %1$d%%</string>
+    <string name="update_dialog_btn_update">I-download at i-install</string>
+    <string name="update_dialog_btn_later">Mamaya</string>
+    <string name="crash_dialog_title">Error sa app</string>
+    <string name="settings_language">Wika</string>
+    <string name="settings_language_desc">Palitan ang wika ng app</string>
+</resources>

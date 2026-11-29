@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Откажи</string>
+    <string name="common_delete">Избриши</string>
+    <string name="common_close">Затвори</string>
+    <string name="common_search">Пребарај</string>
+    <string name="common_yesterday">Вчера</string>
+    <string name="common_today">Денес</string>
+    <string name="common_no_messages">Нема пораки</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Зачувај</string>
+    <string name="common_error">Грешка</string>
+    <string name="common_loading">Се вчитува...</string>
+    <string name="common_back">Назад</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Најави се на сметка</string>
+    <string name="auth_register_subtitle">Креирај сметка</string>
+    <string name="auth_forgot_subtitle">Обновување на лозинка</string>
+    <string name="auth_tab_phone">Телефон</string>
+    <string name="auth_tab_email">Е-пошта</string>
+    <string name="auth_first_name">Име</string>
+    <string name="auth_last_name">Презиме</string>
+    <string name="auth_password">Лозинка (мин. %1$d знаци)</string>
+    <string name="auth_new_password">Нова лозинка (мин. %1$d знаци)</string>
+    <string name="auth_phone_number">Телефонски број</string>
+    <string name="auth_reset_phone">Број за ресетирање</string>
+    <string name="auth_login_btn">Најави се</string>
+    <string name="auth_register_btn">Регистрирај се</string>
+    <string name="auth_get_code_btn">Земи код</string>
+    <string name="auth_change_pass_btn">Промени лозинка</string>
+    <string name="auth_or">или</string>
+    <string name="auth_google_login">Најави се со Google</string>
+    <string name="auth_google_register">Регистрирај се со Google</string>
+    <string name="auth_forgot_pass">Заборавена лозинка?</string>
+    <string name="auth_no_account">Немате сметка? Регистрирајте се</string>
+    <string name="auth_have_account">Веќе имате сметка? Најавете се</string>
+    <string name="auth_back_to_login">Назад на најава</string>
+    <string name="auth_terms_text">Се согласувам со </string>
+    <string name="auth_terms_link">условите за користење</string>
+    <string name="auth_privacy_link">политиката за приватност</string>
+    <string name="auth_and">и </string>
+    <string name="auth_pd_link">политиката за лични податоци</string>
+    <string name="auth_legal_info">Правни информации</string>
+    <string name="auth_terms_short">Услови</string>
+    <string name="auth_pd_short">Лични податоци</string>
+    <string name="auth_privacy_short">Приватност</string>
+    <string name="select_country">Изберете земја</string>
+    <string name="search">Пребарај...</string>
+    <string name="close">Затвори</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Поставки</string>
+    <string name="settings_account">Сметка</string>
+    <string name="settings_account_desc">Безбедност, промена на број</string>
+    <string name="settings_privacy">Приватност</string>
+    <string name="settings_privacy_desc">Блокирани сметки, исчезнувачки пораки</string>
+    <string name="settings_lists">Листи</string>
+    <string name="settings_lists_desc">Управувај со контакти и групи</string>
+    <string name="settings_appearance">Изглед</string>
+    <string name="settings_appearance_desc">Тема на разговор, икона на апликација</string>
+    <string name="settings_notifications">Известувања</string>
+    <string name="settings_notifications_desc">Звуци за пораки, групи и повици</string>
+    <string name="settings_data">Податоци и меморија</string>
+    <string name="settings_data_desc">Користење на мрежа, автоматско преземање</string>
+    <string name="settings_help">Помош и повратни информации</string>
+    <string name="settings_help_desc">Центар за помош, контактирајте нè</string>
+    <string name="settings_version">Верзија %1$s</string>
+    <string name="settings_user_fallback">MESA корисник</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Сподели сметка</string>
+    <string name="acc_email">Е-пошта</string>
+    <string name="acc_name">Име и презиме</string>
+    <string name="acc_phone">Промени телефонски број</string>
+    <string name="acc_delete">Избриши сметка</string>
+    <string name="acc_logout">Одјави се</string>
+    <string name="acc_logout_confirm">Дали сте сигурни дека сакате да се одјавите? Ќе треба повторно да го внесете вашиот телефонски број и лозинка.</string>
+    <string name="acc_logout_btn">Одјави се</string>
+    <string name="btn_save">Зачувај</string>
+    <string name="session_expired">Сесијата истече</string>
+    <string name="error_occurred">Грешка</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Разговори</string>
+    <string name="tab_updates">Новости</string>
+    <string name="tab_communities">Заедници</string>
+    <string name="tab_calls">Повици</string>
+    <string name="menu_new_group">Нова група</string>
+    <string name="menu_new_channel">Нов канал</string>
+    <string name="menu_favorites">Омилени</string>
+    <string name="menu_read_all">Означи сè како прочитано</string>
+    <string name="menu_settings">Поставки</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Сè уште нема разговори</string>
+    <string name="chats_empty_subtitle">Допрете \"+\" за да започнете</string>
+    <string name="chats_nothing_found">Ништо не е најдено</string>
+    <string name="chat_mark_read">Означи како прочитано</string>
+    <string name="chat_delete">Избриши разговор</string>
+    <string name="chat_block">Блокирај</string>
+    <string name="chat_info">Информации</string>
+    <string name="chat_delete_confirm">Да се избрише разговорот?</string>
+    <string name="chat_delete_desc">Разговорот ќе биде избришан од овој уред и од серверот.</string>
+    <string name="chat_block_confirm">Да се блокира?</string>
+    <string name="chat_block_desc">Контактoт нема да може да ви пишува, да ве повикува или да го гледа вашиот статус.</string>
+    <string name="chat_media_voice">🎤 Гласовна порака</string>
+    <string name="chat_media_image">🖼 Слика</string>
+    <string name="chat_media_video">🎥 Видео</string>
+    <string name="chat_media_doc">📎 Документ</string>
+    <string name="chat_media_location">📍 Локација</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">пишува...</string>
+    <string name="chat_online">на линија</string>
+    <string name="chat_connecting">поврзување...</string>
+    <string name="chat_profile">Профил</string>
+    <string name="chat_media_menu">Медиуми</string>
+    <string name="chat_mute">Исклучи звук</string>
+    <string name="chat_unmute">Вклучи звук</string>
+    <string name="chat_more">Повеќе</string>
+    <string name="chat_export">Извези разговор</string>
+    <string name="chat_report">Пријави</string>
+    <string name="chat_block_btn">Блокирај</string>
+    <string name="chat_unblock_btn">Одблокирај</string>
+    <string name="chat_clear">Исчисти разговор</string>
+    <string name="chat_add_list">Додај на листа</string>
+    <string name="chat_loading">Се вчитува...</string>
+    <string name="chat_no_messages">Нема пораки</string>
+    <string name="chat_cancel_recording">← Откажи</string>
+    <string name="chat_sending">Се испраќа...</string>
+    <string name="chat_message_hint">Порака...</string>
+    <string name="chat_uploading_files">Се прикачуваат датотеки...</string>
+    <string name="chat_blocked_msg">Го блокиравте овој контакт</string>
+    <string name="msg_deleted">Пораката е избришана</string>
+    <string name="msg_edited">уредено</string>
+    <string name="msg_forwarded">Препратено од %1$s</string>
+    <string name="msg_play">Пушти</string>
+    <string name="msg_pause">Пауза</string>
+    <string name="msg_file">Датотека</string>
+    <string name="msg_location">Мојата локација</string>
+    <string name="msg_saved_to">Зачувано: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Не успеа зачувувањето на датотеката</string>
+    <string name="msg_forwarded_to">Препратено на %1$d разговори</string>
+    <string name="chat_select_all">Избери сè</string>
+    <string name="chat_edit_msg">Уреди порака</string>
+    <string name="chat_delete_msg">Да се избришат пораките?</string>
+    <string name="chat_delete_msg_desc">Ќе се избришат: %1$d. Ова дејство не може да се врати.</string>
+    <string name="chat_forward">Препрати</string>
+    <string name="chat_forward_to">Препрати на... (%1$d)</string>
+    <string name="chat_forward_btn">Препрати</string>
+    <string name="chat_export_title">Извези разговор</string>
+    <string name="chat_export_desc">Ќе се извезат %1$d пораки.</string>
+    <string name="chat_export_path">Датотеката ќе се зачува во Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Извези</string>
+    <string name="chat_export_success">Извезено: %1$s</string>
+    <string name="chat_export_error">Извозот не успеа</string>
+    <string name="chat_mute_title">Исклучи известувања</string>
+    <string name="chat_mute_1h">1 час</string>
+    <string name="chat_mute_8h">8 часа</string>
+    <string name="chat_mute_1d">1 ден</string>
+    <string name="chat_mute_1w">1 недела</string>
+    <string name="chat_mute_1m">1 месец</string>
+    <string name="chat_mute_always">Секогаш</string>
+    <string name="chat_clear_title">Да се исчисти разговорот?</string>
+    <string name="chat_clear_desc">Сите пораки ќе бидат избришани локално.</string>
+    <string name="chat_clear_btn">Исчисти</string>
+    <string name="chat_block_title">Блокирај?</string>
+    <string name="chat_block_title_unblock">Одблокирај?</string>
+    <string name="chat_block_desc_short">Повторно ќе можете да примате пораки.</string>
+    <string name="chat_block_desc_long">Контактoт нема да може да ви пишува.</string>
+    <string name="chat_block_confirm_btn">Блокирај</string>
+    <string name="chat_unblock_confirm_btn">Одблокирај</string>
+    <string name="chat_report_title">Пријави</string>
+    <string name="chat_report_desc">Пријавата ќе биде испратена до MESA поддршката.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">Злоупотреба</string>
+    <string name="chat_report_reason_scam">Измама</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Друго</string>
+    <string name="chat_report_comment_hint">Коментар (опционално)</string>
+    <string name="chat_report_send">Испрати</string>
+    <string name="chat_report_success">Пријавата е испратена</string>
+    <string name="chat_report_error">Испраќањето на пријавата не успеа</string>
+    <string name="chat_search_hint">Пребарај</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Сè уште нема повици</string>
+    <string name="calls_nothing_found">Ништо не е најдено</string>
+    <string name="call_video_prefix">Видео</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Пропуштен</string>
+    <string name="call_failed">Неуспешен</string>
+    <string name="call_declined">Одбиен</string>
+    <string name="call_answered">Прифатен</string>
+    <string name="call_back">Повикај</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Се повикува...</string>
+    <string name="call_status_incoming">Дојдовен повик</string>
+    <string name="call_status_connecting">Поврзување...</string>
+    <string name="call_status_declined">Одбиен</string>
+    <string name="call_status_canceled">Откажан</string>
+    <string name="call_status_missed">Пропуштен</string>
+    <string name="call_status_ended">Завршен · %1$s</string>
+    <string name="call_decline_btn">Одбиј</string>
+    <string name="call_answer_btn">Прифати</string>
+    <string name="call_cancel_btn">Откажи</string>
+    <string name="call_end_btn">Заврши</string>
+    <string name="call_unknown_user">Корисник</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Профил</string>
+    <string name="profile_more">Повеќе</string>
+    <string name="profile_online">на линија</string>
+    <string name="profile_last_seen_recently">неодамна виден</string>
+    <string name="profile_last_seen_just_now">штотуку виден</string>
+    <string name="profile_last_seen_mins">виден пред %1$d мин</string>
+    <string name="profile_last_seen_at">виден во %1$s</string>
+    <string name="profile_call">Повик</string>
+    <string name="profile_video">Видео</string>
+    <string name="profile_search">Пребарај</string>
+    <string name="profile_media">Медиуми, врски и документи</string>
+    <string name="profile_notifications">Известувања</string>
+    <string name="profile_no_common_groups">Нема заеднички групи</string>
+    <string name="profile_create_group">Креирај група со контактот</string>
+    <string name="profile_add_to_groups">Додај во групи</string>
+    <string name="profile_add_favorites">Додај во Омилени</string>
+    <string name="profile_add_list">Додај на листа</string>
+    <string name="profile_clear_chat">Исчисти разговор</string>
+    <string name="profile_block_user">Блокирај: %1$s</string>
+    <string name="profile_unblock_user">Одблокирај: %1$s</string>
+    <string name="profile_report_user">Пријави %1$s</string>
+    <string name="profile_clear_chat_confirm">Да се исчисти разговорот?</string>
+    <string name="profile_clear_chat_desc">Сите пораки во овој разговор ќе бидат избришани.</string>
+    <string name="profile_clear_btn">Исчисти</string>
+    <string name="profile_unblock_confirm">Да се одблокира контактот?</string>
+    <string name="profile_block_confirm">Да се блокира контактот?</string>
+    <string name="profile_unblock_desc">Повторно ќе можете да примате пораки.</string>
+    <string name="profile_block_desc">Контактoт нема да може да ви испраќа пораки или да ве повикува.</string>
+    <string name="profile_unblock_btn">Одблокирај</string>
+    <string name="profile_block_btn">Блокирај</string>
+    <string name="profile_report_title">Пријави</string>
+    <string name="profile_report_desc">Пријавата ќе биде испратена до MESA поддршката.</string>
+    <string name="profile_report_send">Испрати</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Галерија</string>
+    <string name="attach_camera">Камера</string>
+    <string name="attach_video">Видео</string>
+    <string name="attach_file">Датотека</string>
+    <string name="attach_location">Локација</string>
+    <string name="attach_contact">Контакт</string>
+    <string name="attach_camera_toast">Камерата е достапна преку галеријата</string>
+    <string name="attach_sheet_gallery">Галерија</string>
+    <string name="attach_sheet_camera">Камера</string>
+    <string name="attach_sheet_video">Видео</string>
+    <string name="attach_sheet_file">Датотека</string>
+    <string name="attach_sheet_location">Локација</string>
+    <string name="attach_sheet_contact">Контакт</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Сè уште нема заедници</string>
+    <string name="comm_empty_subtitle">Креирајте група или канал од менито</string>
+    <string name="comm_nothing_found">Ништо не е најдено</string>
+    <string name="comm_members_count">%1$d членови</string>
+    <string name="comm_subscribers_count">%1$d претплатници</string>
+    <string name="comm_info">Инфо</string>
+    <string name="comm_admin_only">Само администраторите можат да објавуваат</string>
+    <string name="comm_selected_only">Само избраните членови можат да пишуваат</string>
+    <string name="newchat_title">Избери</string>
+    <string name="newchat_contacts_count">%1$d контакти</string>
+    <string name="newchat_new_contact">Нов контакт</string>
+    <string name="newchat_new_community">Нова заедница</string>
+    <string name="newchat_invite">Покани пријател</string>
+    <string name="newchat_mesa_contacts">Контакти на MESA</string>
+    <string name="newchat_no_mesa_contacts">Сè уште нема MESA контакти</string>
+    <string name="newchat_all_contacts">Сите контакти</string>
+    <string name="newchat_all_in_mesa">Сите контакти се веќе на MESA</string>
+    <string name="newchat_invite_btn">Покани</string>
+    <string name="newchat_qr_invalid">Ова не е MESA QR код</string>
+    <string name="newchat_qr_added">Контактот е додаден</string>
+    <string name="newchat_qr_exists">Контактот веќе постои</string>
+    <string name="newchat_share_error">Споделувањето не успеа</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Изглед</string>
+    <string name="appearance_wallpaper">Позадина на разговор</string>
+    <string name="appearance_wallpaper_desc">Позадина во областа за пораки</string>
+    <string name="appearance_theme">Тема на апликацијата</string>
+    <string name="appearance_selected_theme">Избрана тема: %1$s</string>
+    <string name="appearance_preview">Преглед</string>
+    <string name="appearance_settings">Поставки</string>
+    <string name="appearance_use_bg">Користи позадина</string>
+    <string name="appearance_pick_gallery">Избери од галерија</string>
+    <string name="appearance_reset_bg">Ресетирај позадина</string>
+    <string name="appearance_reset_bg_desc">Назад на бојата на темата</string>
+    <string name="appearance_use_bg_desc">Прикажи во областа за пораки</string>
+    <string name="appearance_pick_first">Прво изберете позадина</string>
+    <string name="appearance_custom_img">Прилагодена слика</string>
+    <string name="appearance_wallpaper_set">Позадината е поставена</string>
+    <string name="appearance_preview_msg">Како ќе изгледа разговорот</string>
+    <string name="appearance_sent_msg">Одлично!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Меморија</string>
+    <string name="data_mgmt">Управувај со меморија</string>
+    <string name="data_clear_cache">Исчисти кеш</string>
+    <string name="data_app_settings">Поставки на апликацијата</string>
+    <string name="data_app_settings_desc">Дозволи, батерија, меморија</string>
+    <string name="data_auto_download">Автоматско преземање</string>
+    <string name="data_auto_desc">Сè што е означено ќе се презема автоматично. Гласовните пораки секогаш се преземаат.</string>
+    <string name="data_mobile">Мобилни податоци</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Роаминг</string>
+    <string name="data_none">Ништо</string>
+    <string name="data_clear_cache_confirm">Да се исчисти кешот?</string>
+    <string name="data_clear_cache_desc">Ќе се ослободат %1$s. Пораките или медиумските датотеки нема да бидат избришани.</string>
+    <string name="data_clear_btn">Исчисти</string>
+    <string name="data_occupied">користи апликацијата</string>
+    <string name="data_by_category">По категорија</string>
+    <string name="data_clear_all">Исчисти кеш и привремени податоци</string>
+    <string name="data_clear_category_confirm">Да се исчисти?</string>
+    <string name="data_clear_category_desc">Содржината на \"%1$s\" (%2$s) ќе биде избришана.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Помош и повратни информации</string>
+    <string name="help_center">Центар за помош</string>
+    <string name="help_center_desc">Помош, повратни информации, контакт</string>
+    <string name="help_terms">Услови и Приватност</string>
+    <string name="help_report">Пријави канали</string>
+    <string name="help_about">За апликацијата</string>
+    <string name="help_faq">Најчесто поставувани прашања</string>
+    <string name="help_feedback">Испрати повратни информации</string>
+    <string name="help_feedback_desc">Кажете ни што ви се допаѓа или што треба да се подобри.</string>
+    <string name="help_contact_hint">Контакт (е-пошта или телефон)</string>
+    <string name="help_message_hint">Порака</string>
+    <string name="help_message_placeholder">Опишете го проблемот...</string>
+    <string name="help_send_btn">Испрати</string>
+    <string name="help_thanks">✓ Ви благодариме! Вашите повратни информации се испратени.</string>
+    <string name="help_contact_direct">Директен контакт</string>
+    <string name="help_support_email">Е-пошта за поддршка</string>
+    <string name="help_version">Верзија %1$s</string>
+    <string name="help_developed">Развиено од SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Внесете порака</string>
+    <string name="help_session_err">Сесијата истече. Најавете се повторно.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Известувања</string>
+    <string name="notif_enable">Известувања</string>
+    <string name="notif_enable_desc">Прикажи известувања за нови пораки</string>
+    <string name="notif_sound">Звук</string>
+    <string name="notif_sound_desc">Пуштете звук за нови пораки</string>
+    <string name="notif_sound_pick">Звук за известување</string>
+    <string name="notif_vibe">Вибрација</string>
+    <string name="notif_vibe_desc">Вибирајте за нови пораки</string>
+    <string name="notif_preview">Прикажи текст</string>
+    <string name="notif_preview_desc">Прикажи текст на пораката во известувањето</string>
+    <string name="notif_calls">Повици</string>
+    <string name="notif_ringtone">Мелодија на ѕвонење</string>
+    <string name="notif_vibe_on">Вклучено</string>
+    <string name="notif_vibe_off">Исклучено</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Приватност</string>
+    <string name="privacy_who_sees">Кој може да ги види моите информации</string>
+    <string name="privacy_last_seen">Последно видено &amp; на линија</string>
+    <string name="privacy_profile_photo">Профилна фотографија</string>
+    <string name="privacy_info">Инфо</string>
+    <string name="privacy_links">Линкови</string>
+    <string name="privacy_read_receipts">Потврди за читање</string>
+    <string name="privacy_read_receipts_desc">Ако ги исклучите, нема да можете да ги испраќате или примате.</string>
+    <string name="privacy_calls">Повици</string>
+    <string name="privacy_calls_desc">Исклучи звук за непознати броеви</string>
+    <string name="privacy_contacts">Контакти</string>
+    <string name="privacy_contacts_desc">Блокирани сметки</string>
+    <string name="privacy_everyone">Сите</string>
+    <string name="privacy_my_contacts">Мои контакти</string>
+    <string name="privacy_nobody">Никој</string>
+    <string name="privacy_mute_unknown">Исклучи звук за непознати</string>
+    <string name="privacy_mute_unknown_desc">Звукот за повици од непознати броеви ќе биде исклучен.</string>
+    <string name="privacy_blocked_title">Блокирани контакти</string>
+    <string name="privacy_blocked_empty">Нема блокирани контакти</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Чести контакти</string>
+    <string name="updates_active_comms">Активни заедници</string>
+    <string name="updates_msg_count">%1$d пораки</string>
+    <string name="updates_empty">Тековните контакти ќе се појават тука</string>
+    <string name="updates_no_found">Ништо не е најдено</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Препрати на...</string>
+    <string name="forward_title_count">Препрати на... (%1$d)</string>
+    <string name="forward_btn">Препрати</string>
+    <string name="forward_not_found">Ништо не е најдено</string>
+    <string name="forward_community">Заедница</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Медиуми</string>
+    <string name="media_image">Слика</string>
+    <string name="media_video">Видео</string>
+    <string name="media_file">Датотека</string>
+    <string name="media_error">Не успеа вчитувањето на датотеката</string>
+    <string name="media_retry">Обиди се повторно</string>
+    <string name="media_open">Отвори</string>
+    <string name="media_open_error">Не може да се отвори датотеката</string>
+    <string name="media_no_media">Сè уште нема медиуми</string>
+    <string name="media_no_media_desc">Фотографиите, видеата и документите ќе се појават тука</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Испрати на MESA</string>
+    <string name="share_sent">Испратено</string>
+    <string name="share_error">Грешка: %1$s</string>
+    <string name="share_no_chats">Нема разговори за испраќање</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Нова група</string>
+    <string name="create_new_channel">Нов канал</string>
+    <string name="create_type">Тип</string>
+    <string name="create_group">Група</string>
+    <string name="create_channel">Канал</string>
+    <string name="create_title">Наслов *</string>
+    <string name="create_desc">Опис (опционално)</string>
+    <string name="create_visibility">Видливост на членовите</string>
+    <string name="create_visibility_list">Листа на членови</string>
+    <string name="create_open">Отворена</string>
+    <string name="create_closed">Затворена</string>
+    <string name="create_write">Кој може да пишува</string>
+    <string name="create_write_perm">Дозвола</string>
+    <string name="create_all">Сите членови</string>
+    <string name="create_admins">Само администратори</string>
+    <string name="create_selected">Избрани членови</string>
+    <string name="create_members">Членови (%1$d)</string>
+    <string name="create_subscribers">Претплатници (%1$d)</string>
+    <string name="create_no_contacts">Не се најдени контакти</string>
+    <string name="create_btn">Креирај</string>
+    <string name="create_error">Грешка при креирање</string>
+    <string name="create_choose_photo">Избери фотографија</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Канал</string>
+    <string name="comm_detail_group">Група</string>
+    <string name="comm_detail_edit">Уреди</string>
+    <string name="comm_detail_open_chat">Отвори разговор</string>
+    <string name="comm_detail_open_channel">Отвори канал</string>
+    <string name="comm_detail_can_write">Можете да пишувате</string>
+    <string name="comm_detail_admins_only">Само администратори можат да пишуваат</string>
+    <string name="comm_detail_write_perm">Кој може да пишува</string>
+    <string name="comm_detail_visibility">Видливост</string>
+    <string name="comm_detail_members">Членови</string>
+    <string name="comm_detail_members_hidden">Листата на членови е скриена</string>
+    <string name="comm_detail_add_members">Додај членови</string>
+    <string name="comm_detail_add_subscribers">Додај претплатници</string>
+    <string name="comm_detail_remove">Отстрани</string>
+    <string name="comm_detail_delete">Избриши заедница</string>
+    <string name="comm_detail_leave">Напушти заедница</string>
+    <string name="comm_detail_delete_confirm">Да се избрише заедницата?</string>
+    <string name="comm_detail_delete_desc">Сите пораки и членови ќе бидат избришани.</string>
+    <string name="comm_detail_leave_confirm">Да се напушти заедницата?</string>
+    <string name="comm_detail_leave_desc">Повеќе нема да можете да гледате пораки од оваа заедница.</string>
+    <string name="comm_detail_leave_btn">Напушти</string>
+    <string name="comm_detail_role_owner">Сопственик</string>
+    <string name="comm_detail_role_admin">Администратор</string>
+    <string name="comm_detail_role_member">Член</string>
+    <string name="comm_detail_role_subscriber">Претплатник</string>
+    <string name="comm_detail_verification">Верификација</string>
+    <string name="comm_detail_verified">Официјален канал</string>
+    <string name="comm_detail_req_ver">Побарај официјален статус</string>
+    <string name="comm_detail_ver_pending">На разгледување</string>
+    <string name="comm_detail_ver_rejected">Одбиено — кликнете за повторно испраќање</string>
+    <string name="comm_detail_ver_confirmed">Потврдено</string>
+    <string name="comm_detail_edit_title">Уреди</string>
+    <string name="comm_detail_edit_name">Име</string>
+    <string name="comm_detail_edit_desc_hint">Опис</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Омилени</string>
+    <string name="favorites_empty">Сè уште нема омилени</string>
+    <string name="favorites_person">Личност</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Листи</string>
+    <string name="lists_empty">Листата е празна</string>
+    <string name="lists_empty_desc">Додајте разговори на оваа листа</string>
+    <string name="lists_items_count">%1$d ставки</string>
+    <string name="lists_add_to">Додај на листа</string>
+    <string name="lists_no_custom">Сè уште немате прилагодени листи. Креирајте листа во Поставки → Листи.</string>
+    <string name="lists_select_lists">Избери листи</string>
+    <string name="lists_edit">Уреди</string>
+    <string name="lists_list_filter_desc">Секоја листа што ја креирате станува филтер на врвот на картичката \"Разговори\".</string>
+    <string name="lists_create_custom">Креирај прилагодена листа</string>
+    <string name="lists_your_lists">Вашите листи</string>
+    <string name="lists_available_presets">Достапни однапред поставени</string>
+    <string name="lists_preset_desc">Ако избришете однапред поставено, тоа ќе биде достапно овде.</string>
+    <string name="lists_click_to_restore">Допрете за враќање</string>
+    <string name="lists_new_list">Нова листа</string>
+    <string name="lists_enter_name_desc">Внесете име. На пр.: \"Работа\", \"Семејство\".</string>
+    <string name="lists_name">Име</string>
+    <string name="lists_too_short">Името е премногу кратко</string>
+    <string name="lists_create_btn">Креирај</string>
+    <string name="lists_preset">Однапред поставено</string>
+    <string name="lists_empty_subtitle">Листата е празна</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Мој QR код</string>
+    <string name="qr_show_to_add">Покажете го овој QR код за да бидете додадени на MESA</string>
+    <string name="qr_failed">Не успеа креирањето на QR кодот</string>
+    <string name="qr_name">Име</string>
+    <string name="qr_phone">Телефон</string>
+    <string name="qr_email">Е-пошта</string>
+    <string name="qr_not_specified">Не е наведено</string>
+    <string name="qr_code_desc">QR код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Адреса на сервер</string>
+    <string name="login_username">Корисничко име</string>
+    <string name="login_password">Лозинка</string>
+    <string name="login_btn">Најави се</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Верификација</string>
+    <string name="verify_req_title">Барање за верификација</string>
+    <string name="verify_req_desc">Пополнете го формуларот за \"%1$s\".</string>
+    <string name="verify_contact">Контакт</string>
+    <string name="verify_contact_hint">Телефон или е-пошта</string>
+    <string name="verify_reason">Причина</string>
+    <string name="verify_reason_hint">Зошто треба да се верификува каналот?</string>
+    <string name="verify_docs">Документи (макс. %1$d, макс. %2$s)</string>
+    <string name="verify_attach">Прикачи документ</string>
+    <string name="verify_submit">Испрати барање</string>
+    <string name="verify_pending_title">На разгледување</string>
+    <string name="verify_pending_desc">Ќе ве контактираме наскоро.</string>
+    <string name="verify_docs_attached">Прикачени документи: %1$d</string>
+    <string name="verify_approved_title">Заедницата е верификувана</string>
+    <string name="verify_approved_desc">Честитки!</string>
+    <string name="verify_rejected_title">Барањето е одбиено</string>
+    <string name="verify_rejected_desc">Проверете ги документите и обидете се повторно.</string>
+    <string name="verify_resubmit">Испрати повторно</string>
+    <string name="verify_contact_err">Наведете контакт</string>
+    <string name="verify_reason_err">Опишете ја причината</string>
+    <string name="verify_submit_err">Испраќањето не успеа</string>
+    <string name="verify_docs_err">Испратено, %1$d документи не успеаја</string>
+    <string name="verify_submit_ok">Барањето е испратено</string>
+    <string name="verify_file_too_large">%1$s: поголемо од %2$s</string>
+
+    <!-- Missing Buttons & QR -->
+    <string name="btn_cancel">Откажи</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Избриши</string>
+    <string name="qr_scan_title">Скенирај QR код</string>
+    <string name="qr_scan_hint">Насочи кон MESA QR кодот</string>
+    <string name="qr_scan_frame">Поставете го QR кодот во прозорецот на камерата</string>
+
+    <!-- About (Nominative) -->
+    <string name="about_terms">Услови за користење</string>
+    <string name="about_pd">Политика за лични податоци</string>
+    <string name="about_privacy">Политика за приватност</string>
+    
+    <string name="update_dialog_title">Достапно е ажурирање</string>
+<string name="update_dialog_message">Достапна е нова верзија на апликацијата: %1$s\n\nПрепорачуваме ажурирање за стабилно работење.</string>
+<string name="update_dialog_downloading">Вчитување: %1$d%%</string>
+<string name="update_dialog_btn_update">Преземете и инсталирајте</string>
+<string name="update_dialog_btn_later">Подоцна</string>
+<string name="crash_dialog_title">Грешка во апликацијата</string>
+<string name="settings_language">Јазик</string>
+<string name="settings_language_desc">Променете го јазикот на апликацијата</string>
+</resources>

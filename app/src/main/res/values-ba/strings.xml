@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Умға ла кәрәкле -->
+    <string name="common_cancel">Баш тартыу</string>
+    <string name="common_delete">Бөтөрлөү</string>
+    <string name="common_close">Ябырға</string>
+    <string name="common_search">Эҙләү</string>
+    <string name="common_yesterday">Кисә</string>
+    <string name="common_today">Бөгөн</string>
+    <string name="common_no_messages">Хабар юҡ</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Һаҡларға</string>
+    <string name="common_error">Хата</string>
+    <string name="common_loading">Тейәү...</string>
+    <string name="common_back">Артҡа</string>
+
+    <!-- Аутентификация һәм Телефон -->
+    <string name="auth_login_subtitle">Хисапҡа инеү</string>
+    <string name="auth_register_subtitle">Хисап булдырыу</string>
+    <string name="auth_forgot_subtitle">Серс һүҙҙе тергеҙеү</string>
+    <string name="auth_tab_phone">Телефон</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Исем</string>
+    <string name="auth_last_name">Фамилия</string>
+    <string name="auth_password">Серс һүҙ (иң аҙы %1$d тамға)</string>
+    <string name="auth_new_password">Яңы серс һүҙ (иң аҙы %1$d тамға)</string>
+    <string name="auth_phone_number">Телефон номера</string>
+    <string name="auth_reset_phone">Тергеҙеү өсөн номер</string>
+    <string name="auth_login_btn">Инергә</string>
+    <string name="auth_register_btn">Теркәлергә</string>
+    <string name="auth_get_code_btn">Код алырға</string>
+    <string name="auth_change_pass_btn">Серс һүҙҙе алыштырырға</string>
+    <string name="auth_or">йәки</string>
+    <string name="auth_google_login">Google аша инергә</string>
+    <string name="auth_google_register">Google аша теркәлергә</string>
+    <string name="auth_forgot_pass">Серс һүҙҙе оноттоғоҙмо?</string>
+    <string name="auth_no_account">Хисап юҡмы? Теркәлергә</string>
+    <string name="auth_have_account">Хисап инде бармы? Инергә</string>
+    <string name="auth_back_to_login">Кергән урынға ҡайтыу</string>
+    <string name="auth_terms_text">Мин ризамын: </string>
+    <string name="auth_terms_link">ҡулланыу шарттары</string>
+    <string name="auth_privacy_link">конфиденциальлылыҡ сәйәсәте</string>
+    <string name="auth_and">һәм</string>
+    <string name="auth_pd_link">шәхси мәғлүмәт сәйәсәте</string>
+    <string name="auth_legal_info">Хоҡуҡи мәғлүмәт</string>
+    <string name="auth_terms_short">Шарттар</string>
+    <string name="auth_pd_short">Шәхси мәғлүмәт</string>
+    <string name="auth_privacy_short">Конфиденциальлылыҡ</string>
+    <string name="select_country">Ил һайлау</string>
+    <string name="search">Эҙләү...</string>
+    <string name="close">Ябырға</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Көйләүҙәр -->
+    <string name="settings_title">Көйләүҙәр</string>
+    <string name="settings_account">Хисап</string>
+    <string name="settings_account_desc">Хәүефһеҙлек белдереүҙәре, номерҙы үҙгәртеү</string>
+    <string name="settings_privacy">Конфиденциальлылыҡ</string>
+    <string name="settings_privacy_desc">Блокланған хисаптар, юғалған хабарҙар</string>
+    <string name="settings_lists">Исемлектәр</string>
+    <string name="settings_lists_desc">Контакттар һәм төркөмдәр менән идара итеү</string>
+    <string name="settings_appearance">Тышҡы күренеш</string>
+    <string name="settings_appearance_desc">Чат темаһы, ғариза значогы</string>
+    <string name="settings_notifications">Белдереүҙәр</string>
+    <string name="settings_notifications_desc">Хабар, төркөм һәм шылтыратыу тауыштары</string>
+    <string name="settings_data">Мәғлүмәт һәм һаҡлағыс</string>
+    <string name="settings_data_desc">Сеть ҡулланыуы, автотейәү</string>
+    <string name="settings_help">Ярҙам һәм фекерҙәр</string>
+    <string name="settings_help_desc">Ярҙам үҙәге, беҙ менән бәйләнешкә инегеҙ</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_user_fallback">MESA ҡулланыусыһы</string>
+
+    <!-- Көйләүҙәр ентекле -->
+    <string name="acc_share">Хисапты бүлешергә</string>
+    <string name="acc_email">Электрон почта</string>
+    <string name="acc_name">Исем һәм фамилия</string>
+    <string name="acc_phone">Телефон номерын үҙгәртергә</string>
+    <string name="acc_delete">Хисапты бөтөрергә</string>
+    <string name="acc_logout">Хисаптан сығырға</string>
+    <string name="acc_logout_confirm">Ысынлап та сығырға теләйһегеҙме? Яңынан инергә телефон номерын һәм серс һүҙҙе яңынан индерергә тура киләсәк.</string>
+    <string name="acc_logout_btn">Сығырға</string>
+    <string name="btn_save">Һаҡларға</string>
+    <string name="session_expired">Сессия ваҡыты бөттө</string>
+    <string name="error_occurred">Хата</string>
+
+    <!-- Төп экран -->
+    <string name="tab_chats">Чаттар</string>
+    <string name="tab_updates">Яңылыҡтар</string>
+    <string name="tab_communities">Берләшмәләр</string>
+    <string name="tab_calls">Шылтыратыуҙар</string>
+    <string name="menu_new_group">Яңы төркөм</string>
+    <string name="menu_new_channel">Яңы канал</string>
+    <string name="menu_favorites">Һайланмалар</string>
+    <string name="menu_read_all">Барыһын уҡырға</string>
+    <string name="menu_settings">Көйләүҙәр</string>
+
+    <!-- Чаттар исемлеге -->
+    <string name="chats_empty_title">Әлегә чаттар юҡ</string>
+    <string name="chats_empty_subtitle">Башлар өсөн «+» төймәһенә баҫығыҙ</string>
+    <string name="chats_nothing_found">Бер ни табылманы</string>
+    <string name="chat_mark_read">Уҡылған тип билдәләргә</string>
+    <string name="chat_delete">Чатты бөтөрергә</string>
+    <string name="chat_block">Блокларға</string>
+    <string name="chat_info">Мәғлүмәт</string>
+    <string name="chat_delete_confirm">Чатты бөтөрәбеҙме?</string>
+    <string name="chat_delete_desc">Чат был ҡоролмала ла, серверҙа ла бөтөрөләсәк.</string>
+    <string name="chat_block_confirm">Блокларғамы?</string>
+    <string name="chat_block_desc">Контакт һеҙгә яҙа ла, шылтырата ла алмаясаҡ һәм «сетьтә» статусығыҙҙы күрә алмаясаҡ.</string>
+    <string name="chat_media_voice">🎤 Тауышлы хабар</string>
+    <string name="chat_media_image">🖼 Һүрәт</string>
+    <string name="chat_media_video">🎥 Видео</string>
+    <string name="chat_media_doc">📎 Документ</string>
+    <string name="chat_media_location">📍 Геолокация</string>
+
+    <!-- Чат экраны -->
+    <string name="chat_typing">яҙа...</string>
+    <string name="chat_online">сетьтә</string>
+    <string name="chat_connecting">тоташтырыу...</string>
+    <string name="chat_profile">Профиль</string>
+    <string name="chat_media_menu">Медиа</string>
+    <string name="chat_mute">Тауышһыҙ</string>
+    <string name="chat_unmute">Тауышты ҡабыҙырға</string>
+    <string name="chat_more">Тағы</string>
+    <string name="chat_export">Чатты экспортлау</string>
+    <string name="chat_report">Шәйес итергә</string>
+    <string name="chat_block_btn">Блокларға</string>
+    <string name="chat_unblock_btn">Блокты алырға</string>
+    <string name="chat_clear">Чатты таҙартырға</string>
+    <string name="chat_add_list">Исемлеккә</string>
+    <string name="chat_loading">Тейәү...</string>
+    <string name="chat_no_messages">Хабар юҡ</string>
+    <string name="chat_cancel_recording">← Баш тартыу</string>
+    <string name="chat_sending">Ебәреү...</string>
+    <string name="chat_message_hint">Хабар...</string>
+    <string name="chat_uploading_files">Файлдар тейәлә...</string>
+    <string name="chat_blocked_msg">Һеҙ был контактты блокланығыҙ</string>
+    <string name="msg_deleted">Хабар бөтөрөлде</string>
+    <string name="msg_edited">үҙг.</string>
+    <string name="msg_forwarded">%1$s алып ебәргән</string>
+    <string name="msg_play">Уйнатырға</string>
+    <string name="msg_pause">Пауза</string>
+    <string name="msg_file">Файл</string>
+    <string name="msg_location">Минем урыным</string>
+    <string name="msg_saved_to">Һаҡланды: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Файлды һаҡларға мөмкин булманы</string>
+    <string name="msg_forwarded_to">%1$d чатҡа алға ебәрелде</string>
+    <string name="chat_select_all">Барыһын һайларға</string>
+    <string name="chat_edit_msg">Хабарҙы үҙгәртергә</string>
+    <string name="chat_delete_msg">Хабарҙарҙы бөтөрәбеҙме?</string>
+    <string name="chat_delete_msg_desc">Бөтөрөләсәк: %1$d. Был эште кире ҡайтарып булмай.</string>
+    <string name="chat_forward">Алға ебәрергә</string>
+    <string name="chat_forward_to">Алға ебәрергә... (%1$d)</string>
+    <string name="chat_forward_btn">Алға ебәрергә</string>
+    <string name="chat_export_title">Чатты экспортлау</string>
+    <string name="chat_export_desc">%1$d хабар экспортланыр.</string>
+    <string name="chat_export_path">Файл Download/MESA/Exports/ төркиәһенә һаҡланыр</string>
+    <string name="chat_export_btn">Экспортларға</string>
+    <string name="chat_export_success">Экспортланды: %1$s</string>
+    <string name="chat_export_error">Экспортларға мөмкин булманы</string>
+    <string name="chat_mute_title">Белдереүҙәрҙе һүндереү</string>
+    <string name="chat_mute_1h">1 сәғәткә</string>
+    <string name="chat_mute_8h">8 сәғәткә</string>
+    <string name="chat_mute_1d">1 көнгә</string>
+    <string name="chat_mute_1w">1 аҙнаға</string>
+    <string name="chat_mute_1m">1 айға</string>
+    <string name="chat_mute_always">Һәр ваҡыт</string>
+    <string name="chat_clear_title">Чатты таҙартабыҙмы?</string>
+    <string name="chat_clear_desc">Барлыҡ хабарҙар локаль бөтөрөләсәк.</string>
+    <string name="chat_clear_btn">Таҙартырға</string>
+    <string name="chat_block_title">Блокларғамы?</string>
+    <string name="chat_block_title_unblock">Блоктан алырғамы?</string>
+    <string name="chat_block_desc_short">Хабарҙарҙы тағы ала аласағыҙ.</string>
+    <string name="chat_block_desc_long">Контакт һеҙгә яҙа алмаясаҡ.</string>
+    <string name="chat_block_confirm_btn">Блокларға</string>
+    <string name="chat_unblock_confirm_btn">Блокты алырға</string>
+    <string name="chat_report_title">Шәйес итергә</string>
+    <string name="chat_report_desc">Шәйес MESA ярҙам хеҙмәтенә ебәреләсәк. Хисапты тикшерәсәкбеҙ.</string>
+    <string name="chat_report_reason_spam">Спам</string>
+    <string name="chat_report_reason_abuse">Хурлауҙар</string>
+    <string name="chat_report_reason_scam">Алдашыу</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Башҡа</string>
+    <string name="chat_report_comment_hint">Комментарий (мотлаҡ түгел)</string>
+    <string name="chat_report_send">Ебәрергә</string>
+    <string name="chat_report_success">Шәйес ебәрелде</string>
+    <string name="chat_report_error">Шәйесте ебәрергә мөмкин булманы</string>
+    <string name="chat_search_hint">Эҙләү</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Шылтыратыуҙар экраны -->
+    <string name="calls_empty_title">Әлегә шылтыратыуҙар булмаған</string>
+    <string name="calls_nothing_found">Бер ни табылманы</string>
+    <string name="call_video_prefix">Видео</string>
+    <string name="call_audio_prefix">Аудио</string>
+    <string name="call_missed">Үткәрелгән</string>
+    <string name="call_failed">Мөмкин булманы</string>
+    <string name="call_declined">Баш тартылды</string>
+    <string name="call_answered">Үтте</string>
+    <string name="call_back">Шылтыратырға</string>
+
+    <!-- Шылтыратыу экраны -->
+    <string name="call_status_calling">Шылтыратабыҙ...</string>
+    <string name="call_status_incoming">Килеүсе шылтыратыу</string>
+    <string name="call_status_connecting">Тоташтырыу...</string>
+    <string name="call_status_declined">Баш тартылды</string>
+    <string name="call_status_canceled">Туҡтатылды</string>
+    <string name="call_status_missed">Үткәрелде</string>
+    <string name="call_status_ended">Тәмамланды · %1$s</string>
+    <string name="call_decline_btn">Баш тартырға</string>
+    <string name="call_answer_btn">Яуап бирергә</string>
+    <string name="call_cancel_btn">Туҡтатырға</string>
+    <string name="call_end_btn">Тәмамларға</string>
+    <string name="call_unknown_user">Ҡулланыусы</string>
+
+    <!-- Контакт профиле -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_more">Тағы</string>
+    <string name="profile_online">сетьтә</string>
+    <string name="profile_last_seen_recently">күп түгел элек булған</string>
+    <string name="profile_last_seen_just_now">хәҙер генә булған</string>
+    <string name="profile_last_seen_mins">%1$d мин элек булған</string>
+    <string name="profile_last_seen_at">%1$s ваҡытында булған</string>
+    <string name="profile_call">Шылтыратыу</string>
+    <string name="profile_video">Видео</string>
+    <string name="profile_search">Эҙләү</string>
+    <string name="profile_media">Медиа, һылтанмалар һәм документтар</string>
+    <string name="profile_notifications">Белдереүҙәр</string>
+    <string name="profile_no_common_groups">Уртаҡ төркөмдәр юҡ</string>
+    <string name="profile_create_group">Контакт менән төркөм булдырырға</string>
+    <string name="profile_add_to_groups">Төркөмдәргә өҫтәү</string>
+    <string name="profile_add_favorites">Һайланмаларға өҫтәргә</string>
+    <string name="profile_add_list">Исемлеккә өҫтәргә</string>
+    <string name="profile_clear_chat">Чатты таҙартырға</string>
+    <string name="profile_block_user">Блокларға: %1$s</string>
+    <string name="profile_unblock_user">Блокты алырға: %1$s</string>
+    <string name="profile_report_user">%1$s-ға шәйес итергә</string>
+    <string name="profile_clear_chat_confirm">Чатты таҙартабыҙмы?</string>
+    <string name="profile_clear_chat_desc">Был чаттағы барлыҡ хабарҙар бөтөрөләсәк.</string>
+    <string name="profile_clear_btn">Таҙартырға</string>
+    <string name="profile_unblock_confirm">Контактты блоктан алырғамы?</string>
+    <string name="profile_block_confirm">Контактты блокларғамы?</string>
+    <string name="profile_unblock_desc">Хабарҙарҙы тағы ала аласағыҙ.</string>
+    <string name="profile_block_desc">Контакт һеҙгә хабар ебәрә ла, шылтырата ла алмаясаҡ.</string>
+    <string name="profile_unblock_btn">Блокты алырға</string>
+    <string name="profile_block_btn">Блокларға</string>
+    <string name="profile_report_title">Шәйес итергә</string>
+    <string name="profile_report_desc">Шәйес MESA ярҙам хеҙмәтенә ебәреләсәк. Хисапты ҡағиҙәләр боҙолоу итеүенә тикшерәсәкбеҙ.</string>
+    <string name="profile_report_send">Ебәрергә</string>
+
+    <!-- Өҫтәмәләр менюһы -->
+    <string name="attach_gallery">Галерея</string>
+    <string name="attach_camera">Камера</string>
+    <string name="attach_video">Видео</string>
+    <string name="attach_file">Файл</string>
+    <string name="attach_location">Урын</string>
+    <string name="attach_contact">Контакт</string>
+    <string name="attach_camera_toast">Камера галерея аша ҡулланыла</string>
+    <string name="attach_sheet_gallery">Галерея</string>
+    <string name="attach_sheet_camera">Камера</string>
+    <string name="attach_sheet_video">Видео</string>
+    <string name="attach_sheet_file">Файл</string>
+    <string name="attach_sheet_location">Урын</string>
+    <string name="attach_sheet_contact">Контакт</string>
+
+    <!-- Берләшмәләр һәм Яңы чат -->
+    <string name="comm_empty_title">Әлегә берләшмәләр юҡ</string>
+    <string name="comm_empty_subtitle">Өҫтәге меню аша төркөм йәки канал булдырығыҙ</string>
+    <string name="comm_nothing_found">Бер ни табылманы</string>
+    <string name="comm_members_count">%1$d ҡатнашыусы</string>
+    <string name="comm_subscribers_count">%1$d яҙылыусы</string>
+    <string name="comm_info">Мәғлүмәт</string>
+    <string name="comm_admin_only">Тик администраторҙар ғына публикациялай ала</string>
+    <string name="comm_selected_only">Тик һайланғандар ғына яҙа ала</string>
+    <string name="newchat_title">Һайларға</string>
+    <string name="newchat_contacts_count">%1$d контакт</string>
+    <string name="newchat_new_contact">Яңы контакт</string>
+    <string name="newchat_new_community">Яңы берләшмә</string>
+    <string name="newchat_invite">Дуҫты саҡырырға</string>
+    <string name="newchat_mesa_contacts">MESA-лағы контакттар</string>
+    <string name="newchat_no_mesa_contacts">Әлегә MESA контакттары юҡ</string>
+    <string name="newchat_all_contacts">Барлыҡ контакттар</string>
+    <string name="newchat_all_in_mesa">Барлыҡ контакттар инде MESA-ла</string>
+    <string name="newchat_invite_btn">Саҡырырға</string>
+    <string name="newchat_qr_invalid">Был MESA QR-коды түгел</string>
+    <string name="newchat_qr_added">Контакт өҫтәлде</string>
+    <string name="newchat_qr_exists">Контакт инде бар</string>
+    <string name="newchat_share_error">Бүлешергә мөмкин булманы</string>
+
+    <!-- Тышҡы күренеш экраны -->
+    <string name="appearance_title">Тышҡы күренеш</string>
+    <string name="appearance_wallpaper">Чат фоны</string>
+    <string name="appearance_wallpaper_desc">Хабарҙар өлкәһендәге фон</string>
+    <string name="appearance_theme">Ғариза темаһы</string>
+    <string name="appearance_selected_theme">Һайланған тема: %1$s</string>
+    <string name="appearance_preview">Алдан күреү</string>
+    <string name="appearance_settings">Көйләүҙәр</string>
+    <string name="appearance_use_bg">Фонды ҡулланырға</string>
+    <string name="appearance_pick_gallery">Галереянан һайларға</string>
+    <string name="appearance_reset_bg">Фонды ҡайтарырға</string>
+    <string name="appearance_reset_bg_desc">Тема төҫөнә кире күсергә</string>
+    <string name="appearance_use_bg_desc">Хабарҙар өлкәһендә күрһәтергә</string>
+    <string name="appearance_pick_first">Беренсе фон һайлағыҙ</string>
+    <string name="appearance_custom_img">Үҙ һүрәтегеҙ</string>
+    <string name="appearance_wallpaper_set">Фон ҡуйылды</string>
+    <string name="appearance_preview_msg">Чат нисек күренәсәк</string>
+    <string name="appearance_sent_msg">Гүзәл!</string>
+
+    <!-- Мәғлүмәт һәм Һаҡлағыс -->
+    <string name="data_storage">Һаҡлағыс</string>
+    <string name="data_mgmt">Һаҡлағыс менән идара итеү</string>
+    <string name="data_clear_cache">Кэшты таҙартырға</string>
+    <string name="data_app_settings">Ғариза көйләүҙәре</string>
+    <string name="data_app_settings_desc">Рөхсәттәр, батарея, хәтер (система менюһы)</string>
+    <string name="data_auto_download">Медианы автотейәү</string>
+    <string name="data_auto_desc">Билдәләнгән һәр нәмә ғариза кэшына автоматик тейәләсәк. Тауышлы хабарҙар һәр ваҡыт тейәлә.</string>
+    <string name="data_mobile">Мобильный трафик</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Роумингта</string>
+    <string name="data_none">Юҡ</string>
+    <string name="data_clear_cache_confirm">Кэшты таҙартабыҙмы?</string>
+    <string name="data_clear_cache_desc">%1$s бушатыласаҡ. Был хабарҙарҙы йәки медиафайлдарҙы бөтөрмәй.</string>
+    <string name="data_clear_btn">Таҙартырға</string>
+    <string name="data_occupied">ғариза тарафынан алынған</string>
+    <string name="data_by_category">Категориялар буйынса</string>
+    <string name="data_clear_all">Кэшты һәм ваҡытлыса мәғлүмәттәрҙе таҙартырға</string>
+    <string name="data_clear_category_confirm">Таҙартабыҙмы?</string>
+    <string name="data_clear_category_desc">«%1$s» (%2$s) эсендәгеһе бөтөрөләсәк. Был эште кире ҡайтарып булмай.</string>
+
+    <!-- Ярҙам экраны -->
+    <string name="help_title">Ярҙам һәм фекерҙәр</string>
+    <string name="help_center">Белешмә үҙәге</string>
+    <string name="help_center_desc">Ярҙам, фекерҙәр, беҙ менән бәйләнеш</string>
+    <string name="help_terms">Шарттар һәм Конфиденциальлылыҡ сәйәсәте</string>
+    <string name="help_report">Каналдарға шәйестәр</string>
+    <string name="help_about">Ғариза тураһында</string>
+    <string name="help_faq">Йыш ҡуйыла торған һорауҙар</string>
+    <string name="help_feedback">Фекер ебәрергә</string>
+    <string name="help_feedback_desc">Нәмә оҡшай, йәки нәмәне яҡшыртырға тәҡдим итегеҙ. Беҙ һәр хабарҙы уҡыйбыҙ.</string>
+    <string name="help_contact_hint">Контакт (email йәки телефон, мотлаҡ түгел)</string>
+    <string name="help_message_hint">Хабар</string>
+    <string name="help_message_placeholder">Мәсьәләне йәки теләкте асыҡлағыҙ...</string>
+    <string name="help_send_btn">Ебәрергә</string>
+    <string name="help_thanks">✓ Рәхмәт! Фекерегеҙ ебәрелде.</string>
+    <string name="help_contact_direct">Тура бәйләнешкә инергә</string>
+    <string name="help_support_email">Ярҙам хеҙмәте почтаһы</string>
+    <string name="help_version">Версия %1$s</string>
+    <string name="help_developed">SHENSEL STUDIO-ла эшләнгән</string>
+    <string name="help_empty_msg">Хабар индерегеҙ</string>
+    <string name="help_session_err">Сессия ваҡыты бөттө. Яңынан инегеҙ.</string>
+
+    <!-- Белдереүҙәр -->
+    <string name="notif_title">Белдереүҙәр</string>
+    <string name="notif_enable">Белдереүҙәр</string>
+    <string name="notif_enable_desc">Яңы хабарҙар тураһында белдереүҙәрҙе күрһәтергә</string>
+    <string name="notif_sound">Тауыш</string>
+    <string name="notif_sound_desc">Яңы хабар килгәндә тауыш уйнатырға</string>
+    <string name="notif_sound_pick">Белдереү тауышы</string>
+    <string name="notif_vibe">Вибрация</string>
+    <string name="notif_vibe_desc">Яңы хабар килгәндә вибрация</string>
+    <string name="notif_preview">Текстты күрһәтергә</string>
+    <string name="notif_preview_desc">Белдереүҙә хабар текстын күрһәтергә</string>
+    <string name="notif_calls">Шылтыратыуҙар</string>
+    <string name="notif_ringtone">Рингтон</string>
+    <string name="notif_vibe_on">Ҡабыҙылған</string>
+    <string name="notif_vibe_off">Һүндерелгән</string>
+
+    <!-- Конфиденциальлылыҡ -->
+    <string name="privacy_title">Конфиденциальлылыҡ</string>
+    <string name="privacy_who_sees">Минем шәхси мәғлүмәтемде кем күрә</string>
+    <string name="privacy_last_seen">Һуңғы килеү һәм «сетьтә» статусы</string>
+    <string name="privacy_profile_photo">Профиль фотоһы</string>
+    <string name="privacy_info">Мәғлүмәт</string>
+    <string name="privacy_links">Һылтанмалар</string>
+    <string name="privacy_read_receipts">Уҡыу тураһында отчёттар</string>
+    <string name="privacy_read_receipts_desc">Уҡыу отчёттарын һүндерһәгеҙ, уларҙы ла ебәрә, ла ала алмаясаҡһығыҙ. Был белдереүҙәрҙе төркөм чаттары өсөн һүндереп булмай.</string>
+    <string name="privacy_calls">Шылтыратыуҙар</string>
+    <string name="privacy_calls_desc">Билдәһеҙ номерҙар өсөн тауышты һүндереү</string>
+    <string name="privacy_contacts">Контакттар</string>
+    <string name="privacy_contacts_desc">Блокланған хисаптар, MESA контакттары</string>
+    <string name="privacy_everyone">Барыһы</string>
+    <string name="privacy_my_contacts">Минем контакттарым</string>
+    <string name="privacy_nobody">Бер кем дә</string>
+    <string name="privacy_mute_unknown">Билдәһеҙ номерҙар өсөн тауышты һүндереү</string>
+    <string name="privacy_mute_unknown_desc">Билдәһеҙ номерҙарҙан килгән шылтыратыу тауышы һүндереләсәк. Улар Шылтыратыуҙар вкладкаһында һәм белдереүҙәрҙә күренә буласаҡ.</string>
+    <string name="privacy_blocked_title">Блокланған контакттар</string>
+    <string name="privacy_blocked_empty">Ҡара исемлектә контакттар юҡ</string>
+
+    <!-- Яңылыҡтар -->
+    <string name="updates_freq_contacts">Йыш контакттар</string>
+    <string name="updates_active_comms">Әүҙем берләшмәләр</string>
+    <string name="updates_msg_count">%1$d хабар</string>
+    <string name="updates_empty">Бында яңылыҡ контакттары күренәсәк</string>
+    <string name="updates_no_found">Бер ни табылманы</string>
+
+    <!-- Алға ебәреү -->
+    <string name="forward_title">Алға ебәрергә...</string>
+    <string name="forward_title_count">Алға ебәрергә... (%1$d)</string>
+    <string name="forward_btn">Алға ебәрергә</string>
+    <string name="forward_not_found">Бер ни табылманы</string>
+    <string name="forward_community">Берләшмә</string>
+
+    <!-- Медиа ҡарауылсы -->
+    <string name="media_title">Медиа</string>
+    <string name="media_image">Һүрәт</string>
+    <string name="media_video">Видео</string>
+    <string name="media_file">Файл</string>
+    <string name="media_error">Файлды тейәргә мөмкин булманы</string>
+    <string name="media_retry">Ҡабатларға</string>
+    <string name="media_open">Асырға</string>
+    <string name="media_open_error">Файлды асарға мөмкин булманы</string>
+    <string name="media_no_media">Әлегә медиа юҡ</string>
+    <string name="media_no_media_desc">Бында фото, видео, һылтанмалар һәм документтар күренәсәк</string>
+
+    <!-- Бүлештерергә -->
+    <string name="share_title">MESA-ға ебәрергә</string>
+    <string name="share_sent">Ебәрелде</string>
+    <string name="share_error">Хата: %1$s</string>
+    <string name="share_no_chats">Ебәреү өсөн чаттар юҡ</string>
+
+    <!-- Берләшмә булдырыу -->
+    <string name="create_new_group">Яңы төркөм</string>
+    <string name="create_new_channel">Яңы канал</string>
+    <string name="create_type">Төр</string>
+    <string name="create_group">Төркөм</string>
+    <string name="create_channel">Канал</string>
+    <string name="create_title">Атама *</string>
+    <string name="create_desc">Тасуирлама (мотлаҡ түгел)</string>
+    <string name="create_visibility">Ҡатнашыусылар күренеүе</string>
+    <string name="create_visibility_list">Ҡатнашыусылар исемлеге</string>
+    <string name="create_open">Асыҡ</string>
+    <string name="create_closed">Ябыҡ</string>
+    <string name="create_write">Кем яҙа ала</string>
+    <string name="create_write_perm">Рөхсәт</string>
+    <string name="create_all">Барлыҡ ҡатнашыусылар</string>
+    <string name="create_admins">Тик админдар</string>
+    <string name="create_selected">Һайланған ҡатнашыусылар</string>
+    <string name="create_members">Ҡатнашыусылар (%1$d)</string>
+    <string name="create_subscribers">Яҙылыусылар (%1$d)</string>
+    <string name="create_no_contacts">Контакттар табылманы</string>
+    <string name="create_btn">Булдырырға</string>
+    <string name="create_error">Булдырыу хатаһы</string>
+    <string name="create_choose_photo">Фото һайларға</string>
+
+    <!-- Берләшмә ентекле -->
+    <string name="comm_detail_channel">Канал</string>
+    <string name="comm_detail_group">Төркөм</string>
+    <string name="comm_detail_edit">Үҙгәртергә</string>
+    <string name="comm_detail_open_chat">Чатты асырға</string>
+    <string name="comm_detail_open_channel">Каналды асырға</string>
+    <string name="comm_detail_can_write">Һеҙ яҙа алаһығыҙ</string>
+    <string name="comm_detail_admins_only">Тик администраторҙар ғына яҙа ала</string>
+    <string name="comm_detail_write_perm">Кем яҙа ала</string>
+    <string name="comm_detail_visibility">Ҡатнашыусылар күренеүе</string>
+    <string name="comm_detail_members">Ҡатнашыусылар</string>
+    <string name="comm_detail_members_hidden">Ҡатнашыусылар исемлеге йәшерелгән</string>
+    <string name="comm_detail_add_members">Ҡатнашыусылар өҫтәргә</string>
+    <string name="comm_detail_add_subscribers">Яҙылыусылар өҫтәргә</string>
+    <string name="comm_detail_remove">Бөтөрергә</string>
+    <string name="comm_detail_delete">Берләшмәне бөтөрөргә</string>
+    <string name="comm_detail_leave">Берләшмәнән сығырға</string>
+    <string name="comm_detail_delete_confirm">Берләшмәне бөтөрәбеҙме?</string>
+    <string name="comm_detail_delete_desc">Барлыҡ хабарҙар һәм ҡатнашыусылар бөтөрөләсәк. Был эште кире ҡайтарып булмай.</string>
+    <string name="comm_detail_leave_confirm">Берләшмәнән сығырғамы?</string>
+    <string name="comm_detail_leave_desc">Был берләшмәнең хабарҙарын инде күрә алмаясаҡһығыҙ.</string>
+    <string name="comm_detail_leave_btn">Сығырға</string>
+    <string name="comm_detail_role_owner">Эйә</string>
+    <string name="comm_detail_role_admin">Администратор</string>
+    <string name="comm_detail_role_member">Ҡатнашыусы</string>
+    <string name="comm_detail_role_subscriber">Яҙылыусы</string>
+    <string name="comm_detail_verification">Верификация</string>
+    <string name="comm_detail_verified">Рәсми канал</string>
+    <string name="comm_detail_req_ver">Рәсми статус һорарға</string>
+    <string name="comm_detail_ver_pending">Ҡарала</string>
+    <string name="comm_detail_ver_rejected">Баш тартылды — яңынан бирер өсөн баҫығыҙ</string>
+    <string name="comm_detail_ver_confirmed">Раҫланды</string>
+    <string name="comm_detail_edit_title">Үҙгәртергә</string>
+    <string name="comm_detail_edit_name">Атама</string>
+    <string name="comm_detail_edit_desc_hint">Тасуирлама</string>
+
+    <!-- Һайланмалар -->
+    <string name="favorites_title">Һайланмалар</string>
+    <string name="favorites_empty">Әлегә һайланмаларҙа бер ни юҡ</string>
+    <string name="favorites_person">Контакт</string>
+
+    <!-- Исемлектәр -->
+    <string name="lists_title">Исемлектәр</string>
+    <string name="lists_empty">Исемлек буш</string>
+    <string name="lists_empty_desc">Ошо исемлеккә чаттар һәм берләшмәләр өҫтәгеҙ</string>
+    <string name="lists_items_count">%1$d элемент</string>
+    <string name="lists_add_to">Исемлеккә өҫтәргә</string>
+    <string name="lists_no_custom">Әлегә үҙ исемлектәрегеҙ юҡ.\nКөйләүҙәр → Исемлектәр бүлегендә исемлек булдырығыҙ.</string>
+    <string name="lists_select_lists">Исемлектәр һайларға</string>
+    <string name="lists_edit">Төҙәтергә</string>
+    <string name="lists_list_filter_desc">Һеҙ булдырған һәр исемлек «Чаттар» вкладкаһының өҫкө өлөшөндә фильтр була.</string>
+    <string name="lists_create_custom">Үҙ исемлегегеҙҙе булдырыу</string>
+    <string name="lists_your_lists">Исемлектәрегеҙ</string>
+    <string name="lists_available_presets">Әҙер варианттар</string>
+    <string name="lists_preset_desc">Әҙер исемлектәрҙең береһен бөтөрһәгеҙ, мәҫәлән «Уҡылмағандар» йәки «Төркөмдәр», ул бында бар буласаҡ.</string>
+    <string name="lists_click_to_restore">Исемлекте кире ҡайтарыр өсөн баҫығыҙ</string>
+    <string name="lists_new_list">Яңы исемлек</string>
+    <string name="lists_enter_name_desc">Исемлек атамаһын индерегеҙ. Мәҫәлән: «Эш», «Ғаилә», «Дуҫтар».</string>
+    <string name="lists_name">Атама</string>
+    <string name="lists_too_short">Атама бик ҡыҫҡа</string>
+    <string name="lists_create_btn">Булдырырға</string>
+    <string name="lists_preset">Әҙер вариант</string>
+    <string name="lists_empty_subtitle">Исемлек буш</string>
+
+    <!-- QR һәм Кереү -->
+    <string name="qr_my_code">Минем QR-кодым</string>
+    <string name="qr_show_to_add">Һеҙҙе MESA-ға өҫтәү өсөн ошо QR-кодты күрһәтегеҙ</string>
+    <string name="qr_failed">QR булдырырға мөмкин булманы</string>
+    <string name="qr_name">Исем</string>
+    <string name="qr_phone">Телефон</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Күрһәтелмәгән</string>
+    <string name="qr_code_desc">QR-код</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Сервер адресы</string>
+    <string name="login_username">Ҡулланыусы исеме</string>
+    <string name="login_password">Серс һүҙ</string>
+    <string name="login_btn">Инергә</string>
+
+    <!-- Верификация -->
+    <string name="verify_title">Верификация</string>
+    <string name="verify_req_title">Верификация үтенесе</string>
+    <string name="verify_req_desc">Форманы тултырығыҙ һәм «%1$s» рәсми статусына хоҡуҡты раҫлаусы документтар өҫтәгеҙ.</string>
+    <string name="verify_contact">Бәйләнеш өсөн контакт</string>
+    <string name="verify_contact_hint">Телефон йәки email</string>
+    <string name="verify_reason">Верификация сәбәбе</string>
+    <string name="verify_reason_hint">Каналығыҙ/берләшмәгеҙ рәсми статус алырға тейеш икәнен асыҡлағыҙ</string>
+    <string name="verify_docs">Документтар (иң күбе %1$d, һәр береһе иң күбе %2$s)</string>
+    <string name="verify_attach">Документ өҫтәргә</string>
+    <string name="verify_submit">Үтенес ебәрергә</string>
+    <string name="verify_pending_title">Үтенес ҡарала</string>
+    <string name="verify_pending_desc">Документтарҙы тикшерәбеҙ һәм яуап менән тиҙ арала ҡайтабыҙ.</string>
+    <string name="verify_docs_attached">Өҫтәлгән документтар: %1$d</string>
+    <string name="verify_approved_title">Берләшмә верификацияланды</string>
+    <string name="verify_approved_desc">Ихлас ҡабул итегеҙ! Каналығыҙ/берләшмәгеҙ рәсми статус алды.</string>
+    <string name="verify_rejected_title">Үтенес баш тартылды</string>
+    <string name="verify_rejected_desc">Үтенес баш тартылды. Документтарҙы тикшерегеҙ һәм яңынан һабарығыҙ.</string>
+    <string name="verify_resubmit">Яңынан бирергә</string>
+    <string name="verify_contact_err">Контактты күрһәтегеҙ</string>
+    <string name="verify_reason_err">Верификация сәбәбен асыҡлағыҙ</string>
+    <string name="verify_submit_err">Үтенесте ебәрергә мөмкин булманы</string>
+    <string name="verify_docs_err">Үтенес ебәрелде, ләкин %1$d документ тейәлмәне</string>
+    <string name="verify_submit_ok">Үтенес ебәрелде</string>
+    <string name="verify_file_too_large">%1$s: %2$s-тан ҙурыраҡ</string>
+
+    <string name="btn_cancel">Баш тартыу</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Бөтөрергә</string>
+    <string name="qr_scan_title">QR-кодты сканерларға</string>
+    <string name="qr_scan_hint">MESA QR-кодына йүнәлтегеҙ</string>
+    <string name="qr_scan_frame">QR-кодты камера тәҙрәһенә урынлаштырығыҙ</string>
+    <string name="about_terms">Ҡулланыу шарттары</string>
+    <string name="about_pd">Шәхси мәғлүмәт сәйәсәте</string>
+    <string name="about_privacy">Конфиденциальлылыҡ сәйәсәте</string>
+
+    <!-- Яңыртыуҙар һәм хаталар -->
+    <string name="update_dialog_title">Яңыртыу бар</string>
+    <string name="update_dialog_message">Ғаризаның яңы версияһы бар: %1$s\n\nТотороҡло эшләү өсөн яңыртырға тәҡдим итәбеҙ.</string>
+    <string name="update_dialog_downloading">Тейәү: %1$d%%</string>
+    <string name="update_dialog_btn_update">Тейәп ҡуйырға</string>
+    <string name="update_dialog_btn_later">Һуңыраҡ</string>
+    <string name="crash_dialog_title">Ғариза хатаһы</string>
+    <string name="settings_language">Тел</string>
+    <string name="settings_language_desc">Ғариза телен үҙгәртергә</string>
+</resources>
