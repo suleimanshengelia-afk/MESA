@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Batal</string>
+    <string name="common_delete">Busak</string>
+    <string name="common_close">Tutup</string>
+    <string name="common_search">Golèk</string>
+    <string name="common_yesterday">Wingi</string>
+    <string name="common_today">Dina iki</string>
+    <string name="common_no_messages">Ora ana pesen</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Simpen</string>
+    <string name="common_error">Kesalahan</string>
+    <string name="common_loading">Mbukak...</string>
+    <string name="common_back">Bali</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">Mlebu akun</string>
+    <string name="auth_register_subtitle">Gawé akun</string>
+    <string name="auth_forgot_subtitle">Mbalèkaké sandi</string>
+    <string name="auth_tab_phone">Telpon</string>
+    <string name="auth_tab_email">Email</string>
+    <string name="auth_first_name">Jeneng ngarep</string>
+    <string name="auth_last_name">Jeneng mburi</string>
+    <string name="auth_password">Sandi (min. %1$d karakter)</string>
+    <string name="auth_new_password">Sandi anyar (min. %1$d karakter)</string>
+    <string name="auth_phone_number">Nomer telpon</string>
+    <string name="auth_reset_phone">Nomer kanggo reset</string>
+    <string name="auth_login_btn">Mlebu</string>
+    <string name="auth_register_btn">Daftar</string>
+    <string name="auth_get_code_btn">Entuk kode</string>
+    <string name="auth_change_pass_btn">Ganti sandi</string>
+    <string name="auth_or">utawa</string>
+    <string name="auth_google_login">Mlebu nganggo Google</string>
+    <string name="auth_google_register">Daftar nganggo Google</string>
+    <string name="auth_forgot_pass">Lali sandi?</string>
+    <string name="auth_no_account">Durung duwé akun? Daftar</string>
+    <string name="auth_have_account">Wis duwé akun? Mlebu</string>
+    <string name="auth_back_to_login">Bali menyang mlebu</string>
+    <string name="auth_terms_text">Aku setuju karo </string>
+    <string name="auth_terms_link">syarat panggunaan</string>
+    <string name="auth_privacy_link">kabijakan privasi</string>
+    <string name="auth_and">lan</string>
+    <string name="auth_pd_link">kabijakan data pribadi</string>
+    <string name="auth_legal_info">Informasi hukum</string>
+    <string name="auth_terms_short">Syarat</string>
+    <string name="auth_pd_short">Data pribadi</string>
+    <string name="auth_privacy_short">Privasi</string>
+    <string name="select_country">Pilih negara</string>
+    <string name="search">Golèk...</string>
+    <string name="close">Tutup</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Setelan</string>
+    <string name="settings_account">Akun</string>
+    <string name="settings_account_desc">Notifikasi keamanan, ganti nomer</string>
+    <string name="settings_privacy">Privasi</string>
+    <string name="settings_privacy_desc">Akun sing diblokir, pesen sing ilang</string>
+    <string name="settings_lists">Dhaptar</string>
+    <string name="settings_lists_desc">Ngatur kontak lan grup</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_appearance_desc">Tema chat, ikon aplikasi</string>
+    <string name="settings_notifications">Notifikasi</string>
+    <string name="settings_notifications_desc">Swara pesen, grup, lan telpon</string>
+    <string name="settings_data">Data lan panyimpenan</string>
+    <string name="settings_data_desc">Panggunaan jaringan, undhuh otomatis</string>
+    <string name="settings_help">Bantuan lan umpan balik</string>
+    <string name="settings_help_desc">Pusat bantuan, hubungi kita</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_user_fallback">Panganggo MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Bagèkna akun</string>
+    <string name="acc_email">Email</string>
+    <string name="acc_name">Jeneng lan jeneng mburi</string>
+    <string name="acc_phone">Ganti nomer telpon</string>
+    <string name="acc_delete">Busak akun</string>
+    <string name="acc_logout">Metu saka akun</string>
+    <string name="acc_logout_confirm">Apa sampeyan yakin arep metu? Kanggo mlebu manèh, sampeyan kudu ngetik nomer telpon lan sandi manèh.</string>
+    <string name="acc_logout_btn">Metu</string>
+    <string name="btn_save">Simpen</string>
+    <string name="session_expired">Sesi wis entek</string>
+    <string name="error_occurred">Kesalahan</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Chat</string>
+    <string name="tab_updates">Update</string>
+    <string name="tab_communities">Komunitas</string>
+    <string name="tab_calls">Telpon</string>
+    <string name="menu_new_group">Grup anyar</string>
+    <string name="menu_new_channel">Channel anyar</string>
+    <string name="menu_favorites">Favorit</string>
+    <string name="menu_read_all">Tandhani kabeh wis diwaca</string>
+    <string name="menu_settings">Setelan</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">Durung ana chat</string>
+    <string name="chats_empty_subtitle">Pencet «+» kanggo miwiti</string>
+    <string name="chats_nothing_found">Ora ana sing ketemu</string>
+    <string name="chat_mark_read">Tandhani wis diwaca</string>
+    <string name="chat_delete">Busak chat</string>
+    <string name="chat_block">Blokir</string>
+    <string name="chat_info">Info</string>
+    <string name="chat_delete_confirm">Busak chat?</string>
+    <string name="chat_delete_desc">Chat bakal dibusak ing piranti iki lan ing server.</string>
+    <string name="chat_block_confirm">Blokir?</string>
+    <string name="chat_block_desc">Kontak ora bakal bisa ngirim pesen, nelpon, utawa ndeleng status «online» sampeyan.</string>
+    <string name="chat_media_voice">🎤 Pesen swara</string>
+    <string name="chat_media_image">🖼 Gambar</string>
+    <string name="chat_media_video">🎥 Video</string>
+    <string name="chat_media_doc">📎 Dokumen</string>
+    <string name="chat_media_location">📍 Lokasi</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">lagi ngetik...</string>
+    <string name="chat_online">online</string>
+    <string name="chat_connecting">nyambung...</string>
+    <string name="chat_profile">Profil</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Bisukan</string>
+    <string name="chat_unmute">Urung bisu</string>
+    <string name="chat_more">Liyane</string>
+    <string name="chat_export">Ekspor chat</string>
+    <string name="chat_report">Lapor</string>
+    <string name="chat_block_btn">Blokir</string>
+    <string name="chat_unblock_btn">Buka blokir</string>
+    <string name="chat_clear">Resiki chat</string>
+    <string name="chat_add_list">Tambah menyang dhaptar</string>
+    <string name="chat_loading">Mbukak...</string>
+    <string name="chat_no_messages">Ora ana pesen</string>
+    <string name="chat_cancel_recording">← Batal</string>
+    <string name="chat_sending">Ngirim...</string>
+    <string name="chat_message_hint">Pesen...</string>
+    <string name="chat_uploading_files">Ngunggah file...</string>
+    <string name="chat_blocked_msg">Sampeyan wis mblokir kontak iki</string>
+    <string name="msg_deleted">Pesen dibusak</string>
+    <string name="msg_edited">diowahi</string>
+    <string name="msg_forwarded">Diterusake saka %1$s</string>
+    <string name="msg_play">Puter</string>
+    <string name="msg_pause">Jeda</string>
+    <string name="msg_file">File</string>
+    <string name="msg_location">Lokasiku</string>
+    <string name="msg_saved_to">Disimpen: Download/MESA/%1$s</string>
+    <string name="msg_save_error">Gagal nyimpen file</string>
+    <string name="msg_forwarded_to">Diterusake menyang %1$d chat</string>
+    <string name="chat_select_all">Pilih kabeh</string>
+    <string name="chat_edit_msg">Owahi pesen</string>
+    <string name="chat_delete_msg">Busak pesen?</string>
+    <string name="chat_delete_msg_desc">Bakal dibusak: %1$d. Tumindak iki ora bisa dibatalake.</string>
+    <string name="chat_forward">Terusake</string>
+    <string name="chat_forward_to">Terusake menyang... (%1$d)</string>
+    <string name="chat_forward_btn">Terusake</string>
+    <string name="chat_export_title">Ekspor chat</string>
+    <string name="chat_export_desc">Bakal ngekspor %1$d pesen.</string>
+    <string name="chat_export_path">File bakal disimpen ing Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Ekspor</string>
+    <string name="chat_export_success">Diekspor: %1$s</string>
+    <string name="chat_export_error">Gagal ngekspor</string>
+    <string name="chat_mute_title">Pateni notifikasi</string>
+    <string name="chat_mute_1h">1 jam</string>
+    <string name="chat_mute_8h">8 jam</string>
+    <string name="chat_mute_1d">1 dina</string>
+    <string name="chat_mute_1w">1 minggu</string>
+    <string name="chat_mute_1m">1 sasi</string>
+    <string name="chat_mute_always">Tansah</string>
+    <string name="chat_clear_title">Resiki chat?</string>
+    <string name="chat_clear_desc">Kabeh pesen bakal dibusak sacara lokal.</string>
+    <string name="chat_clear_btn">Resiki</string>
+    <string name="chat_block_title">Blokir?</string>
+    <string name="chat_block_title_unblock">Buka blokir?</string>
+    <string name="chat_block_desc_short">Sampeyan bakal bisa nampa pesen manèh.</string>
+    <string name="chat_block_desc_long">Kontak ora bakal bisa ngirim pesen marang sampeyan.</string>
+    <string name="chat_block_confirm_btn">Blokir</string>
+    <string name="chat_unblock_confirm_btn">Buka blokir</string>
+    <string name="chat_report_title">Lapor</string>
+    <string name="chat_report_desc">Laporan bakal dikirim menyang dhukungan MESA. Kita bakal mriksa akun kasebut.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Penghinaan</string>
+    <string name="chat_report_reason_scam">Penipuan</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">Liyane</string>
+    <string name="chat_report_comment_hint">Komentar (opsional)</string>
+    <string name="chat_report_send">Kirim</string>
+    <string name="chat_report_success">Laporan dikirim</string>
+    <string name="chat_report_error">Gagal ngirim laporan</string>
+    <string name="chat_search_hint">Golèk</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">Durung ana telpon</string>
+    <string name="calls_nothing_found">Ora ana sing ketemu</string>
+    <string name="call_video_prefix">Video</string>
+    <string name="call_audio_prefix">Audio</string>
+    <string name="call_missed">Ora kejawab</string>
+    <string name="call_failed">Gagal</string>
+    <string name="call_declined">Ditolak</string>
+    <string name="call_answered">Kejawab</string>
+    <string name="call_back">Telpon balik</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Nelpon...</string>
+    <string name="call_status_incoming">Telpon mlebu</string>
+    <string name="call_status_connecting">Nyambung...</string>
+    <string name="call_status_declined">Ditolak</string>
+    <string name="call_status_canceled">Dibatalake</string>
+    <string name="call_status_missed">Ora kejawab</string>
+    <string name="call_status_ended">Rampung · %1$s</string>
+    <string name="call_decline_btn">Tolak</string>
+    <string name="call_answer_btn">Wangsuli</string>
+    <string name="call_cancel_btn">Batal</string>
+    <string name="call_end_btn">Rampungake</string>
+    <string name="call_unknown_user">Panganggo</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_more">Liyane</string>
+    <string name="profile_online">online</string>
+    <string name="profile_last_seen_recently">terakhir katon bubar iki</string>
+    <string name="profile_last_seen_just_now">terakhir katon saiki</string>
+    <string name="profile_last_seen_mins">terakhir katon %1$d menit kepungkur</string>
+    <string name="profile_last_seen_at">terakhir katon ing %1$s</string>
+    <string name="profile_call">Telpon</string>
+    <string name="profile_video">Video</string>
+    <string name="profile_search">Golèk</string>
+    <string name="profile_media">Media, link, lan dokumen</string>
+    <string name="profile_notifications">Notifikasi</string>
+    <string name="profile_no_common_groups">Ora ana grup bebarengan</string>
+    <string name="profile_create_group">Gawé grup karo kontak</string>
+    <string name="profile_add_to_groups">Tambah menyang grup</string>
+    <string name="profile_add_favorites">Tambah menyang Favorit</string>
+    <string name="profile_add_list">Tambah menyang dhaptar</string>
+    <string name="profile_clear_chat">Resiki chat</string>
+    <string name="profile_block_user">Blokir: %1$s</string>
+    <string name="profile_unblock_user">Buka blokir: %1$s</string>
+    <string name="profile_report_user">Lapor %1$s</string>
+    <string name="profile_clear_chat_confirm">Resiki chat?</string>
+    <string name="profile_clear_chat_desc">Kabeh pesen ing chat iki bakal dibusak.</string>
+    <string name="profile_clear_btn">Resiki</string>
+    <string name="profile_unblock_confirm">Buka blokir kontak?</string>
+    <string name="profile_block_confirm">Blokir kontak?</string>
+    <string name="profile_unblock_desc">Sampeyan bakal bisa nampa pesen manèh.</string>
+    <string name="profile_block_desc">Kontak ora bakal bisa ngirim pesen utawa nelpon sampeyan.</string>
+    <string name="profile_unblock_btn">Buka blokir</string>
+    <string name="profile_block_btn">Blokir</string>
+    <string name="profile_report_title">Lapor</string>
+    <string name="profile_report_desc">Laporan bakal dikirim menyang dhukungan MESA. Kita bakal mriksa akun kanggo nglanggar aturan.</string>
+    <string name="profile_report_send">Kirim</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Galeri</string>
+    <string name="attach_camera">Kamera</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">File</string>
+    <string name="attach_location">Lokasi</string>
+    <string name="attach_contact">Kontak</string>
+    <string name="attach_camera_toast">Kamera kasedhiya liwat galeri</string>
+    <string name="attach_sheet_gallery">Galeri</string>
+    <string name="attach_sheet_camera">Kamera</string>
+    <string name="attach_sheet_video">Video</string>
+    <string name="attach_sheet_file">File</string>
+    <string name="attach_sheet_location">Lokasi</string>
+    <string name="attach_sheet_contact">Kontak</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">Durung ana komunitas</string>
+    <string name="comm_empty_subtitle">Gawé grup utawa channel saka menu ndhuwur</string>
+    <string name="comm_nothing_found">Ora ana sing ketemu</string>
+    <string name="comm_members_count">%1$d anggota</string>
+    <string name="comm_subscribers_count">%1$d pelanggan</string>
+    <string name="comm_info">Info</string>
+    <string name="comm_admin_only">Mung admin sing bisa ngirim</string>
+    <string name="comm_selected_only">Mung sing dipilih sing bisa nulis</string>
+    <string name="newchat_title">Pilih</string>
+    <string name="newchat_contacts_count">%1$d kontak</string>
+    <string name="newchat_new_contact">Kontak anyar</string>
+    <string name="newchat_new_community">Komunitas anyar</string>
+    <string name="newchat_invite">Undang kanca</string>
+    <string name="newchat_mesa_contacts">Kontak ing MESA</string>
+    <string name="newchat_no_mesa_contacts">Durung ana kontak MESA</string>
+    <string name="newchat_all_contacts">Kabeh kontak</string>
+    <string name="newchat_all_in_mesa">Kabeh kontak wis ana ing MESA</string>
+    <string name="newchat_invite_btn">Undang</string>
+    <string name="newchat_qr_invalid">Iki dudu kode QR MESA</string>
+    <string name="newchat_qr_added">Kontak ditambahake</string>
+    <string name="newchat_qr_exists">Kontak wis ana</string>
+    <string name="newchat_share_error">Gagal mbagekake</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Tampilan</string>
+    <string name="appearance_wallpaper">Latar mburi chat</string>
+    <string name="appearance_wallpaper_desc">Latar mburi ing area pesen</string>
+    <string name="appearance_theme">Tema aplikasi</string>
+    <string name="appearance_selected_theme">Tema sing dipilih: %1$s</string>
+    <string name="appearance_preview">Pratinjau</string>
+    <string name="appearance_settings">Setelan</string>
+    <string name="appearance_use_bg">Gunakake latar mburi</string>
+    <string name="appearance_pick_gallery">Pilih saka galeri</string>
+    <string name="appearance_reset_bg">Reset latar mburi</string>
+    <string name="appearance_reset_bg_desc">Bali menyang warna tema</string>
+    <string name="appearance_use_bg_desc">Tampilake ing area pesen</string>
+    <string name="appearance_pick_first">Pilih latar mburi dhisik</string>
+    <string name="appearance_custom_img">Gambar khusus</string>
+    <string name="appearance_wallpaper_set">Latar mburi wis disetel</string>
+    <string name="appearance_preview_msg">Kepriye tampilan chat</string>
+    <string name="appearance_sent_msg">Apik tenan!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Panyimpenan</string>
+    <string name="data_mgmt">Ngatur panyimpenan</string>
+    <string name="data_clear_cache">Resiki cache</string>
+    <string name="data_app_settings">Setelan aplikasi</string>
+    <string name="data_app_settings_desc">Idin, baterei, memori (menu sistem)</string>
+    <string name="data_auto_download">Undhuh media otomatis</string>
+    <string name="data_auto_desc">Kabeh sing dicenthang bakal diundhuh otomatis menyang cache aplikasi. Pesen swara tansah diundhuh.</string>
+    <string name="data_mobile">Data seluler</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">Ora ana</string>
+    <string name="data_clear_cache_confirm">Resiki cache?</string>
+    <string name="data_clear_cache_desc">Bakal mbebasake %1$s. Iki ora bakal mbusak pesen utawa file media.</string>
+    <string name="data_clear_btn">Resiki</string>
+    <string name="data_occupied">digunakake dening aplikasi</string>
+    <string name="data_by_category">Miturut kategori</string>
+    <string name="data_clear_all">Resiki cache lan data sementara</string>
+    <string name="data_clear_category_confirm">Resiki?</string>
+    <string name="data_clear_category_desc">Isi «%1$s» (%2$s) bakal dibusak. Tumindak iki ora bisa dibatalake.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Bantuan lan umpan balik</string>
+    <string name="help_center">Pusat bantuan</string>
+    <string name="help_center_desc">Bantuan, umpan balik, hubungi kita</string>
+    <string name="help_terms">Syarat lan Kabijakan Privasi</string>
+    <string name="help_report">Laporan channel</string>
+    <string name="help_about">Babagan aplikasi</string>
+    <string name="help_faq">Pitakonan umum</string>
+    <string name="help_feedback">Kirim umpan balik</string>
+    <string name="help_feedback_desc">Critakna apa sing sampeyan senengi utawa apa sing kudu didandani. Kita maca saben pesen.</string>
+    <string name="help_contact_hint">Kontak (email utawa telpon, opsional)</string>
+    <string name="help_message_hint">Pesen</string>
+    <string name="help_message_placeholder">Jelasna masalah utawa usulan...</string>
+    <string name="help_send_btn">Kirim</string>
+    <string name="help_thanks">✓ Matur nuwun! Umpan balik sampeyan wis dikirim.</string>
+    <string name="help_contact_direct">Hubungi langsung</string>
+    <string name="help_support_email">Email dhukungan</string>
+    <string name="help_version">Versi %1$s</string>
+    <string name="help_developed">Digawe ing SHENSEL STUDIO</string>
+    <string name="help_empty_msg">Lebokna pesen</string>
+    <string name="help_session_err">Sesi wis entek. Mlebu manèh.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Notifikasi</string>
+    <string name="notif_enable">Notifikasi</string>
+    <string name="notif_enable_desc">Tampilake notifikasi kanggo pesen anyar</string>
+    <string name="notif_sound">Swara</string>
+    <string name="notif_sound_desc">Puter swara nalika pesen anyar</string>
+    <string name="notif_sound_pick">Swara notifikasi</string>
+    <string name="notif_vibe">Getaran</string>
+    <string name="notif_vibe_desc">Getar nalika pesen anyar</string>
+    <string name="notif_preview">Tampilake teks</string>
+    <string name="notif_preview_desc">Tampilake teks pesen ing notifikasi</string>
+    <string name="notif_calls">Telpon</string>
+    <string name="notif_ringtone">Nada dering</string>
+    <string name="notif_vibe_on">Urip</string>
+    <string name="notif_vibe_off">Mati</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privasi</string>
+    <string name="privacy_who_sees">Sapa sing bisa ndeleng info pribadiku</string>
+    <string name="privacy_last_seen">Terakhir katon lan status online</string>
+    <string name="privacy_profile_photo">Foto profil</string>
+    <string name="privacy_info">Info</string>
+    <string name="privacy_links">Link</string>
+    <string name="privacy_read_receipts">Laporan diwaca</string>
+    <string name="privacy_read_receipts_desc">Yen sampeyan mateni laporan diwaca, sampeyan ora bakal bisa ngirim lan nampa laporan iki. Notifikasi iki ora bisa dipateni kanggo chat grup.</string>
+    <string name="privacy_calls">Telpon</string>
+    <string name="privacy_calls_desc">Bisukan nomer sing ora dikenal</string>
+    <string name="privacy_contacts">Kontak</string>
+    <string name="privacy_contacts_desc">Akun sing diblokir, kontak MESA</string>
+    <string name="privacy_everyone">Kabeh wong</string>
+    <string name="privacy_my_contacts">Kontakku</string>
+    <string name="privacy_nobody">Ora ana</string>
+    <string name="privacy_mute_unknown">Bisukan nomer sing ora dikenal</string>
+    <string name="privacy_mute_unknown_desc">Swara telpon saka nomer sing ora dikenal bakal dipateni. Dheweke bakal tetep katon ing tab Telpon lan notifikasi.</string>
+    <string name="privacy_blocked_title">Kontak sing diblokir</string>
+    <string name="privacy_blocked_empty">Ora ana kontak ing dhaptar blokir</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Kontak sing kerep</string>
+    <string name="updates_active_comms">Komunitas aktif</string>
+    <string name="updates_msg_count">%1$d pesen</string>
+    <string name="updates_empty">Kontak anyar bakal katon ing kene</string>
+    <string name="updates_no_found">Ora ana sing ketemu</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Terusake menyang...</string>
+    <string name="forward_title_count">Terusake menyang... (%1$d)</string>
+    <string name="forward_btn">Terusake</string>
+    <string name="forward_not_found">Ora ana sing ketemu</string>
+    <string name="forward_community">Komunitas</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Gambar</string>
+    <string name="media_video">Video</string>
+    <string name="media_file">File</string>
+    <string name="media_error">Gagal mbukak file</string>
+    <string name="media_retry">Coba manèh</string>
+    <string name="media_open">Bukak</string>
+    <string name="media_open_error">Gagal mbukak file</string>
+    <string name="media_no_media">Durung ana media</string>
+    <string name="media_no_media_desc">Foto, video, link, lan dokumen bakal katon ing kene</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Kirim menyang MESA</string>
+    <string name="share_sent">Dikirim</string>
+    <string name="share_error">Kesalahan: %1$s</string>
+    <string name="share_no_chats">Ora ana chat kanggo dikirim</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Grup anyar</string>
+    <string name="create_new_channel">Channel anyar</string>
+    <string name="create_type">Jinis</string>
+    <string name="create_group">Grup</string>
+    <string name="create_channel">Channel</string>
+    <string name="create_title">Jeneng *</string>
+    <string name="create_desc">Katrangan (opsional)</string>
+    <string name="create_visibility">Visibilitas anggota</string>
+    <string name="create_visibility_list">Dhaptar anggota</string>
+    <string name="create_open">Terbuka</string>
+    <string name="create_closed">Tertutup</string>
+    <string name="create_write">Sapa sing bisa nulis</string>
+    <string name="create_write_perm">Idin</string>
+    <string name="create_all">Kabeh anggota</string>
+    <string name="create_admins">Mung admin</string>
+    <string name="create_selected">Anggota sing dipilih</string>
+    <string name="create_members">Anggota (%1$d)</string>
+    <string name="create_subscribers">Pelanggan (%1$d)</string>
+    <string name="create_no_contacts">Ora ana kontak sing ketemu</string>
+    <string name="create_btn">Gawé</string>
+    <string name="create_error">Kesalahan nggawé</string>
+    <string name="create_choose_photo">Pilih foto</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Channel</string>
+    <string name="comm_detail_group">Grup</string>
+    <string name="comm_detail_edit">Owahi</string>
+    <string name="comm_detail_open_chat">Bukak chat</string>
+    <string name="comm_detail_open_channel">Bukak channel</string>
+    <string name="comm_detail_can_write">Sampeyan bisa nulis</string>
+    <string name="comm_detail_admins_only">Mung admin sing bisa nulis</string>
+    <string name="comm_detail_write_perm">Sapa sing bisa nulis</string>
+    <string name="comm_detail_visibility">Visibilitas anggota</string>
+    <string name="comm_detail_members">Anggota</string>
+    <string name="comm_detail_members_hidden">Dhaptar anggota didhelikake</string>
+    <string name="comm_detail_add_members">Tambah anggota</string>
+    <string name="comm_detail_add_subscribers">Tambah pelanggan</string>
+    <string name="comm_detail_remove">Hapus</string>
+    <string name="comm_detail_delete">Busak komunitas</string>
+    <string name="comm_detail_leave">Ninggalake komunitas</string>
+    <string name="comm_detail_delete_confirm">Busak komunitas?</string>
+    <string name="comm_detail_delete_desc">Kabeh pesen lan anggota bakal dibusak. Tumindak iki ora bisa dibatalake.</string>
+    <string name="comm_detail_leave_confirm">Ninggalake komunitas?</string>
+    <string name="comm_detail_leave_desc">Sampeyan ora bakal bisa ndeleng pesen komunitas iki manèh.</string>
+    <string name="comm_detail_leave_btn">Ninggalake</string>
+    <string name="comm_detail_role_owner">Pamilik</string>
+    <string name="comm_detail_role_admin">Admin</string>
+    <string name="comm_detail_role_member">Anggota</string>
+    <string name="comm_detail_role_subscriber">Pelanggan</string>
+    <string name="comm_detail_verification">Verifikasi</string>
+    <string name="comm_detail_verified">Channel resmi</string>
+    <string name="comm_detail_req_ver">Nyuwun status resmi</string>
+    <string name="comm_detail_ver_pending">Lagi ditliti</string>
+    <string name="comm_detail_ver_rejected">Ditolak — pencet kanggo ngirim manèh</string>
+    <string name="comm_detail_ver_confirmed">Dikonfirmasi</string>
+    <string name="comm_detail_edit_title">Owahi</string>
+    <string name="comm_detail_edit_name">Jeneng</string>
+    <string name="comm_detail_edit_desc_hint">Katrangan</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorit</string>
+    <string name="favorites_empty">Durung ana favorit</string>
+    <string name="favorites_person">Kontak</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Dhaptar</string>
+    <string name="lists_empty">Dhaptar kosong</string>
+    <string name="lists_empty_desc">Tambah chat lan komunitas menyang dhaptar iki</string>
+    <string name="lists_items_count">%1$d item</string>
+    <string name="lists_add_to">Tambah menyang dhaptar</string>
+    <string name="lists_no_custom">Sampeyan durung duwé dhaptar khusus.\nGawé dhaptar ing Setelan → Dhaptar.</string>
+    <string name="lists_select_lists">Pilih dhaptar</string>
+    <string name="lists_edit">Owahi</string>
+    <string name="lists_list_filter_desc">Dhaptar apa wae sing sampeyan gawé bakal dadi filter ing ndhuwur tab «Chat».</string>
+    <string name="lists_create_custom">Gawé dhaptar khusus</string>
+    <string name="lists_your_lists">Dhaptar sampeyan</string>
+    <string name="lists_available_presets">Preset sing kasedhiya</string>
+    <string name="lists_preset_desc">Yen sampeyan mbusak salah sawijining dhaptar preset, kayata «Durung diwaca» utawa «Grup», dhaptar kasebut bakal kasedhiya ing kene.</string>
+    <string name="lists_click_to_restore">Pencet kanggo mulihake dhaptar</string>
+    <string name="lists_new_list">Dhaptar anyar</string>
+    <string name="lists_enter_name_desc">Lebokna jeneng dhaptar. Contone: «Kerja», «Kulawarga», «Kanca».</string>
+    <string name="lists_name">Jeneng</string>
+    <string name="lists_too_short">Jeneng cendhak banget</string>
+    <string name="lists_create_btn">Gawé</string>
+    <string name="lists_preset">Preset</string>
+    <string name="lists_empty_subtitle">Dhaptar kosong</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Kode QRku</string>
+    <string name="qr_show_to_add">Tampilake kode QR iki supaya sampeyan bisa ditambahake menyang MESA</string>
+    <string name="qr_failed">Gagal nggawé QR</string>
+    <string name="qr_name">Jeneng</string>
+    <string name="qr_phone">Telpon</string>
+    <string name="qr_email">Email</string>
+    <string name="qr_not_specified">Ora ditemtokake</string>
+    <string name="qr_code_desc">Kode QR</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Alamat server</string>
+    <string name="login_username">Jeneng panganggo</string>
+    <string name="login_password">Sandi</string>
+    <string name="login_btn">Mlebu</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verifikasi</string>
+    <string name="verify_req_title">Panjalukan verifikasi</string>
+    <string name="verify_req_desc">Isi formulir lan lampirake dokumen sing mbuktekake hak kanggo status resmi «%1$s».</string>
+    <string name="verify_contact">Kontak kanggo komunikasi</string>
+    <string name="verify_contact_hint">Telpon utawa email</string>
+    <string name="verify_reason">Alesan verifikasi</string>
+    <string name="verify_reason_hint">Jelasna kenapa channel/komunitas sampeyan kudu diverifikasi</string>
+    <string name="verify_docs">Dokumen (nganti %1$d, nganti %2$s saben)</string>
+    <string name="verify_attach">Lampirake dokumen</string>
+    <string name="verify_submit">Kirim panjalukan</string>
+    <string name="verify_pending_title">Panjalukan lagi ditliti</string>
+    <string name="verify_pending_desc">Kita bakal mriksa dokumen lan enggal-enggal mangsuli.</string>
+    <string name="verify_docs_attached">Dokumen sing dilampirake: %1$d</string>
+    <string name="verify_approved_title">Komunitas wis diverifikasi</string>
+    <string name="verify_approved_desc">Sugeng! Channel/komunitas sampeyan wis entuk status resmi.</string>
+    <string name="verify_rejected_title">Panjalukan ditolak</string>
+    <string name="verify_rejected_desc">Panjalukan ditolak. Priksa dokumen lan coba manèh.</string>
+    <string name="verify_resubmit">Kirim manèh</string>
+    <string name="verify_contact_err">Lebokna kontak</string>
+    <string name="verify_reason_err">Jelasna alesan verifikasi</string>
+    <string name="verify_submit_err">Gagal ngirim panjalukan</string>
+    <string name="verify_docs_err">Panjalukan dikirim, nanging %1$d dokumen ora diunggah</string>
+    <string name="verify_submit_ok">Panjalukan dikirim</string>
+    <string name="verify_file_too_large">%1$s: luwih gedhe saka %2$s</string>
+
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Busak</string>
+    <string name="qr_scan_title">Scan kode QR</string>
+    <string name="qr_scan_hint">Arahake menyang kode QR MESA</string>
+    <string name="qr_scan_frame">Lebokna kode QR ing njero pigura kamera</string>
+    <string name="about_terms">Syarat Panggunaan</string>
+    <string name="about_pd">Kabijakan Data Pribadi</string>
+    <string name="about_privacy">Kabijakan Privasi</string>
+
+    <!-- Update lan kesalahan -->
+    <string name="update_dialog_title">Ana update</string>
+    <string name="update_dialog_message">Ana versi anyar aplikasi: %1$s\n\nDisaranake nganyari supaya operasi stabil.</string>
+    <string name="update_dialog_downloading">Ngundhuh: %1$d%%</string>
+    <string name="update_dialog_btn_update">Undhuh lan pasang</string>
+    <string name="update_dialog_btn_later">Mengko</string>
+    <string name="crash_dialog_title">Kesalahan aplikasi</string>
+    <string name="settings_language">Basa</string>
+    <string name="settings_language_desc">Ganti basa aplikasi</string>
+</resources>

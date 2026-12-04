@@ -27,12 +27,12 @@
     <locale android:name="hu"/> <!-- Венгерский -->
     <locale android:name="sr"/> <!-- Сербский -->
     <locale android:name="ro"/> <!-- Румынский -->
-    <locale android:name="id"/>
-    <locale android:name="ko"/> 
-    <locale android:name="ja"/>
-    <locale android:name="ar"/>
-    <locale android:name="bg"/>
-    <locale android:name="he"/>
+    <locale android:name="id"/> <!-- Индонезийский -->
+    <locale android:name="ko"/> <!-- Корейский -->
+    <locale android:name="ja"/> <!-- Японский -->
+    <locale android:name="ar"/> <!-- Арабский -->
+    <locale android:name="bg"/> <!-- Бенгальский -->
+    <locale android:name="he"/> <!-- Иврит -->
     <locale android:name="th"/>
     <locale android:name="zh-Hans"/>
     <locale android:name="zh-Hant"/>
@@ -68,4 +68,6 @@
     <locale android:name="ms"/> <!-- Малайский -->
     <locale android:name="my"/> <!-- Бирманский -->
     <locale android:name="fil"/>  <!-- Филипино -->
-    </locale-config>
+    <locale android:name="jv"/>  <!-- Яванский -->
+    <locale android:name="ps"/> <!-- Пушту -->
+     </locale-config>
