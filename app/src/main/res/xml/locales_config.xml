@@ -68,6 +68,6 @@
     <locale android:name="ms"/> <!-- Малайский -->
     <locale android:name="my"/> <!-- Бирманский -->
     <locale android:name="fil"/>  <!-- Филипино -->
-    <locale android:name="jv"/>  <!-- Яванский -->
-    <locale android:name="ps"/> <!-- Пушту -->
+    <locale android:name="jv"/>
+    <locale android:name="ps"/>
      </locale-config>

@@ -34,6 +34,7 @@ object WebSocketManager {
         .retryOnConnectionFailure(true)
         .build()
 
+
     private val scope = CoroutineScope(Dispatchers.IO + SupervisorJob())
 
     @Volatile
@@ -112,7 +113,14 @@ object WebSocketManager {
         }
 
         val connId = connectionSeq.incrementAndGet()
-        val request = Request.Builder().url(WS_URL).build()
+                val request = Request.Builder()
+            .url(WS_URL)
+            .header(
+                "User-Agent",
+                "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
+            )
+            .build()
+
 
         val listener = object : WebSocketListener() {
             override fun onOpen(webSocket: WebSocket, response: Response) {

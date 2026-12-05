@@ -270,7 +270,7 @@ fun ChatScreen(
         )
         ChatMessagesStore.add(local)
 
-        val wsSent = if (wsConnected) {
+        val wsSent = if (wsAuthed) {
             WebSocketManager.sendMessage(chatId = chatId, text = geoUri, mediaType = "location", clientId = localId)
         } else false
 
@@ -293,6 +293,7 @@ fun ChatScreen(
         pendingFiles = emptyList()
         textState = TextFieldValue("")
 
+        // ===== 1. Только текст (файлов нет) =====
         if (uris.isEmpty()) {
             if (initialText.isNotBlank() && chatId > 0) {
                 val localId = java.util.UUID.randomUUID().toString()
@@ -304,9 +305,10 @@ fun ChatScreen(
                         status = MessageStatus.SENDING
                     )
                 )
-                val wsSent = if (wsConnected) {
+                val wsSent = if (wsAuthed) {
                     WebSocketManager.sendMessage(chatId, initialText, clientId = localId)
                 } else false
+
                 if (!wsSent) {
                     scope.launch {
                         val result = ApiClient.sendMessage(userId, token, chatId, initialText, clientId = localId)
@@ -315,11 +317,26 @@ fun ChatScreen(
                             if (serverId > 0) ChatMessagesStore.markSent(chatId, localId, serverId)
                         }
                     }
+                } else {
+                    scope.launch {
+                        delay(3000)
+                        val stillSending = ChatMessagesStore.get(chatId).any {
+                            it.id == localId && it.status == MessageStatus.SENDING
+                        }
+                        if (stillSending) {
+                            val result = ApiClient.sendMessage(userId, token, chatId, initialText, clientId = localId)
+                            if (result.success && result.data != null) {
+                                val serverId = result.data.optInt("message_id", 0)
+                                if (serverId > 0) ChatMessagesStore.markSent(chatId, localId, serverId)
+                            }
+                        }
+                    }
                 }
             }
             return
         }
 
+        // ===== 2. Есть файлы (возможно + текст) =====
         scope.launch {
             isUploadingMedia = true
             try {
@@ -365,14 +382,16 @@ fun ChatScreen(
                             if (send.success && send.data != null) {
                                 val serverId = send.data.optInt("message_id", 0)
                                 val local = ChatMessage(
-                                    id = localId, clientId = localId, serverId = serverId, chatId = chatId, senderId = userId, isMe = true,
+                                    id = localId, clientId = localId, serverId = serverId,
+                                    chatId = chatId, senderId = userId, isMe = true,
                                     type = when (mediaType) {
                                         "image" -> MessageType.IMAGE
                                         "video" -> MessageType.VIDEO
                                         else -> MessageType.DOCUMENT
                                     },
                                     text = sendText,
-                                    mediaUrl = mediaUrl, mediaType = mediaType, fileName = info.name, fileSize = fileSize,
+                                    mediaUrl = mediaUrl, mediaType = mediaType,
+                                    fileName = info.name, fileSize = fileSize,
                                     status = MessageStatus.SENT, albumId = albumId
                                 )
                                 if (sendText.isNotEmpty()) textToSend = ""
@@ -395,7 +414,7 @@ fun ChatScreen(
                                 status = MessageStatus.SENDING
                             )
                         )
-                        val wsSent = if (wsConnected) {
+                        val wsSent = if (wsAuthed) {
                             WebSocketManager.sendMessage(chatId, textToSend, clientId = localId)
                         } else false
                         if (!wsSent) {
@@ -409,13 +428,13 @@ fun ChatScreen(
                         }
                     }
                 }
-
             } finally {
                 isUploadingMedia = false
             }
         }
     }
 
+    // ===== Launchers =====
     val mediaPickerLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         if (result.resultCode == Activity.RESULT_OK) {
             val uris = extractUrisFromIntent(result.data)
@@ -466,6 +485,7 @@ fun ChatScreen(
         }
     }
 
+    // ===== Инициализация чата / peer =====
     LaunchedEffect(chatPhone) {
         if (token.isEmpty() || userId == 0) return@LaunchedEffect
         delay(220)
@@ -538,6 +558,7 @@ fun ChatScreen(
         isInitializing = false
     }
 
+    // ===== Периодический опрос новых сообщений =====
     LaunchedEffect(chatId) {
         if (chatId <= 0) return@LaunchedEffect
         delay(200)
@@ -591,6 +612,7 @@ fun ChatScreen(
         }
     }
 
+    // ===== WebSocket события =====
     LaunchedEffect(chatId) {
         if (chatId <= 0) return@LaunchedEffect
         WebSocketManager.events.collect { msg ->
@@ -1147,7 +1169,7 @@ fun ChatScreen(
                                                                 val updated = local.copy(audioPath = url)
                                                                 ChatMessagesStore.replaceByClientId(chatId, localId, updated)
 
-                                                                val wsSent = if (wsConnected) {
+                                                                val wsSent = if (wsAuthed) {
                                                                     WebSocketManager.sendMessage(chatId = chatId, audioUrl = url, durationMs = durationSnapshot, clientId = localId)
                                                                 } else false
                                                                 if (!wsSent) {
@@ -1248,6 +1270,8 @@ fun ChatScreen(
             ) { Text(stringResource(id = R.string.chat_blocked_msg), color = MintGreen.copy(alpha = 0.6f), fontSize = 14.sp) }
         }
     }
+
+    // ===== Диалоги =====
 
     if (showReactionPicker && reactionPickerTarget != null) {
         ReactionPickerSheet(
@@ -1371,11 +1395,11 @@ fun ChatScreen(
 
     if (showMuteDialog) {
         val options = listOf(
-            stringResource(id = R.string.chat_mute_1h) to 60L * 60 * 1000, 
-            stringResource(id = R.string.chat_mute_8h) to 8L * 60 * 60 * 1000, 
-            stringResource(id = R.string.chat_mute_1d) to 24L * 60 * 60 * 1000, 
-            stringResource(id = R.string.chat_mute_1w) to 7L * 24 * 60 * 60 * 1000, 
-            stringResource(id = R.string.chat_mute_1m) to 30L * 24 * 60 * 60 * 1000, 
+            stringResource(id = R.string.chat_mute_1h) to 60L * 60 * 1000,
+            stringResource(id = R.string.chat_mute_8h) to 8L * 60 * 60 * 1000,
+            stringResource(id = R.string.chat_mute_1d) to 24L * 60 * 60 * 1000,
+            stringResource(id = R.string.chat_mute_1w) to 7L * 24 * 60 * 60 * 1000,
+            stringResource(id = R.string.chat_mute_1m) to 30L * 24 * 60 * 60 * 1000,
             stringResource(id = R.string.chat_mute_always) to Long.MAX_VALUE
         )
         var selectedIdx by remember { mutableStateOf(0) }
@@ -1496,7 +1520,9 @@ fun ChatScreen(
     if (showListPicker) { ListPickerDialog(itemId = chatPhone, onDismiss = { showListPicker = false }) }
 }
 
-// ==================== Группировка по альбомам ====================
+// =====================================================================
+// ==================== Файловые хелперы ================================
+// =====================================================================
 
 private fun buildRenderItems(items: List<ChatListItem>): List<RenderItem> {
     val result = mutableListOf<RenderItem>()
@@ -1522,8 +1548,6 @@ private fun buildRenderItems(items: List<ChatListItem>): List<RenderItem> {
     return result
 }
 
-// ==================== Панель выделения ====================
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun SelectionTopBar(
@@ -1543,8 +1567,6 @@ internal fun SelectionTopBar(
         colors = TopAppBarDefaults.topAppBarColors(containerColor = PurpleBackground)
     )
 }
-
-// ==================== Пересылка ====================
 
 internal fun forwardMessage(msg: ChatMessage, targetChatId: Int, senderName: String) {
     val originalSenderName = when {
@@ -1574,8 +1596,6 @@ internal fun forwardMessage(msg: ChatMessage, targetChatId: Int, senderName: Str
         }
     }
 }
-
-// ==================== Альбомная сетка ====================
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -1713,8 +1733,6 @@ private fun tryLoadVideoFrameFromFile(path: String): Bitmap? {
         } else null
     } catch (_: Exception) { null } finally { try { retriever.release() } catch (_: Exception) {} }
 }
-
-// ==================== Пузыри ====================
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -1931,8 +1949,6 @@ private fun LocationBubble(msg: ChatMessage, showTicks: Boolean) {
         }
     }
 }
-
-// ==================== Helpers ====================
 
 private fun extractUrisFromIntent(intent: Intent?): List<Uri> {
     if (intent == null) return emptyList()

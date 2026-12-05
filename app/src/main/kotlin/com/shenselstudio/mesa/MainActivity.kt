@@ -309,19 +309,22 @@ class MainActivity : ComponentActivity() {
                             val authToken = SessionManager.getToken(context).orEmpty()
                             if (authToken.isNotEmpty()) {
                                 WebSocketManager.connect(authToken)
-                                FirebaseMessaging.getInstance().token
-                                    .addOnCompleteListener { task ->
-                                        if (task.isSuccessful) {
-                                            val fcmToken = task.result
-                                            val userId = SessionManager.getUserId(context)
-                                            if (userId > 0 && !fcmToken.isNullOrEmpty()) {
-                                                scope.launch {
-                                                    try { ApiClient.updateFcmToken(userId, authToken, fcmToken) }
-                                                    catch (_: Exception) {}
-                                                }
-                                            }
-                                        }
-                                    }
+                 try {
+                FirebaseMessaging.getInstance().token.addOnCompleteListener { task ->
+                    if (task.isSuccessful) {
+                        val fcmToken = task.result
+                        val userId = SessionManager.getUserId(context)
+                        if (userId > 0 && !fcmToken.isNullOrEmpty()) {
+                            scope.launch {
+                                try { ApiClient.updateFcmToken(userId, authToken, fcmToken) }
+                                catch (_: Exception) {}
+                            }
+                        }
+                    }
+                }
+            } catch (_: Exception) {}
+                                        
+                             
                             }
                         } else {
                             WebSocketManager.disconnect()
