@@ -214,6 +214,11 @@
     <string name="call_cancel_btn">Cancel</string>
     <string name="call_end_btn">End</string>
     <string name="call_unknown_user">User</string>
+    <string name="call_video_quality_title">Video call quality</string>
+    <string name="call_video_quality_auto">Auto</string>
+    <string name="call_video_quality_360p">Minimum (360p)</string>
+    <string name="call_video_quality_720p">Medium (720p)</string>
+    <string name="call_video_quality_max">Maximum</string>
 
     <!-- Contact Profile -->
     <string name="profile_title">Profile</string>
@@ -548,24 +553,25 @@
     <string name="verify_docs_err">Request sent, but %1$d document(s) failed to upload</string>
     <string name="verify_submit_ok">Request sent</string>
     <string name="verify_file_too_large">%1$s: larger than %2$s</string>
-    
+
     <string name="btn_cancel">Cancel</string>
     <string name="btn_ok">OK</string>
     <string name="btn_delete">Delete</string>
     <string name="qr_scan_title">Scan QR code</string>
     <string name="qr_scan_hint">Point at MESA QR code</string>
     <string name="qr_scan_frame">Place QR code in the camera window</string>
-    
+
     <string name="about_terms">Terms of Use</string>
     <string name="about_pd">Personal Data Policy</string>
     <string name="about_privacy">Privacy Policy</string>
-        <!-- Обновления и ошибки -->
-<string name="update_dialog_title">An update is available</string>
-<string name="update_dialog_message">A new version of the app is available: %1$s\n\We recommend updating for stable performance.</string>
-<string name="update_dialog_downloading">Loading: %1$d%%</string>
-<string name="update_dialog_btn_update">Download and update</string>
-<string name="update_dialog_btn_later">Later</string>
-<string name="crash_dialog_title">Error of the app</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">An update is available</string>
+    <string name="update_dialog_message">A new version of the app is available: %1$s\n\nWe recommend updating for stable performance.</string>
+    <string name="update_dialog_downloading">Loading: %1$d%%</string>
+    <string name="update_dialog_btn_update">Download and update</string>
+    <string name="update_dialog_btn_later">Later</string>
+    <string name="crash_dialog_title">Error of the app</string>
     <string name="settings_language">Language</string>
-<string name="settings_language_desc">Choose app language</string>
+    <string name="settings_language_desc">Choose app language</string>
 </resources>

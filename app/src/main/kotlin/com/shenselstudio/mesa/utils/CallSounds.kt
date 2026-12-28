@@ -1,6 +1,7 @@
 package com.shenselstudio.mesa.utils
 
 import android.content.Context
+import android.media.AudioAttributes
 import android.media.AudioManager
 import android.media.Ringtone
 import android.media.RingtoneManager
@@ -24,14 +25,23 @@ object CallSounds {
             tone = ToneGenerator(AudioManager.STREAM_VOICE_CALL, 80)
             tone?.startTone(ToneGenerator.TONE_SUP_DIAL, 3000)
             scheduleDialRepeat()
-        } catch (e: Exception) { Log.e("CallSounds", "outgoing: ${e.message}") }
+        } catch (e: Exception) {
+            Log.e("CallSounds", "outgoing: ${e.message}")
+        }
     }
 
     fun startIncoming(context: Context) {
         stopAll()
         try {
             val uri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_RINGTONE)
-            ringtone = RingtoneManager.getRingtone(context, uri)
+            ringtone = RingtoneManager.getRingtone(context, uri)?.apply {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+                    audioAttributes = AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_NOTIFICATION_RINGTONE)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                        .build()
+                }
+            }
             ringtone?.play()
 
             vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
@@ -48,7 +58,9 @@ object CallSounds {
                 @Suppress("DEPRECATION")
                 vibrator?.vibrate(pattern, 0)
             }
-        } catch (e: Exception) { Log.e("CallSounds", "incoming: ${e.message}") }
+        } catch (e: Exception) {
+            Log.e("CallSounds", "incoming: ${e.message}")
+        }
     }
 
     fun playConnected() {

@@ -214,6 +214,11 @@
     <string name="call_cancel_btn">Отменить</string>
     <string name="call_end_btn">Завершить</string>
     <string name="call_unknown_user">Пользователь</string>
+    <string name="call_video_quality_title">Качество видеозвонка</string>
+    <string name="call_video_quality_auto">Авто</string>
+    <string name="call_video_quality_360p">Минимальное (360p)</string>
+    <string name="call_video_quality_720p">Среднее (720p)</string>
+    <string name="call_video_quality_max">Максимальное</string>
 
     <!-- Contact Profile -->
     <string name="profile_title">Профиль</string>
@@ -548,7 +553,7 @@
     <string name="verify_docs_err">Запрос отправлен, но %1$d документ(ов) не загружено</string>
     <string name="verify_submit_ok">Запрос отправлен</string>
     <string name="verify_file_too_large">%1$s: больше %2$s</string>
-    
+
     <string name="btn_cancel">Отмена</string>
     <string name="btn_ok">OK</string>
     <string name="btn_delete">Удалить</string>
@@ -556,15 +561,16 @@
     <string name="qr_scan_hint">Наведите на QR-код MESA</string>
     <string name="qr_scan_frame">Поместите QR-код в окошко камеры</string>
     <string name="about_terms">Условия использования</string>
-<string name="about_pd">Политика ПД</string>
-<string name="about_privacy">Политика конфиденциальности</string>
+    <string name="about_pd">Политика ПД</string>
+    <string name="about_privacy">Политика конфиденциальности</string>
+
     <!-- Обновления и ошибки -->
-<string name="update_dialog_title">Доступно обновление</string>
-<string name="update_dialog_message">Доступна новая версия приложения: %1$s\n\nРекомендуем обновиться для стабильной работы.</string>
-<string name="update_dialog_downloading">Загрузка: %1$d%%</string>
-<string name="update_dialog_btn_update">Скачать и установить</string>
-<string name="update_dialog_btn_later">Позже</string>
-<string name="crash_dialog_title">Ошибка приложения</string>
-<string name="settings_language">Язык</string>
-<string name="settings_language_desc">Изменить язык приложения</string>
+    <string name="update_dialog_title">Доступно обновление</string>
+    <string name="update_dialog_message">Доступна новая версия приложения: %1$s\n\nРекомендуем обновиться для стабильной работы.</string>
+    <string name="update_dialog_downloading">Загрузка: %1$d%%</string>
+    <string name="update_dialog_btn_update">Скачать и установить</string>
+    <string name="update_dialog_btn_later">Позже</string>
+    <string name="crash_dialog_title">Ошибка приложения</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_desc">Изменить язык приложения</string>
 </resources>

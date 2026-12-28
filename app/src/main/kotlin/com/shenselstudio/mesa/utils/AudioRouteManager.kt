@@ -36,7 +36,9 @@ object AudioRouteManager {
 
     fun startCall(isVideo: Boolean) {
         val am = audioManager ?: return
-        try { am.mode = AudioManager.MODE_IN_COMMUNICATION } catch (_: Exception) {}
+        try {
+            am.mode = AudioManager.MODE_IN_COMMUNICATION
+        } catch (_: Exception) {}
         refreshDevices()
         when {
             isWiredConnected -> setRoute(AudioRoute.WIRED_HEADSET)
@@ -80,7 +82,9 @@ object AudioRouteManager {
                     AudioDeviceInfo.TYPE_USB_HEADSET,
                     AudioDeviceInfo.TYPE_USB_DEVICE -> wired = true
                     AudioDeviceInfo.TYPE_BLUETOOTH_A2DP,
-                    AudioDeviceInfo.TYPE_BLUETOOTH_SCO -> bt = true
+                    AudioDeviceInfo.TYPE_BLUETOOTH_SCO,
+                    AudioDeviceInfo.TYPE_BLE_HEADSET,
+                    AudioDeviceInfo.TYPE_BLE_SPEAKER -> bt = true
                 }
             }
         } catch (e: Exception) {
@@ -137,24 +141,45 @@ object AudioRouteManager {
                 }
                 val dev = am.availableCommunicationDevices.firstOrNull {
                     it.type == targetType ||
-                            (route == AudioRoute.WIRED_HEADSET && it.type == AudioDeviceInfo.TYPE_WIRED_HEADPHONES) ||
-                            (route == AudioRoute.WIRED_HEADSET && it.type == AudioDeviceInfo.TYPE_USB_HEADSET) ||
-                            (route == AudioRoute.BLUETOOTH && it.type == AudioDeviceInfo.TYPE_BLUETOOTH_A2DP)
+                        (route == AudioRoute.WIRED_HEADSET && (
+                            it.type == AudioDeviceInfo.TYPE_WIRED_HEADPHONES ||
+                                it.type == AudioDeviceInfo.TYPE_USB_HEADSET ||
+                                it.type == AudioDeviceInfo.TYPE_USB_DEVICE
+                            )) ||
+                        (route == AudioRoute.BLUETOOTH && (
+                            it.type == AudioDeviceInfo.TYPE_BLUETOOTH_A2DP ||
+                                it.type == AudioDeviceInfo.TYPE_BLE_HEADSET ||
+                                it.type == AudioDeviceInfo.TYPE_BLE_SPEAKER
+                            ))
                 }
-                if (dev != null) am.setCommunicationDevice(dev)
-                // Также явно сбросим/установим speakerphone для совместимости
+                if (dev != null) {
+                    am.setCommunicationDevice(dev)
+                } else {
+                    am.clearCommunicationDevice()
+                }
                 @Suppress("DEPRECATION")
                 run { am.isSpeakerphoneOn = (route == AudioRoute.SPEAKER) }
             } else {
                 @Suppress("DEPRECATION")
                 run {
                     when (route) {
-                        AudioRoute.SPEAKER -> am.isSpeakerphoneOn = true
-                        AudioRoute.EARPIECE -> am.isSpeakerphoneOn = false
-                        AudioRoute.WIRED_HEADSET -> am.isSpeakerphoneOn = false
+                        AudioRoute.SPEAKER -> {
+                            am.stopBluetoothSco()
+                            am.isSpeakerphoneOn = true
+                        }
+                        AudioRoute.EARPIECE -> {
+                            am.stopBluetoothSco()
+                            am.isSpeakerphoneOn = false
+                        }
+                        AudioRoute.WIRED_HEADSET -> {
+                            am.stopBluetoothSco()
+                            am.isSpeakerphoneOn = false
+                        }
                         AudioRoute.BLUETOOTH -> {
                             am.isSpeakerphoneOn = false
-                            try { am.startBluetoothSco() } catch (_: Exception) {}
+                            try {
+                                am.startBluetoothSco()
+                            } catch (_: Exception) {}
                         }
                     }
                 }

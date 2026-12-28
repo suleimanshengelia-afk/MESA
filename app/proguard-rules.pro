@@ -1,17 +1,15 @@
 # ==========================================
 # ГЛАВНОЕ ПРАВИЛО ДЛЯ COMPOSE
 # ==========================================
-# Запрещаем R8 агрессивно оптимизировать код (из-за этого падал интерфейс)
+# Оставляем -dontoptimize до полной проверки релизного AAB в CodeAssist,
+# чтобы R8 не ломал compose-лямбды и рефлексию.
 -dontoptimize
 
 # ==========================================
 # Базовые правила Android
 # ==========================================
--keepattributes Signature
+-keepattributes Signature,InnerClasses,EnclosingMethod,SourceFile,LineNumberTable
 -keepattributes *Annotation*
--keepattributes EnclosingMethod
--keepattributes InnerClasses
--keepattributes SourceFile,LineNumberTable
 
 -keep public class * extends android.app.Activity
 -keep public class * extends android.app.Service

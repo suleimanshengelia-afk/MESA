@@ -1,14 +1,17 @@
 package com.shenselstudio.mesa.utils
 
+import android.Manifest
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.os.Build
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import com.shenselstudio.mesa.MainActivity
 import com.shenselstudio.mesa.R
 import com.shenselstudio.mesa.data.ActiveCall
@@ -78,7 +81,14 @@ object CallNotificationHelper {
         callType: String,
         avatarBitmap: Bitmap?
     ) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            if (ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS)
+                != PackageManager.PERMISSION_GRANTED
+            ) return
+        }
+
         ensureChannels(context)
+
         val openIntent = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
             action = Intent.ACTION_VIEW
@@ -90,6 +100,7 @@ object CallNotificationHelper {
             context, 100, openIntent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
+
         val acceptIntent = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
             action = ACTION_ACCEPT_CALL
@@ -101,6 +112,7 @@ object CallNotificationHelper {
             context, 101, acceptIntent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
+
         val declineIntent = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
             action = ACTION_DECLINE_CALL
@@ -144,9 +156,6 @@ object CallNotificationHelper {
         } catch (_: Exception) {}
     }
 
-    /**
-     * Построить уведомление об активном звонке с хронометром.
-     */
     fun buildOngoingCall(context: Context, call: ActiveCall): Notification {
         ensureChannels(context)
         val openIntent = Intent(context, MainActivity::class.java).apply {
@@ -174,9 +183,7 @@ object CallNotificationHelper {
             .setContentTitle(title)
             .setContentText(text)
             .setContentIntent(openPending)
-            .setOngoing(true)
-            .setAutoCancel(false)
-            .setOnlyAlertOnce(true)
+            .setOngoing(true).setAutoCancel(false).setOnlyAlertOnce(true)
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .setCategory(NotificationCompat.CATEGORY_CALL)
             .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)

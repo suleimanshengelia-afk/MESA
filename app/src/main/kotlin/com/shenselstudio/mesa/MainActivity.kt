@@ -72,6 +72,7 @@ import com.shenselstudio.mesa.utils.MediaSaver
 import com.shenselstudio.mesa.utils.NotificationHelper
 import com.shenselstudio.mesa.utils.PlaybackService
 import com.shenselstudio.mesa.utils.readDeviceContacts
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.io.File
@@ -92,6 +93,57 @@ class MainActivity : ComponentActivity() {
     private val pendingChatPhone = mutableStateOf<String?>(null)
     private val pendingAcceptCall = mutableStateOf(false)
     private val isInPipMode = mutableStateOf(false)
+
+    private fun syncFcmTokenToServer(scope: CoroutineScope, force: Boolean = false) {
+        val prefs = getSharedPreferences("fcm_prefs", MODE_PRIVATE)
+        val savedToken = prefs.getString("fcm_token", null)
+        val syncedToken = prefs.getString("fcm_synced_token", null)
+        val syncedUser = prefs.getInt("fcm_synced_user", 0)
+
+        val userId = SessionManager.getUserId(this)
+        val authToken = SessionManager.getToken(this).orEmpty()
+        if (userId <= 0 || authToken.isEmpty()) return
+
+        fun trySend(token: String?) {
+            if (token.isNullOrEmpty()) return
+            if (!force && syncedUser == userId && syncedToken == token) return
+            scope.launch {
+                try {
+                    val res = ApiClient.updateFcmToken(userId, authToken, token)
+                    if (res.success) {
+                        prefs.edit()
+                            .putInt("fcm_synced_user", userId)
+                            .putString("fcm_synced_token", token)
+                            .apply()
+                        Log.d("FCM_SYNC", "FCM token synced user=$userId")
+                    } else {
+                        Log.e("FCM_SYNC", "FCM token sync failed: ${res.message}")
+                    }
+                } catch (e: Exception) {
+                    Log.e("FCM_SYNC", "FCM token sync error: ${e.message}")
+                }
+            }
+        }
+
+        try {
+            FirebaseMessaging.getInstance().token.addOnCompleteListener { task ->
+                if (task.isSuccessful) {
+                    val fresh = task.result
+                    if (!fresh.isNullOrEmpty()) {
+                        if (fresh != savedToken) {
+                            prefs.edit().putString("fcm_token", fresh).apply()
+                        }
+                        trySend(fresh)
+                        return@addOnCompleteListener
+                    }
+                }
+                trySend(savedToken)
+            }
+        } catch (e: Exception) {
+            Log.e("FCM_SYNC", "getToken error: ${e.message}")
+            trySend(savedToken)
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -144,7 +196,6 @@ class MainActivity : ComponentActivity() {
         AudioRouteManager.init(this)
         CallSignalingManager.init(this)
         WebSocketManager.registerNetworkCallback(this)
-
 
         applyWindowBackground()
         handleShareIntent(intent)
@@ -275,7 +326,7 @@ class MainActivity : ComponentActivity() {
                         applyWindowBackground()
                     }
 
-                    // Управление статусом присутствия
+                    // Управление статусом присутствия и синхронизация FCM при возврате в приложение
                     DisposableEffect(lifecycleOwner) {
                         val observer = LifecycleEventObserver { _, event ->
                             when (event) {
@@ -283,6 +334,9 @@ class MainActivity : ComponentActivity() {
                                     isAppInForeground = true
                                     WebSocketManager.onAppForeground()
                                     WebSocketManager.sendPresence(true)
+                                    if (SessionManager.isLoggedIn(context)) {
+                                        this@MainActivity.syncFcmTokenToServer(scope)
+                                    }
                                 }
                                 Lifecycle.Event.ON_PAUSE -> {
                                     isAppInForeground = false
@@ -295,12 +349,17 @@ class MainActivity : ComponentActivity() {
                         onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
                     }
 
-                    // Периодический пинг
+                    // Периодический пинг и периодическая проверка FCM-токена
                     LaunchedEffect(isLoggedIn, isAppInForeground) {
                         if (!isLoggedIn || !isAppInForeground) return@LaunchedEffect
+                        var tick = 0
                         while (true) {
                             delay(30_000L)
                             WebSocketManager.sendPresence(true)
+                            tick++
+                            if (tick % 5 == 0) {
+                                this@MainActivity.syncFcmTokenToServer(scope)
+                            }
                         }
                     }
 
@@ -309,22 +368,7 @@ class MainActivity : ComponentActivity() {
                             val authToken = SessionManager.getToken(context).orEmpty()
                             if (authToken.isNotEmpty()) {
                                 WebSocketManager.connect(authToken)
-                 try {
-                FirebaseMessaging.getInstance().token.addOnCompleteListener { task ->
-                    if (task.isSuccessful) {
-                        val fcmToken = task.result
-                        val userId = SessionManager.getUserId(context)
-                        if (userId > 0 && !fcmToken.isNullOrEmpty()) {
-                            scope.launch {
-                                try { ApiClient.updateFcmToken(userId, authToken, fcmToken) }
-                                catch (_: Exception) {}
-                            }
-                        }
-                    }
-                }
-            } catch (_: Exception) {}
-                                        
-                             
+                                this@MainActivity.syncFcmTokenToServer(scope, force = false)
                             }
                         } else {
                             WebSocketManager.disconnect()
@@ -338,6 +382,8 @@ class MainActivity : ComponentActivity() {
 
                     LaunchedEffect(pendingAcceptCall.value, wsAuthed) {
                         if (wsAuthed && pendingAcceptCall.value && CallManager.activeCall != null) {
+                            // Даём WebSocket-потоку обработать отложенные SDP/ICE после auth_ok
+                            delay(350)
                             pendingAcceptCall.value = false
                             CallSignalingManager.acceptCall()
                         }
@@ -349,6 +395,7 @@ class MainActivity : ComponentActivity() {
                             CallNotificationHelper.cancelIncomingCall(context)
                             CallForegroundService.stop(context)
                         } else if (c.status == CallStatus.RINGING && c.direction == CallDirection.INCOMING) {
+                            // Ждём действий пользователя
                         } else if (c.status == CallStatus.ACTIVE || c.status == CallStatus.CONNECTING) {
                             CallNotificationHelper.cancelIncomingCall(context)
                             CallForegroundService.start(context)
@@ -969,6 +1016,7 @@ class MainActivity : ComponentActivity() {
                                             AudioRouteManager.endCall()
                                             CallSignalingManager.disposeWebRtcClient()
                                             CallForegroundService.stop(context)
+                                            CallNotificationHelper.cancelIncomingCall(context)
 
                                             val oldUserId = SessionManager.getUserId(context)
                                             val oldToken = SessionManager.getToken(context).orEmpty()
@@ -979,6 +1027,11 @@ class MainActivity : ComponentActivity() {
                                                     } catch (_: Exception) {}
                                                 }
                                             }
+
+                                            getSharedPreferences("fcm_prefs", MODE_PRIVATE).edit()
+                                                .remove("fcm_synced_user")
+                                                .remove("fcm_synced_token")
+                                                .apply()
 
                                             ChatMessagesStore.clearAll()
                                             ChatsStore.clear()
@@ -1182,7 +1235,15 @@ class MainActivity : ComponentActivity() {
 
         fun restoreCall() {
             if (callId.isEmpty() || peerId <= 0) return
-            if (CallManager.activeCall != null) return
+            val existing = CallManager.activeCall
+            if (existing != null) {
+                if (existing.callId == callId) return
+                val isStaleEnded = existing.status == CallStatus.ENDED ||
+                        existing.status == CallStatus.CANCELED ||
+                        existing.status == CallStatus.DECLINED ||
+                        existing.status == CallStatus.MISSED
+                if (!isStaleEnded) return
+            }
             CallManager.set(
                 ActiveCall(
                     callId = callId, peerId = peerId,

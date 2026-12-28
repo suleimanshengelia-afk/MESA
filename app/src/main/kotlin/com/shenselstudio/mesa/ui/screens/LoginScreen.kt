@@ -20,9 +20,14 @@ import com.shenselstudio.mesa.R
 import com.shenselstudio.mesa.ui.theme.*
 
 @Composable
-fun LoginScreen(onLoginClick: () -> Unit) {
-    var server by remember { mutableStateOf("192.168.0.1") }
-    var username by remember { mutableStateOf("admin") }
+fun LoginScreen(
+    isLoading: Boolean = false,
+    errorMessage: String? = null,
+    onLoginClick: (server: String, username: String, password: String) -> Unit = { _, _, _ -> },
+    onGoogleSignInClick: () -> Unit = {}
+) {
+    var server by remember { mutableStateOf("https://mesa.shensel.com/api") }
+    var username by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
     var passwordVisible by remember { mutableStateOf(false) }
 
@@ -39,12 +44,13 @@ fun LoginScreen(onLoginClick: () -> Unit) {
             color = MintGreen,
             fontSize = 32.sp,
             fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(bottom = 48.dp)
+            modifier = Modifier.padding(bottom = 36.dp)
         )
 
         OutlinedTextField(
             value = server,
             onValueChange = { server = it },
+            enabled = !isLoading,
             label = { Text(stringResource(id = R.string.login_server), color = LightText) },
             colors = OutlinedTextFieldDefaults.colors(
                 focusedBorderColor = MintGreen,
@@ -55,11 +61,12 @@ fun LoginScreen(onLoginClick: () -> Unit) {
             ),
             modifier = Modifier.fillMaxWidth()
         )
-        Spacer(modifier = Modifier.height(16.dp))
+        Spacer(modifier = Modifier.height(14.dp))
 
         OutlinedTextField(
             value = username,
             onValueChange = { username = it },
+            enabled = !isLoading,
             label = { Text(stringResource(id = R.string.login_username), color = LightText) },
             colors = OutlinedTextFieldDefaults.colors(
                 focusedBorderColor = MintGreen,
@@ -70,11 +77,12 @@ fun LoginScreen(onLoginClick: () -> Unit) {
             ),
             modifier = Modifier.fillMaxWidth()
         )
-        Spacer(modifier = Modifier.height(16.dp))
+        Spacer(modifier = Modifier.height(14.dp))
 
         OutlinedTextField(
             value = password,
             onValueChange = { password = it },
+            enabled = !isLoading,
             label = { Text(stringResource(id = R.string.login_password), color = LightText) },
             visualTransformation = if (passwordVisible) VisualTransformation.None else PasswordVisualTransformation(),
             trailingIcon = {
@@ -93,17 +101,49 @@ fun LoginScreen(onLoginClick: () -> Unit) {
             modifier = Modifier.fillMaxWidth()
         )
 
-        Spacer(modifier = Modifier.height(32.dp))
+        if (!errorMessage.isNullOrBlank()) {
+            Spacer(modifier = Modifier.height(12.dp))
+            Text(
+                text = errorMessage,
+                color = MaterialTheme.colorScheme.error,
+                fontSize = 14.sp
+            )
+        }
+
+        Spacer(modifier = Modifier.height(24.dp))
 
         Button(
-            onClick = onLoginClick,
+            onClick = { onLoginClick(server.trim(), username.trim(), password) },
+            enabled = !isLoading,
             colors = ButtonDefaults.buttonColors(containerColor = MintGreen, contentColor = DarkText),
             modifier = Modifier
                 .fillMaxWidth()
-                .height(56.dp),
+                .height(54.dp),
             shape = RoundedCornerShape(16.dp)
         ) {
-            Text(stringResource(id = R.string.login_btn), fontSize = 18.sp, fontWeight = FontWeight.Bold)
+            if (isLoading) {
+                CircularProgressIndicator(
+                    color = DarkText,
+                    strokeWidth = 2.dp,
+                    modifier = Modifier.size(22.dp)
+                )
+            } else {
+                Text(stringResource(id = R.string.login_btn), fontSize = 18.sp, fontWeight = FontWeight.Bold)
+            }
+        }
+
+        Spacer(modifier = Modifier.height(12.dp))
+
+        OutlinedButton(
+            onClick = onGoogleSignInClick,
+            enabled = !isLoading,
+            colors = ButtonDefaults.outlinedButtonColors(contentColor = LightText),
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(52.dp),
+            shape = RoundedCornerShape(16.dp)
+        ) {
+            Text(stringResource(id = R.string.auth_google_login), fontSize = 16.sp, fontWeight = FontWeight.Medium)
         }
     }
 }

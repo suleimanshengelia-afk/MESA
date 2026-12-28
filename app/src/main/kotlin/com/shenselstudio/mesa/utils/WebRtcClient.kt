@@ -2,6 +2,7 @@ package com.shenselstudio.mesa.utils
 
 import android.content.Context
 import android.util.Log
+import com.shenselstudio.mesa.data.VideoCallQuality
 import org.webrtc.AudioSource
 import org.webrtc.AudioTrack
 import org.webrtc.Camera2Enumerator
@@ -29,6 +30,7 @@ class WebRtcClient(
     private val context: Context,
     private val isVideo: Boolean,
     private val isInitiator: Boolean,
+    private val videoQuality: VideoCallQuality = VideoCallQuality.AUTO,
     private val onLocalSdp: (String) -> Unit,
     private val onIceCandidate: (String, Int, String) -> Unit,
     private val onRemoteTrack: (MediaStreamTrack, MediaStream) -> Unit,
@@ -37,23 +39,13 @@ class WebRtcClient(
     companion object {
         private const val TAG = "WebRtcClient"
 
-        // STUN
         private const val STUN_URL = "stun:stun.l.google.com:19302"
         private const val STUN_URL2 = "stun:stun1.l.google.com:19302"
 
-        // TURN
         private const val TURN_HOST = "195.19.219.248"
         private const val TURN_PORT = 3478
         private const val TURN_USER = "mesa"
         private const val TURN_PASS = "MesA_TuRn_2026_StrongPass!"
-
-        // Параметры видео: уменьшено для мобильной сети.
-        private const val VIDEO_WIDTH = 640
-        private const val VIDEO_HEIGHT = 480
-        private const val VIDEO_FPS = 24
-
-        // Целевой битрейт видео (kbps) — подставляется в SDP как b=AS:<kbps>.
-        private const val VIDEO_TARGET_BITRATE_KBPS = 500
     }
 
     private var factory: PeerConnectionFactory? = null
@@ -69,17 +61,24 @@ class WebRtcClient(
     private var remoteRenderer: SurfaceViewRenderer? = null
     private var remoteVideoTrackRef: VideoTrack? = null
 
+    private val pendingRemoteCandidates = Collections.synchronizedList(ArrayList<IceCandidate>())
+    private var remoteDescriptionSet: Boolean = false
+
     var isFrontCamera: Boolean = true
         private set
 
     fun start() {
         try {
+            remoteDescriptionSet = false
+            pendingRemoteCandidates.clear()
+
             PeerConnectionFactory.initialize(
                 PeerConnectionFactory.InitializationOptions.builder(context)
                     .setEnableInternalTracer(false)
                     .createInitializationOptions()
             )
             eglBase = EglBase.create()
+
             factory = PeerConnectionFactory.builder()
                 .setVideoEncoderFactory(
                     DefaultVideoEncoderFactory(eglBase!!.eglBaseContext, true, true)
@@ -150,15 +149,22 @@ class WebRtcClient(
                 Log.e(TAG, "No camera found")
                 return
             }
+
+            val (width, height, fps) = when (videoQuality) {
+                VideoCallQuality.LOW_360P -> Triple(640, 360, videoQuality.maxFps)
+                VideoCallQuality.MEDIUM_720P -> Triple(1280, 720, videoQuality.maxFps)
+                VideoCallQuality.MAX -> Triple(1920, 1080, videoQuality.maxFps)
+                VideoCallQuality.AUTO -> Triple(640, 480, 24)
+            }
+
             videoCapturer = enumerator.createCapturer(deviceName, null)
             surfaceHelper = SurfaceTextureHelper.create("CaptureThread", eglBase!!.eglBaseContext)
             videoSource = f.createVideoSource(videoCapturer!!.isScreencast)
             videoCapturer!!.initialize(surfaceHelper, context, videoSource!!.capturerObserver)
-            // Разрешение/частота снижены для мобильной сети.
-            videoCapturer!!.startCapture(VIDEO_WIDTH, VIDEO_HEIGHT, VIDEO_FPS)
+            videoCapturer!!.startCapture(width, height, fps)
             videoTrack = f.createVideoTrack("mesa_video", videoSource)
             peerConnection?.addTrack(videoTrack, Collections.singletonList("mesa_stream"))
-            Log.d(TAG, "setupVideo OK (${VIDEO_WIDTH}x${VIDEO_HEIGHT}@${VIDEO_FPS})")
+            Log.d(TAG, "setupVideo OK (${width}x${height}@${fps}, quality=${videoQuality.prefValue})")
         } catch (e: Throwable) {
             Log.e(TAG, "setupVideo FAIL: ${e.message}", e)
         }
@@ -211,6 +217,8 @@ class WebRtcClient(
                 override fun onCreateFailure(p0: String?) {}
                 override fun onSetSuccess() {
                     Log.d(TAG, "setRemoteSdp OK, isOffer=$isOffer")
+                    remoteDescriptionSet = true
+                    flushPendingRemoteCandidates()
                     if (isOffer) {
                         createAnswer()
                     }
@@ -228,11 +236,34 @@ class WebRtcClient(
 
     fun addIceCandidate(sdpMid: String, sdpMLineIndex: Int, candidate: String) {
         try {
-            peerConnection?.addIceCandidate(
-                IceCandidate(sdpMid, sdpMLineIndex, candidate)
-            )
+            val mid = sdpMid.ifEmpty { "0" }
+            val ice = IceCandidate(mid, sdpMLineIndex, candidate)
+            val pc = peerConnection ?: return
+            if (!remoteDescriptionSet) {
+                pendingRemoteCandidates.add(ice)
+                Log.d(TAG, "addIceCandidate queued until remote SDP set (mid=$mid, idx=$sdpMLineIndex)")
+                return
+            }
+            pc.addIceCandidate(ice)
+            Log.d(TAG, "addIceCandidate OK (mid=$mid, idx=$sdpMLineIndex)")
         } catch (e: Throwable) {
             Log.e(TAG, "addIceCandidate FAIL: ${e.message}", e)
+        }
+    }
+
+    private fun flushPendingRemoteCandidates() {
+        val pc = peerConnection ?: return
+        synchronized(pendingRemoteCandidates) {
+            val it = pendingRemoteCandidates.iterator()
+            while (it.hasNext()) {
+                val c = it.next()
+                it.remove()
+                try {
+                    pc.addIceCandidate(c)
+                } catch (e: Throwable) {
+                    Log.e(TAG, "addQueuedIce FAIL: ${e.message}", e)
+                }
+            }
         }
     }
 
@@ -244,8 +275,9 @@ class WebRtcClient(
             }
             peerConnection?.createOffer(object : SdpObserver {
                 override fun onCreateSuccess(sdp: SessionDescription) {
-                    peerConnection?.setLocalDescription(simpleSdpObserver, sdp)
                     val outSdp = if (isVideo) applyBitrateLimit(sdp.description) else sdp.description
+                    val localDesc = SessionDescription(sdp.type, outSdp)
+                    peerConnection?.setLocalDescription(simpleSdpObserver, localDesc)
                     onLocalSdp(outSdp)
                     Log.d(TAG, "createOffer OK, SDP len=${outSdp.length}")
                 }
@@ -268,8 +300,9 @@ class WebRtcClient(
             }
             peerConnection?.createAnswer(object : SdpObserver {
                 override fun onCreateSuccess(sdp: SessionDescription) {
-                    peerConnection?.setLocalDescription(simpleSdpObserver, sdp)
                     val outSdp = if (isVideo) applyBitrateLimit(sdp.description) else sdp.description
+                    val localDesc = SessionDescription(sdp.type, outSdp)
+                    peerConnection?.setLocalDescription(simpleSdpObserver, localDesc)
                     onLocalSdp(outSdp)
                     Log.d(TAG, "createAnswer OK, SDP len=${outSdp.length}")
                 }
@@ -284,12 +317,13 @@ class WebRtcClient(
         }
     }
 
-    /**
-     * Ограничивает битрейт видео в SDP для более стабильной передачи
-     * через мобильные сети. Добавляет/перезаписывает строку `b=AS:<kbps>`
-     * в каждой секции m=video.
-     */
     private fun applyBitrateLimit(sdp: String): String {
+        val targetKbps = when (videoQuality) {
+            VideoCallQuality.LOW_360P -> 350
+            VideoCallQuality.MEDIUM_720P -> 1200
+            VideoCallQuality.MAX -> 2500
+            VideoCallQuality.AUTO -> return sdp
+        }
         return try {
             val eol = if (sdp.contains("\r\n")) "\r\n" else "\n"
             val lines = sdp.split(eol)
@@ -300,12 +334,11 @@ class WebRtcClient(
                     inVideo = line.startsWith("m=video")
                 }
                 if (inVideo && line.startsWith("b=AS:")) {
-                    // пропускаем старое значение, заменим ниже
                     continue
                 }
                 result.add(line)
                 if (inVideo && line.startsWith("m=video")) {
-                    result.add("b=AS:$VIDEO_TARGET_BITRATE_KBPS")
+                    result.add("b=AS:$targetKbps")
                 }
             }
             result.joinToString(eol)
@@ -344,8 +377,12 @@ class WebRtcClient(
 
         override fun onIceCandidate(candidate: IceCandidate?) {
             candidate ?: return
-            Log.d(TAG, "onIceCandidate: mid=${candidate.sdpMid} idx=${candidate.sdpMLineIndex}")
-            onIceCandidate(candidate.sdpMid, candidate.sdpMLineIndex, candidate.sdp)
+            val mid = (candidate.sdpMid ?: "").ifEmpty { "0" }
+            val idx = candidate.sdpMLineIndex
+            val cand = candidate.sdp ?: ""
+            if (cand.isEmpty()) return
+            Log.d(TAG, "onIceCandidate: mid=$mid idx=$idx len=${cand.length}")
+            onIceCandidate(mid, idx, cand)
         }
 
         override fun onIceCandidatesRemoved(candidates: Array<out IceCandidate>?) {}
@@ -360,6 +397,9 @@ class WebRtcClient(
 
         override fun onAddTrack(receiver: RtpReceiver?, streams: Array<out MediaStream>?) {
             val track = receiver?.track() ?: return
+            if (track.kind() == "audio") {
+                try { track.setEnabled(true) } catch (_: Throwable) {}
+            }
             if (track.kind() == "video") {
                 remoteVideoTrackRef = track as? VideoTrack
                 remoteRenderer?.let { r ->
@@ -384,6 +424,9 @@ class WebRtcClient(
         try { peerConnection?.dispose() } catch (_: Exception) {}
         try { factory?.dispose() } catch (_: Exception) {}
         try { eglBase?.release() } catch (_: Exception) {}
+
+        remoteDescriptionSet = false
+        pendingRemoteCandidates.clear()
 
         videoCapturer = null
         surfaceHelper = null

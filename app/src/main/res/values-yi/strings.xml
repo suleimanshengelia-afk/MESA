@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">אָפּזאָגן</string>
+    <string name="common_delete">אויסמעקן</string>
+    <string name="common_close">פֿאַרמאַכן</string>
+    <string name="common_search">זוכן</string>
+    <string name="common_yesterday">נעכטן</string>
+    <string name="common_today">היינט</string>
+    <string name="common_no_messages">קיין מעלדונגען</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">אויפֿהיטן</string>
+    <string name="common_error">טעות</string>
+    <string name="common_loading">לאָדן...</string>
+    <string name="common_back">צוריק</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">אַרייַנגיין אין חשבון</string>
+    <string name="auth_register_subtitle">שאַפֿן אַ חשבון</string>
+    <string name="auth_forgot_subtitle">צוריקשטעלן פּאַראָל</string>
+    <string name="auth_tab_phone">טעלעפֿאָן</string>
+    <string name="auth_tab_email">עמעל</string>
+    <string name="auth_first_name">נאָמען</string>
+    <string name="auth_last_name">פֿאַמיליע</string>
+    <string name="auth_password">פּאַראָל (מינ. %1$d צייכנס)</string>
+    <string name="auth_new_password">נײַ פּאַראָל (מינ. %1$d צייכנס)</string>
+    <string name="auth_phone_number">טעלעפֿאָן נומער</string>
+    <string name="auth_reset_phone">נומער צום צוריקשטעלן</string>
+    <string name="auth_login_btn">אַרייַנגיין</string>
+    <string name="auth_register_btn">רעגיסטרירן</string>
+    <string name="auth_get_code_btn">באַקומען קאָד</string>
+    <string name="auth_change_pass_btn">טוישן פּאַראָל</string>
+    <string name="auth_or">אָדער</string>
+    <string name="auth_google_login">אַרייַנגיין מיט Google</string>
+    <string name="auth_google_register">רעגיסטרירן מיט Google</string>
+    <string name="auth_forgot_pass">פֿאַרגעסן פּאַראָל?</string>
+    <string name="auth_no_account">נישטאָ קיין חשבון? רעגיסטרירן</string>
+    <string name="auth_have_account">שוין דאָ אַ חשבון? אַרייַנגיין</string>
+    <string name="auth_back_to_login">צוריק צום אַרייַנגיין</string>
+    <string name="auth_terms_text">איך בין מסכים מיט </string>
+    <string name="auth_terms_link">ניצער באַדינגונגען</string>
+    <string name="auth_privacy_link">פּריוואַטקייט פּאָליטיק</string>
+    <string name="auth_and">און</string>
+    <string name="auth_pd_link">פּערזענלעכע דאַטן פּאָליטיק</string>
+    <string name="auth_legal_info">לעגאַלע אינפֿאָרמאַציע</string>
+    <string name="auth_terms_short">באַדינגונגען</string>
+    <string name="auth_pd_short">פּערז. דאַטן</string>
+    <string name="auth_privacy_short">פּריוואַטקייט</string>
+    <string name="select_country">אויסקלייַבן לאַנד</string>
+    <string name="search">זוכן...</string>
+    <string name="close">פֿאַרמאַכן</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">איינשטעלונגען</string>
+    <string name="settings_account">חשבון</string>
+    <string name="settings_account_desc">זיכערהייט מעלדונגען, טוישן נומער</string>
+    <string name="settings_privacy">פּריוואַטקייט</string>
+    <string name="settings_privacy_desc">פֿאַרשפּאַרטע חשבונות, פֿאַרשווינדן מעלדונגען</string>
+    <string name="settings_lists">ליסטעס</string>
+    <string name="settings_lists_desc">פֿירן קאָנטאַקטן און גרופּעס</string>
+    <string name="settings_appearance">אויסזען</string>
+    <string name="settings_appearance_desc">שמועס טעמע, אַפּ אייקון</string>
+    <string name="settings_notifications">מעלדונגען</string>
+    <string name="settings_notifications_desc">קלאַנג פֿון מעלדונגען, גרופּעס און רופֿן</string>
+    <string name="settings_data">דאַטן און סטאָרידזש</string>
+    <string name="settings_data_desc">נעץ ניצן, אויטאָמאַטישע אראפלאדן</string>
+    <string name="settings_help">הילף און פֿידבעק</string>
+    <string name="settings_help_desc">הילף צענטער, פּאַרבינדן זיך מיט אונדז</string>
+    <string name="settings_version">ווערסיע %1$s</string>
+    <string name="settings_user_fallback">MESA באַניצער</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">טיילן חשבון</string>
+    <string name="acc_email">עמעל</string>
+    <string name="acc_name">נאָמען און פֿאַמיליע</string>
+    <string name="acc_phone">טוישן טעלעפֿאָן נומער</string>
+    <string name="acc_delete">אויסמעקן חשבון</string>
+    <string name="acc_logout">אַרויסגיין פֿון חשבון</string>
+    <string name="acc_logout_confirm">זענט איר זיכער אַז איר ווילט אַרויסגיין? איר וועט דאַרפֿן אַרייַנגיין נאָך מאָל מיט טעלעפֿאָן נומער און פּאַראָל.</string>
+    <string name="acc_logout_btn">אַרויסגיין</string>
+    <string name="btn_save">אויפֿהיטן</string>
+    <string name="session_expired">סעסיע איז פֿאַרלאפֿן</string>
+    <string name="error_occurred">טעות</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">שמועסן</string>
+    <string name="tab_updates">אַקטועל</string>
+    <string name="tab_communities">קהילות</string>
+    <string name="tab_calls">רופֿן</string>
+    <string name="menu_new_group">נײַע גרופּע</string>
+    <string name="menu_new_channel">נײַער קאַנאַל</string>
+    <string name="menu_favorites">באַליבטע</string>
+    <string name="menu_read_all">לייענען אַלץ</string>
+    <string name="menu_settings">איינשטעלונגען</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">נאָך נישטאָ קיין שמועסן</string>
+    <string name="chats_empty_subtitle">דריקט «+» צו אָנהייבן</string>
+    <string name="chats_nothing_found">גאָרנישט געפֿונען</string>
+    <string name="chat_mark_read">מאַרקירן ווי געלייענט</string>
+    <string name="chat_delete">אויסמעקן שמועס</string>
+    <string name="chat_block">פֿאַרשפּאַרן</string>
+    <string name="chat_info">אינפֿאָרמאַציע</string>
+    <string name="chat_delete_confirm">אויסמעקן שמועס?</string>
+    <string name="chat_delete_desc">דער שמועס וועט אויסגעמעקט ווערן אויף דעם אַפּאַראַט און אויף דעם סערווירער.</string>
+    <string name="chat_block_confirm">פֿאַרשפּאַרן?</string>
+    <string name="chat_block_desc">דער קאָנטאַקט וועט נישט קענען שרײַבן, רופֿן און זען אייער סטאַטוס «אָנליין».</string>
+    <string name="chat_media_voice">🎤 קול מעלדונג</string>
+    <string name="chat_media_image">🖼 בילד</string>
+    <string name="chat_media_video">🎥 ווידעא</string>
+    <string name="chat_media_doc">📎 דאָקומענט</string>
+    <string name="chat_media_location">📍 לאקאַציע</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">שרײַבט...</string>
+    <string name="chat_online">אָנליין</string>
+    <string name="chat_connecting">פֿאַרבינדן...</string>
+    <string name="chat_profile">פּראָפֿיל</string>
+    <string name="chat_media_menu">מעדיע</string>
+    <string name="chat_mute">שטיל</string>
+    <string name="chat_unmute">אויפֿדרײען קלאַנג</string>
+    <string name="chat_more">נאָך</string>
+    <string name="chat_export">עקספּאָרטירן שמועס</string>
+    <string name="chat_report">רעפּאָרטירן</string>
+    <string name="chat_block_btn">פֿאַרשפּאַרן</string>
+    <string name="chat_unblock_btn">אומפֿאַרשפּאַרן</string>
+    <string name="chat_clear">אויסמעקן שמועס</string>
+    <string name="chat_add_list">צו ליסטע</string>
+    <string name="chat_loading">לאָדן...</string>
+    <string name="chat_no_messages">קיין מעלדונגען</string>
+    <string name="chat_cancel_recording">← אָפּזאָגן</string>
+    <string name="chat_sending">שיקט...</string>
+    <string name="chat_message_hint">מעלדונג...</string>
+    <string name="chat_uploading_files">לאָדן טעקעס...</string>
+    <string name="chat_blocked_msg">איר האָט פֿאַרשפּאַרט דעם קאָנטאַקט</string>
+    <string name="msg_deleted">מעלדונג אויסגעמעקט</string>
+    <string name="msg_edited">געענדערט</string>
+    <string name="msg_forwarded">ווייטערגעשיקט פֿון %1$s</string>
+    <string name="msg_play">שפּילן</string>
+    <string name="msg_pause">פּויזע</string>
+    <string name="msg_file">טעקע</string>
+    <string name="msg_location">מייַן לאקאַציע</string>
+    <string name="msg_saved_to">אויפֿגעהיטן: Download/MESA/%1$s</string>
+    <string name="msg_save_error">קען נישט אויפֿהיטן טעקע</string>
+    <string name="msg_forwarded_to">ווייטערגעשיקט צו %1$d שמועס(ן)</string>
+    <string name="chat_select_all">אויסקלייַבן אַלץ</string>
+    <string name="chat_edit_msg">ענדערן מעלדונג</string>
+    <string name="chat_delete_msg">אויסמעקן מעלדונגען?</string>
+    <string name="chat_delete_msg_desc">וועט אויסגעמעקט ווערן: %1$d. די אַקציע קען נישט צוריקגעמאַכט ווערן.</string>
+    <string name="chat_forward">ווייטערשיקן</string>
+    <string name="chat_forward_to">ווייטערשיקן צו... (%1$d)</string>
+    <string name="chat_forward_btn">ווייטערשיקן</string>
+    <string name="chat_export_title">עקספּאָרטירן שמועס</string>
+    <string name="chat_export_desc">וועט עקספּאָרטירט ווערן %1$d מעלדונגען.</string>
+    <string name="chat_export_path">טעקע וועט אויפֿגעהיטן ווערן אין Download/MESA/Exports/</string>
+    <string name="chat_export_btn">עקספּאָרטירן</string>
+    <string name="chat_export_success">עקספּאָרטירט: %1$s</string>
+    <string name="chat_export_error">קען נישט עקספּאָרטירן</string>
+    <string name="chat_mute_title">אויסשאַלטן מעלדונגען</string>
+    <string name="chat_mute_1h">1 שעה</string>
+    <string name="chat_mute_8h">8 שעה</string>
+    <string name="chat_mute_1d">1 טאָג</string>
+    <string name="chat_mute_1w">1 וואָך</string>
+    <string name="chat_mute_1m">1 חודש</string>
+    <string name="chat_mute_always">שטענדיק</string>
+    <string name="chat_clear_title">אויסמעקן שמועס?</string>
+    <string name="chat_clear_desc">אַלע מעלדונגען וועלן אויסגעמעקט ווערן לאָקאַל.</string>
+    <string name="chat_clear_btn">אויסמעקן</string>
+    <string name="chat_block_title">פֿאַרשפּאַרן?</string>
+    <string name="chat_block_title_unblock">אומפֿאַרשפּאַרן?</string>
+    <string name="chat_block_desc_short">איר וועט ווידער קענען באַקומען מעלדונגען.</string>
+    <string name="chat_block_desc_long">דער קאָנטאַקט וועט נישט קענען שרײַבן צו אייך.</string>
+    <string name="chat_block_confirm_btn">פֿאַרשפּאַרן</string>
+    <string name="chat_unblock_confirm_btn">אומפֿאַרשפּאַרן</string>
+    <string name="chat_report_title">רעפּאָרטירן</string>
+    <string name="chat_report_desc">די רעפּאָרט וועט געשיקט ווערן צו MESA שטיצע. מיר וועלן איבערקוקן דעם חשבון.</string>
+    <string name="chat_report_reason_spam">ספּאַם</string>
+    <string name="chat_report_reason_abuse">באַליידיקונגען</string>
+    <string name="chat_report_reason_scam">פֿאַרפֿירעריי</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">אַנדער</string>
+    <string name="chat_report_comment_hint">באַמערקונג (אָפּציאָנעל)</string>
+    <string name="chat_report_send">שיקן</string>
+    <string name="chat_report_success">רעפּאָרט געשיקט</string>
+    <string name="chat_report_error">קען נישט שיקן רעפּאָרט</string>
+    <string name="chat_search_hint">זוכן</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">נאָך נישטאָ קיין רופֿן</string>
+    <string name="calls_nothing_found">גאָרנישט געפֿונען</string>
+    <string name="call_video_prefix">ווידעא</string>
+    <string name="call_audio_prefix">אודיאָ</string>
+    <string name="call_missed">פֿאַרלאָזן</string>
+    <string name="call_failed">נישט געלונגען</string>
+    <string name="call_declined">אָפּגעזאָגט</string>
+    <string name="call_answered">געענטפֿערט</string>
+    <string name="call_back">צוריקרופֿן</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">רופֿט...</string>
+    <string name="call_status_incoming">אַרייַנקומענדיקער רוף</string>
+    <string name="call_status_connecting">פֿאַרבינדן...</string>
+    <string name="call_status_declined">אָפּגעזאָגט</string>
+    <string name="call_status_canceled">אָפּגעזאָגט</string>
+    <string name="call_status_missed">פֿאַרלאָזן</string>
+    <string name="call_status_ended">פֿאַרענדיקט · %1$s</string>
+    <string name="call_decline_btn">אָפּזאָגן</string>
+    <string name="call_answer_btn">ענטפֿערן</string>
+    <string name="call_cancel_btn">אָפּזאָגן</string>
+    <string name="call_end_btn">פֿאַרענדיקן</string>
+    <string name="call_unknown_user">באַניצער</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">פּראָפֿיל</string>
+    <string name="profile_more">נאָך</string>
+    <string name="profile_online">אָנליין</string>
+    <string name="profile_last_seen_recently">לעצטנס געזען</string>
+    <string name="profile_last_seen_just_now">פּונקט איצט געזען</string>
+    <string name="profile_last_seen_mins">געזען פֿאַר %1$d מין צוריק</string>
+    <string name="profile_last_seen_at">געזען אין %1$s</string>
+    <string name="profile_call">רוף</string>
+    <string name="profile_video">ווידעא</string>
+    <string name="profile_search">זוכן</string>
+    <string name="profile_media">מעדיע, לינקס און דאָקומענטן</string>
+    <string name="profile_notifications">מעלדונגען</string>
+    <string name="profile_no_common_groups">קיין געמיינזאַמע גרופּעס</string>
+    <string name="profile_create_group">שאַפֿן גרופּע מיט קאָנטאַקט</string>
+    <string name="profile_add_to_groups">צולייגן צו גרופּעס</string>
+    <string name="profile_add_favorites">צולייגן צו באַליבטע</string>
+    <string name="profile_add_list">צולייגן צו ליסטע</string>
+    <string name="profile_clear_chat">אויסמעקן שמועס</string>
+    <string name="profile_block_user">פֿאַרשפּאַרן: %1$s</string>
+    <string name="profile_unblock_user">אומפֿאַרשפּאַרן: %1$s</string>
+    <string name="profile_report_user">רעפּאָרטירן %1$s</string>
+    <string name="profile_clear_chat_confirm">אויסמעקן שמועס?</string>
+    <string name="profile_clear_chat_desc">אַלע מעלדונגען אין דעם שמועס וועלן אויסגעמעקט ווערן.</string>
+    <string name="profile_clear_btn">אויסמעקן</string>
+    <string name="profile_unblock_confirm">אומפֿאַרשפּאַרן קאָנטאַקט?</string>
+    <string name="profile_block_confirm">פֿאַרשפּאַרן קאָנטאַקט?</string>
+    <string name="profile_unblock_desc">איר וועט ווידער קענען באַקומען מעלדונגען.</string>
+    <string name="profile_block_desc">דער קאָנטאַקט וועט נישט קענען שיקן מעלדונגען און רופֿן.</string>
+    <string name="profile_unblock_btn">אומפֿאַרשפּאַרן</string>
+    <string name="profile_block_btn">פֿאַרשפּאַרן</string>
+    <string name="profile_report_title">רעפּאָרטירן</string>
+    <string name="profile_report_desc">די רעפּאָרט וועט געשיקט ווערן צו MESA שטיצע. מיר וועלן איבערקוקן דעם חשבון פֿאַר פֿאַרברעכן פֿון רולס.</string>
+    <string name="profile_report_send">שיקן</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">גאַלעריע</string>
+    <string name="attach_camera">קאַמעראַ</string>
+    <string name="attach_video">ווידעא</string>
+    <string name="attach_file">טעקע</string>
+    <string name="attach_location">לאקאַציע</string>
+    <string name="attach_contact">קאָנטאַקט</string>
+    <string name="attach_camera_toast">קאַמעראַ איז צוגענגלעך דורך גאַלעריע</string>
+    <string name="attach_sheet_gallery">גאַלעריע</string>
+    <string name="attach_sheet_camera">קאַמעראַ</string>
+    <string name="attach_sheet_video">ווידעא</string>
+    <string name="attach_sheet_file">טעקע</string>
+    <string name="attach_sheet_location">לאקאַציע</string>
+    <string name="attach_sheet_contact">קאָנטאַקט</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">נאָך נישטאָ קיין קהילות</string>
+    <string name="comm_empty_subtitle">שאַפֿט אַ גרופּע אָדער קאַנאַל דורך דעם מעניו אויבן</string>
+    <string name="comm_nothing_found">גאָרנישט געפֿונען</string>
+    <string name="comm_members_count">%1$d מיטגלידער</string>
+    <string name="comm_subscribers_count">%1$d אָבאָנענטן</string>
+    <string name="comm_info">אינפֿאָרמאַציע</string>
+    <string name="comm_admin_only">נאָר אַדמיניסטראַטאָרן קענען פּאָסטן</string>
+    <string name="comm_selected_only">נאָר אויסגעקליבענע קענען שרײַבן</string>
+    <string name="newchat_title">אויסקלייַבן</string>
+    <string name="newchat_contacts_count">%1$d קאָנטאַקטן</string>
+    <string name="newchat_new_contact">נײַער קאָנטאַקט</string>
+    <string name="newchat_new_community">נײַע קהילה</string>
+    <string name="newchat_invite">פֿאַרבעטן אַ פֿרײַנד</string>
+    <string name="newchat_mesa_contacts">קאָנטאַקטן אין MESA</string>
+    <string name="newchat_no_mesa_contacts">נאָך נישטאָ קיין MESA קאָנטאַקטן</string>
+    <string name="newchat_all_contacts">אַלע קאָנטאַקטן</string>
+    <string name="newchat_all_in_mesa">אַלע קאָנטאַקטן זענען שוין אין MESA</string>
+    <string name="newchat_invite_btn">פֿאַרבעטן</string>
+    <string name="newchat_qr_invalid">דאָס איז נישט אַ MESA QR קאָד</string>
+    <string name="newchat_qr_added">קאָנטאַקט צוגעלייגט</string>
+    <string name="newchat_qr_exists">קאָנטאַקט עקזיסטירט שוין</string>
+    <string name="newchat_share_error">קען נישט טיילן</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">אויסזען</string>
+    <string name="appearance_wallpaper">שמועס הינטערגרונט</string>
+    <string name="appearance_wallpaper_desc">הינטערגרונט אין מעלדונג געגנט</string>
+    <string name="appearance_theme">אַפּ טעמע</string>
+    <string name="appearance_selected_theme">אויסגעקליבענע טעמע: %1$s</string>
+    <string name="appearance_preview">פֿאָרויסזען</string>
+    <string name="appearance_settings">איינשטעלונגען</string>
+    <string name="appearance_use_bg">ניצן הינטערגרונט</string>
+    <string name="appearance_pick_gallery">אויסקלייַבן פון גאַלעריע</string>
+    <string name="appearance_reset_bg">צוריקשטעלן הינטערגרונט</string>
+    <string name="appearance_reset_bg_desc">צוריקגעבן טעמע קאָליר</string>
+    <string name="appearance_use_bg_desc">ווייזן אין מעלדונג געגנט</string>
+    <string name="appearance_pick_first">אויסקלייַבן קודם אַ הינטערגרונט</string>
+    <string name="appearance_custom_img">אייגן בילד</string>
+    <string name="appearance_wallpaper_set">הינטערגרונט געשטעלט</string>
+    <string name="appearance_preview_msg">ווי דער שמועס וועט אויסזען</string>
+    <string name="appearance_sent_msg">פֿאַנטאַסטיש!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">סטאָרידזש</string>
+    <string name="data_mgmt">פֿירן סטאָרידזש</string>
+    <string name="data_clear_cache">אויסמעקן קאַש</string>
+    <string name="data_app_settings">אַפּ איינשטעלונגען</string>
+    <string name="data_app_settings_desc">פּערמישאַנס, באַטעריע, זיכּרון (סיסטעם מעניו)</string>
+    <string name="data_auto_download">אויטאָמאַטיש אראפלאדן מעדיע</string>
+    <string name="data_auto_desc">אַלץ וואָס איז מאַרקירט וועט אויטאָמאַטיש אראפּגעלאָדן ווערן אין אַפּ קאַש. קול מעלדונגען ווערן שטענדיק אראפּגעלאָדן.</string>
+    <string name="data_mobile">מאָביל דאַטן</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">ראָומינג</string>
+    <string name="data_none">קיין</string>
+    <string name="data_clear_cache_confirm">אויסמעקן קאַש?</string>
+    <string name="data_clear_cache_desc">וועט באַפֿרײַט ווערן %1$s. דאָס וועט נישט אויסמעקן מעלדונגען אָדער מעדיע טעקעס.</string>
+    <string name="data_clear_btn">אויסמעקן</string>
+    <string name="data_occupied">פֿאַרנומען דורך אַפּ</string>
+    <string name="data_by_category">לויט קאַטעגאָריעס</string>
+    <string name="data_clear_all">אויסמעקן קאַש און צייטווייליקע דאַטן</string>
+    <string name="data_clear_category_confirm">אויסמעקן?</string>
+    <string name="data_clear_category_desc">וועט אויסגעמעקט ווערן דער אינהאַלט פון «%1$s» (%2$s). די אַקציע קען נישט צוריקגעמאַכט ווערן.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">הילף און פֿידבעק</string>
+    <string name="help_center">הילף צענטער</string>
+    <string name="help_center_desc">הילף, פֿידבעק, פּאַרבינדן זיך מיט אונדז</string>
+    <string name="help_terms">באַדינגונגען און פּריוואַטקייט פּאָליטיק</string>
+    <string name="help_report">רעפּאָרטן קאַנאַלן</string>
+    <string name="help_about">וועגן אַפּ</string>
+    <string name="help_faq">אָפֿט געפרעגטע פֿראַגן</string>
+    <string name="help_feedback">שיקן פֿידבעק</string>
+    <string name="help_feedback_desc">דערציילט וואָס געפֿעלט איר אָדער וואָס מען זאָל פֿאַרבעסערן. מיר לייענען יעדע מעלדונג.</string>
+    <string name="help_contact_hint">קאָנטאַקט (עמעל אָדער טעלעפֿאָן, אָפּציאָנעל)</string>
+    <string name="help_message_hint">מעלדונג</string>
+    <string name="help_message_placeholder">באַשרײַבט דעם פּראָבלעם אָדער וואונטש...</string>
+    <string name="help_send_btn">שיקן</string>
+    <string name="help_thanks">✓ אַ דאַנק! אייער פֿידבעק איז געשיקט.</string>
+    <string name="help_contact_direct">פּאַרבינדן זיך גלײַך</string>
+    <string name="help_support_email">שטיצע עמעל</string>
+    <string name="help_version">ווערסיע %1$s</string>
+    <string name="help_developed">אַנטוויקלט אין SHENSEL STUDIO</string>
+    <string name="help_empty_msg">אַרייַנשרײַבן אַ מעלדונג</string>
+    <string name="help_session_err">סעסיע איז פֿאַרלאפֿן. אַרייַנגיין נאָך מאָל.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">מעלדונגען</string>
+    <string name="notif_enable">מעלדונגען</string>
+    <string name="notif_enable_desc">ווייזן מעלדונגען וועגן נײַע מעלדונגען</string>
+    <string name="notif_sound">קלאַנג</string>
+    <string name="notif_sound_desc">שפּילן קלאַנג בײַ נײַער מעלדונג</string>
+    <string name="notif_sound_pick">אויסקלייַבן מעלדונג קלאַנג</string>
+    <string name="notif_vibe">וויבראַציע</string>
+    <string name="notif_vibe_desc">וויבראַציע בײַ נײַער מעלדונג</string>
+    <string name="notif_preview">ווייזן טעקסט</string>
+    <string name="notif_preview_desc">ווייזן מעלדונג טעקסט אין מעלדונג</string>
+    <string name="notif_calls">רופֿן</string>
+    <string name="notif_ringtone">רינגטאָן</string>
+    <string name="notif_vibe_on">אָנגעצונדן</string>
+    <string name="notif_vibe_off">אויסגעצונדן</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">פּריוואַטקייט</string>
+    <string name="privacy_who_sees">ווער זעט מיין פּערזענלעכע אינפֿאָרמאַציע</string>
+    <string name="privacy_last_seen">לעצטע באַזוך און סטאַטוס "אָנליין"</string>
+    <string name="privacy_profile_photo">פּראָפֿיל בילד</string>
+    <string name="privacy_info">אינפֿאָרמאַציע</string>
+    <string name="privacy_links">לינקס</string>
+    <string name="privacy_read_receipts">לייען באַשטעטיקונגען</string>
+    <string name="privacy_read_receipts_desc">אויב איר שאַלט אויס לייען באַשטעטיקונגען, וועט איר נישט קענען שיקן און באַקומען זיי. מען קען נישט אויסשאַלטן די מעלדונגען פֿאַר גרופּע שמועסן.</string>
+    <string name="privacy_calls">רופֿן</string>
+    <string name="privacy_calls_desc">אויסשאַלטן קלאַנג פֿאַר אומבאַקאַנטע נומערן</string>
+    <string name="privacy_contacts">קאָנטאַקטן</string>
+    <string name="privacy_contacts_desc">פֿאַרשפּאַרטע חשבונות, MESA קאָנטאַקטן</string>
+    <string name="privacy_everyone">אַלע</string>
+    <string name="privacy_my_contacts">מיינע קאָנטאַקטן</string>
+    <string name="privacy_nobody">קיינער</string>
+    <string name="privacy_mute_unknown">אויסשאַלטן קלאַנג פֿאַר אומבאַקאַנטע נומערן</string>
+    <string name="privacy_mute_unknown_desc">קלאַנג פֿון רופֿן פֿון אומבאַקאַנטע נומערן וועט אויסגעשאַלט ווערן. זיי וועלן ווייטער געוויזן ווערן אין דער "רופֿן" טאַב און אין מעלדונגען.</string>
+    <string name="privacy_blocked_title">פֿאַרשפּאַרטע קאָנטאַקטן</string>
+    <string name="privacy_blocked_empty">אין שוואַרץ ליסטע איז נישטאָ קיין קאָנטאַקטן</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">אָפֿטע קאָנטאַקטן</string>
+    <string name="updates_active_comms">אַקטיווע קהילות</string>
+    <string name="updates_msg_count">%1$d מעלדונגען</string>
+    <string name="updates_empty">דאָ וועלן זיך ווייזן אַקטועלע קאָנטאַקטן</string>
+    <string name="updates_no_found">גאָרנישט געפֿונען</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">ווייטערשיקן צו...</string>
+    <string name="forward_title_count">ווייטערשיקן צו... (%1$d)</string>
+    <string name="forward_btn">ווייטערשיקן</string>
+    <string name="forward_not_found">גאָרנישט געפֿונען</string>
+    <string name="forward_community">קהילה</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">מעדיע</string>
+    <string name="media_image">בילד</string>
+    <string name="media_video">ווידעא</string>
+    <string name="media_file">טעקע</string>
+    <string name="media_error">קען נישט לאָדן טעקע</string>
+    <string name="media_retry">פּרוּוון נאָך מאָל</string>
+    <string name="media_open">עפֿענען</string>
+    <string name="media_open_error">קען נישט עפֿענען טעקע</string>
+    <string name="media_no_media">נאָך נישטאָ קיין מעדיע</string>
+    <string name="media_no_media_desc">דאָ וועלן זיך ווייזן פֿאָטאָס, ווידעא, לינקס און דאָקומענטן</string>
+
+    <!-- Share Target -->
+    <string name="share_title">שיקן צו MESA</string>
+    <string name="share_sent">געשיקט</string>
+    <string name="share_error">טעות: %1$s</string>
+    <string name="share_no_chats">נישטאָ קיין שמועסן צום שיקן</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">נײַע גרופּע</string>
+    <string name="create_new_channel">נײַער קאַנאַל</string>
+    <string name="create_type">טיפּ</string>
+    <string name="create_group">גרופּע</string>
+    <string name="create_channel">קאַנאַל</string>
+    <string name="create_title">נאָמען *</string>
+    <string name="create_desc">באַשרײַבונג (אָפּציאָנעל)</string>
+    <string name="create_visibility">זעבאַרקייט פֿון מיטגלידער</string>
+    <string name="create_visibility_list">מיטגלידער ליסטע</string>
+    <string name="create_open">אָפֿן</string>
+    <string name="create_closed">פֿאַרמאַכט</string>
+    <string name="create_write">ווער קען שרײַבן</string>
+    <string name="create_write_perm">ערלויבעניש</string>
+    <string name="create_all">אַלע מיטגלידער</string>
+    <string name="create_admins">נאָר אַדמיניסטראַטאָרן</string>
+    <string name="create_selected">אויסגעקליבענע מיטגלידער</string>
+    <string name="create_members">מיטגלידער (%1$d)</string>
+    <string name="create_subscribers">אָבאָנענטן (%1$d)</string>
+    <string name="create_no_contacts">קיין קאָנטאַקטן געפֿונען</string>
+    <string name="create_btn">שאַפֿן</string>
+    <string name="create_error">טעות בײַם שאַפֿן</string>
+    <string name="create_choose_photo">אויסקלייַבן פֿאָטאָ</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">קאַנאַל</string>
+    <string name="comm_detail_group">גרופּע</string>
+    <string name="comm_detail_edit">ענדערן</string>
+    <string name="comm_detail_open_chat">עפֿענען שמועס</string>
+    <string name="comm_detail_open_channel">עפֿענען קאַנאַל</string>
+    <string name="comm_detail_can_write">איר קענט שרײַבן</string>
+    <string name="comm_detail_admins_only">נאָר אַדמיניסטראַטאָרן קענען שרײַבן</string>
+    <string name="comm_detail_write_perm">ווער קען שרײַבן</string>
+    <string name="comm_detail_visibility">זעבאַרקייט פֿון מיטגלידער</string>
+    <string name="comm_detail_members">מיטגלידער</string>
+    <string name="comm_detail_members_hidden">מיטגלידער ליסטע איז פֿאַרבאָרגן</string>
+    <string name="comm_detail_add_members">צולייגן מיטגלידער</string>
+    <string name="comm_detail_add_subscribers">צולייגן אָבאָנענטן</string>
+    <string name="comm_detail_remove">אַראָפּנעמען</string>
+    <string name="comm_detail_delete">אויסמעקן קהילה</string>
+    <string name="comm_detail_leave">פֿאַרלאָזן קהילה</string>
+    <string name="comm_detail_delete_confirm">אויסמעקן קהילה?</string>
+    <string name="comm_detail_delete_desc">אַלע מעלדונגען און מיטגלידער וועלן אויסגעמעקט ווערן. די אַקציע קען נישט צוריקגעמאַכט ווערן.</string>
+    <string name="comm_detail_leave_confirm">פֿאַרלאָזן קהילה?</string>
+    <string name="comm_detail_leave_desc">איר וועט מער נישט קענען זען מעלדונגען פֿון דער קהילה.</string>
+    <string name="comm_detail_leave_btn">פֿאַרלאָזן</string>
+    <string name="comm_detail_role_owner">אייגנטימער</string>
+    <string name="comm_detail_role_admin">אַדמיניסטראַטאָר</string>
+    <string name="comm_detail_role_member">מיטגליד</string>
+    <string name="comm_detail_role_subscriber">אָבאָנענט</string>
+    <string name="comm_detail_verification">וועריפֿיקאַציע</string>
+    <string name="comm_detail_verified">אָפֿיציעלער קאַנאַל</string>
+    <string name="comm_detail_req_ver">בעטן אָפֿיציעלן סטאַטוס</string>
+    <string name="comm_detail_ver_pending">אין באַטראַכטונג</string>
+    <string name="comm_detail_ver_rejected">אָפּגעזאָגט — דריקט צו שיקן נאָך מאָל</string>
+    <string name="comm_detail_ver_confirmed">באַשטעטיקט</string>
+    <string name="comm_detail_edit_title">ענדערן</string>
+    <string name="comm_detail_edit_name">נאָמען</string>
+    <string name="comm_detail_edit_desc_hint">באַשרײַבונג</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">באַליבטע</string>
+    <string name="favorites_empty">אין באַליבטע איז נאָך גאָרנישט</string>
+    <string name="favorites_person">קאָנטאַקט</string>
+
+    <!-- Lists -->
+    <string name="lists_title">ליסטעס</string>
+    <string name="lists_empty">ליסטע איז ליידיק</string>
+    <string name="lists_empty_desc">צולייגט שמועסן און קהילות צו דער ליסטע</string>
+    <string name="lists_items_count">%1$d עלעמענטן</string>
+    <string name="lists_add_to">צולייגן צו ליסטע</string>
+    <string name="lists_no_custom">איר האָט נאָך נישט קיין אייגענע ליסטעס.\nשאַפֿט אַ ליסטע אין איינשטעלונגען → ליסטעס.</string>
+    <string name="lists_select_lists">אויסקלייַבן ליסטעס</string>
+    <string name="lists_edit">רעדאַגירן</string>
+    <string name="lists_list_filter_desc">יעדע ליסטע וואָס איר שאַפֿט ווערט אַ פֿילטער אויבן אויף דער "שמועסן" טאַב.</string>
+    <string name="lists_create_custom">שאַפֿן אייגענע ליסטע</string>
+    <string name="lists_your_lists">אייערע ליסטעס</string>
+    <string name="lists_available_presets">פֿאַראַנענע פּרעסעטס</string>
+    <string name="lists_preset_desc">אויב איר מעקט אויס אַ פּרעסעט, למשל "נישט געלייענט" אָדער "גרופּעס", וועט ער זיין צוגענגלעך דאָ.</string>
+    <string name="lists_click_to_restore">דריקט צו צוריקשטעלן די ליסטע</string>
+    <string name="lists_new_list">נײַע ליסטע</string>
+    <string name="lists_enter_name_desc">אַרייַנשרײַבט דעם נאָמען פֿון דער ליסטע. למשל: «אַרבעט», «משפּחה», «פֿרײַנד».</string>
+    <string name="lists_name">נאָמען</string>
+    <string name="lists_too_short">נאָמען איז צו קורץ</string>
+    <string name="lists_create_btn">שאַפֿן</string>
+    <string name="lists_preset">פּרעסעט</string>
+    <string name="lists_empty_subtitle">ליסטע איז ליידיק</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">מייַן QR קאָד</string>
+    <string name="qr_show_to_add">ווייזט דעם QR קאָד כּדי מען זאָל אייך צולייגן צו MESA</string>
+    <string name="qr_failed">קען נישט שאַפֿן QR</string>
+    <string name="qr_name">נאָמען</string>
+    <string name="qr_phone">טעלעפֿאָן</string>
+    <string name="qr_email">עמעל</string>
+    <string name="qr_not_specified">נישט אָנגעגעבן</string>
+    <string name="qr_code_desc">QR קאָד</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">סערווירער אַדרעס</string>
+    <string name="login_username">באַניצער נאָמען</string>
+    <string name="login_password">פּאַראָל</string>
+    <string name="login_btn">אַרייַנגיין</string>
+
+    <!-- Verification -->
+    <string name="verify_title">וועריפֿיקאַציע</string>
+    <string name="verify_req_title">בקשה צו וועריפֿיקאַציע</string>
+    <string name="verify_req_desc">פֿילט אויס דאָס פֿאָרמע און לייגט צו דאָקומענטן וואָס באַשטעטיקן דאָס רעכט צום אָפֿיציעלן סטאַטוס «%1$s».</string>
+    <string name="verify_contact">קאָנטאַקט פֿאַר פּאַרבינדונג</string>
+    <string name="verify_contact_hint">טעלעפֿאָן אָדער עמעל</string>
+    <string name="verify_reason">סיבה פֿאַר וועריפֿיקאַציע</string>
+    <string name="verify_reason_hint">באַשרײַבט וואָס אייער קאַנאַל/קהילה זאָל ווערן וועריפֿיצירט</string>
+    <string name="verify_docs">דאָקומענטן (ביז %1$d, ביז %2$s יעדער)</string>
+    <string name="verify_attach">צולייגן דאָקומענט</string>
+    <string name="verify_submit">שיקן בקשה</string>
+    <string name="verify_pending_title">בקשה אין באַטראַכטונג</string>
+    <string name="verify_pending_desc">מיר וועלן איבערקוקן די דאָקומענטן און צוריקקומען מיט אַן ענטפֿער בקרוב.</string>
+    <string name="verify_docs_attached">צוגעלייגטע דאָקומענטן: %1$d</string>
+    <string name="verify_approved_title">קהילה וועריפֿיצירט</string>
+    <string name="verify_approved_desc">מזל טוב! אייער קאַנאַל/קהילה האָט באַקומען אָפֿיציעלן סטאַטוס.</string>
+    <string name="verify_rejected_title">בקשה אָפּגעזאָגט</string>
+    <string name="verify_rejected_desc">די בקשה איז אָפּגעזאָגט געוואָרן. פּרופֿט די דאָקומענטן און פּרוּווט נאָך מאָל.</string>
+    <string name="verify_resubmit">שיקן נאָך מאָל</string>
+    <string name="verify_contact_err">אָנגעבן אַ קאָנטאַקט</string>
+    <string name="verify_reason_err">באַשרײַבט די סיבה פֿאַר וועריפֿיקאַציע</string>
+    <string name="verify_submit_err">קען נישט שיקן בקשה</string>
+    <string name="verify_docs_err">בקשה געשיקט, אָבער %1$d דאָקומענט(ן) נישט געלאָדן</string>
+    <string name="verify_submit_ok">בקשה געשיקט</string>
+    <string name="verify_file_too_large">%1$s: מער ווי %2$s</string>
+
+    <string name="btn_cancel">אָפּזאָגן</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">אויסמעקן</string>
+    <string name="qr_scan_title">סקאַנירן QR קאָד</string>
+    <string name="qr_scan_hint">ריכט אויף MESA QR קאָד</string>
+    <string name="qr_scan_frame">לייגט דעם QR קאָד אין קאַמעראַ פֿענצטער</string>
+    <string name="about_terms">ניצער באַדינגונגען</string>
+    <string name="about_pd">פּערזענלעכע דאַטן פּאָליטיק</string>
+    <string name="about_privacy">פּריוואַטקייט פּאָליטיק</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">עס איז פֿאַראַן אַן אַפּדייט</string>
+    <string name="update_dialog_message">עס איז פֿאַראַן אַ נײַע ווערסיע פֿון דער אַפּ: %1$s\n\nמיר רעקאָמענדירן צו דערהייבן פֿאַר סטאַבילע אַרבעט.</string>
+    <string name="update_dialog_downloading">לאָדן: %1$d%%</string>
+    <string name="update_dialog_btn_update">אראפלאדן און אינסטאַלירן</string>
+    <string name="update_dialog_btn_later">שפּעטער</string>
+    <string name="crash_dialog_title">אַפּ טעות</string>
+    <string name="settings_language">שפּראַך</string>
+    <string name="settings_language_desc">טוישן די שפּראַך פֿון דער אַפּ</string>
+</resources>

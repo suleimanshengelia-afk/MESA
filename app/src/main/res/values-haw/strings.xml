@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MESA</string>
+    <string name="default_web_client_id">349992010306-1i9dks5vhe50vmi0behukfkl0fq1ohqo.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Hoʻopau</string>
+    <string name="common_delete">Holoi</string>
+    <string name="common_close">Pani</string>
+    <string name="common_search">Huli</string>
+    <string name="common_yesterday">I nehinei</string>
+    <string name="common_today">I kēia lā</string>
+    <string name="common_no_messages">ʻAʻohe memo</string>
+    <string name="common_ok">OK</string>
+    <string name="common_save">Mālama</string>
+    <string name="common_error">He hewa</string>
+    <string name="common_loading">Ke hoʻouka nei...</string>
+    <string name="common_back">Hoʻi</string>
+
+    <!-- Auth & Phone -->
+    <string name="auth_login_subtitle">E komo i ka moʻokāki</string>
+    <string name="auth_register_subtitle">E hana i moʻokāki</string>
+    <string name="auth_forgot_subtitle">Hoʻihoʻi i ka ʻōlelo huna</string>
+    <string name="auth_tab_phone">Kelepona</string>
+    <string name="auth_tab_email">Leka uila</string>
+    <string name="auth_first_name">Inoa mua</string>
+    <string name="auth_last_name">Inoa hope</string>
+    <string name="auth_password">ʻŌlelo huna (min. %1$d hua)</string>
+    <string name="auth_new_password">ʻŌlelo huna hou (min. %1$d hua)</string>
+    <string name="auth_phone_number">Helu kelepona</string>
+    <string name="auth_reset_phone">Helu no ka hoʻihoʻi ʻana</string>
+    <string name="auth_login_btn">Komo</string>
+    <string name="auth_register_btn">Hoʻopaʻa inoa</string>
+    <string name="auth_get_code_btn">Kiʻi i ke code</string>
+    <string name="auth_change_pass_btn">Hoʻololi i ka ʻōlelo huna</string>
+    <string name="auth_or">a i ʻole</string>
+    <string name="auth_google_login">Komo ma Google</string>
+    <string name="auth_google_register">Hoʻopaʻa inoa ma Google</string>
+    <string name="auth_forgot_pass">Poina i ka ʻōlelo huna?</string>
+    <string name="auth_no_account">ʻAʻohe moʻokāki? E hoʻopaʻa inoa</string>
+    <string name="auth_have_account">Loaʻa ka moʻokāki? E komo</string>
+    <string name="auth_back_to_login">Hoʻi i ke komo ʻana</string>
+    <string name="auth_terms_text">Ke ʻae nei au i </string>
+    <string name="auth_terms_link">nā ʻōlelo hoʻohana</string>
+    <string name="auth_privacy_link">ke kulekele pilikino</string>
+    <string name="auth_and">a me</string>
+    <string name="auth_pd_link">ke kulekele ʻikepili pilikino</string>
+    <string name="auth_legal_info">ʻIke kānāwai</string>
+    <string name="auth_terms_short">Nā ʻōlelo</string>
+    <string name="auth_pd_short">ʻIkepili pilikino</string>
+    <string name="auth_privacy_short">Pilikino</string>
+    <string name="select_country">Koho i ka ʻāina</string>
+    <string name="search">Huli...</string>
+    <string name="close">Pani</string>
+    <string name="phone_hint">9123456789</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Hoʻonohonoho</string>
+    <string name="settings_account">Moʻokāki</string>
+    <string name="settings_account_desc">Hoʻolaha palekana, hoʻololi helu</string>
+    <string name="settings_privacy">Pilikino</string>
+    <string name="settings_privacy_desc">Nā moʻokāki i pāpā ʻia, nā memo nalowale</string>
+    <string name="settings_lists">Nā papa inoa</string>
+    <string name="settings_lists_desc">Hoʻokele i nā hoa a me nā hui</string>
+    <string name="settings_appearance">Hiʻohiʻona</string>
+    <string name="settings_appearance_desc">Kala o ke kamaʻilio, ikona o ka app</string>
+    <string name="settings_notifications">Hoʻolaha</string>
+    <string name="settings_notifications_desc">Leo memo, hui a me kelepona</string>
+    <string name="settings_data">ʻIkepili a me waihona</string>
+    <string name="settings_data_desc">Hoʻohana pūnaewele, hoʻoiho aunoa</string>
+    <string name="settings_help">Kōkua a me manaʻo</string>
+    <string name="settings_help_desc">Keʻena kōkua, e hoʻopili mai</string>
+    <string name="settings_version">Mana %1$s</string>
+    <string name="settings_user_fallback">Mea hoʻohana MESA</string>
+
+    <!-- Settings Details -->
+    <string name="acc_share">Kaʻana i ka moʻokāki</string>
+    <string name="acc_email">Leka uila</string>
+    <string name="acc_name">Inoa a me inoa hope</string>
+    <string name="acc_phone">Hoʻololi i ka helu kelepona</string>
+    <string name="acc_delete">Holoi i ka moʻokāki</string>
+    <string name="acc_logout">Puka i waho</string>
+    <string name="acc_logout_confirm">ʻOiaʻiʻo e puka i waho? Pono e hoʻokomo hou i ka helu kelepona a me ka ʻōlelo huna.</string>
+    <string name="acc_logout_btn">Puka i waho</string>
+    <string name="btn_save">Mālama</string>
+    <string name="session_expired">Ua pau ke kau</string>
+    <string name="error_occurred">He hewa</string>
+
+    <!-- Main Screen -->
+    <string name="tab_chats">Nā kamaʻilio</string>
+    <string name="tab_updates">Nā mea hou</string>
+    <string name="tab_communities">Nā kaiāulu</string>
+    <string name="tab_calls">Nā kelepona</string>
+    <string name="menu_new_group">Hui hou</string>
+    <string name="menu_new_channel">Kahawai hou</string>
+    <string name="menu_favorites">Nā punahele</string>
+    <string name="menu_read_all">Heluhelu i nā mea a pau</string>
+    <string name="menu_settings">Hoʻonohonoho</string>
+
+    <!-- Chats List -->
+    <string name="chats_empty_title">ʻAʻohe kamaʻilio i kēia manawa</string>
+    <string name="chats_empty_subtitle">E kaomi i “+” e hoʻomaka</string>
+    <string name="chats_nothing_found">ʻAʻohe mea i loaʻa</string>
+    <string name="chat_mark_read">Kaha i heluhelu ʻia</string>
+    <string name="chat_delete">Holoi i ke kamaʻilio</string>
+    <string name="chat_block">Pāpā</string>
+    <string name="chat_info">ʻIke</string>
+    <string name="chat_delete_confirm">Holoi i ke kamaʻilio?</string>
+    <string name="chat_delete_desc">E holoi ʻia ke kamaʻilio ma kēia mea hana a ma ke kikowaena.</string>
+    <string name="chat_block_confirm">Pāpā?</string>
+    <string name="chat_block_desc">ʻAʻole hiki i ka hoa ke kākau iā ʻoe, kelepona, a ʻike i kou kūlana “ma ka pūnaewele”.</string>
+    <string name="chat_media_voice">🎤 Memo leo</string>
+    <string name="chat_media_image">🖼 Kiʻi</string>
+    <string name="chat_media_video">🎥 Wikiō</string>
+    <string name="chat_media_doc">📎 Palapala</string>
+    <string name="chat_media_location">📍 Wahi</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_typing">ke kākau nei...</string>
+    <string name="chat_online">ma ka pūnaewele</string>
+    <string name="chat_connecting">ke hoʻopili nei...</string>
+    <string name="chat_profile">ʻIke pilikino</string>
+    <string name="chat_media_menu">Media</string>
+    <string name="chat_mute">Hoʻopau i ke leo</string>
+    <string name="chat_unmute">Hoʻā i ke leo</string>
+    <string name="chat_more">ʻĒ aʻe</string>
+    <string name="chat_export">Hoʻopuka i ke kamaʻilio</string>
+    <string name="chat_report">Hōʻike</string>
+    <string name="chat_block_btn">Pāpā</string>
+    <string name="chat_unblock_btn">Wehe i ka pāpā</string>
+    <string name="chat_clear">Holoi i ke kamaʻilio</string>
+    <string name="chat_add_list">I ka papa inoa</string>
+    <string name="chat_loading">Ke hoʻouka nei...</string>
+    <string name="chat_no_messages">ʻAʻohe memo</string>
+    <string name="chat_cancel_recording">← Hoʻopau</string>
+    <string name="chat_sending">Ke hoʻouna nei...</string>
+    <string name="chat_message_hint">Memo...</string>
+    <string name="chat_uploading_files">Ke hoʻouka nei i nā faila...</string>
+    <string name="chat_blocked_msg">Ua pāpā ʻoe i kēia hoa</string>
+    <string name="msg_deleted">Ua holoi ʻia ka memo</string>
+    <string name="msg_edited">hoʻololi ʻia</string>
+    <string name="msg_forwarded">Ua hoʻouna ʻia mai %1$s</string>
+    <string name="msg_play">Pāʻani</string>
+    <string name="msg_pause">Hoʻomaha</string>
+    <string name="msg_file">Faila</string>
+    <string name="msg_location">Koʻu wahi</string>
+    <string name="msg_saved_to">Ua mālama ʻia: Download/MESA/%1$s</string>
+    <string name="msg_save_error">ʻAʻole hiki ke mālama i ka faila</string>
+    <string name="msg_forwarded_to">Ua hoʻouna ʻia i %1$d kamaʻilio</string>
+    <string name="chat_select_all">Koho i nā mea a pau</string>
+    <string name="chat_edit_msg">Hoʻololi i ka memo</string>
+    <string name="chat_delete_msg">Holoi i nā memo?</string>
+    <string name="chat_delete_msg_desc">E holoi ʻia: %1$d. ʻAʻole hiki ke hoʻihoʻi.</string>
+    <string name="chat_forward">Hoʻouna</string>
+    <string name="chat_forward_to">Hoʻouna i... (%1$d)</string>
+    <string name="chat_forward_btn">Hoʻouna</string>
+    <string name="chat_export_title">Hoʻopuka i ke kamaʻilio</string>
+    <string name="chat_export_desc">E hoʻopuka ʻia %1$d memo.</string>
+    <string name="chat_export_path">E mālama ʻia ka faila ma Download/MESA/Exports/</string>
+    <string name="chat_export_btn">Hoʻopuka</string>
+    <string name="chat_export_success">Ua hoʻopuka ʻia: %1$s</string>
+    <string name="chat_export_error">ʻAʻole hiki ke hoʻopuka</string>
+    <string name="chat_mute_title">Hoʻopau i nā hoʻolaha</string>
+    <string name="chat_mute_1h">1 hola</string>
+    <string name="chat_mute_8h">8 hola</string>
+    <string name="chat_mute_1d">1 lā</string>
+    <string name="chat_mute_1w">1 pule</string>
+    <string name="chat_mute_1m">1 mahina</string>
+    <string name="chat_mute_always">Mau loa</string>
+    <string name="chat_clear_title">Holoi i ke kamaʻilio?</string>
+    <string name="chat_clear_desc">E holoi ʻia nā memo a pau ma kēia wahi.</string>
+    <string name="chat_clear_btn">Holoi</string>
+    <string name="chat_block_title">Pāpā?</string>
+    <string name="chat_block_title_unblock">Wehe i ka pāpā?</string>
+    <string name="chat_block_desc_short">E hiki hou iā ʻoe ke loaʻa nā memo.</string>
+    <string name="chat_block_desc_long">ʻAʻole hiki i ka hoa ke kākau iā ʻoe.</string>
+    <string name="chat_block_confirm_btn">Pāpā</string>
+    <string name="chat_unblock_confirm_btn">Wehe i ka pāpā</string>
+    <string name="chat_report_title">Hōʻike</string>
+    <string name="chat_report_desc">E hoʻouna ʻia ka hōʻike i ke kākoʻo MESA. E nānā mākou i ka moʻokāki.</string>
+    <string name="chat_report_reason_spam">Spam</string>
+    <string name="chat_report_reason_abuse">Hoʻomāinoino</string>
+    <string name="chat_report_reason_scam">Hoʻopunipuni</string>
+    <string name="chat_report_reason_18">18+</string>
+    <string name="chat_report_reason_other">ʻĒ aʻe</string>
+    <string name="chat_report_comment_hint">Manaʻo (koho ʻole)</string>
+    <string name="chat_report_send">Hoʻouna</string>
+    <string name="chat_report_success">Ua hoʻouna ʻia ka hōʻike</string>
+    <string name="chat_report_error">ʻAʻole hiki ke hoʻouna i ka hōʻike</string>
+    <string name="chat_search_hint">Huli</string>
+    <string name="chat_selected_count">%1$d</string>
+
+    <!-- Calls Screen -->
+    <string name="calls_empty_title">ʻAʻohe kelepona i kēia manawa</string>
+    <string name="calls_nothing_found">ʻAʻohe mea i loaʻa</string>
+    <string name="call_video_prefix">Wikiō</string>
+    <string name="call_audio_prefix">Leo</string>
+    <string name="call_missed">Hala ʻia</string>
+    <string name="call_failed">ʻAʻole i holomua</string>
+    <string name="call_declined">Hōʻole ʻia</string>
+    <string name="call_answered">Ua pane ʻia</string>
+    <string name="call_back">Kelepona hou</string>
+
+    <!-- Call Screen -->
+    <string name="call_status_calling">Ke kelepona nei...</string>
+    <string name="call_status_incoming">Kelepona mai</string>
+    <string name="call_status_connecting">Ke hoʻopili nei...</string>
+    <string name="call_status_declined">Hōʻole ʻia</string>
+    <string name="call_status_canceled">Ua hoʻopau ʻia</string>
+    <string name="call_status_missed">Hala ʻia</string>
+    <string name="call_status_ended">Pau · %1$s</string>
+    <string name="call_decline_btn">Hōʻole</string>
+    <string name="call_answer_btn">Pane</string>
+    <string name="call_cancel_btn">Hoʻopau</string>
+    <string name="call_end_btn">Hoʻopau</string>
+    <string name="call_unknown_user">Mea hoʻohana</string>
+
+    <!-- Contact Profile -->
+    <string name="profile_title">ʻIke pilikino</string>
+    <string name="profile_more">ʻĒ aʻe</string>
+    <string name="profile_online">ma ka pūnaewele</string>
+    <string name="profile_last_seen_recently">ʻike ʻia ma hope koke</string>
+    <string name="profile_last_seen_just_now">ʻike ʻia i kēia manawa</string>
+    <string name="profile_last_seen_mins">ʻike ʻia %1$d min aku nei</string>
+    <string name="profile_last_seen_at">ʻike ʻia i %1$s</string>
+    <string name="profile_call">Kelepona</string>
+    <string name="profile_video">Wikiō</string>
+    <string name="profile_search">Huli</string>
+    <string name="profile_media">Media, loulou a me palapala</string>
+    <string name="profile_notifications">Hoʻolaha</string>
+    <string name="profile_no_common_groups">ʻAʻohe hui like</string>
+    <string name="profile_create_group">Hana i hui me ka hoa</string>
+    <string name="profile_add_to_groups">Hoʻohui i nā hui</string>
+    <string name="profile_add_favorites">Hoʻohui i nā punahele</string>
+    <string name="profile_add_list">Hoʻohui i ka papa inoa</string>
+    <string name="profile_clear_chat">Holoi i ke kamaʻilio</string>
+    <string name="profile_block_user">Pāpā: %1$s</string>
+    <string name="profile_unblock_user">Wehe i ka pāpā: %1$s</string>
+    <string name="profile_report_user">Hōʻike iā %1$s</string>
+    <string name="profile_clear_chat_confirm">Holoi i ke kamaʻilio?</string>
+    <string name="profile_clear_chat_desc">E holoi ʻia nā memo a pau o kēia kamaʻilio.</string>
+    <string name="profile_clear_btn">Holoi</string>
+    <string name="profile_unblock_confirm">Wehe i ka pāpā i ka hoa?</string>
+    <string name="profile_block_confirm">Pāpā i ka hoa?</string>
+    <string name="profile_unblock_desc">E hiki hou iā ʻoe ke loaʻa nā memo.</string>
+    <string name="profile_block_desc">ʻAʻole hiki i ka hoa ke hoʻouna iā ʻoe i nā memo a kelepona.</string>
+    <string name="profile_unblock_btn">Wehe i ka pāpā</string>
+    <string name="profile_block_btn">Pāpā</string>
+    <string name="profile_report_title">Hōʻike</string>
+    <string name="profile_report_desc">E hoʻouna ʻia ka hōʻike i ke kākoʻo MESA. E nānā mākou i ka moʻokāki no ka haʻi ʻana i nā lula.</string>
+    <string name="profile_report_send">Hoʻouna</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_gallery">Keʻena kiʻi</string>
+    <string name="attach_camera">Kāmela</string>
+    <string name="attach_video">Wikiō</string>
+    <string name="attach_file">Faila</string>
+    <string name="attach_location">Wahi</string>
+    <string name="attach_contact">Hoa</string>
+    <string name="attach_camera_toast">Loaʻa ke kāmela ma ke keʻena kiʻi</string>
+    <string name="attach_sheet_gallery">Keʻena kiʻi</string>
+    <string name="attach_sheet_camera">Kāmela</string>
+    <string name="attach_sheet_video">Wikiō</string>
+    <string name="attach_sheet_file">Faila</string>
+    <string name="attach_sheet_location">Wahi</string>
+    <string name="attach_sheet_contact">Hoa</string>
+
+    <!-- Communities & New Chat -->
+    <string name="comm_empty_title">ʻAʻohe kaiāulu i kēia manawa</string>
+    <string name="comm_empty_subtitle">E hana i hui a i ʻole kahawai ma ka papa kuhikuhi i luna</string>
+    <string name="comm_nothing_found">ʻAʻohe mea i loaʻa</string>
+    <string name="comm_members_count">%1$d lālā</string>
+    <string name="comm_subscribers_count">%1$d mea kākau inoa</string>
+    <string name="comm_info">ʻIke</string>
+    <string name="comm_admin_only">ʻO nā luna wale nō ke kākau</string>
+    <string name="comm_selected_only">ʻO nā mea i koho ʻia wale nō ke kākau</string>
+    <string name="newchat_title">Koho</string>
+    <string name="newchat_contacts_count">%1$d hoa</string>
+    <string name="newchat_new_contact">Hoa hou</string>
+    <string name="newchat_new_community">Kaiāulu hou</string>
+    <string name="newchat_invite">Kono i hoa</string>
+    <string name="newchat_mesa_contacts">Nā hoa ma MESA</string>
+    <string name="newchat_no_mesa_contacts">ʻAʻohe hoa MESA i kēia manawa</string>
+    <string name="newchat_all_contacts">Nā hoa a pau</string>
+    <string name="newchat_all_in_mesa">Aia nā hoa a pau ma MESA</string>
+    <string name="newchat_invite_btn">Kono</string>
+    <string name="newchat_qr_invalid">ʻAʻole kēia he QR MESA</string>
+    <string name="newchat_qr_added">Ua hoʻohui ʻia ka hoa</string>
+    <string name="newchat_qr_exists">Aia ka hoa</string>
+    <string name="newchat_share_error">ʻAʻole hiki ke kaʻana</string>
+
+    <!-- Appearance Screen -->
+    <string name="appearance_title">Hiʻohiʻona</string>
+    <string name="appearance_wallpaper">Papa hope o ke kamaʻilio</string>
+    <string name="appearance_wallpaper_desc">Papa hope ma ka wahi memo</string>
+    <string name="appearance_theme">Kumu o ka app</string>
+    <string name="appearance_selected_theme">Kumu i koho ʻia: %1$s</string>
+    <string name="appearance_preview">Nānā mua</string>
+    <string name="appearance_settings">Hoʻonohonoho</string>
+    <string name="appearance_use_bg">Hoʻohana i ka papa hope</string>
+    <string name="appearance_pick_gallery">Koho mai ke keʻena kiʻi</string>
+    <string name="appearance_reset_bg">Hoʻihoʻi i ka papa hope</string>
+    <string name="appearance_reset_bg_desc">Hoʻi i ke kala o ke kumu</string>
+    <string name="appearance_use_bg_desc">Hōʻike ma ka wahi memo</string>
+    <string name="appearance_pick_first">E koho mua i ka papa hope</string>
+    <string name="appearance_custom_img">Kiʻi ponoʻī</string>
+    <string name="appearance_wallpaper_set">Ua hoʻonoho ʻia ka papa hope</string>
+    <string name="appearance_preview_msg">Pehea e ʻike ʻia ai ke kamaʻilio</string>
+    <string name="appearance_sent_msg">Maikaʻi loa!</string>
+
+    <!-- Data & Storage -->
+    <string name="data_storage">Waihona</string>
+    <string name="data_mgmt">Hoʻokele waihona</string>
+    <string name="data_clear_cache">Holoi i ka cache</string>
+    <string name="data_app_settings">Hoʻonohonoho app</string>
+    <string name="data_app_settings_desc">Nā ʻae, pākaukau, hoʻomanaʻo (papa kuhikuhi ʻōnaehana)</string>
+    <string name="data_auto_download">Hoʻoiho aunoa i media</string>
+    <string name="data_auto_desc">E hoʻoiho aunoa ʻia nā mea i kaha ʻia i ka cache o ka app. E hoʻoiho mau ʻia nā memo leo.</string>
+    <string name="data_mobile">ʻIkepili kelepona</string>
+    <string name="data_wifi">Wi-Fi</string>
+    <string name="data_roaming">Roaming</string>
+    <string name="data_none">ʻAʻohe</string>
+    <string name="data_clear_cache_confirm">Holoi i ka cache?</string>
+    <string name="data_clear_cache_desc">E hoʻokuʻu ʻia %1$s. ʻAʻole e holoi i nā memo a i ʻole nā faila media.</string>
+    <string name="data_clear_btn">Holoi</string>
+    <string name="data_occupied">ua hoʻohana ʻia e ka app</string>
+    <string name="data_by_category">Ma nā ʻano</string>
+    <string name="data_clear_all">Holoi i ka cache a me nā ʻikepili manawa</string>
+    <string name="data_clear_category_confirm">Holoi?</string>
+    <string name="data_clear_category_desc">E holoi ʻia nā ʻike o “%1$s” (%2$s). ʻAʻole hiki ke hoʻihoʻi.</string>
+
+    <!-- Help Screen -->
+    <string name="help_title">Kōkua a me manaʻo</string>
+    <string name="help_center">Keʻena kōkua</string>
+    <string name="help_center_desc">Kōkua, manaʻo, hoʻopili mai</string>
+    <string name="help_terms">Nā ʻōlelo a me ke kulekele pilikino</string>
+    <string name="help_report">Hōʻike i nā kahawai</string>
+    <string name="help_about">E pili ana i ka app</string>
+    <string name="help_faq">Nā nīnau pinepine</string>
+    <string name="help_feedback">Hoʻouna manaʻo</string>
+    <string name="help_feedback_desc">E haʻi mai i nā mea maikaʻi a i ʻole nā mea e hoʻomaikaʻi ʻia. Heluhelu mākou i kēlā me kēia memo.</string>
+    <string name="help_contact_hint">Hoa (email a i ʻole kelepona, koho ʻole)</string>
+    <string name="help_message_hint">Memo</string>
+    <string name="help_message_placeholder">E wehewehe i ka pilikia a i ʻole ka makemake...</string>
+    <string name="help_send_btn">Hoʻouna</string>
+    <string name="help_thanks">✓ Mahalo! Ua hoʻouna ʻia kāu manaʻo.</string>
+    <string name="help_contact_direct">Hoʻopili pololei</string>
+    <string name="help_support_email">Leka uila kākoʻo</string>
+    <string name="help_version">Mana %1$s</string>
+    <string name="help_developed">Hana ʻia ma SHENSEL STUDIO</string>
+    <string name="help_empty_msg">E kākau i ka memo</string>
+    <string name="help_session_err">Ua pau ke kau. E komo hou.</string>
+
+    <!-- Notifications -->
+    <string name="notif_title">Hoʻolaha</string>
+    <string name="notif_enable">Hoʻolaha</string>
+    <string name="notif_enable_desc">Hōʻike i nā hoʻolaha no nā memo hou</string>
+    <string name="notif_sound">Leo</string>
+    <string name="notif_sound_desc">Pāʻani i ke leo i ka memo hou</string>
+    <string name="notif_sound_pick">Koho i ke leo hoʻolaha</string>
+    <string name="notif_vibe">Haʻalulu</string>
+    <string name="notif_vibe_desc">Haʻalulu i ka memo hou</string>
+    <string name="notif_preview">Hōʻike i ke kikokikona</string>
+    <string name="notif_preview_desc">Hōʻike i ke kikokikona o ka memo ma ka hoʻolaha</string>
+    <string name="notif_calls">Nā kelepona</string>
+    <string name="notif_ringtone">Leo kelepona</string>
+    <string name="notif_vibe_on">Hoʻā ʻia</string>
+    <string name="notif_vibe_off">Hoʻopau ʻia</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Pilikino</string>
+    <string name="privacy_who_sees">ʻO wai ke ʻike i kaʻu ʻikepili pilikino</string>
+    <string name="privacy_last_seen">ʻIke hope a me ke kūlana “ma ka pūnaewele”</string>
+    <string name="privacy_profile_photo">Kiʻi pilikino</string>
+    <string name="privacy_info">ʻIke</string>
+    <string name="privacy_links">Nā loulou</string>
+    <string name="privacy_read_receipts">Hōʻike heluhelu</string>
+    <string name="privacy_read_receipts_desc">Inā ʻoe e hoʻopau i nā hōʻike heluhelu, ʻaʻole hiki iā ʻoe ke hoʻouna a loaʻa i kēia mau hōʻike. ʻAʻole hiki ke hoʻopau i kēia hoʻolaha no nā hui.</string>
+    <string name="privacy_calls">Nā kelepona</string>
+    <string name="privacy_calls_desc">Hoʻopau i ke leo no nā helu ʻike ʻole ʻia</string>
+    <string name="privacy_contacts">Nā hoa</string>
+    <string name="privacy_contacts_desc">Nā moʻokāki i pāpā ʻia, nā hoa MESA</string>
+    <string name="privacy_everyone">Nā mea a pau</string>
+    <string name="privacy_my_contacts">Kaʻu mau hoa</string>
+    <string name="privacy_nobody">ʻAʻohe mea</string>
+    <string name="privacy_mute_unknown">Hoʻopau i ke leo no nā helu ʻike ʻole ʻia</string>
+    <string name="privacy_mute_unknown_desc">E hoʻopau ʻia ke leo o nā kelepona mai nā helu ʻike ʻole ʻia. E hōʻike mau ʻia lākou ma ka pā “Nā kelepona” a ma nā hoʻolaha.</string>
+    <string name="privacy_blocked_title">Nā hoa i pāpā ʻia</string>
+    <string name="privacy_blocked_empty">ʻAʻohe hoa ma ka papa inoa ʻeleʻele</string>
+
+    <!-- Updates -->
+    <string name="updates_freq_contacts">Nā hoa pinepine</string>
+    <string name="updates_active_comms">Nā kaiāulu ikaika</string>
+    <string name="updates_msg_count">%1$d memo</string>
+    <string name="updates_empty">E ʻike ʻia nā hoa hou ma ʻaneʻi</string>
+    <string name="updates_no_found">ʻAʻohe mea i loaʻa</string>
+
+    <!-- Forward Picker -->
+    <string name="forward_title">Hoʻouna i...</string>
+    <string name="forward_title_count">Hoʻouna i... (%1$d)</string>
+    <string name="forward_btn">Hoʻouna</string>
+    <string name="forward_not_found">ʻAʻohe mea i loaʻa</string>
+    <string name="forward_community">Kaiāulu</string>
+
+    <!-- Media Viewer -->
+    <string name="media_title">Media</string>
+    <string name="media_image">Kiʻi</string>
+    <string name="media_video">Wikiō</string>
+    <string name="media_file">Faila</string>
+    <string name="media_error">ʻAʻole hiki ke hoʻouka i ka faila</string>
+    <string name="media_retry">Hoʻāʻo hou</string>
+    <string name="media_open">Wehe</string>
+    <string name="media_open_error">ʻAʻole hiki ke wehe i ka faila</string>
+    <string name="media_no_media">ʻAʻohe media i kēia manawa</string>
+    <string name="media_no_media_desc">E ʻike ʻia nā kiʻi, wikiō, loulou a me nā palapala ma ʻaneʻi</string>
+
+    <!-- Share Target -->
+    <string name="share_title">Hoʻouna i MESA</string>
+    <string name="share_sent">Ua hoʻouna ʻia</string>
+    <string name="share_error">Hewa: %1$s</string>
+    <string name="share_no_chats">ʻAʻohe kamaʻilio no ka hoʻouna</string>
+
+    <!-- Create Community -->
+    <string name="create_new_group">Hui hou</string>
+    <string name="create_new_channel">Kahawai hou</string>
+    <string name="create_type">ʻAno</string>
+    <string name="create_group">Hui</string>
+    <string name="create_channel">Kahawai</string>
+    <string name="create_title">Inoa *</string>
+    <string name="create_desc">Wehewehe (koho ʻole)</string>
+    <string name="create_visibility">ʻIke ʻia o nā lālā</string>
+    <string name="create_visibility_list">Papa inoa lālā</string>
+    <string name="create_open">Wehe</string>
+    <string name="create_closed">Paʻa</string>
+    <string name="create_write">ʻO wai ke kākau</string>
+    <string name="create_write_perm">ʻAe</string>
+    <string name="create_all">Nā lālā a pau</string>
+    <string name="create_admins">Nā luna wale</string>
+    <string name="create_selected">Nā lālā i koho ʻia</string>
+    <string name="create_members">Nā lālā (%1$d)</string>
+    <string name="create_subscribers">Nā mea kākau inoa (%1$d)</string>
+    <string name="create_no_contacts">ʻAʻohe hoa i loaʻa</string>
+    <string name="create_btn">Hana</string>
+    <string name="create_error">Hewa i ka hana ʻana</string>
+    <string name="create_choose_photo">Koho i kiʻi</string>
+
+    <!-- Community Detail -->
+    <string name="comm_detail_channel">Kahawai</string>
+    <string name="comm_detail_group">Hui</string>
+    <string name="comm_detail_edit">Hoʻololi</string>
+    <string name="comm_detail_open_chat">Wehe i ke kamaʻilio</string>
+    <string name="comm_detail_open_channel">Wehe i ke kahawai</string>
+    <string name="comm_detail_can_write">Hiki iā ʻoe ke kākau</string>
+    <string name="comm_detail_admins_only">ʻO nā luna wale nō ke kākau</string>
+    <string name="comm_detail_write_perm">ʻO wai ke kākau</string>
+    <string name="comm_detail_visibility">ʻIke ʻia o nā lālā</string>
+    <string name="comm_detail_members">Nā lālā</string>
+    <string name="comm_detail_members_hidden">Huna ʻia ka papa inoa lālā</string>
+    <string name="comm_detail_add_members">Hoʻohui lālā</string>
+    <string name="comm_detail_add_subscribers">Hoʻohui mea kākau inoa</string>
+    <string name="comm_detail_remove">Wehe</string>
+    <string name="comm_detail_delete">Holoi i ke kaiāulu</string>
+    <string name="comm_detail_leave">Haʻalele i ke kaiāulu</string>
+    <string name="comm_detail_delete_confirm">Holoi i ke kaiāulu?</string>
+    <string name="comm_detail_delete_desc">E holoi ʻia nā memo a me nā lālā a pau. ʻAʻole hiki ke hoʻihoʻi.</string>
+    <string name="comm_detail_leave_confirm">Haʻalele i ke kaiāulu?</string>
+    <string name="comm_detail_leave_desc">ʻAʻole hiki hou iā ʻoe ke ʻike i nā memo o kēia kaiāulu.</string>
+    <string name="comm_detail_leave_btn">Haʻalele</string>
+    <string name="comm_detail_role_owner">Mea nona</string>
+    <string name="comm_detail_role_admin">Luna</string>
+    <string name="comm_detail_role_member">Lālā</string>
+    <string name="comm_detail_role_subscriber">Mea kākau inoa</string>
+    <string name="comm_detail_verification">Hōʻoia</string>
+    <string name="comm_detail_verified">Kahawai kūhelu</string>
+    <string name="comm_detail_req_ver">Noi i ke kūlana kūhelu</string>
+    <string name="comm_detail_ver_pending">Ke nānā ʻia</string>
+    <string name="comm_detail_ver_rejected">Hōʻole ʻia — kaomi e hoʻouna hou</string>
+    <string name="comm_detail_ver_confirmed">Ua hōʻoia ʻia</string>
+    <string name="comm_detail_edit_title">Hoʻololi</string>
+    <string name="comm_detail_edit_name">Inoa</string>
+    <string name="comm_detail_edit_desc_hint">Wehewehe</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Nā punahele</string>
+    <string name="favorites_empty">ʻAʻohe mea ma nā punahele i kēia manawa</string>
+    <string name="favorites_person">Hoa</string>
+
+    <!-- Lists -->
+    <string name="lists_title">Nā papa inoa</string>
+    <string name="lists_empty">ʻAʻohe mea ma ka papa inoa</string>
+    <string name="lists_empty_desc">Hoʻohui i nā kamaʻilio a me nā kaiāulu i kēia papa inoa</string>
+    <string name="lists_items_count">%1$d mea</string>
+    <string name="lists_add_to">Hoʻohui i ka papa inoa</string>
+    <string name="lists_no_custom">ʻAʻohe āu papa inoa ponoʻī i kēia manawa.\nE hana i papa inoa ma Hoʻonohonoho → Nā papa inoa.</string>
+    <string name="lists_select_lists">Koho i nā papa inoa</string>
+    <string name="lists_edit">Hoʻololi</string>
+    <string name="lists_list_filter_desc">ʻO kēlā me kēia papa inoa āu e hana ai, lilo ia i kānana ma luna o ka pā “Nā kamaʻilio”.</string>
+    <string name="lists_create_custom">Hana i papa inoa ponoʻī</string>
+    <string name="lists_your_lists">Kāu mau papa inoa</string>
+    <string name="lists_available_presets">Nā preset i loaʻa</string>
+    <string name="lists_preset_desc">Inā ʻoe e holoi i kekahi preset, e like me “ʻAʻole i heluhelu ʻia” a i ʻole “Nā hui”, e loaʻa ia ma ʻaneʻi.</string>
+    <string name="lists_click_to_restore">Kaomi e hoʻihoʻi i ka papa inoa</string>
+    <string name="lists_new_list">Papa inoa hou</string>
+    <string name="lists_enter_name_desc">E kākau i ka inoa o ka papa inoa. Laʻana: «Hana», «ʻOhana», «Nā hoa».</string>
+    <string name="lists_name">Inoa</string>
+    <string name="lists_too_short">Pōkole loa ka inoa</string>
+    <string name="lists_create_btn">Hana</string>
+    <string name="lists_preset">Preset</string>
+    <string name="lists_empty_subtitle">ʻAʻohe mea ma ka papa inoa</string>
+
+    <!-- QR & Login -->
+    <string name="qr_my_code">Kaʻu QR</string>
+    <string name="qr_show_to_add">Hōʻike i kēia QR i mea e hoʻohui ʻia ʻoe i MESA</string>
+    <string name="qr_failed">ʻAʻole hiki ke hana i QR</string>
+    <string name="qr_name">Inoa</string>
+    <string name="qr_phone">Kelepona</string>
+    <string name="qr_email">Leka uila</string>
+    <string name="qr_not_specified">ʻAʻole i hōʻike ʻia</string>
+    <string name="qr_code_desc">QR code</string>
+    <string name="login_console_title">SHENSEL CONSOLE</string>
+    <string name="login_server">Wahi kikowaena</string>
+    <string name="login_username">Inoa mea hoʻohana</string>
+    <string name="login_password">ʻŌlelo huna</string>
+    <string name="login_btn">Komo</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Hōʻoia</string>
+    <string name="verify_req_title">Noi no ka hōʻoia</string>
+    <string name="verify_req_desc">E hoʻopiha i ka palapala a e hoʻopili i nā palapala e hōʻoia ana i ke kuleana no ke kūlana kūhelu «%1$s».</string>
+    <string name="verify_contact">Hoa no ka hoʻopili ʻana</string>
+    <string name="verify_contact_hint">Kelepona a i ʻole email</string>
+    <string name="verify_reason">Kumu o ka hōʻoia</string>
+    <string name="verify_reason_hint">E wehewehe i ke kumu e pono ai kāu kahawai/kaiāulu e hōʻoia ʻia</string>
+    <string name="verify_docs">Nā palapala (a hiki i %1$d, a hiki i %2$s kēlā me kēia)</string>
+    <string name="verify_attach">Hoʻopili i palapala</string>
+    <string name="verify_submit">Hoʻouna i ke noi</string>
+    <string name="verify_pending_title">Ke nānā ʻia ke noi</string>
+    <string name="verify_pending_desc">E nānā mākou i nā palapala a e pane hou mai i kekahi manawa koke.</string>
+    <string name="verify_docs_attached">Nā palapala i hoʻopili ʻia: %1$d</string>
+    <string name="verify_approved_title">Ua hōʻoia ʻia ke kaiāulu</string>
+    <string name="verify_approved_desc">Hoʻomaikaʻi! Ua loaʻa i kāu kahawai/kaiāulu ke kūlana kūhelu.</string>
+    <string name="verify_rejected_title">Ua hōʻole ʻia ke noi</string>
+    <string name="verify_rejected_desc">Ua hōʻole ʻia ke noi. E nānā i nā palapala a e hoʻāʻo hou.</string>
+    <string name="verify_resubmit">Hoʻouna hou</string>
+    <string name="verify_contact_err">E hōʻike i ka hoa</string>
+    <string name="verify_reason_err">E wehewehe i ke kumu o ka hōʻoia</string>
+    <string name="verify_submit_err">ʻAʻole hiki ke hoʻouna i ke noi</string>
+    <string name="verify_docs_err">Ua hoʻouna ʻia ke noi, akā ʻaʻole i hoʻouka ʻia %1$d palapala</string>
+    <string name="verify_submit_ok">Ua hoʻouna ʻia ke noi</string>
+    <string name="verify_file_too_large">%1$s: ʻoi aku ma %2$s</string>
+
+    <string name="btn_cancel">Hoʻopau</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_delete">Holoi</string>
+    <string name="qr_scan_title">Nānā i ka QR code</string>
+    <string name="qr_scan_hint">E kuhikuhi i ka QR MESA</string>
+    <string name="qr_scan_frame">E waiho i ka QR code i loko o ka puka kāmela</string>
+    <string name="about_terms">Nā ʻōlelo hoʻohana</string>
+    <string name="about_pd">Kulekele ʻikepili pilikino</string>
+    <string name="about_privacy">Kulekele pilikino</string>
+
+    <!-- Обновления и ошибки -->
+    <string name="update_dialog_title">Loaʻa kahi mana hou</string>
+    <string name="update_dialog_message">Loaʻa ka mana hou o ka app: %1$s\n\nE ʻōlelo ʻia e hoʻomaikaʻi no ka hana paʻa.</string>
+    <string name="update_dialog_downloading">Ke hoʻoiho nei: %1$d%%</string>
+    <string name="update_dialog_btn_update">Hoʻoiho a hoʻokomo</string>
+    <string name="update_dialog_btn_later">Ma hope</string>
+    <string name="crash_dialog_title">Hewa o ka app</string>
+    <string name="settings_language">ʻŌlelo</string>
+    <string name="settings_language_desc">Hoʻololi i ka ʻōlelo o ka app</string>
+</resources>

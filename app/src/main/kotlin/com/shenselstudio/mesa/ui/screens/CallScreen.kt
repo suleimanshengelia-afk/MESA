@@ -120,7 +120,7 @@ fun CallScreen(
         }
     }
 
-    val localRenderer = remember(isVideo) {
+    val localRenderer = remember(isVideo, call.callId) {
         if (!isVideo) null
         else SurfaceViewRenderer(context).apply {
             setScalingType(RendererCommon.ScalingType.SCALE_ASPECT_FILL)
@@ -128,7 +128,7 @@ fun CallScreen(
             setMirror(true)
         }
     }
-    val remoteRenderer = remember(isVideo) {
+    val remoteRenderer = remember(isVideo, call.callId) {
         if (!isVideo) null
         else SurfaceViewRenderer(context).apply {
             setScalingType(RendererCommon.ScalingType.SCALE_ASPECT_FILL)
@@ -136,7 +136,7 @@ fun CallScreen(
         }
     }
 
-    var renderersAttached by remember { mutableStateOf(false) }
+    var renderersAttached by remember(call.callId) { mutableStateOf(false) }
     LaunchedEffect(isVideo, call.callId) {
         if (!isVideo || renderersAttached) return@LaunchedEffect
         var attempts = 0
@@ -152,18 +152,24 @@ fun CallScreen(
         } catch (e: Throwable) { Log.e(CALL_TAG, "attachRenderers FAIL: ${e.message}", e) }
     }
 
-    DisposableEffect(Unit) {
+    DisposableEffect(call.callId) {
+        var released = false
         onDispose {
+            if (released) return@onDispose
+            released = true
             try { localRenderer?.release() } catch (_: Exception) {}
             try { remoteRenderer?.release() } catch (_: Exception) {}
         }
     }
 
+    val showRemoteVideo = isVideo && remoteRenderer != null &&
+        (call.status == CallStatus.ACTIVE || (isInPipMode && call.status == CallStatus.CONNECTING))
+
     Box(
         modifier = Modifier.fillMaxSize().background(PurpleBackground)
     ) {
-        if (isVideo && remoteRenderer != null && call.status == CallStatus.ACTIVE) {
-            AndroidView(factory = { remoteRenderer }, modifier = Modifier.fillMaxSize())
+        if (showRemoteVideo) {
+            AndroidView(factory = { remoteRenderer!! }, modifier = Modifier.fillMaxSize())
         }
 
         if (!isInPipMode) {
@@ -174,11 +180,19 @@ fun CallScreen(
                 Spacer(modifier = Modifier.height(60.dp))
 
                 if (!isVideo || call.status != CallStatus.ACTIVE) {
-                    AvatarImage(url = call.peerAvatar,
-                        name = call.peerName.ifBlank { call.peerPhone }, size = 160.dp)
+                    AvatarImage(
+                        url = call.peerAvatar,
+                        name = call.peerName.ifBlank { call.peerPhone },
+                        size = 160.dp
+                    )
                     Spacer(modifier = Modifier.height(24.dp))
-                    Text(call.peerName.ifBlank { call.peerPhone }, color = LightText,
-                        fontSize = 26.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
+                    Text(
+                        call.peerName.ifBlank { call.peerPhone },
+                        color = LightText,
+                        fontSize = 26.sp,
+                        fontWeight = FontWeight.Bold,
+                        textAlign = TextAlign.Center
+                    )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(call.peerPhone, color = LightText.copy(alpha = 0.7f), fontSize = 16.sp)
                 }
@@ -199,12 +213,15 @@ fun CallScreen(
                 Spacer(modifier = Modifier.weight(1f))
 
                 val controlsEnabled = call.status == CallStatus.ACTIVE || call.status == CallStatus.CONNECTING
-                Row(modifier = Modifier.fillMaxWidth(),
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceEvenly,
-                    verticalAlignment = Alignment.CenterVertically) {
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
                     SmallRoundToggle(
                         icon = if (isMicMuted) Icons.Default.MicOff else Icons.Default.Mic,
-                        active = !isMicMuted, enabled = controlsEnabled,
+                        active = !isMicMuted,
+                        enabled = controlsEnabled,
                         onClick = { AudioRouteManager.toggleMic() }
                     )
                     SmallRoundToggle(
@@ -219,30 +236,51 @@ fun CallScreen(
                         onClick = { AudioRouteManager.cycleRoute() }
                     )
                     if (isVideo) {
-                        SmallRoundToggle(icon = Icons.Default.Cameraswitch, active = true,
-                            enabled = controlsEnabled, onClick = { CallSignalingManager.switchCamera() })
+                        SmallRoundToggle(
+                            icon = Icons.Default.Cameraswitch,
+                            active = true,
+                            enabled = controlsEnabled,
+                            onClick = { CallSignalingManager.switchCamera() }
+                        )
                     }
                 }
 
                 Spacer(modifier = Modifier.height(32.dp))
 
                 if (call.status == CallStatus.RINGING && call.direction == CallDirection.INCOMING) {
-                    Row(modifier = Modifier.fillMaxWidth(),
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceEvenly,
-                        verticalAlignment = Alignment.CenterVertically) {
-                        BigRoundButton(icon = Icons.Default.CallEnd,
-                            background = Color(0xFFE53935), contentColor = Color.White,
-                            label = stringResource(id = R.string.call_decline_btn), onClick = onCancel)
-                        BigRoundButton(icon = Icons.Default.Call,
-                            background = Color(0xFF43A047), contentColor = Color.White,
-                            label = stringResource(id = R.string.call_answer_btn), onClick = onAccept)
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        BigRoundButton(
+                            icon = Icons.Default.CallEnd,
+                            background = Color(0xFFE53935),
+                            contentColor = Color.White,
+                            label = stringResource(id = R.string.call_decline_btn),
+                            onClick = onCancel
+                        )
+                        BigRoundButton(
+                            icon = Icons.Default.Call,
+                            background = Color(0xFF43A047),
+                            contentColor = Color.White,
+                            label = stringResource(id = R.string.call_answer_btn),
+                            onClick = onAccept
+                        )
                     }
                 } else {
-                    val endLabel = if (call.status == CallStatus.RINGING && call.direction == CallDirection.OUTGOING) stringResource(id = R.string.call_cancel_btn) else stringResource(id = R.string.call_end_btn)
-                    BigRoundButton(icon = Icons.Default.CallEnd,
-                        background = Color(0xFFE53935), contentColor = Color.White,
+                    val endLabel = if (call.status == CallStatus.RINGING && call.direction == CallDirection.OUTGOING) {
+                        stringResource(id = R.string.call_cancel_btn)
+                    } else {
+                        stringResource(id = R.string.call_end_btn)
+                    }
+                    BigRoundButton(
+                        icon = Icons.Default.CallEnd,
+                        background = Color(0xFFE53935),
+                        contentColor = Color.White,
                         label = endLabel,
-                        onClick = onEnd)
+                        onClick = onEnd
+                    )
                 }
                 Spacer(modifier = Modifier.height(40.dp))
             }

@@ -70,4 +70,6 @@
     <locale android:name="fil"/>  <!-- Филипино -->
     <locale android:name="jv"/>
     <locale android:name="ps"/>
+    <locale android:name="haw"/>
+    <locale android:name="yi"/>
      </locale-config>

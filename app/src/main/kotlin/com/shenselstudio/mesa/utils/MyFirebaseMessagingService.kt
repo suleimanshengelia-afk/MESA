@@ -1,11 +1,13 @@
 package com.shenselstudio.mesa.utils
 
 import android.util.Log
+import com.google.firebase.messaging.FirebaseMessaging
 import com.google.firebase.messaging.FirebaseMessagingService
 import com.google.firebase.messaging.RemoteMessage
 import com.shenselstudio.mesa.data.ApiClient
 import com.shenselstudio.mesa.data.AvatarCache
 import com.shenselstudio.mesa.data.CallManager
+import com.shenselstudio.mesa.data.CallStatus
 import com.shenselstudio.mesa.data.NotificationPrefs
 import com.shenselstudio.mesa.data.SessionManager
 import kotlinx.coroutines.CoroutineScope
@@ -17,36 +19,113 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
 
     private val scope = CoroutineScope(Dispatchers.IO + SupervisorJob())
 
+    companion object {
+        private const val TAG = "FCM_MESSAGING"
+        private const val PREFS = "fcm_prefs"
+        private const val KEY_TOKEN = "fcm_token"
+        private const val KEY_SYNCED_TOKEN = "fcm_synced_token"
+        private const val KEY_SYNCED_USER = "fcm_synced_user"
+
+        @Volatile
+        private var lastCallId: String? = null
+
+        @Volatile
+        private var lastCallAtMs: Long = 0L
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        NotificationHelper.ensureChannel(applicationContext)
+        CallNotificationHelper.ensureChannels(applicationContext)
+    }
+
     override fun onNewToken(token: String) {
         super.onNewToken(token)
-        Log.d("FCM_MESSAGING", "Новый FCM-токен: $token")
+        Log.d(TAG, "Новый FCM-токен: $token")
 
-        getSharedPreferences("fcm_prefs", MODE_PRIVATE)
+        getSharedPreferences(PREFS, MODE_PRIVATE)
             .edit()
-            .putString("fcm_token", token)
+            .putString(KEY_TOKEN, token)
+            .remove(KEY_SYNCED_TOKEN)
+            .remove(KEY_SYNCED_USER)
             .apply()
+
+        syncTokenToServer(force = true)
+    }
+
+    private fun syncTokenToServer(force: Boolean = false) {
+        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
+        val savedToken = prefs.getString(KEY_TOKEN, null)
+        val syncedToken = prefs.getString(KEY_SYNCED_TOKEN, null)
+        val syncedUser = prefs.getInt(KEY_SYNCED_USER, 0)
 
         val userId = SessionManager.getUserId(this)
         val authToken = SessionManager.getToken(this).orEmpty()
-        if (userId > 0 && authToken.isNotEmpty()) {
-            scope.launch {
-                try { ApiClient.updateFcmToken(userId, authToken, token) }
-                catch (e: Exception) { Log.e("FCM", "token update: ${e.message}") }
+        if (userId <= 0 || authToken.isEmpty()) return
+
+        val needsCheck = force ||
+            savedToken.isNullOrEmpty() ||
+            syncedUser != userId ||
+            syncedToken != savedToken
+
+        if (!needsCheck) return
+
+        try {
+            FirebaseMessaging.getInstance().token.addOnCompleteListener { task ->
+                val fresh = if (task.isSuccessful) task.result else null
+                val tokenToUse = fresh?.takeIf { it.isNotEmpty() } ?: savedToken
+                if (tokenToUse.isNullOrEmpty()) return@addOnCompleteListener
+
+                if (fresh != null && fresh != savedToken) {
+                    prefs.edit().putString(KEY_TOKEN, fresh).apply()
+                }
+
+                if (!force && syncedUser == userId && syncedToken == tokenToUse) {
+                    return@addOnCompleteListener
+                }
+
+                scope.launch {
+                    try {
+                        val res = ApiClient.updateFcmToken(userId, authToken, tokenToUse)
+                        if (res.success) {
+                            prefs.edit()
+                                .putInt(KEY_SYNCED_USER, userId)
+                                .putString(KEY_SYNCED_TOKEN, tokenToUse)
+                                .apply()
+                            Log.d(TAG, "FCM token synced for user $userId")
+                        } else {
+                            Log.e(TAG, "FCM token sync failed: ${res.message}")
+                        }
+                    } catch (e: Exception) {
+                        Log.e(TAG, "FCM token sync error: ${e.message}")
+                    }
+                }
             }
+        } catch (e: Exception) {
+            Log.e(TAG, "FirebaseMessaging.getToken error: ${e.message}")
         }
     }
 
     override fun onMessageReceived(remoteMessage: RemoteMessage) {
         super.onMessageReceived(remoteMessage)
 
+        NotificationHelper.ensureChannel(applicationContext)
+        CallNotificationHelper.ensureChannels(applicationContext)
+
         val data = remoteMessage.data
         if (data.isEmpty()) return
 
+        syncTokenToServer(force = false)
+
         val receiverId = data["receiver_id"]?.toIntOrNull() ?: 0
         val currentUserId = SessionManager.getUserId(this)
-        
-        if (receiverId != 0 && currentUserId != 0 && receiverId != currentUserId) {
-            Log.d("FCM_MESSAGING", "Ignored push for user $receiverId, current user is $currentUserId")
+
+        if (currentUserId <= 0) {
+            Log.d(TAG, "Ignored push: user not logged in")
+            return
+        }
+        if (receiverId != 0 && receiverId != currentUserId) {
+            Log.d(TAG, "Ignored push for user $receiverId, current user is $currentUserId")
             return
         }
 
@@ -55,6 +134,15 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
             "incoming_call" -> handleIncomingCall(data)
             "missed_call" -> handleMissedCall(data)
             "call_canceled" -> {
+                val callId = data["call_id"]
+                val active = CallManager.activeCall
+                if (active != null && (callId.isNullOrEmpty() || active.callId == callId)) {
+                    CallManager.update { it.copy(status = CallStatus.CANCELED) }
+                }
+                if (callId == lastCallId) {
+                    lastCallId = null
+                    lastCallAtMs = 0L
+                }
                 CallNotificationHelper.cancelIncomingCall(applicationContext)
                 CallSounds.stopAll()
             }
@@ -115,8 +203,31 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
         val peerAvatar = data["peer_avatar"].orEmpty()
         val callType = data["call_type"] ?: "audio"
 
-        if (CallManager.activeCall != null) return
+        val now = System.currentTimeMillis()
+        if (callId == lastCallId && now - lastCallAtMs < 30_000L) {
+            Log.d(TAG, "Duplicate incoming_call push ignored callId=$callId")
+            return
+        }
 
+        val existing = CallManager.activeCall
+        if (existing != null) {
+            val sameCall = existing.callId == callId
+            val activeOther = !sameCall && (
+                existing.status == CallStatus.RINGING ||
+                    existing.status == CallStatus.CONNECTING ||
+                    existing.status == CallStatus.ACTIVE
+                )
+            if (sameCall || activeOther) {
+                Log.d(TAG, "incoming_call ignored, activeCall exists callId=${existing.callId}")
+                return
+            }
+        }
+
+        lastCallId = callId
+        lastCallAtMs = now
+
+        try { PlaybackService.stop(applicationContext) } catch (_: Exception) {}
+        try { CallAudioFocusManager.acquire(applicationContext) } catch (_: Exception) {}
         try { CallSounds.startIncoming(applicationContext) } catch (_: Exception) {}
 
         scope.launch {

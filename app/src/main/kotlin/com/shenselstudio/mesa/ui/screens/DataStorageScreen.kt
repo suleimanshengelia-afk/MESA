@@ -25,6 +25,8 @@ import androidx.compose.ui.unit.sp
 import com.shenselstudio.mesa.R
 import com.shenselstudio.mesa.data.MediaSaverPrefs
 import com.shenselstudio.mesa.data.MediaSaverRule
+import com.shenselstudio.mesa.data.VideoCallQuality
+import com.shenselstudio.mesa.data.VideoCallQualityPrefs
 import com.shenselstudio.mesa.ui.theme.*
 import com.shenselstudio.mesa.utils.StorageCategory
 import com.shenselstudio.mesa.utils.StorageManager
@@ -33,13 +35,20 @@ import com.shenselstudio.mesa.utils.StorageManager
 fun DataStorageContent() {
     val context = LocalContext.current
 
+    LaunchedEffect(Unit) {
+        VideoCallQualityPrefs.init(context)
+    }
+
     val mobileSelection = MediaSaverPrefs.mobile.toLabels()
     val wifiSelection = MediaSaverPrefs.wifi.toLabels()
     val roamingSelection = MediaSaverPrefs.roaming.toLabels()
 
+    val currentQuality = VideoCallQualityPrefs.current
+
     var showMobileDialog by remember { mutableStateOf(false) }
     var showWifiDialog by remember { mutableStateOf(false) }
     var showRoamingDialog by remember { mutableStateOf(false) }
+    var showQualityDialog by remember { mutableStateOf(false) }
     var showClearCacheConfirm by remember { mutableStateOf(false) }
     var showStorageManager by remember { mutableStateOf(false) }
 
@@ -200,6 +209,24 @@ fun DataStorageContent() {
             SimpleDivider()
         }
 
+        item {
+            Spacer(modifier = Modifier.height(16.dp))
+            SectionHeader(stringResource(id = R.string.call_video_quality_title))
+        }
+        item {
+            val qualityLabel = when (currentQuality) {
+                VideoCallQuality.AUTO -> stringResource(id = R.string.call_video_quality_auto)
+                VideoCallQuality.LOW_360P -> stringResource(id = R.string.call_video_quality_360p)
+                VideoCallQuality.MEDIUM_720P -> stringResource(id = R.string.call_video_quality_720p)
+                VideoCallQuality.MAX -> stringResource(id = R.string.call_video_quality_max)
+            }
+            SimpleRow(
+                title = stringResource(id = R.string.call_video_quality_title),
+                subtitle = qualityLabel
+            ) { showQualityDialog = true }
+            SimpleDivider()
+        }
+
         item { Spacer(modifier = Modifier.height(32.dp)) }
     }
 
@@ -237,6 +264,17 @@ fun DataStorageContent() {
         )
     }
 
+    if (showQualityDialog) {
+        VideoCallQualityDialog(
+            selected = currentQuality,
+            onDismiss = { showQualityDialog = false },
+            onSelect = { quality ->
+                VideoCallQualityPrefs.update(context, quality)
+                showQualityDialog = false
+            }
+        )
+    }
+
     if (showClearCacheConfirm) {
         AlertDialog(
             onDismissRequest = { showClearCacheConfirm = false },
@@ -265,6 +303,55 @@ fun DataStorageContent() {
             containerColor = SurfaceGray
         )
     }
+}
+
+@Composable
+private fun VideoCallQualityDialog(
+    selected: VideoCallQuality,
+    onDismiss: () -> Unit,
+    onSelect: (VideoCallQuality) -> Unit
+) {
+    val options = listOf(
+        VideoCallQuality.AUTO to stringResource(id = R.string.call_video_quality_auto),
+        VideoCallQuality.LOW_360P to stringResource(id = R.string.call_video_quality_360p),
+        VideoCallQuality.MEDIUM_720P to stringResource(id = R.string.call_video_quality_720p),
+        VideoCallQuality.MAX to stringResource(id = R.string.call_video_quality_max)
+    )
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(id = R.string.call_video_quality_title), color = LightText, fontSize = 20.sp) },
+        text = {
+            Column {
+                options.forEach { (quality, label) ->
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { onSelect(quality) }
+                            .padding(vertical = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(
+                            selected = quality == selected,
+                            onClick = { onSelect(quality) },
+                            colors = RadioButtonDefaults.colors(
+                                selectedColor = MintGreen,
+                                unselectedColor = LightText.copy(alpha = 0.6f)
+                            )
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Text(label, color = LightText, fontSize = 16.sp)
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) {
+                Text(stringResource(id = R.string.common_cancel), color = MintGreen)
+            }
+        },
+        containerColor = SurfaceGray
+    )
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -449,7 +536,6 @@ fun StorageManagerScreen(onBackClick: () -> Unit) {
             title = { Text(stringResource(id = R.string.data_clear_cache_confirm), color = LightText, fontSize = 20.sp) },
             text = {
                 Text(
-                    // ИСПРАВЛЕНО: Передаем Long напрямую, без именованного аргумента
                     stringResource(id = R.string.data_clear_cache_desc, StorageManager.formatSize(StorageManager.dirSize(context.cacheDir))),
                     color = LightText, fontSize = 15.sp
                 )

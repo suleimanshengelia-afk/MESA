@@ -1,13 +1,16 @@
 package com.shenselstudio.mesa.utils
 
+import android.Manifest
 import android.app.Service
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
 import android.util.Log
 import androidx.core.app.ServiceCompat
+import androidx.core.content.ContextCompat
 import com.shenselstudio.mesa.data.CallManager
 import com.shenselstudio.mesa.data.CallStatus
 import kotlinx.coroutines.*
@@ -56,17 +59,56 @@ class CallForegroundService : Service() {
         return START_STICKY
     }
 
+    private fun hasPermission(permission: String): Boolean {
+        return ContextCompat.checkSelfPermission(this, permission) ==
+                PackageManager.PERMISSION_GRANTED
+    }
+
+    private fun resolveForegroundType(): Int {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return 0
+
+        if (Build.VERSION.SDK_INT >= 34) {
+            val phoneCallAllowed =
+                hasPermission("android.permission.FOREGROUND_SERVICE_PHONE_CALL") &&
+                        hasPermission("android.permission.MANAGE_OWN_CALLS")
+
+            if (phoneCallAllowed) {
+                return ServiceInfo.FOREGROUND_SERVICE_TYPE_PHONE_CALL
+            }
+
+            if (hasPermission("android.permission.FOREGROUND_SERVICE_MICROPHONE")) {
+                return ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE
+            }
+        }
+
+        return ServiceInfo.FOREGROUND_SERVICE_TYPE_PHONE_CALL
+    }
+
     private fun startAsForeground() {
         val call = CallManager.activeCall ?: return
         CallNotificationHelper.ensureChannels(this)
         val notif = CallNotificationHelper.buildOngoingCall(this, call)
-        val type = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            ServiceInfo.FOREGROUND_SERVICE_TYPE_PHONE_CALL
-        } else 0
+        val type = resolveForegroundType()
+
         try {
-            ServiceCompat.startForeground(this, CallNotificationHelper.ONGOING_NOTIF_ID, notif, type)
+            ServiceCompat.startForeground(
+                this,
+                CallNotificationHelper.ONGOING_NOTIF_ID,
+                notif,
+                type
+            )
         } catch (e: Exception) {
-            Log.e("CallFg", "startForeground: ${e.message}")
+            Log.e("CallFg", "startForeground type=$type failed: ${e.message}", e)
+            try {
+                ServiceCompat.startForeground(
+                    this,
+                    CallNotificationHelper.ONGOING_NOTIF_ID,
+                    notif,
+                    0
+                )
+            } catch (e2: Exception) {
+                Log.e("CallFg", "startForeground fallback failed: ${e2.message}", e2)
+            }
         }
     }
 
@@ -92,8 +134,11 @@ class CallForegroundService : Service() {
         fun start(context: Context) {
             val i = Intent(context, CallForegroundService::class.java).apply { action = ACTION_START }
             try {
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) context.startForegroundService(i)
-                else context.startService(i)
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    context.startForegroundService(i)
+                } else {
+                    context.startService(i)
+                }
             } catch (e: Exception) {
                 Log.e("CallFg", "start: ${e.message}")
             }

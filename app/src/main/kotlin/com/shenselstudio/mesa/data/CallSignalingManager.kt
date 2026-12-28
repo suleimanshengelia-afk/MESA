@@ -22,6 +22,7 @@ object CallSignalingManager {
 
     fun init(context: Context) {
         appContext = context.applicationContext
+        VideoCallQualityPrefs.init(context.applicationContext)
     }
 
     fun startOutgoingCall(
@@ -32,7 +33,6 @@ object CallSignalingManager {
         chatId: Int,
         callType: CallKind
     ): ActiveCall {
-        // Начинаем новый звонок — чистим всё
         clearPendingState()
         releaseWebRtcClient()
 
@@ -65,7 +65,10 @@ object CallSignalingManager {
     fun acceptCall() {
         val call = CallManager.activeCall ?: return
         CallManager.update {
-            it.copy(status = CallStatus.CONNECTING, connectedAtMs = System.currentTimeMillis())
+            it.copy(
+                status = CallStatus.CONNECTING,
+                connectedAtMs = it.connectedAtMs ?: System.currentTimeMillis()
+            )
         }
 
         WebSocketManager.sendJson(JSONObject().apply {
@@ -105,7 +108,9 @@ object CallSignalingManager {
 
     fun endCall() {
         val call = CallManager.activeCall ?: return
-        val duration = ((System.currentTimeMillis() - (call.connectedAtMs ?: call.startedAtMs)) / 1000).toInt()
+        val duration = ((System.currentTimeMillis() - (call.connectedAtMs ?: call.startedAtMs)) / 1000)
+            .toInt()
+            .coerceAtLeast(0)
         CallManager.update { it.copy(status = CallStatus.ENDED) }
         WebSocketManager.sendJson(JSONObject().apply {
             put("type", "call_end")
@@ -181,10 +186,11 @@ object CallSignalingManager {
     private fun flushPendingIce(client: WebRtcClient) {
         if (pendingIce.isEmpty()) return
         Log.d(TAG, "flushPendingIce: применяем ${pendingIce.size} ICE-кандидатов")
-        pendingIce.forEach { item ->
+        val snapshot = pendingIce.toList()
+        pendingIce.clear()
+        snapshot.forEach { item ->
             client.addIceCandidate(item.mid, item.idx, item.cand)
         }
-        pendingIce.clear()
     }
 
     fun switchCamera() {
@@ -209,7 +215,12 @@ object CallSignalingManager {
             return
         }
 
-        // Освобождаем ТОЛЬКО старый клиент, очереди НЕ трогаем!
+        VideoCallQualityPrefs.init(ctx)
+        val quality = VideoCallQualityPrefs.current
+        if (isVideo) {
+            Log.d(TAG, "createWebRtcClient video quality=${quality.prefValue}")
+        }
+
         releaseWebRtcClient()
 
         try {
@@ -217,6 +228,7 @@ object CallSignalingManager {
                 context = ctx,
                 isVideo = isVideo,
                 isInitiator = isInitiator,
+                videoQuality = quality,
                 onLocalSdp = { sdp ->
                     val peerId = CallManager.activeCall?.peerId ?: 0
                     if (peerId > 0) {
@@ -227,20 +239,34 @@ object CallSignalingManager {
                 onIceCandidate = { mid, idx, cand ->
                     sendIceCandidateToPeer(mid, idx, cand)
                 },
-                onRemoteTrack = { track, stream ->
+                onRemoteTrack = { track, _ ->
                     Log.d(TAG, "onRemoteTrack: ${track.kind()}")
                 },
                 onConnectionState = { state ->
                     Log.d(TAG, "onConnectionState: $state")
-                    if (state == PeerConnection.IceConnectionState.CONNECTED) {
-                        CallManager.update { it.copy(status = CallStatus.ACTIVE) }
+                    if (
+                        state == PeerConnection.IceConnectionState.CONNECTED ||
+                        state == PeerConnection.IceConnectionState.COMPLETED
+                    ) {
+                        CallManager.update { current ->
+                            if (current.status == CallStatus.ENDED ||
+                                current.status == CallStatus.CANCELED ||
+                                current.status == CallStatus.DECLINED
+                            ) {
+                                current
+                            } else {
+                                current.copy(
+                                    status = CallStatus.ACTIVE,
+                                    connectedAtMs = current.connectedAtMs ?: System.currentTimeMillis()
+                                )
+                            }
+                        }
                     }
                 }
             ).also { it.start() }
 
             Log.d(TAG, "createWebRtcClient OK, isInitiator=$isInitiator")
 
-            // Для answerer применяем уже накопленный offer
             if (!isInitiator) {
                 val offer = pendingOffer
                 if (offer != null) {

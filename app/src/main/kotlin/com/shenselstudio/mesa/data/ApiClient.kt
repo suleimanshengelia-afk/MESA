@@ -2,14 +2,13 @@ package com.shenselstudio.mesa.data
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.json.JSONArray
-import org.json.JSONObject
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody
+import org.json.JSONArray
+import org.json.JSONObject
 import java.util.concurrent.TimeUnit
-
 
 data class ApiResult(
     val success: Boolean,
@@ -54,7 +53,15 @@ object ApiClient {
     suspend fun loginWithEmail(email: String, password: String): ApiResult =
         postRequest("$BASE_URL/login.php", JSONObject().apply { put("email", email); put("password", password) })
 
-    suspend fun loginWithGoogle(idToken: String, phone: String = "", firstName: String = "", lastName: String = "", email: String = "", avatarUrl: String = "", verifyToken: String = ""): ApiResult =
+    suspend fun loginWithGoogle(
+        idToken: String,
+        phone: String = "",
+        firstName: String = "",
+        lastName: String = "",
+        email: String = "",
+        avatarUrl: String = "",
+        verifyToken: String = ""
+    ): ApiResult =
         postRequest("$BASE_URL/google_login.php", JSONObject().apply {
             put("id_token", idToken)
             if (phone.isNotEmpty()) put("phone_number", phone)
@@ -332,7 +339,7 @@ object ApiClient {
 
     // ============ Транспорт ============
 
-        private val httpClient = OkHttpClient.Builder()
+    private val httpClient = OkHttpClient.Builder()
         .connectTimeout(12, TimeUnit.SECONDS)
         .readTimeout(45, TimeUnit.SECONDS)
         .writeTimeout(45, TimeUnit.SECONDS)
